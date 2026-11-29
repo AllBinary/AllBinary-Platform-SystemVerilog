@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMSystemVerilog</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMSystemVerilog</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibrarySystemVerilogM</module>
+
+        <module>../../../physics/MovementJavaLibrarySystemVerilogM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibrarySystemVerilogM</module>
+        <module>../../games/PickupGameJavaLibrarySystemVerilogM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibrarySystemVerilogM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibrarySystemVerilogM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibrarySystemVerilogM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibrarySystemVerilogM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibrarySystemVerilogM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibrarySystemVerilogM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibrarySystemVerilogM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibrarySystemVerilogM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibrarySystemVerilogM</module>
+        <module>../../games/GameScoresBaseHTMLLibrarySystemVerilogM</module>
+        <module>../../games/GameScoresBaseJ2MELibrarySystemVerilogM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibrarySystemVerilogM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibrarySystemVerilogM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibrarySystemVerilogM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibrarySystemVerilogM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibrarySystemVerilogM</module>
+        <module>../../games/CollisionLibrarySystemVerilogM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/PickupLayerJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/DamageGameJavaLibrarySystemVerilogM</module>
+        <module>../../games/DropJavaLibrarySystemVerilogM</module>
+        <module>../../games/WeaponLayerJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/CombatGameJavaLibrarySystemVerilogM</module>
+        <module>../../games/LifeJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibrarySystemVerilogM</module>
+        <module>../../games/LifeOrDeathDataJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibrarySystemVerilogM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibrarySystemVerilogM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibrarySystemVerilogM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibrarySystemVerilogM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackSystemVerilogP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../worksystemverilog/j2me/games/strategy/rts/RTSGameJavaLibrarySystemVerilogP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibrarySystemVerilogP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibrarySystemVerilogM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibrarySystemVerilogM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibrarySystemVerilogM</module>
+
+        <module>../../input/TrackingEventJavaLibrarySystemVerilogM</module>
+        <module>../../../game/behavior/BehaviorLibrarySystemVerilogP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibrarySystemVerilogP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibrarySystemVerilogM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibrarySystemVerilogM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibrarySystemVerilogM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

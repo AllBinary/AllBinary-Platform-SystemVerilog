@@ -1,0 +1,73 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformWithIntegrationPOMSystemVerilog</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformWithIntegrationPOMSystemVerilog</name>
+    <url>http://www.allbinary.com/</url>
+    
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../AllBinary-Platform-Integration</module>
+        
+<!--        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEBasePlatformJavaLibrarySystemVerilogM</module>-->
+        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEPlatformJavaLibrarySystemVerilogM</module>
+        
+        <module>../j2me/FullScreenJavaLibrarySystemVerilogM</module>
+
+        <module>../j2me/SWTToJ2MELibrarySystemVerilogM</module>
+        
+        <module>../j2me/media/graphics/ImageCacheOpenGLESJavaLibrarySystemVerilogM</module>
+        <module>../graphics/opengl/Min3dForNullJavaLibrarySystemVerilogM</module>
+        <module>../graphics/opengl/OpenGLESFileConfigurationJavaLibrarySystemVerilogM</module>
+        <module>../graphics/opengl/OpenGLESJavaLibrarySystemVerilogM</module>
+        <module>../j2me/media/graphics/animation/vector/SVGToAllBinaryJavaLibrarySystemVerilogM</module>
+        <module>../j2me/media/graphics/animation/image/ImageSwtJ2SEJavaLibrarySystemVerilogM</module>
+
+        <module>../j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibrarySystemVerilogM</module>        
+        <module>../j2me/media/graphics/geography/map/GeographicMapLibrarySystemVerilogM</module>
+        <module>../j2me/media/graphics/geography/GeographicPathFindingLibrarySystemVerilogM</module>
+        <module>../j2me/media/graphics/geography/map/RaceTrackGeographicMapLibrarySystemVerilogM</module>
+        <module>../j2me/media/graphics/geography/map/BasicTopViewGeographicMapJavaLibrarySystemVerilogM</module>
+        <module>../j2me/games/arcade/platformer/TopViewGameBehaviorJavaLibrarySystemVerilogM</module>
+
+        <module>../j2me/games/GameJ2MEOptionalLibraryPOSystemVerilogM</module>
+
+        <module>../j2me/media/graphics/geography/map/GraphSystemVerilogP</module>
+        <module>../j2me/games/strategy/rts/RTSGameJavaLibrarySystemVerilogP</module>
+        
+        <!--<module>../j2me/android/AllBinaryPlatformAndroidLibraryPOSystemVerilogM</module>-->
+
+    </modules>
+
+    <dependencies>
+        
+    </dependencies>
+
+</project>
+

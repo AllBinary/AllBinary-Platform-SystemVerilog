@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMSystemVerilog</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMSystemVerilog</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibrarySystemVerilogM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibrarySystemVerilogM</module>
+                <module>../../games/GameScoresJ2MEJavaLibrarySystemVerilogM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibrarySystemVerilogM</module>
+                <module>../../games/GameScoresLocalLibrarySystemVerilogM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibrarySystemVerilogM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibrarySystemVerilogM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibrarySystemVerilogM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibrarySystemVerilogM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibrarySystemVerilogM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibrarySystemVerilogM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibrarySystemVerilogM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibrarySystemVerilogM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../worksystemverilog/j2me/media/graphics/FormJMEJavaLibrarySystemVerilogM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../worksystemverilog/j2me/media/graphics/FormJSEJavaLibrarySystemVerilogM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySystemVerilogM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibrarySystemVerilogM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibrarySystemVerilogM</module>-->
+
+        <!--
+                <module>../../../../worksystemverilog/j2me/ScreenCaptureAndroidJavaLibrarySystemVerilogM</module>
+        -->
+    </modules>
+
+</project>
+

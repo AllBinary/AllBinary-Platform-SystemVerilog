@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPSystemVerilog</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPSystemVerilog</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibrarySystemVerilogP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibrarySystemVerilogM</module>        
+
+        <module>../data/DataTableInterfacesSystemVerilogM</module>
+        
+        <module>../QueueJavaLibrarySystemVerilogM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibrarySystemVerilogM</module>
+
+        <module>../JavaUtilLibrarySystemVerilogM</module>
+        <module>../NullInitInfoJavaLibrarySystemVerilogM</module>        
+        <module>../InitInfoJavaLibrarySystemVerilogM</module>
+        <module>../PreLoaderHttpJavaLibrarySystemVerilogM</module>
+        
+        <module>../TagsBaseJavaLibrarySystemVerilogM</module>
+        <module>../CustomLoaderJavaLibrarySystemVerilogM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibrarySystemVerilogM</module>
+        <module>../logic/data/file/FileJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibrarySystemVerilogM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibrarySystemVerilogM</module>
+
+        <module>../VisualStyleJavaLibrarySystemVerilogM</module>
+
+        <module>../ConfigurationJavaLibrarySystemVerilogM</module>
+
+        <module>../VisualTransformBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../CategoryBaseJavaLibrarySystemVerilogM</module>
+        <module>../CategoryJavaLibrarySystemVerilogM</module>
+
+        <module>../UserJavaLibrarySystemVerilogM</module>
+
+        <module>../PaymentGatewayBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibrarySystemVerilogM</module>
+        <module>../PaymentGatewayJavaLibrarySystemVerilogM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibrarySystemVerilogM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibrarySystemVerilogM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibrarySystemVerilogM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibrarySystemVerilogM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibrarySystemVerilogM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibrarySystemVerilogM</module>
+        <module>../data/EntityOrderHistoryJavaLibrarySystemVerilogM</module>
+        <module>../data/EntityPaymentGatewayJavaLibrarySystemVerilogM</module>
+        <module>../data/EntityVisualTransformJavaLibrarySystemVerilogM</module>
+        <module>../data/EntityUserJavaLibrarySystemVerilogM</module>
+        <module>../data/EntityWorkflowJavaLibrarySystemVerilogM</module>
+
+        <module>../SMTPConfigurationJavaLibrarySystemVerilogM</module>
+        <module>../SMTPBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../VisualTransformJavaLibrarySystemVerilogM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibrarySystemVerilogM</module>
+        <module>../GatewayJavaLibrarySystemVerilogM</module>
+        
+        <module>../WorkflowBaseJavaLibrarySystemVerilogM</module>
+        <module>../WorkflowJavaLibrarySystemVerilogM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibrarySystemVerilogM</module>
+        <module>../BlisketPreVOJavaLibrarySystemVerilogM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibrarySystemVerilogM</module>
+
+        <module>../UserCommerceJavaLibrarySystemVerilogM</module>
+
+        <module>../CustomizerValidatorsJavaLibrarySystemVerilogM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibrarySystemVerilogM</module>
+        <module>../BlisketBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../logging/LoggingGAEAllSystemVerilogM</module>
+        <module>../BlisketJavaLibrarySystemVerilogM</module>
+        
+    </modules>
+
+</project>
+

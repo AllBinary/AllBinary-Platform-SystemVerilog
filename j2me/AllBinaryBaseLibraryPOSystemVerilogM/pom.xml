@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMSystemVerilog</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMSystemVerilog</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibrarySystemVerilogM</module>
+        <module>../TempBaseJavaLibrarySystemVerilogM</module>
+        
+        <module>../../allbinary_src/LogSystemVerilogM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcSystemVerilogM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibrarySystemVerilogM</module>
+
+        <module>../ExceptionHTMLJavaLibrarySystemVerilogM</module>
+        <module>../J2MEExceptionLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/J2SEExceptionLibrarySystemVerilogM</module>
+        <module>../J2MEUtilJavaLibrarySystemVerilogM</module>
+        <module>../J2MEColorJavaLibrarySystemVerilogM</module>
+        <module>../EventJ2MELibrarySystemVerilogM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibrarySystemVerilogM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibrarySystemVerilogM</module>-->
+        <module>../logging/LoggingNoneSystemVerilogM</module>
+        <module>../logging/LoggingJ2MEAllSystemVerilogM</module>
+        <module>../logging/LoggingJ2MEExceptionSystemVerilogM</module>
+        <!--<module>../logging/LoggingAndroidAllSystemVerilogM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionSystemVerilogM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibrarySystemVerilogM</module>
+        
+        <module>../lib/BaseMathLibrarySystemVerilogM</module>
+        <module>../lib/BasicMathLibrarySystemVerilogM</module>
+        
+        <module>../../allbinary_src/ThreadLibrarySystemVerilogM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibrarySystemVerilogM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/ThreadJ2MELibrarySystemVerilogM</module>
+        <module>../time/TimeJavaLibrarySystemVerilogM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibrarySystemVerilogM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibrarySystemVerilogM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibrarySystemVerilogM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibrarySystemVerilogM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibrarySystemVerilogM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOSystemVerilogM</module>
+
+        <module>../lib/TrigBaseLibrarySystemVerilogM</module>
+
+    </modules>
+
+</project>
+

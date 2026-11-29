@@ -1,0 +1,283 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.http.request.session
+// jclass WeblisketSession extends Object implements WeblisketSessionInterface
+// jfield WeblisketSession session
+static longint WeblisketSession__sinit = 0; // jglobal
+static function longint WeblisketSession__clinit();
+    if ((WeblisketSession__sinit != 0)) begin
+        return 0;
+    end
+    WeblisketSession__sinit = 1;
+    void'(Object__clinit());
+    return 0;
+endfunction
+static function longint WeblisketSession__initFields(longint this_);
+    return 0;
+endfunction
+static function longint WeblisketSession__init_2(longint this_, longint p_hashMap, longint p_pageContext);
+    longint l_hashMap = p_hashMap;
+    longint l_pageContext = p_pageContext;
+    void'(WeblisketSession__init_b_2(this_, l_hashMap, jm_getRequest_0(l_pageContext)));
+    return 0;
+endfunction
+static function longint WeblisketSession__new_2(longint p_hashMap, longint p_pageContext);
+    void'(WeblisketSession__clinit());
+    begin
+        longint this_ = jnew(jcid_WeblisketSession, jsize_WeblisketSession);
+        void'(WeblisketSession__init_2(this_, p_hashMap, p_pageContext));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        return this_;
+    end
+endfunction
+static function longint WeblisketSession__init_b_2(longint this_, longint p_hashMap, longint p_httpServletRequest);
+    longint l_hashMap = p_hashMap;
+    longint l_httpServletRequest = p_httpServletRequest;
+    void'(Object__init_0(this_));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(WeblisketSession__initFields(this_));
+    begin
+        longint l_propertiesHashMap = l_hashMap;
+        longint l_request = l_httpServletRequest;
+        void'(WeblisketSession__uset_session(this_, jm_getSession_1__hZ(l_request, 1)));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        if (jt(jb((jm_getStoreName_0(this_) == 0)))) begin
+            void'(jm_setStoreName_1__hO(this_, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
+            if ((jexc != 0)) begin
+                return 0;
+            end
+        end
+        return 0;
+    end
+endfunction
+static function longint WeblisketSession__new_b_2(longint p_hashMap, longint p_httpServletRequest);
+    void'(WeblisketSession__clinit());
+    begin
+        longint this_ = jnew(jcid_WeblisketSession, jsize_WeblisketSession);
+        void'(WeblisketSession__init_b_2(this_, p_hashMap, p_httpServletRequest));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        return this_;
+    end
+endfunction
+static function longint WeblisketSession__m_getId_0(longint this_);
+    return jm_getId_0(WeblisketSession__uget_session(this_));
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setPassword_1__pS(longint this_, longint p_password);
+    longint l_password = p_password;
+    void'(jm_setAttribute_2__hSS(WeblisketSession__uget_session(this_), UserData__sget_PASSWORD(), l_password));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setUserName_1__pS(longint this_, longint p_userName);
+    longint l_userName = p_userName;
+    void'(jm_setAttribute_2__hSS(WeblisketSession__uget_session(this_), UserData__sget_USERNAME(), l_userName));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setPaymentMethod_1__pS(longint this_, longint p_value);
+    longint l_value = p_value;
+    void'(jm_setAttribute_2__hSS(WeblisketSession__uget_session(this_), jm_toString_0(PaymentGatewayData__sget_NAME()), l_value));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setAuthenticated_0(longint this_);
+    void'(jm_setAttribute_2__hSS(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_AUTHENTICATED(), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setRole_1__pO(longint this_, longint p_aRole);
+    longint l_aRole = p_aRole;
+    void'(jm_setAttribute_2__hSO(WeblisketSession__uget_session(this_), jm_toString_0(UserRoleData__sget_NAME()), l_aRole));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setAttempts_1__pO(longint this_, longint p_value);
+    longint l_value = p_value;
+    void'(jm_setAttribute_2__hSO(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_ATTEMPTS(), l_value));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setTimeout_1__pS(longint this_, longint p_value);
+    longint l_value = p_value;
+    void'(jm_setAttribute_2__hUS(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_TIMEOUT(), l_value));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_setStoreName_1__pS(longint this_, longint p_value);
+    longint l_value = p_value;
+    void'(jm_setAttribute_2__hUS(WeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getWebAppPath_0(longint this_);
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), GLOBALS2__sget_WEBAPPPATH());
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getUserName_0(longint this_);
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), UserData__sget_USERNAME());
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getPassword_0(longint this_);
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), UserData__sget_PASSWORD());
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getPaymentMethod_0(longint this_);
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), jm_toString_0(PaymentGatewayData__sget_NAME()));
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getAuthentication_0(longint this_);
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_AUTHENTICATED());
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getAttempts_0(longint this_);
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_ATTEMPTS());
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getTimeout_0(longint this_);
+    return jm_getAttribute_1__hU(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_TIMEOUT());
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getStoreName_0(longint this_);
+    return jm_getAttribute_1__hU(WeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getRole_0(longint this_);
+    longint l_userRole = jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), jm_toString_0(UserRoleData__sget_NAME()));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    if (jt(jb((l_userRole != 0)))) begin
+        return UserRoleB__s_getRole_1__hU(jm_getRole_0(jm_getBasicUserRole_0(l_userRole)));
+    end else begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getOrder_0(longint this_);
+    longint l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hO(jm_getStoreName_0(this_));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    begin
+        longint l_basketName = jm_getBasketName_0(l_storeFrontInterface);
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName)))) begin
+            longint l_orderInterface = jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), l_basketName);
+            if ((jexc != 0)) begin
+                return 0;
+            end
+            if (jt(jb((l_orderInterface == 0)))) begin
+                l_orderInterface = Order__new_1(Basket__new_0());
+                if ((jexc != 0)) begin
+                    return 0;
+                end
+            end
+            void'(jm_setAttribute_2__hSO(WeblisketSession__uget_session(this_), l_basketName, l_orderInterface));
+            if ((jexc != 0)) begin
+                return 0;
+            end
+            return l_orderInterface;
+        end else begin
+            void'(jthrow(Exception__new_1(jr_str("Basket Name Not Found"))));
+            if ((jexc != 0)) begin
+                return 0;
+            end
+        end
+        return 0;
+    end
+endfunction
+static function longint WeblisketSession__m_setAuthenticated_1__pZ(longint this_, longint p_value);
+    longint l_value = p_value;
+    void'(jm_setAttribute_2__hSS(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_AUTHENTICATED(), jgetf_FALSE_STRING(BooleanFactory__s_getInstance_0())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_clear_0(longint this_);
+    void'(jm_removeAttribute_1__hS(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_AUTHENTICATED()));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(jm_removeAttribute_1__hU(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_TIMEOUT()));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(jm_removeAttribute_1__hS(WeblisketSession__uget_session(this_), jm_toString_0(UserRoleData__sget_NAME())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(jm_removeAttribute_1__hS(WeblisketSession__uget_session(this_), UserData__sget_USERNAME()));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getCreationTime_0(longint this_);
+    return jm_getCreationTime_0(WeblisketSession__uget_session(this_));
+    return 0;
+endfunction
+static function longint WeblisketSession__m_getLastAccessedTime_0(longint this_);
+    return jm_getLastAccessedTime_0(WeblisketSession__uget_session(this_));
+    return 0;
+endfunction
+static function longint WeblisketSession__m_removeBasket_0(longint this_);
+    longint l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hO(jm_getStoreName_0(this_));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    begin
+        longint l_basketName = jm_getBasketName_0(l_storeFrontInterface);
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName)))) begin
+            void'(jm_removeAttribute_1__hS(WeblisketSession__uget_session(this_), l_basketName));
+            if ((jexc != 0)) begin
+                return 0;
+            end
+        end
+        return 0;
+    end
+endfunction
+

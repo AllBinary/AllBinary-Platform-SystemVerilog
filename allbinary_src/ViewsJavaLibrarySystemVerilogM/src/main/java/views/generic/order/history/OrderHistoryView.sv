@@ -1,0 +1,229 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.generic.order.history
+// jclass OrderHistoryView extends HttpStoreComponentView implements DomNodeInterface
+// jfield OrderHistoryView logUtil request shipped partiallyShipped processing preprocessing cancelled
+static longint OrderHistoryView__sinit = 0; // jglobal
+static function longint OrderHistoryView__clinit();
+    if ((OrderHistoryView__sinit != 0)) begin
+        return 0;
+    end
+    OrderHistoryView__sinit = 1;
+    void'(HttpStoreComponentView__clinit());
+    return 0;
+endfunction
+static function longint OrderHistoryView__initFields(longint this_);
+    void'(OrderHistoryView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint OrderHistoryView__init_1(longint this_, longint p_transformInfoInterface);
+    longint l_transformInfoInterface = p_transformInfoInterface;
+    void'(HttpStoreComponentView__init_1(this_, l_transformInfoInterface));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(OrderHistoryView__initFields(this_));
+    void'(OrderHistoryView__uset_request(this_, jm_getRequest_0(jm_getPageContext_0(this_))));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(OrderHistoryView__uset_preprocessing(this_, jm_getParameter_1__hS(OrderHistoryView__uget_request(this_), OrderHistoryData__sget_PREPROCESSINGNAME())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(OrderHistoryView__uset_shipped(this_, jm_getParameter_1__hS(OrderHistoryView__uget_request(this_), OrderHistoryData__sget_SHIPPEDNAME())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(OrderHistoryView__uset_partiallyShipped(this_, jm_getParameter_1__hS(OrderHistoryView__uget_request(this_), OrderHistoryData__sget_PARTIALLYSHIPPEDNAME())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(OrderHistoryView__uset_processing(this_, jm_getParameter_1__hS(OrderHistoryView__uget_request(this_), OrderHistoryData__sget_PROCESSINGNAME())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(OrderHistoryView__uset_cancelled(this_, jm_getParameter_1__hS(OrderHistoryView__uget_request(this_), OrderHistoryData__sget_CANCELLEDNAME())));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint OrderHistoryView__new_1(longint p_transformInfoInterface);
+    void'(OrderHistoryView__clinit());
+    begin
+        longint this_ = jnew(jcid_OrderHistoryView, jsize_OrderHistoryView);
+        void'(OrderHistoryView__init_1(this_, p_transformInfoInterface));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        return this_;
+    end
+endfunction
+static function longint OrderHistoryView__m_toXmlNode_1__pO(longint this_, longint p_document);
+    longint l_document = p_document;
+    while (1) begin
+        longint l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS());
+        if ((jexc != 0)) begin
+            break;
+        end
+        begin
+            longint l_orderHistoryEntity = OrderHistoryEntity__new_0();
+            if ((jexc != 0)) begin
+                break;
+            end
+            begin
+                longint l_orderReviewVector = jm_getOrders_1__hS(l_orderHistoryEntity, jm_getUserName_0(jm_getWeblisketSession_0(this_)));
+                if ((jexc != 0)) begin
+                    break;
+                end
+                begin
+                    longint l_size = jm_size_0(l_orderReviewVector);
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    begin
+                        longint l_index = 0;
+                        bit jfirst_N76422 = 1'b1;
+                        while (1) begin
+                            if ((!jfirst_N76422)) begin
+                                l_index = ji((l_index + 1));
+                            end
+                            jfirst_N76422 = 1'b0;
+                            if ((!jt(jb((l_index < l_size))))) begin
+                                break;
+                            end
+                            begin
+                                longint l_orderHistory = jm_get_1__hI(l_orderReviewVector, l_index);
+                                if ((jexc != 0)) begin
+                                    break;
+                                end
+                                begin
+                                    longint l_orderHistoryNode = jm_toXmlNode_1__hO(l_orderHistory, l_document);
+                                    if ((jexc != 0)) begin
+                                        break;
+                                    end
+                                    begin
+                                        longint l_orderNode = jm_createElement_1__hS(l_document, jm_getPaymentMethod_0(l_orderHistory));
+                                        if ((jexc != 0)) begin
+                                            break;
+                                        end
+                                        void'(jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)));
+                                        if ((jexc != 0)) begin
+                                            break;
+                                        end
+                                    end
+                                end
+                            end
+                        end
+                    end
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) begin
+                        void'(jm_putF_3__hSOS(OrderHistoryView__uget_logUtil(this_), jr_str("Attempt to View a users order history"), this_, jr_str("view")));
+                        if ((jexc != 0)) begin
+                            break;
+                        end
+                    end
+                    void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())));
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())));
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())));
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())));
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())));
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())));
+                    if ((jexc != 0)) begin
+                        break;
+                    end
+                    return l_node;
+                    break;
+                end
+            end
+        end
+    end
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+        longint l_e = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
+            void'(jm_put_4__hSOSU(OrderHistoryView__uget_logUtil(this_), jgetf_FAILURE(OrderHistoryView__uget_commonStrings(this_)), this_, jr_str("toXmlNode"), l_e));
+            if ((jexc != 0)) begin
+                return 0;
+            end
+        end
+        void'(jthrow(l_e));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+    end
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint OrderHistoryView__m_addDomNodeInterfaces_0(longint this_);
+    void'(jm_addDomNodeInterface_1__hO(this_, this_));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+static function longint OrderHistoryView__m_view_0(longint this_);
+    while (1) begin
+        void'(jm_addDomNodeInterfaces_0(this_));
+        if ((jexc != 0)) begin
+            break;
+        end
+        return HttpStoreComponentView__m_view_0(this_);
+        break;
+    end
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+        longint l_e = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
+            void'(jm_put_4__hSOSU(OrderHistoryView__uget_logUtil(this_), jgetf_EXCEPTION(OrderHistoryView__uget_commonStrings(this_)), this_, jr_str("view()"), l_e));
+            if ((jexc != 0)) begin
+                return 0;
+            end
+        end
+        void'(jthrow(l_e));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+    end
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    return 0;
+endfunction
+

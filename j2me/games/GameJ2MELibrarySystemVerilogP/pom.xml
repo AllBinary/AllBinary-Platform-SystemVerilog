@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMSystemVerilog</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMSystemVerilog</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibrarySystemVerilogM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibrarySystemVerilogM</module>
+        <!--
+        <module>../../../../working_thirdpartysystemverilog/security/BouncyCastleDESJavaLibrarySystemVerilogM</module>
+        <module>../../../../working_thirdpartysystemverilog/communication/XmlRpc/XmlRpcJavaLibrarySystemVerilogM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibrarySystemVerilogM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibrarySystemVerilogM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibrarySystemVerilogM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibrarySystemVerilogM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibrarySystemVerilogM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibrarySystemVerilogM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibrarySystemVerilogM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibrarySystemVerilogM</module>
+
+        <module>../../DebugJavaLibrarySystemVerilogM</module>             
+        <module>../../ResourceLibrarySystemVerilogM</module>
+        <module>../../ResourceJ2MEJavaLibrarySystemVerilogM</module>
+        <!--<module>../../AndroidResourceLibrarySystemVerilogM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibrarySystemVerilogM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibrarySystemVerilogM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibrarySystemVerilogM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibrarySystemVerilogM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibrarySystemVerilogM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibrarySystemVerilogM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibrarySystemVerilogM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibrarySystemVerilogM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibrarySystemVerilogM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibrarySystemVerilogM</module>
+
+        <module>../../media/graphics/animation/AnimationLibrarySystemVerilogM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/GameInputLibrarySystemVerilogM</module>
+
+        <module>../../games/GameScoresBaseJavaLibrarySystemVerilogM</module>
+        <module>../../games/GameScoresBaseJ2MELibrarySystemVerilogM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibrarySystemVerilogM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibrarySystemVerilogM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibrarySystemVerilogM</module>   
+        <module>../../games/GameConfigurationJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/GameIntermissionLibrarySystemVerilogM</module>
+
+        <module>../../GroupLibrarySystemVerilogM</module>
+
+        <module>../../input/NoSensorJavaLibrarySystemVerilogM</module>
+
+        <module>../../input/AllBinarySensorJavaLibrarySystemVerilogM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibrarySystemVerilogM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibrarySystemVerilogM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibrarySystemVerilogM</module>
+        <module>../../input/MotionGestureJavaLibrarySystemVerilogM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../../games/GameInputPersistanceLibrarySystemVerilogM</module>
+        <module>../../games/GameInputNoPersistanceLibrarySystemVerilogM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibrarySystemVerilogM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibrarySystemVerilogM</module>
+        <module>../../input/NoGyroSensorJavaLibrarySystemVerilogM</module>
+        <module>../../input/JSEGyroSensorJavaLibrarySystemVerilogM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibrarySystemVerilogM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibrarySystemVerilogM</module>
+        <module>../../media/sound/NoPlayerJavaLibrarySystemVerilogM</module>
+        <module>../../media/sound/SoundJ2MELibrarySystemVerilogM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibrarySystemVerilogM</module>
+        <module>../../media/motion/NoVibrateJavaLibrarySystemVerilogM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibrarySystemVerilogM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibrarySystemVerilogM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibrarySystemVerilogM</module>
+        
+        <module>../../media/graphics/FormJavaLibrarySystemVerilogM</module>
+        <module>../../media/graphics/FormBaseJavaLibrarySystemVerilogM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibrarySystemVerilogM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibrarySystemVerilogM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibrarySystemVerilogM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibrarySystemVerilogM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibrarySystemVerilogM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibrarySystemVerilogM</module>
+        <module>../../games/GameResourceJavaLibrarySystemVerilogM</module>
+        <module>../../games/GameSoundsJavaLibrarySystemVerilogM</module>
+
+        <module>../../input/TouchInputLibrarySystemVerilogP</module>
+
+        <module>../../media/MediaDataSystemVerilogM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibrarySystemVerilogM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibrarySystemVerilogM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibrarySystemVerilogM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibrarySystemVerilogM</module>
+
+        <module>../../FullScreenNoneJavaLibrarySystemVerilogM</module>
+        <!--
+        <module>../../FullScreenJavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../../../physics/VelocityLibrarySystemVerilogM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibrarySystemVerilogM</module>
+
+        <module>../../lib/TrigJ2MELibrarySystemVerilogM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibrarySystemVerilogM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibrarySystemVerilogM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibrarySystemVerilogM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibrarySystemVerilogM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibrarySystemVerilogM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibrarySystemVerilogM</module>
+
+        <module>../GameNotificationJavaLibrarySystemVerilogM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibrarySystemVerilogM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibrarySystemVerilogM</module>
+        <module>../SWTJavaLibrarySystemVerilogM</module>
+        <module>../GameJ2MELibrarySystemVerilogM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOSystemVerilogM</module>
+        -->
+    
+    </modules>
+
+</project>
+

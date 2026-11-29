@@ -1,0 +1,77 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage taghelpers
+// jclass StoreTagWorkFlowHelperFactory extends Object implements TagHelperFactoryInterface
+static longint StoreTagWorkFlowHelperFactory__sinit = 0; // jglobal
+static longint StoreTagWorkFlowHelperFactory__sv_CLASSNAME = 0; // jglobal
+static function longint StoreTagWorkFlowHelperFactory__sget_CLASSNAME();
+    void'(StoreTagWorkFlowHelperFactory__clinit());
+    return StoreTagWorkFlowHelperFactory__sv_CLASSNAME;
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__sset_CLASSNAME(longint v);
+    void'(StoreTagWorkFlowHelperFactory__clinit());
+    StoreTagWorkFlowHelperFactory__sv_CLASSNAME = v;
+    return v;
+endfunction
+static longint StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = 0; // jglobal
+static function longint StoreTagWorkFlowHelperFactory__sget_FACTORYNAME();
+    void'(StoreTagWorkFlowHelperFactory__clinit());
+    return StoreTagWorkFlowHelperFactory__sv_FACTORYNAME;
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__sset_FACTORYNAME(longint v);
+    void'(StoreTagWorkFlowHelperFactory__clinit());
+    StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = v;
+    return v;
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__clinit();
+    if ((StoreTagWorkFlowHelperFactory__sinit != 0)) begin
+        return 0;
+    end
+    StoreTagWorkFlowHelperFactory__sinit = 1;
+    void'(Object__clinit());
+    StoreTagWorkFlowHelperFactory__sv_CLASSNAME = jr_str("taghelpers.StoreTagWorkFlowHelper");
+    StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = jr_str("taghelpers.StoreTagWorkFlowHelperFactory");
+    return 0;
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__initFields(longint this_);
+    return 0;
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__init_0(longint this_);
+    void'(Object__init_0(this_));
+    if ((jexc != 0)) begin
+        return 0;
+    end
+    void'(StoreTagWorkFlowHelperFactory__initFields(this_));
+    return 0;
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__new_0();
+    void'(StoreTagWorkFlowHelperFactory__clinit());
+    begin
+        longint this_ = jnew(jcid_StoreTagWorkFlowHelperFactory, jsize_StoreTagWorkFlowHelperFactory);
+        void'(StoreTagWorkFlowHelperFactory__init_0(this_));
+        if ((jexc != 0)) begin
+            return 0;
+        end
+        return this_;
+    end
+endfunction
+static function longint StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO(longint this_, longint p_propertiesHashMap, longint p_pageContext);
+    longint l_propertiesHashMap = p_propertiesHashMap;
+    longint l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this_), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this_), l_propertiesHashMap, l_pageContext);
+    return 0;
+endfunction
+

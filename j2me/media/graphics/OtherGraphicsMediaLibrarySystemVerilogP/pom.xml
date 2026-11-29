@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPSystemVerilog</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPSystemVerilog</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibrarySystemVerilogM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibrarySystemVerilogM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibrarySystemVerilogM</module>
+
+        <module>../../graphics/VectorJavaLibrarySystemVerilogM</module>
+
+        <module>../../graphics/BoundsJavaLibrarySystemVerilogM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibrarySystemVerilogM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibrarySystemVerilogM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibrarySystemVerilogM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibrarySystemVerilogM</module>
+
+        <!--
+        ../../
+        <module>../../../../../worksystemverilog/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibrarySystemVerilogM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../worksystemverilog/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibrarySystemVerilogM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibrarySystemVerilogM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibrarySystemVerilogM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibrarySystemVerilogM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibrarySystemVerilogM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibrarySystemVerilogM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../worksystemverilog/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibrarySystemVerilogM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibrarySystemVerilogM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibrarySystemVerilogM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibrarySystemVerilogM</module>
+
+    </modules>
+
+</project>
+

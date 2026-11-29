@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPSystemVerilog</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPSystemVerilog</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibrarySystemVerilogM</module>
+        <module>../allbinary_src/PermutationsJavaLibrarySystemVerilogM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibrarySystemVerilogM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibrarySystemVerilogM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibrarySystemVerilogM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibrarySystemVerilogM</module>-->
+        <module>../j2me/PCResourceLibrarySystemVerilogM</module>
+        <module>../j2me/ProgressJ2MEJavaLibrarySystemVerilogM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibrarySystemVerilogM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibrarySystemVerilogM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibrarySystemVerilogM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibrarySystemVerilogM</module>
+        -->
+    </modules>
+
+</project>
+
