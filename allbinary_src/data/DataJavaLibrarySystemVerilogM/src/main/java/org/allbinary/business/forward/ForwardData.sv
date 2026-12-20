@@ -28,7 +28,7 @@ static function longint ForwardData__sset_instance(longint v);
     return v;
 endfunction
 static function longint ForwardData__clinit();
-    if ((ForwardData__sinit != 0)) begin
+    if (ForwardData__sinit != 0) begin
         return 0;
     end
     ForwardData__sinit = 1;
@@ -38,22 +38,22 @@ static function longint ForwardData__clinit();
 endfunction
 static function longint ForwardData__initFields(longint this_);
     void'(ForwardData__uset_PAGE(this_, jr_str("FORWARD_PAGE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ForwardData__uset_NAME(this_, jr_str("FORWARD_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ForwardData__uset_VALUE(this_, jr_str("FORWARD_VALUE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ForwardData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ForwardData__initFields(this_));
@@ -64,7 +64,7 @@ static function longint ForwardData__new_0();
     begin
         longint this_ = jnew(jcid_ForwardData, jsize_ForwardData);
         void'(ForwardData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

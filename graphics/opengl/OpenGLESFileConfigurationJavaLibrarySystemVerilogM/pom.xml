@@ -94,6 +94,137 @@
 
         </dependency>
 
+        <!-- C3: AbFileInterface of BasePreloaderFileJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasePreloaderFileJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of microemu-midp-for-polyglotSystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotSystemVerilog</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of ApplicationStatisticsJ2MELibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of NoHardwareJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of GameConfigurationJ2MEJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of TempJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of OpenGLESBaseJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of NoSystemJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of J2MEForJ2MEJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of ThreadJ2MELibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of TouchJ2MENoneJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibrarySystemVerilog) of OpenGLNoneJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibrarySystemVerilog) of TempBaseJavaLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibrarySystemVerilog) of BaseMathLibrarySystemVerilog is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibrarySystemVerilog</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- SystemVerilog integration s1 (from the GNU Awk integration pom) (root T3 LogJ2SE provider precedent): AbPathData of LogJ2SEJavaLibrarySystemVerilog (getNameFromPath, getExtension, getExtensionIndex) is used by AbFilePath of BasePreloaderFileJavaLibrarySystemVerilog; the AbPathData of LogJ2MEJavaLibrarySystemVerilog lacks those methods (an optional dependency of a dependency is not transitive) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibrarySystemVerilog</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

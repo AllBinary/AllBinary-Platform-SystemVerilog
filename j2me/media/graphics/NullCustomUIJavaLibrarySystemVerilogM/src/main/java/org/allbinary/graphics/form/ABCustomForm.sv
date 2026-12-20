@@ -4,7 +4,7 @@
 // jfield ABCustomForm logUtil commonStrings
 static longint ABCustomForm__sinit = 0; // jglobal
 static function longint ABCustomForm__clinit();
-    if ((ABCustomForm__sinit != 0)) begin
+    if (ABCustomForm__sinit != 0) begin
         return 0;
     end
     ABCustomForm__sinit = 1;
@@ -13,11 +13,11 @@ static function longint ABCustomForm__clinit();
 endfunction
 static function longint ABCustomForm__initFields(longint this_);
     void'(ABCustomForm__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABCustomForm__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -28,7 +28,7 @@ static function longint ABCustomForm__init_4(longint this_, longint p_title, lon
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(CustomScreen__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABCustomForm__initFields(this_));
@@ -39,7 +39,7 @@ static function longint ABCustomForm__new_4(longint p_title, longint p_items, lo
     begin
         longint this_ = jnew(jcid_ABCustomForm, jsize_ABCustomForm);
         void'(ABCustomForm__init_4(this_, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,17 +68,17 @@ static function longint ABCustomForm__m_delete_1__pI(longint this_, longint p_it
     longint l_itemNum = p_itemNum;
     return 0;
 endfunction
-static function longint ABCustomForm__m_append_1__pO(longint this_, longint p_item);
+static function longint ABCustomForm__m_append_1__pO__xABCustomItem(longint this_, longint p_item);
     longint l_item = p_item;
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
-static function longint ABCustomForm__m_insert_2__pIO(longint this_, longint p_itemNum, longint p_item);
+static function longint ABCustomForm__m_insert_2__pIO__xint_ABCustomItem(longint this_, longint p_itemNum, longint p_item);
     longint l_itemNum = p_itemNum;
     longint l_item = p_item;
     return 0;
 endfunction
-static function longint ABCustomForm__m_set_2__pIO(longint this_, longint p_itemNum, longint p_item);
+static function longint ABCustomForm__m_set_2__pIO__xint_ABCustomItem(longint this_, longint p_itemNum, longint p_item);
     longint l_itemNum = p_itemNum;
     longint l_item = p_item;
     return 0;
@@ -90,12 +90,12 @@ static function longint ABCustomForm__m_get_1__pI(longint this_, longint p_itemN
 endfunction
 static function longint ABCustomForm__m_getWidth_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ABCustomForm__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint ABCustomForm__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

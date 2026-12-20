@@ -18,7 +18,7 @@
 // jabstract CapturedImageWorkerResultsListener onCaptureEvent_1
 static longint CapturedImageWorkerResultsListener__sinit = 0; // jglobal
 static function longint CapturedImageWorkerResultsListener__clinit();
-    if ((CapturedImageWorkerResultsListener__sinit != 0)) begin
+    if (CapturedImageWorkerResultsListener__sinit != 0) begin
         return 0;
     end
     CapturedImageWorkerResultsListener__sinit = 1;

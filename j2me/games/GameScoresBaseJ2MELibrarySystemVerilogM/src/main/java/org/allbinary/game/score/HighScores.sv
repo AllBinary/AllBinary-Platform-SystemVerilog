@@ -18,7 +18,7 @@
 // jfield HighScores orderedHighScoresList name heading columnOneHeading columnTwoHeading
 static longint HighScores__sinit = 0; // jglobal
 static function longint HighScores__clinit();
-    if ((HighScores__sinit != 0)) begin
+    if (HighScores__sinit != 0) begin
         return 0;
     end
     HighScores__sinit = 1;
@@ -27,11 +27,11 @@ static function longint HighScores__clinit();
 endfunction
 static function longint HighScores__initFields(longint this_);
     void'(HighScores__uset_orderedHighScoresList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScores__uset_columnOneHeading(this_, jr_str("Name")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -41,7 +41,7 @@ static function longint HighScores__init_3(longint this_, longint p_name, longin
     longint l_heading = p_heading;
     longint l_columnTwoHeading = p_columnTwoHeading;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScores__initFields(this_));
@@ -55,13 +55,13 @@ static function longint HighScores__new_3(longint p_name, longint p_heading, lon
     begin
         longint this_ = jnew(jcid_HighScores, jsize_HighScores);
         void'(HighScores__init_3(this_, p_name, p_heading, p_columnTwoHeading));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint HighScores__m_setList_1__pO(longint this_, longint p_orderedHighScoresList);
+static function longint HighScores__m_setList_1__pO__xBasicArrayList(longint this_, longint p_orderedHighScoresList);
     longint l_orderedHighScoresList = p_orderedHighScoresList;
     void'(HighScores__uset_orderedHighScoresList(this_, l_orderedHighScoresList));
     return 0;
@@ -78,10 +78,10 @@ static function longint HighScores__m_getTotal_0(longint this_);
     return jm_size_0(jm_getList_0(this_));
     return 0;
 endfunction
-static function longint HighScores__m_addHighScore_1__pO(longint this_, longint p_newHighScore);
+static function longint HighScores__m_addHighScore_1__pO__xHighScore(longint this_, longint p_newHighScore);
     longint l_newHighScore = p_newHighScore;
-    void'(jm_add_1__hO(HighScores__uget_orderedHighScoresList(this_), l_newHighScore));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this_), l_newHighScore));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -98,34 +98,34 @@ static function longint HighScores__m_getColumnTwoHeading_0(longint this_);
     return HighScores__uget_columnTwoHeading(this_);
     return 0;
 endfunction
-static function longint HighScores__m_isBestScore_1__pO(longint this_, longint p_newHighScore);
+static function longint HighScores__m_isBestScore_1__pO__xHighScore(longint this_, longint p_newHighScore);
     longint l_newHighScore = p_newHighScore;
     return 0;
     return 0;
 endfunction
 static function longint HighScores__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("HighScores: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, HighScores__uget_heading(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendint_1__hI(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

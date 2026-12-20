@@ -17,7 +17,7 @@
 // jclass SpecialAnalogRightGameInputProcessor extends SpecialGameInputProcessor
 static longint SpecialAnalogRightGameInputProcessor__sinit = 0; // jglobal
 static function longint SpecialAnalogRightGameInputProcessor__clinit();
-    if ((SpecialAnalogRightGameInputProcessor__sinit != 0)) begin
+    if (SpecialAnalogRightGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SpecialAnalogRightGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SpecialAnalogRightGameInputProcessor__init_1(longint this_, longint p_collidableDestroyableDamageableLayer);
     longint l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
     void'(SpecialGameInputProcessor__init_1(this_, l_collidableDestroyableDamageableLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialAnalogRightGameInputProcessor__initFields(this_));
@@ -41,18 +41,18 @@ static function longint SpecialAnalogRightGameInputProcessor__new_1(longint p_co
     begin
         longint this_ = jnew(jcid_SpecialAnalogRightGameInputProcessor, jsize_SpecialAnalogRightGameInputProcessor);
         void'(SpecialAnalogRightGameInputProcessor__init_1(this_, p_collidableDestroyableDamageableLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent, longint p_xAnalogValue);
+static function longint SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent, longint p_xAnalogValue);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     longint l_xAnalogValue = p_xAnalogValue;
     void'(jm_rightAnalog_1__hI(SpecialAnalogRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_), l_xAnalogValue));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

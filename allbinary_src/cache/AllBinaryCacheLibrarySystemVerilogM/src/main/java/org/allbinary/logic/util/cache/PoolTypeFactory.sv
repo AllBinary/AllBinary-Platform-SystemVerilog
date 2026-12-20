@@ -14,7 +14,7 @@ static function longint PoolTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PoolTypeFactory__clinit();
-    if ((PoolTypeFactory__sinit != 0)) begin
+    if (PoolTypeFactory__sinit != 0) begin
         return 0;
     end
     PoolTypeFactory__sinit = 1;
@@ -24,14 +24,14 @@ static function longint PoolTypeFactory__clinit();
 endfunction
 static function longint PoolTypeFactory__initFields(longint this_);
     void'(PoolTypeFactory__uset_VECTOR_POOL(this_, PoolType__new_1(jgetf_NO_CACHE(CacheTypeFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PoolTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PoolTypeFactory__initFields(this_);
@@ -41,7 +41,7 @@ static function longint PoolTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_PoolTypeFactory, jsize_PoolTypeFactory);
         void'(PoolTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

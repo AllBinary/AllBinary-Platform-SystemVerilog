@@ -18,7 +18,7 @@
 // jabstract LifeInterfaceCompositeInterface getLifeInterface_0
 static longint LifeInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint LifeInterfaceCompositeInterface__clinit();
-    if ((LifeInterfaceCompositeInterface__sinit != 0)) begin
+    if (LifeInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     LifeInterfaceCompositeInterface__sinit = 1;

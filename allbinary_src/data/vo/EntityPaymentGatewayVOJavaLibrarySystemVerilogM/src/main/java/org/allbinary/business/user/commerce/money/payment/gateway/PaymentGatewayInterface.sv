@@ -87,7 +87,7 @@
 // jabstract PaymentGatewayInterface toVector_1
 static longint PaymentGatewayInterface__sinit = 0; // jglobal
 static function longint PaymentGatewayInterface__clinit();
-    if ((PaymentGatewayInterface__sinit != 0)) begin
+    if (PaymentGatewayInterface__sinit != 0) begin
         return 0;
     end
     PaymentGatewayInterface__sinit = 1;

@@ -38,7 +38,7 @@ static function longint GeographicMapCellType__sset_NULL_GEOGRAPHIC_MAP_CELL_TYP
     return v;
 endfunction
 static function longint GeographicMapCellType__clinit();
-    if ((GeographicMapCellType__sinit != 0)) begin
+    if (GeographicMapCellType__sinit != 0) begin
         return 0;
     end
     GeographicMapCellType__sinit = 1;
@@ -49,7 +49,7 @@ static function longint GeographicMapCellType__clinit();
 endfunction
 static function longint GeographicMapCellType__initFields(longint this_);
     void'(GeographicMapCellType__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,30 +58,30 @@ static function longint GeographicMapCellType__init_2(longint this_, longint p_t
     longint l_type = p_type;
     longint l_reset = p_reset;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GeographicMapCellType__initFields(this_));
     void'(GeographicMapCellType__uset_type(this_, l_type));
-    if (jt(jb((l_type != Integer__sget_MIN_VALUE())))) begin
+    if (jt(jb(l_type != Integer__sget_MIN_VALUE()))) begin
         longint l_geographicMapCellTypeFactory = GeographicMapCellTypeFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_geographicMapCellTypeArray = jm_getGeographicMapCellTypeArray_0(l_geographicMapCellTypeFactory);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((jt(jb((jr_aget(l_geographicMapCellTypeArray, l_type) == 0))) || jt(jb((l_reset == 1))))))) begin
+            if (jt(jb(jt(jb(jr_aget(l_geographicMapCellTypeArray, l_type) == 0)) || jt(jb(l_reset == 1))))) begin
                 void'(jr_aset(l_geographicMapCellTypeArray, l_type, this_));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end else begin
-                if (jt(jb((l_reset != ((-1)))))) begin
+                if (jt(jb(l_reset != (-1)))) begin
                     void'(jthrow(RuntimeException__new_0()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
@@ -95,7 +95,7 @@ static function longint GeographicMapCellType__new_2(longint p_type, longint p_r
     begin
         longint this_ = jnew(jcid_GeographicMapCellType, jsize_GeographicMapCellType);
         void'(GeographicMapCellType__init_2(this_, p_type, p_reset));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

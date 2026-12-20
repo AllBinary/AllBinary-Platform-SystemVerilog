@@ -19,7 +19,7 @@
 // jabstract CategoryModifierTreeInterface delete_2
 static longint CategoryModifierTreeInterface__sinit = 0; // jglobal
 static function longint CategoryModifierTreeInterface__clinit();
-    if ((CategoryModifierTreeInterface__sinit != 0)) begin
+    if (CategoryModifierTreeInterface__sinit != 0) begin
         return 0;
     end
     CategoryModifierTreeInterface__sinit = 1;

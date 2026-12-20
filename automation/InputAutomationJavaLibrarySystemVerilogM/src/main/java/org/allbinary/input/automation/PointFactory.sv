@@ -27,7 +27,7 @@ static function longint PointFactory__sset_pointArray(longint v);
     return v;
 endfunction
 static function longint PointFactory__clinit();
-    if ((PointFactory__sinit != 0)) begin
+    if (PointFactory__sinit != 0) begin
         return 0;
     end
     PointFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PointFactory__initFields(longint this_);
 endfunction
 static function longint PointFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint PointFactory__new_0();
     begin
         longint this_ = jnew(jcid_PointFactory, jsize_PointFactory);
         void'(PointFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,13 +63,13 @@ static function longint PointFactory__s_getInstance_2__pII(longint p_x, longint 
         longint l_x = p_x;
         longint l_y = p_y;
         longint l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_point == 0)))) begin
+        if (jt(jb(l_point == 0))) begin
             void'(jr_aset(jr_aget(PointFactory__sget_pointArray(), l_x), l_y, Point__new_2(l_x, l_y)));
             l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

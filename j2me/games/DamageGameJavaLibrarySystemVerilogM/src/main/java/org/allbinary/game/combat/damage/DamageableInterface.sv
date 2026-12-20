@@ -19,7 +19,7 @@
 // jabstract DamageableInterface getDamage_1
 static longint DamageableInterface__sinit = 0; // jglobal
 static function longint DamageableInterface__clinit();
-    if ((DamageableInterface__sinit != 0)) begin
+    if (DamageableInterface__sinit != 0) begin
         return 0;
     end
     DamageableInterface__sinit = 1;

@@ -9,7 +9,7 @@
 // jabstract BundleContext getServiceReference_1
 static longint BundleContext__sinit = 0; // jglobal
 static function longint BundleContext__clinit();
-    if ((BundleContext__sinit != 0)) begin
+    if (BundleContext__sinit != 0) begin
         return 0;
     end
     BundleContext__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield LogConfigType name description
 static longint LogConfigType__sinit = 0; // jglobal
 static function longint LogConfigType__clinit();
-    if ((LogConfigType__sinit != 0)) begin
+    if (LogConfigType__sinit != 0) begin
         return 0;
     end
     LogConfigType__sinit = 1;
@@ -32,7 +32,7 @@ static function longint LogConfigType__init_2(longint this_, longint p_name, lon
     longint l_name = p_name;
     longint l_description = p_description;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigType__initFields(this_));
@@ -45,7 +45,7 @@ static function longint LogConfigType__new_2(longint p_name, longint p_descripti
     begin
         longint this_ = jnew(jcid_LogConfigType, jsize_LogConfigType);
         void'(LogConfigType__init_2(this_, p_name, p_description));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint AdvertisementSearchData__sset_instance(longint v);
     return v;
 endfunction
 static function longint AdvertisementSearchData__clinit();
-    if ((AdvertisementSearchData__sinit != 0)) begin
+    if (AdvertisementSearchData__sinit != 0) begin
         return 0;
     end
     AdvertisementSearchData__sinit = 1;
@@ -38,19 +38,19 @@ static function longint AdvertisementSearchData__clinit();
 endfunction
 static function longint AdvertisementSearchData__initFields(longint this_);
     void'(AdvertisementSearchData__uset_TITLE(this_, jr_str("AFFILIATE_TITLE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementSearchData__uset_PRICE(this_, jr_str("AFFILIATE_PRICE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementSearchData__uset_RELEVANCY(this_, jr_str("AFFILIATE_RELEVANCY")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementSearchData__uset_POPULARITY(this_, jr_str("AFFILIATE_POPULARITY")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint AdvertisementSearchData__s_getInstance_0();
 endfunction
 static function longint AdvertisementSearchData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementSearchData__initFields(this_));
@@ -73,7 +73,7 @@ static function longint AdvertisementSearchData__new_0();
     begin
         longint this_ = jnew(jcid_AdvertisementSearchData, jsize_AdvertisementSearchData);
         void'(AdvertisementSearchData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

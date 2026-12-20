@@ -23,7 +23,7 @@
 // jabstract TestInputInterface strafeRight_0
 static longint TestInputInterface__sinit = 0; // jglobal
 static function longint TestInputInterface__clinit();
-    if ((TestInputInterface__sinit != 0)) begin
+    if (TestInputInterface__sinit != 0) begin
         return 0;
     end
     TestInputInterface__sinit = 1;

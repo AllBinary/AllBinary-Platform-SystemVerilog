@@ -19,7 +19,7 @@
 // jabstract MenuListener close_0
 static longint MenuListener__sinit = 0; // jglobal
 static function longint MenuListener__clinit();
-    if ((MenuListener__sinit != 0)) begin
+    if (MenuListener__sinit != 0) begin
         return 0;
     end
     MenuListener__sinit = 1;

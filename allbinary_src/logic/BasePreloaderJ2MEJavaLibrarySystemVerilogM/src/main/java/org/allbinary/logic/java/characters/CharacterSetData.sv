@@ -28,7 +28,7 @@ static function longint CharacterSetData__sset_instance(longint v);
     return v;
 endfunction
 static function longint CharacterSetData__clinit();
-    if ((CharacterSetData__sinit != 0)) begin
+    if (CharacterSetData__sinit != 0) begin
         return 0;
     end
     CharacterSetData__sinit = 1;
@@ -38,27 +38,27 @@ static function longint CharacterSetData__clinit();
 endfunction
 static function longint CharacterSetData__initFields(longint this_);
     void'(CharacterSetData__uset_US_ASCII(this_, jr_str("US-ASCII")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSetData__uset_ISO_8859_1(this_, jr_str("ISO-8859-1")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSetData__uset_UTF_8(this_, jr_str("UTF-8")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSetData__uset_UTF_16(this_, jr_str("UTF-16")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSetData__uset_UTF_16BE(this_, jr_str("UTF-16BE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSetData__uset_UTF_16LE(this_, jr_str("UTF-16LE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint CharacterSetData__s_getInstance_0();
 endfunction
 static function longint CharacterSetData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSetData__initFields(this_));
@@ -81,7 +81,7 @@ static function longint CharacterSetData__new_0();
     begin
         longint this_ = jnew(jcid_CharacterSetData, jsize_CharacterSetData);
         void'(CharacterSetData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

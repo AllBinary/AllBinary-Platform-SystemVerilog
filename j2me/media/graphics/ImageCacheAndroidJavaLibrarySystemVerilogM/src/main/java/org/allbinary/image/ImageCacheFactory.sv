@@ -27,7 +27,7 @@ static function longint ImageCacheFactory__sset_IMAGE_CACHE(longint v);
     return v;
 endfunction
 static function longint ImageCacheFactory__clinit();
-    if ((ImageCacheFactory__sinit != 0)) begin
+    if (ImageCacheFactory__sinit != 0) begin
         return 0;
     end
     ImageCacheFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ImageCacheFactory__initFields(longint this_);
 endfunction
 static function longint ImageCacheFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ImageCacheFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ImageCacheFactory__new_0();
     begin
         longint this_ = jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory);
         void'(ImageCacheFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

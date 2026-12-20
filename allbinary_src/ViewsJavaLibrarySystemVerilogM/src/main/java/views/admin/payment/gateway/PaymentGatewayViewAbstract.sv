@@ -18,7 +18,7 @@
 // jfield PaymentGatewayViewAbstract paymentGatewayPrimaryKey
 static longint PaymentGatewayViewAbstract__sinit = 0; // jglobal
 static function longint PaymentGatewayViewAbstract__clinit();
-    if ((PaymentGatewayViewAbstract__sinit != 0)) begin
+    if (PaymentGatewayViewAbstract__sinit != 0) begin
         return 0;
     end
     PaymentGatewayViewAbstract__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint PaymentGatewayViewAbstract__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(TransformInfoHttpComposite__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentGatewayViewAbstract__initFields(this_));
-    void'(jm_getFormData_1__hO(this_, jm_getRequest_0(jm_getPageContext_0(this_))));
-    if ((jexc != 0)) begin
+    void'(jm_getFormData_1__hO__xHttpServletRequest(this_, jm_getRequest_0(jm_getPageContext_0(this_))));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,25 +46,25 @@ static function longint PaymentGatewayViewAbstract__new_1(longint p_transformInf
     begin
         longint this_ = jnew(jcid_PaymentGatewayViewAbstract, jsize_PaymentGatewayViewAbstract);
         void'(PaymentGatewayViewAbstract__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PaymentGatewayViewAbstract__m_getFormData_1__pO(longint this_, longint p_request);
+static function longint PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest(longint this_, longint p_request);
     longint l_request = p_request;
     longint l_storeName = jm_getStoreName_0(jm_getWeblisketSession_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_gatewayName = jm_getParameter_1__hS(l_request, jm_toString_0(PaymentGatewayData__sget_NAME()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_setPaymentGatewayPrimaryKey_1__hO(this_, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName)));
-        if ((jexc != 0)) begin
+        void'(jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey(this_, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName)));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -74,7 +74,7 @@ static function longint PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKe
     return PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this_);
     return 0;
 endfunction
-static function longint PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(longint this_, longint p_paymentGatewayPrimaryKey);
+static function longint PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey(longint this_, longint p_paymentGatewayPrimaryKey);
     longint l_paymentGatewayPrimaryKey = p_paymentGatewayPrimaryKey;
     void'(PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(this_, l_paymentGatewayPrimaryKey));
     return 0;

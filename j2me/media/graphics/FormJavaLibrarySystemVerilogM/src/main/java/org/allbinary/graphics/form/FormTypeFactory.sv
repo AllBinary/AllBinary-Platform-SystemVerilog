@@ -28,7 +28,7 @@ static function longint FormTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint FormTypeFactory__clinit();
-    if ((FormTypeFactory__sinit != 0)) begin
+    if (FormTypeFactory__sinit != 0) begin
         return 0;
     end
     FormTypeFactory__sinit = 1;
@@ -38,30 +38,30 @@ static function longint FormTypeFactory__clinit();
 endfunction
 static function longint FormTypeFactory__initFields(longint this_);
     void'(FormTypeFactory__uset_UNK(this_, jr_str("Unknown FormType")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormTypeFactory__uset_NULL_FORM_TYPE(this_, FormType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormTypeFactory__uset_TEMP_HORIZONTAL_FORM(this_, FormType__new_1(jr_str("TempHorizontal"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormTypeFactory__uset_HORIZONTAL_FORM(this_, FormType__new_1(jr_str("Horizontal"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormTypeFactory__uset_VERTICAL_CENTER_FORM(this_, FormType__new_1(jr_str("Vertical"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint FormTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FormTypeFactory__initFields(this_);
@@ -71,7 +71,7 @@ static function longint FormTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_FormTypeFactory, jsize_FormTypeFactory);
         void'(FormTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -84,7 +84,7 @@ static function longint FormTypeFactory__s_getInstance_0();
 endfunction
 static function longint FormTypeFactory__m_getFormType_0(longint this_);
     longint l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin

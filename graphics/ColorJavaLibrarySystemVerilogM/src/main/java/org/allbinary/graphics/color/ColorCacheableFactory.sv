@@ -17,7 +17,7 @@
 // jclass ColorCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 static longint ColorCacheableFactory__sinit = 0; // jglobal
 static function longint ColorCacheableFactory__clinit();
-    if ((ColorCacheableFactory__sinit != 0)) begin
+    if (ColorCacheableFactory__sinit != 0) begin
         return 0;
     end
     ColorCacheableFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ColorCacheableFactory__initFields(longint this_);
 endfunction
 static function longint ColorCacheableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorCacheableFactory__initFields(this_));
@@ -40,13 +40,13 @@ static function longint ColorCacheableFactory__new_0();
     begin
         longint this_ = jnew(jcid_ColorCacheableFactory, jsize_ColorCacheableFactory);
         void'(ColorCacheableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ColorCacheableFactory__m_getInstance_1__pO(longint this_, longint p_key);
+static function longint ColorCacheableFactory__m_getInstance_1__pO__xAny(longint this_, longint p_key);
     longint l_key = p_key;
     return ColorCacheable__new_1(l_key);
     return 0;

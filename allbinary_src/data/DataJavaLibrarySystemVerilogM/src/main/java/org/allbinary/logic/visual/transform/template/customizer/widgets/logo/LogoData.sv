@@ -28,7 +28,7 @@ static function longint LogoData__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogoData__clinit();
-    if ((LogoData__sinit != 0)) begin
+    if (LogoData__sinit != 0) begin
         return 0;
     end
     LogoData__sinit = 1;
@@ -38,19 +38,19 @@ static function longint LogoData__clinit();
 endfunction
 static function longint LogoData__initFields(longint this_);
     void'(LogoData__uset_NAME(this_, jr_str("LOGO_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogoData__uset_IMAGEPATH(this_, jr_str("LOGO_IMAGE_PATH")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogoData__uset_IMAGEFILENAME(this_, jr_str("LOGO_IMAGE_FILE_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogoData__uset_IMAGE(this_, jr_str("LOGO_IMAGE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint LogoData__s_getInstance_0();
 endfunction
 static function longint LogoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogoData__initFields(this_));
@@ -73,7 +73,7 @@ static function longint LogoData__new_0();
     begin
         longint this_ = jnew(jcid_LogoData, jsize_LogoData);
         void'(LogoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

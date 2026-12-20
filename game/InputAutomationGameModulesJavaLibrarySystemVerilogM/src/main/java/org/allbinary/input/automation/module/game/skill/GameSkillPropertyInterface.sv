@@ -19,7 +19,7 @@
 // jabstract GameSkillPropertyInterface getValue_0
 static longint GameSkillPropertyInterface__sinit = 0; // jglobal
 static function longint GameSkillPropertyInterface__clinit();
-    if ((GameSkillPropertyInterface__sinit != 0)) begin
+    if (GameSkillPropertyInterface__sinit != 0) begin
         return 0;
     end
     GameSkillPropertyInterface__sinit = 1;

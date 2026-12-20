@@ -18,7 +18,7 @@
 // jfield ContextConfigurationTableMapping contextConfigurationInterface
 static longint ContextConfigurationTableMapping__sinit = 0; // jglobal
 static function longint ContextConfigurationTableMapping__clinit();
-    if ((ContextConfigurationTableMapping__sinit != 0)) begin
+    if (ContextConfigurationTableMapping__sinit != 0) begin
         return 0;
     end
     ContextConfigurationTableMapping__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ContextConfigurationTableMapping__init_1(longint this_, longint p_contextConfigurationInterface);
     longint l_contextConfigurationInterface = p_contextConfigurationInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ContextConfigurationTableMapping__initFields(this_));
@@ -43,7 +43,7 @@ static function longint ContextConfigurationTableMapping__new_1(longint p_contex
     begin
         longint this_ = jnew(jcid_ContextConfigurationTableMapping, jsize_ContextConfigurationTableMapping);
         void'(ContextConfigurationTableMapping__init_1(this_, p_contextConfigurationInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint ContextConfigurationTableMapping__new_1(longint p_contex
 endfunction
 static function longint ContextConfigurationTableMapping__m_toHashMap_0(longint this_);
     longint l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_hashMap;
@@ -63,7 +63,7 @@ static function longint ContextConfigurationTableMapping__m_getKey_0(longint thi
 endfunction
 static function longint ContextConfigurationTableMapping__m_toVector_0(longint this_);
     longint l_vector = BasicArrayListD__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_vector;

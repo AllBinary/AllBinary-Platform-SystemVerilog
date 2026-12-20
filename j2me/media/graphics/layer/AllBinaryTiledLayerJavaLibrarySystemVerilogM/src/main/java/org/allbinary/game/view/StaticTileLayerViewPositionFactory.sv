@@ -17,7 +17,7 @@
 // jclass StaticTileLayerViewPositionFactory extends Object implements ViewPositionFactoryInterface
 static longint StaticTileLayerViewPositionFactory__sinit = 0; // jglobal
 static function longint StaticTileLayerViewPositionFactory__clinit();
-    if ((StaticTileLayerViewPositionFactory__sinit != 0)) begin
+    if (StaticTileLayerViewPositionFactory__sinit != 0) begin
         return 0;
     end
     StaticTileLayerViewPositionFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint StaticTileLayerViewPositionFactory__initFields(longint t
 endfunction
 static function longint StaticTileLayerViewPositionFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return StaticTileLayerViewPositionFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint StaticTileLayerViewPositionFactory__new_0();
     begin
         longint this_ = jnew(jcid_StaticTileLayerViewPositionFactory, jsize_StaticTileLayerViewPositionFactory);
         void'(StaticTileLayerViewPositionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

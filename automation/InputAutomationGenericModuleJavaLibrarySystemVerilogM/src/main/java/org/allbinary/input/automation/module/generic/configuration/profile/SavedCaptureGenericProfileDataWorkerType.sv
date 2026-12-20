@@ -28,7 +28,7 @@ static function longint SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAP
     return v;
 endfunction
 static function longint SavedCaptureGenericProfileDataWorkerType__clinit();
-    if ((SavedCaptureGenericProfileDataWorkerType__sinit != 0)) begin
+    if (SavedCaptureGenericProfileDataWorkerType__sinit != 0) begin
         return 0;
     end
     SavedCaptureGenericProfileDataWorkerType__sinit = 1;
@@ -44,16 +44,16 @@ static function longint SavedCaptureGenericProfileDataWorkerType__init_3(longint
     longint l_path = p_path;
     longint l_lastFrame = p_lastFrame;
     void'(GenericProfileDataWorkerType__init_1(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SavedCaptureGenericProfileDataWorkerType__initFields(this_));
     void'(jm_setPath_1__hS(this_, l_path));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setLastFrame_1__hI(this_, l_lastFrame));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -63,7 +63,7 @@ static function longint SavedCaptureGenericProfileDataWorkerType__new_3(longint 
     begin
         longint this_ = jnew(jcid_SavedCaptureGenericProfileDataWorkerType, jsize_SavedCaptureGenericProfileDataWorkerType);
         void'(SavedCaptureGenericProfileDataWorkerType__init_3(this_, p_name, p_path, p_lastFrame));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint AndroidSystemProperties__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint AndroidSystemProperties__clinit();
-    if ((AndroidSystemProperties__sinit != 0)) begin
+    if (AndroidSystemProperties__sinit != 0) begin
         return 0;
     end
     AndroidSystemProperties__sinit = 1;
@@ -38,7 +38,7 @@ static function longint AndroidSystemProperties__clinit();
 endfunction
 static function longint AndroidSystemProperties__initFields(longint this_);
     void'(AndroidSystemProperties__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -51,7 +51,7 @@ endfunction
 static function longint AndroidSystemProperties__init_1(longint this_, longint p_context);
     longint l_context = p_context;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidSystemProperties__initFields(this_));
@@ -62,7 +62,7 @@ static function longint AndroidSystemProperties__new_1(longint p_context);
     begin
         longint this_ = jnew(jcid_AndroidSystemProperties, jsize_AndroidSystemProperties);
         void'(AndroidSystemProperties__init_1(this_, p_context));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -121,11 +121,11 @@ static function longint AndroidSystemProperties__m_getVoiceMailNumber_0(longint 
     return 0;
 endfunction
 static function longint AndroidSystemProperties__m_getNetworkType_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 static function longint AndroidSystemProperties__m_getPhoneType_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 static function longint AndroidSystemProperties__m_getBoard_0(longint this_);

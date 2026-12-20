@@ -21,7 +21,7 @@
 // jabstract AdvertisementProductInterface getTwoDimensionalConstraint_0
 static longint AdvertisementProductInterface__sinit = 0; // jglobal
 static function longint AdvertisementProductInterface__clinit();
-    if ((AdvertisementProductInterface__sinit != 0)) begin
+    if (AdvertisementProductInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementProductInterface__sinit = 1;

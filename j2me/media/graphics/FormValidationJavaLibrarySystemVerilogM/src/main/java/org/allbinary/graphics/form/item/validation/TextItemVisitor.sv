@@ -17,7 +17,7 @@
 // jclass TextItemVisitor extends Visitor
 static longint TextItemVisitor__sinit = 0; // jglobal
 static function longint TextItemVisitor__clinit();
-    if ((TextItemVisitor__sinit != 0)) begin
+    if (TextItemVisitor__sinit != 0) begin
         return 0;
     end
     TextItemVisitor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TextItemVisitor__initFields(longint this_);
 endfunction
 static function longint TextItemVisitor__init_0(longint this_);
     void'(Visitor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TextItemVisitor__initFields(this_));
@@ -40,16 +40,16 @@ static function longint TextItemVisitor__new_0();
     begin
         longint this_ = jnew(jcid_TextItemVisitor, jsize_TextItemVisitor);
         void'(TextItemVisitor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TextItemVisitor__m_visit_1__pO(longint this_, longint p_anyType);
+static function longint TextItemVisitor__m_visit_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     longint l_value = l_anyType;
-    if (jt(jb((jm_length_0(l_value) < 2)))) begin
+    if (jt(jb(jm_length_0(l_value) < 2))) begin
         return jgetf_TRUE(BooleanFactory__s_getInstance_0());
     end else begin
         return jgetf_FALSE(BooleanFactory__s_getInstance_0());

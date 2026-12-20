@@ -20,7 +20,7 @@
 // jabstract MovementInterface stop_0
 static longint MovementInterface__sinit = 0; // jglobal
 static function longint MovementInterface__clinit();
-    if ((MovementInterface__sinit != 0)) begin
+    if (MovementInterface__sinit != 0) begin
         return 0;
     end
     MovementInterface__sinit = 1;

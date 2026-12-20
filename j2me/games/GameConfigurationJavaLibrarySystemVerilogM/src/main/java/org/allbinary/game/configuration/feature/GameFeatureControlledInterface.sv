@@ -20,7 +20,7 @@
 // jabstract GameFeatureControlledInterface isLoadingLevel_1
 static longint GameFeatureControlledInterface__sinit = 0; // jglobal
 static function longint GameFeatureControlledInterface__clinit();
-    if ((GameFeatureControlledInterface__sinit != 0)) begin
+    if (GameFeatureControlledInterface__sinit != 0) begin
         return 0;
     end
     GameFeatureControlledInterface__sinit = 1;

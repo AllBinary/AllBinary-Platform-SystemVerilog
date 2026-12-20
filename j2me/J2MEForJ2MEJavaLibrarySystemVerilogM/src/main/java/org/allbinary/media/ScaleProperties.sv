@@ -28,7 +28,7 @@ static function longint ScaleProperties__sset_instance(longint v);
     return v;
 endfunction
 static function longint ScaleProperties__clinit();
-    if ((ScaleProperties__sinit != 0)) begin
+    if (ScaleProperties__sinit != 0) begin
         return 0;
     end
     ScaleProperties__sinit = 1;
@@ -38,18 +38,18 @@ static function longint ScaleProperties__clinit();
 endfunction
 static function longint ScaleProperties__initFields(longint this_);
     void'(ScaleProperties__uset_scaleX(this_, jd(1.0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScaleProperties__uset_scaleY(this_, jd(1.0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ScaleProperties__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ScaleProperties__initFields(this_);
@@ -59,7 +59,7 @@ static function longint ScaleProperties__new_0();
     begin
         longint this_ = jnew(jcid_ScaleProperties, jsize_ScaleProperties);
         void'(ScaleProperties__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

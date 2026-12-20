@@ -17,7 +17,7 @@
 // jclass CustomTextBox2 extends CustomTextBox
 static longint CustomTextBox2__sinit = 0; // jglobal
 static function longint CustomTextBox2__clinit();
-    if ((CustomTextBox2__sinit != 0)) begin
+    if (CustomTextBox2__sinit != 0) begin
         return 0;
     end
     CustomTextBox2__sinit = 1;
@@ -37,12 +37,12 @@ static function longint CustomTextBox2__init_8(longint this_, longint p_cmdListe
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(CustomTextBox__init_8(this_, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomTextBox2__initFields(this_));
     void'(jm_setFocus_1__hZ(jm_getTextFieldItem_0(this_), 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -52,7 +52,7 @@ static function longint CustomTextBox2__new_8(longint p_cmdListener, longint p_l
     begin
         longint this_ = jnew(jcid_CustomTextBox2, jsize_CustomTextBox2);
         void'(CustomTextBox2__init_8(this_, p_cmdListener, p_label, p_text, p_maxSize, p_constraints, p_font, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

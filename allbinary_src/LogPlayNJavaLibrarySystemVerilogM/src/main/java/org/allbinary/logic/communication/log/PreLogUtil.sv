@@ -28,7 +28,7 @@ static function longint PreLogUtil__sset_LOG_SUCCESS(longint v);
     return v;
 endfunction
 static function longint PreLogUtil__clinit();
-    if ((PreLogUtil__sinit != 0)) begin
+    if (PreLogUtil__sinit != 0) begin
         return 0;
     end
     PreLogUtil__sinit = 1;
@@ -41,7 +41,7 @@ static function longint PreLogUtil__initFields(longint this_);
 endfunction
 static function longint PreLogUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PreLogUtil__initFields(this_));
@@ -52,7 +52,7 @@ static function longint PreLogUtil__new_0();
     begin
         longint this_ = jnew(jcid_PreLogUtil, jsize_PreLogUtil);
         void'(PreLogUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -64,27 +64,27 @@ static function longint PreLogUtil__s_put_3__pSOS(longint p_specialMessage, long
         longint l_specialMessage = p_specialMessage;
         longint l_anyType = p_anyType;
         longint l_functionName = p_functionName;
-        longint l_className = PreLogUtil__s_getClassName_1__hO(l_anyType);
-        if ((jexc != 0)) begin
+        longint l_className = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType);
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_className == 0)))) begin
+        if (jt(jb(l_className == 0))) begin
             l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
-        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_anyType)));
-        if ((jexc != 0)) begin
+        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType)));
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_message = jm_getS_3__hSSS(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_debug_1__hS(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -98,27 +98,27 @@ static function longint PreLogUtil__s_putOE_4__pSOSO(longint p_specialMessage, l
         longint l_anyType = p_anyType;
         longint l_functionName = p_functionName;
         longint l_exception = p_exception;
-        longint l_className = PreLogUtil__s_getClassName_1__hO(l_anyType);
-        if ((jexc != 0)) begin
+        longint l_className = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType);
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_className == 0)))) begin
+        if (jt(jb(l_className == 0))) begin
             l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
-        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_anyType)));
-        if ((jexc != 0)) begin
+        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType)));
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
-            if ((jexc != 0)) begin
+            longint l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_error_2__hSO(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception));
-            if ((jexc != 0)) begin
+            void'(jm_error_2__hSO__xString_Throwable(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -132,11 +132,11 @@ static function longint PreLogUtil__s_putS_3__pSSS(longint p_specialMessage, lon
         longint l_className = p_className;
         longint l_functionName = p_functionName;
         longint l_message = jm_getS_3__hSSS(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_debug_1__hS(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -149,12 +149,12 @@ static function longint PreLogUtil__s_putSE_4__pSSSO(longint p_specialMessage, l
         longint l_className = p_className;
         longint l_functionName = p_functionName;
         longint l_exception = p_exception;
-        longint l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
-        if ((jexc != 0)) begin
+        longint l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_error_2__hSO(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception));
-        if ((jexc != 0)) begin
+        void'(jm_error_2__hSO__xString_Throwable(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

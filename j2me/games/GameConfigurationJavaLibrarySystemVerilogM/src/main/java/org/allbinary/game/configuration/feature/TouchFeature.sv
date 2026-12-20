@@ -17,7 +17,7 @@
 // jclass TouchFeature extends Feature
 static longint TouchFeature__sinit = 0; // jglobal
 static function longint TouchFeature__clinit();
-    if ((TouchFeature__sinit != 0)) begin
+    if (TouchFeature__sinit != 0) begin
         return 0;
     end
     TouchFeature__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint TouchFeature__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Feature__init_1(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchFeature__initFields(this_));
@@ -41,7 +41,7 @@ static function longint TouchFeature__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_TouchFeature, jsize_TouchFeature);
         void'(TouchFeature__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

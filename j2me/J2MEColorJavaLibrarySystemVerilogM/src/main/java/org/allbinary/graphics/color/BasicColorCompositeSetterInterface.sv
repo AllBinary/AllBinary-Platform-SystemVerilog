@@ -18,7 +18,7 @@
 // jabstract BasicColorCompositeSetterInterface setBasicColorP_1
 static longint BasicColorCompositeSetterInterface__sinit = 0; // jglobal
 static function longint BasicColorCompositeSetterInterface__clinit();
-    if ((BasicColorCompositeSetterInterface__sinit != 0)) begin
+    if (BasicColorCompositeSetterInterface__sinit != 0) begin
         return 0;
     end
     BasicColorCompositeSetterInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass SimpleWeaponLayer extends WeaponLayer
 static longint SimpleWeaponLayer__sinit = 0; // jglobal
 static function longint SimpleWeaponLayer__clinit();
-    if ((SimpleWeaponLayer__sinit != 0)) begin
+    if (SimpleWeaponLayer__sinit != 0) begin
         return 0;
     end
     SimpleWeaponLayer__sinit = 1;
@@ -42,12 +42,12 @@ static function longint SimpleWeaponLayer__init_8(longint this_, longint p_name,
     longint l_rectangle = p_rectangle;
     longint l_viewPosition = p_viewPosition;
     void'(WeaponLayer__init_8(this_, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SimpleWeaponLayer__initFields(this_));
-    void'(jm_setCollidableInferface_1__hO(this_, CollidableWeaponBehavior__new_1(1)));
-    if ((jexc != 0)) begin
+    void'(jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this_, CollidableWeaponBehavior__new_1(1)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -57,7 +57,7 @@ static function longint SimpleWeaponLayer__new_8(longint p_name, longint p_remot
     begin
         longint this_ = jnew(jcid_SimpleWeaponLayer, jsize_SimpleWeaponLayer);
         void'(SimpleWeaponLayer__init_8(this_, p_name, p_remoteInfo, p_multiPlayerType, p_movement, p_animationInterface, p_destroyedAnimationInterface, p_rectangle, p_viewPosition));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

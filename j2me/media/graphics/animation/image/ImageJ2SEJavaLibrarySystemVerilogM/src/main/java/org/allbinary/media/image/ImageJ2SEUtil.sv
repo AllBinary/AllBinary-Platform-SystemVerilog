@@ -28,7 +28,7 @@ static function longint ImageJ2SEUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageJ2SEUtil__clinit();
-    if ((ImageJ2SEUtil__sinit != 0)) begin
+    if (ImageJ2SEUtil__sinit != 0) begin
         return 0;
     end
     ImageJ2SEUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint ImageJ2SEUtil__clinit();
 endfunction
 static function longint ImageJ2SEUtil__initFields(longint this_);
     void'(ImageJ2SEUtil__uset_TRANSPARENT_COLOR(this_, Color__new_4(0, 0, 0, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ImageJ2SEUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ImageJ2SEUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint ImageJ2SEUtil__new_0();
     begin
         longint this_ = jnew(jcid_ImageJ2SEUtil, jsize_ImageJ2SEUtil);
         void'(ImageJ2SEUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

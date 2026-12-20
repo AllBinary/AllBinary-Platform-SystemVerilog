@@ -27,7 +27,7 @@ static function longint AccelerometerSensorFactory__sset_allBinaryAccelerometerS
     return v;
 endfunction
 static function longint AccelerometerSensorFactory__clinit();
-    if ((AccelerometerSensorFactory__sinit != 0)) begin
+    if (AccelerometerSensorFactory__sinit != 0) begin
         return 0;
     end
     AccelerometerSensorFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint AccelerometerSensorFactory__initFields(longint this_);
 endfunction
 static function longint AccelerometerSensorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AccelerometerSensorFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint AccelerometerSensorFactory__new_0();
     begin
         longint this_ = jnew(jcid_AccelerometerSensorFactory, jsize_AccelerometerSensorFactory);
         void'(AccelerometerSensorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,32 +60,32 @@ static function longint AccelerometerSensorFactory__s_init_0();
     void'(AccelerometerSensorFactory__clinit());
     begin
         longint l_features = Features__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) begin
                 void'(jthrow(Exception__new_1(jr_str("No Orientation Sensors"))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end else if (jt(jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) begin
                 void'(jthrow(Exception__new_1(jr_str("No Simulation Sensors"))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end else if (jt(jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))) begin
                 void'(AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end else begin
                 void'(jthrow(Exception__new_1(jr_str("Not Such SensorFeature"))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end

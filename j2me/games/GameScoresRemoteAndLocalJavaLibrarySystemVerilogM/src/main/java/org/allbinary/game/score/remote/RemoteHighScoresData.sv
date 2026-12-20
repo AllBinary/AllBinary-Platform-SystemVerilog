@@ -28,7 +28,7 @@ static function longint RemoteHighScoresData__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint RemoteHighScoresData__clinit();
-    if ((RemoteHighScoresData__sinit != 0)) begin
+    if (RemoteHighScoresData__sinit != 0) begin
         return 0;
     end
     RemoteHighScoresData__sinit = 1;
@@ -38,34 +38,34 @@ static function longint RemoteHighScoresData__clinit();
 endfunction
 static function longint RemoteHighScoresData__initFields(longint this_);
     void'(RemoteHighScoresData__uset_HIGH_SCORES(this_, jr_str("HIGH_SCORES")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RemoteHighScoresData__uset_CUSTOMER_USER_NAME(this_, jr_str("CUSTOMER_USER_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RemoteHighScoresData__uset_DISPLAY_NAME(this_, jr_str("DISPLAY_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RemoteHighScoresData__uset_SCORE(this_, jr_str("SCORE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RemoteHighScoresData__uset_GAME_INFO(this_, jr_str("GAME_INFO")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RemoteHighScoresData__uset_GAME_CONFIGURATION(this_, jr_str("GAME_CONFIGURATION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RemoteHighScoresData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RemoteHighScoresData__initFields(this_);
@@ -75,7 +75,7 @@ static function longint RemoteHighScoresData__new_0();
     begin
         longint this_ = jnew(jcid_RemoteHighScoresData, jsize_RemoteHighScoresData);
         void'(RemoteHighScoresData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

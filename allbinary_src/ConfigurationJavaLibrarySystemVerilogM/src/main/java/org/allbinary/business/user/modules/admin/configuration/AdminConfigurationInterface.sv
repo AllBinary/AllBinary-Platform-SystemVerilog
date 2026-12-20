@@ -20,7 +20,7 @@
 // jabstract AdminConfigurationInterface setContextConfigurationInterface_1
 static longint AdminConfigurationInterface__sinit = 0; // jglobal
 static function longint AdminConfigurationInterface__clinit();
-    if ((AdminConfigurationInterface__sinit != 0)) begin
+    if (AdminConfigurationInterface__sinit != 0) begin
         return 0;
     end
     AdminConfigurationInterface__sinit = 1;

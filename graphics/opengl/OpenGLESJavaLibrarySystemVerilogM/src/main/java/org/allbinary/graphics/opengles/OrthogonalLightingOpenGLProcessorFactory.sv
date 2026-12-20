@@ -28,7 +28,7 @@ static function longint OrthogonalLightingOpenGLProcessorFactory__sset_instance(
     return v;
 endfunction
 static function longint OrthogonalLightingOpenGLProcessorFactory__clinit();
-    if ((OrthogonalLightingOpenGLProcessorFactory__sinit != 0)) begin
+    if (OrthogonalLightingOpenGLProcessorFactory__sinit != 0) begin
         return 0;
     end
     OrthogonalLightingOpenGLProcessorFactory__sinit = 1;
@@ -38,18 +38,18 @@ static function longint OrthogonalLightingOpenGLProcessorFactory__clinit();
 endfunction
 static function longint OrthogonalLightingOpenGLProcessorFactory__initFields(longint this_);
     void'(OrthogonalLightingOpenGLProcessorFactory__uset_sceneLightingOrthogonalModeOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OrthogonalLightingOpenGLProcessorFactory__uset_sceneLightsOrthogonalModeOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OrthogonalLightingOpenGLProcessorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OrthogonalLightingOpenGLProcessorFactory__initFields(this_);
@@ -59,7 +59,7 @@ static function longint OrthogonalLightingOpenGLProcessorFactory__new_0();
     begin
         longint this_ = jnew(jcid_OrthogonalLightingOpenGLProcessorFactory, jsize_OrthogonalLightingOpenGLProcessorFactory);
         void'(OrthogonalLightingOpenGLProcessorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

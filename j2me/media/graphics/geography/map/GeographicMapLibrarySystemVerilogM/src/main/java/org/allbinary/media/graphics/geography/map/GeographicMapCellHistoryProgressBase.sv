@@ -27,7 +27,7 @@ static function longint GeographicMapCellHistoryProgressBase__sset_instance(long
     return v;
 endfunction
 static function longint GeographicMapCellHistoryProgressBase__clinit();
-    if ((GeographicMapCellHistoryProgressBase__sinit != 0)) begin
+    if (GeographicMapCellHistoryProgressBase__sinit != 0) begin
         return 0;
     end
     GeographicMapCellHistoryProgressBase__sinit = 1;
@@ -45,7 +45,7 @@ static function longint GeographicMapCellHistoryProgressBase__s_getInstance_0();
 endfunction
 static function longint GeographicMapCellHistoryProgressBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GeographicMapCellHistoryProgressBase__initFields(this_));
@@ -56,7 +56,7 @@ static function longint GeographicMapCellHistoryProgressBase__new_0();
     begin
         longint this_ = jnew(jcid_GeographicMapCellHistoryProgressBase, jsize_GeographicMapCellHistoryProgressBase);
         void'(GeographicMapCellHistoryProgressBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -64,14 +64,14 @@ static function longint GeographicMapCellHistoryProgressBase__new_0();
 endfunction
 static function longint GeographicMapCellHistoryProgressBase__m_init_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GeographicMapCellHistoryProgressBase__m_isAnyProgress_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

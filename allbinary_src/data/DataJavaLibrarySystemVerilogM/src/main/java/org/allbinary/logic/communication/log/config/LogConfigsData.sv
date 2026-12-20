@@ -28,7 +28,7 @@ static function longint LogConfigsData__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogConfigsData__clinit();
-    if ((LogConfigsData__sinit != 0)) begin
+    if (LogConfigsData__sinit != 0) begin
         return 0;
     end
     LogConfigsData__sinit = 1;
@@ -38,14 +38,14 @@ static function longint LogConfigsData__clinit();
 endfunction
 static function longint LogConfigsData__initFields(longint this_);
     void'(LogConfigsData__uset_NAME(this_, jr_str("LOG_CONFIGS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LogConfigsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LogConfigsData__initFields(this_);
@@ -55,7 +55,7 @@ static function longint LogConfigsData__new_0();
     begin
         longint this_ = jnew(jcid_LogConfigsData, jsize_LogConfigsData);
         void'(LogConfigsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

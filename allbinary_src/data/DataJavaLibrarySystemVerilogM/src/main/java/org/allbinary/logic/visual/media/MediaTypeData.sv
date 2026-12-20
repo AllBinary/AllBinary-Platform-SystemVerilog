@@ -28,7 +28,7 @@ static function longint MediaTypeData__sset_instance(longint v);
     return v;
 endfunction
 static function longint MediaTypeData__clinit();
-    if ((MediaTypeData__sinit != 0)) begin
+    if (MediaTypeData__sinit != 0) begin
         return 0;
     end
     MediaTypeData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint MediaTypeData__clinit();
 endfunction
 static function longint MediaTypeData__initFields(longint this_);
     void'(MediaTypeData__uset_RESIZABLE_MEDIA(this_, jr_str("RESIZABLE_MEDIA")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MediaTypeData__uset_NOT_RESIZABLE_MEDIA(this_, jr_str("NOT_RESIZABLE_MEDIA")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint MediaTypeData__s_getInstance_0();
 endfunction
 static function longint MediaTypeData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MediaTypeData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint MediaTypeData__new_0();
     begin
         longint this_ = jnew(jcid_MediaTypeData, jsize_MediaTypeData);
         void'(MediaTypeData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

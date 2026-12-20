@@ -17,7 +17,7 @@
 // jclass AbFileNativeUtil extends Object
 static longint AbFileNativeUtil__sinit = 0; // jglobal
 static function longint AbFileNativeUtil__clinit();
-    if ((AbFileNativeUtil__sinit != 0)) begin
+    if (AbFileNativeUtil__sinit != 0) begin
         return 0;
     end
     AbFileNativeUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AbFileNativeUtil__initFields(longint this_);
 endfunction
 static function longint AbFileNativeUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AbFileNativeUtil__initFields(this_);
@@ -39,7 +39,7 @@ static function longint AbFileNativeUtil__new_0();
     begin
         longint this_ = jnew(jcid_AbFileNativeUtil, jsize_AbFileNativeUtil);
         void'(AbFileNativeUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

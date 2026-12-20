@@ -17,7 +17,7 @@
 // jclass CollidableBaseBehaviorFactory extends Object implements CollidableBaseBehaviorFactoryInterface
 static longint CollidableBaseBehaviorFactory__sinit = 0; // jglobal
 static function longint CollidableBaseBehaviorFactory__clinit();
-    if ((CollidableBaseBehaviorFactory__sinit != 0)) begin
+    if (CollidableBaseBehaviorFactory__sinit != 0) begin
         return 0;
     end
     CollidableBaseBehaviorFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CollidableBaseBehaviorFactory__initFields(longint this_)
 endfunction
 static function longint CollidableBaseBehaviorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CollidableBaseBehaviorFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint CollidableBaseBehaviorFactory__new_0();
     begin
         longint this_ = jnew(jcid_CollidableBaseBehaviorFactory, jsize_CollidableBaseBehaviorFactory);
         void'(CollidableBaseBehaviorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -47,7 +47,7 @@ static function longint CollidableBaseBehaviorFactory__new_0();
 endfunction
 static function longint CollidableBaseBehaviorFactory__m_createBehavior_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -18,7 +18,7 @@
 // jabstract ResourceAnimationInterfaceFactoryInterface getBasicAnimationInterfaceFactoryInstance_1
 static longint ResourceAnimationInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint ResourceAnimationInterfaceFactoryInterface__clinit();
-    if ((ResourceAnimationInterfaceFactoryInterface__sinit != 0)) begin
+    if (ResourceAnimationInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     ResourceAnimationInterfaceFactoryInterface__sinit = 1;

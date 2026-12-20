@@ -27,7 +27,7 @@ static function longint VertexAttributePointerVBOOpenGLProcessor__sset_instance(
     return v;
 endfunction
 static function longint VertexAttributePointerVBOOpenGLProcessor__clinit();
-    if ((VertexAttributePointerVBOOpenGLProcessor__sinit != 0)) begin
+    if (VertexAttributePointerVBOOpenGLProcessor__sinit != 0) begin
         return 0;
     end
     VertexAttributePointerVBOOpenGLProcessor__sinit = 1;
@@ -45,7 +45,7 @@ static function longint VertexAttributePointerVBOOpenGLProcessor__s_getInstance_
 endfunction
 static function longint VertexAttributePointerVBOOpenGLProcessor__init_0(longint this_);
     void'(ObjectThreedOpenGLProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VertexAttributePointerVBOOpenGLProcessor__initFields(this_));
@@ -56,17 +56,17 @@ static function longint VertexAttributePointerVBOOpenGLProcessor__new_0();
     begin
         longint this_ = jnew(jcid_VertexAttributePointerVBOOpenGLProcessor, jsize_VertexAttributePointerVBOOpenGLProcessor);
         void'(VertexAttributePointerVBOOpenGLProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint VertexAttributePointerVBOOpenGLProcessor__m_process_2__pOO(longint this_, longint p_gl, longint p_anyType);
+static function longint VertexAttributePointerVBOOpenGLProcessor__m_process_2__pOO__xGL10_Any(longint this_, longint p_gl, longint p_anyType);
     longint l_gl = p_gl;
     longint l_anyType = p_anyType;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

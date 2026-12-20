@@ -19,7 +19,7 @@
 // jabstract CountedPickedUpLayerInterfaceFactoryInterface getTotal_0
 static longint CountedPickedUpLayerInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint CountedPickedUpLayerInterfaceFactoryInterface__clinit();
-    if ((CountedPickedUpLayerInterfaceFactoryInterface__sinit != 0)) begin
+    if (CountedPickedUpLayerInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     CountedPickedUpLayerInterfaceFactoryInterface__sinit = 1;

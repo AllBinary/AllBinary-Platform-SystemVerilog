@@ -17,7 +17,7 @@
 // jclass NoGameGameNotificationHud extends GameNotificationHud
 static longint NoGameGameNotificationHud__sinit = 0; // jglobal
 static function longint NoGameGameNotificationHud__clinit();
-    if ((NoGameGameNotificationHud__sinit != 0)) begin
+    if (NoGameGameNotificationHud__sinit != 0) begin
         return 0;
     end
     NoGameGameNotificationHud__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoGameGameNotificationHud__initFields(longint this_);
 endfunction
 static function longint NoGameGameNotificationHud__init_0(longint this_);
     void'(GameNotificationHud__init_4(this_, jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 2, jgetf_RED(BasicColorFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoGameGameNotificationHud__initFields(this_));
@@ -42,7 +42,7 @@ static function longint NoGameGameNotificationHud__new_0();
     begin
         longint this_ = jnew(jcid_NoGameGameNotificationHud, jsize_NoGameGameNotificationHud);
         void'(NoGameGameNotificationHud__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

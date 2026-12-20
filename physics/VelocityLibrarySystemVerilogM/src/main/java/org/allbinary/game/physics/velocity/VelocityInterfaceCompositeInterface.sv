@@ -18,7 +18,7 @@
 // jabstract VelocityInterfaceCompositeInterface getVelocityProperties_0
 static longint VelocityInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint VelocityInterfaceCompositeInterface__clinit();
-    if ((VelocityInterfaceCompositeInterface__sinit != 0)) begin
+    if (VelocityInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     VelocityInterfaceCompositeInterface__sinit = 1;

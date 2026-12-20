@@ -17,7 +17,7 @@
 // jclass AppletUtil extends Object
 static longint AppletUtil__sinit = 0; // jglobal
 static function longint AppletUtil__clinit();
-    if ((AppletUtil__sinit != 0)) begin
+    if (AppletUtil__sinit != 0) begin
         return 0;
     end
     AppletUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AppletUtil__initFields(longint this_);
 endfunction
 static function longint AppletUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AppletUtil__initFields(this_));
@@ -40,7 +40,7 @@ static function longint AppletUtil__new_0();
     begin
         longint this_ = jnew(jcid_AppletUtil, jsize_AppletUtil);
         void'(AppletUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

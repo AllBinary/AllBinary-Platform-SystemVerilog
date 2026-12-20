@@ -18,7 +18,7 @@
 // jabstract ViewPositionEventListenerInterface onChangeEvent_1
 static longint ViewPositionEventListenerInterface__sinit = 0; // jglobal
 static function longint ViewPositionEventListenerInterface__clinit();
-    if ((ViewPositionEventListenerInterface__sinit != 0)) begin
+    if (ViewPositionEventListenerInterface__sinit != 0) begin
         return 0;
     end
     ViewPositionEventListenerInterface__sinit = 1;

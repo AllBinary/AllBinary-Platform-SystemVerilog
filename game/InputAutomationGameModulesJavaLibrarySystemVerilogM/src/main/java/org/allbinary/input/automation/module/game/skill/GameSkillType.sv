@@ -68,7 +68,7 @@ static function longint GameSkillType__sset_TRANSPORT(longint v);
     return v;
 endfunction
 static function longint GameSkillType__clinit();
-    if ((GameSkillType__sinit != 0)) begin
+    if (GameSkillType__sinit != 0) begin
         return 0;
     end
     GameSkillType__sinit = 1;
@@ -82,7 +82,7 @@ static function longint GameSkillType__clinit();
 endfunction
 static function longint GameSkillType__initFields(longint this_);
     void'(GameSkillType__uset_SPELL_GAME_SKILL_TYPE(this_, jr_str("SpellGameSkillType: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -90,12 +90,12 @@ endfunction
 static function longint GameSkillType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameSkillType__initFields(this_));
     void'(jm_setName_1__hS(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -105,7 +105,7 @@ static function longint GameSkillType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_GameSkillType, jsize_GameSkillType);
         void'(GameSkillType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

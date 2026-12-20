@@ -27,7 +27,7 @@ static function longint GameKeyUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameKeyUtil__clinit();
-    if ((GameKeyUtil__sinit != 0)) begin
+    if (GameKeyUtil__sinit != 0) begin
         return 0;
     end
     GameKeyUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GameKeyUtil__initFields(longint this_);
 endfunction
 static function longint GameKeyUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameKeyUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint GameKeyUtil__new_0();
     begin
         longint this_ = jnew(jcid_GameKeyUtil, jsize_GameKeyUtil);
         void'(GameKeyUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,7 +58,7 @@ static function longint GameKeyUtil__new_0();
 endfunction
 static function longint GameKeyUtil__m_isDirectionKey_1__pI(longint this_, longint p_key);
     longint l_key = p_key;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_UP()))) || jt(jb((l_key == Canvas__sget_DOWN())))))) || jt(jb((l_key == Canvas__sget_LEFT())))))) || jt(jb((l_key == Canvas__sget_RIGHT()))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_UP())) || jt(jb(l_key == Canvas__sget_DOWN())))) || jt(jb(l_key == Canvas__sget_LEFT())))) || jt(jb(l_key == Canvas__sget_RIGHT()))))) begin
         return 1;
     end else begin
         return 0;

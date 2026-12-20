@@ -22,7 +22,7 @@
 // jabstract DisplayableInterface setCommandListener_1
 static longint DisplayableInterface__sinit = 0; // jglobal
 static function longint DisplayableInterface__clinit();
-    if ((DisplayableInterface__sinit != 0)) begin
+    if (DisplayableInterface__sinit != 0) begin
         return 0;
     end
     DisplayableInterface__sinit = 1;

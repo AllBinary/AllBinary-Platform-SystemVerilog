@@ -27,7 +27,7 @@ static function longint ChangedGameFeatureListener__sset_gameFeatureListener(lon
     return v;
 endfunction
 static function longint ChangedGameFeatureListener__clinit();
-    if ((ChangedGameFeatureListener__sinit != 0)) begin
+    if (ChangedGameFeatureListener__sinit != 0) begin
         return 0;
     end
     ChangedGameFeatureListener__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ChangedGameFeatureListener__initFields(longint this_);
 endfunction
 static function longint ChangedGameFeatureListener__init_0(longint this_);
     void'(BaseChangedGameFeatureListener__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ChangedGameFeatureListener__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ChangedGameFeatureListener__new_0();
     begin
         longint this_ = jnew(jcid_ChangedGameFeatureListener, jsize_ChangedGameFeatureListener);
         void'(ChangedGameFeatureListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,9 +61,9 @@ static function longint ChangedGameFeatureListener__s_getInstance_0();
     return ChangedGameFeatureListener__sget_gameFeatureListener();
     return 0;
 endfunction
-static function longint ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(longint this_, longint p_gameConfiguration);
+static function longint ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(longint this_, longint p_gameConfiguration);
     longint l_gameConfiguration = p_gameConfiguration;
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this_), l_gameConfiguration);
+    return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this_), l_gameConfiguration);
     return 0;
 endfunction
 

@@ -18,7 +18,7 @@
 // jfield PointsLayerFactory points
 static longint PointsLayerFactory__sinit = 0; // jglobal
 static function longint PointsLayerFactory__clinit();
-    if ((PointsLayerFactory__sinit != 0)) begin
+    if (PointsLayerFactory__sinit != 0) begin
         return 0;
     end
     PointsLayerFactory__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint PointsLayerFactory__init_1(longint this_, longint p_points);
     longint l_points = p_points;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointsLayerFactory__initFields(this_));
@@ -43,7 +43,7 @@ static function longint PointsLayerFactory__new_1(longint p_points);
     begin
         longint this_ = jnew(jcid_PointsLayerFactory, jsize_PointsLayerFactory);
         void'(PointsLayerFactory__init_1(this_, p_points));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

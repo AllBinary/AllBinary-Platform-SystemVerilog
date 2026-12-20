@@ -18,7 +18,7 @@
 // jfield AbFileInputStream fileInputStream
 static longint AbFileInputStream__sinit = 0; // jglobal
 static function longint AbFileInputStream__clinit();
-    if ((AbFileInputStream__sinit != 0)) begin
+    if (AbFileInputStream__sinit != 0) begin
         return 0;
     end
     AbFileInputStream__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint AbFileInputStream__init_1(longint this_, longint p_fileInputStream);
     longint l_fileInputStream = p_fileInputStream;
     void'(InputStream__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileInputStream__initFields(this_));
@@ -43,7 +43,7 @@ static function longint AbFileInputStream__new_1(longint p_fileInputStream);
     begin
         longint this_ = jnew(jcid_AbFileInputStream, jsize_AbFileInputStream);
         void'(AbFileInputStream__init_1(this_, p_fileInputStream));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -52,7 +52,7 @@ endfunction
 static function longint AbFileInputStream__m_mark_1__pI(longint this_, longint p_readlimit);
     longint l_readlimit = p_readlimit;
     void'(jm_mark_1__hI(AbFileInputStream__uget_fileInputStream(this_), l_readlimit));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -63,7 +63,7 @@ static function longint AbFileInputStream__m_markSupported_0(longint this_);
 endfunction
 static function longint AbFileInputStream__m_reset_0(longint this_);
     void'(jm_reset_0(AbFileInputStream__uget_fileInputStream(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -74,7 +74,7 @@ static function longint AbFileInputStream__m_available_0(longint this_);
 endfunction
 static function longint AbFileInputStream__m_close_0(longint this_);
     void'(jm_close_0(AbFileInputStream__uget_fileInputStream(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -87,16 +87,16 @@ static function longint AbFileInputStream__m_read_0(longint this_);
     return jm_read_0(AbFileInputStream__uget_fileInputStream(this_));
     return 0;
 endfunction
-static function longint AbFileInputStream__m_read_1__pA(longint this_, longint p_b);
+static function longint AbFileInputStream__m_read_1__pA__xbyteA(longint this_, longint p_b);
     longint l_b = p_b;
-    return jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this_), l_b);
+    return jm_read_1__hA__xbyteA(AbFileInputStream__uget_fileInputStream(this_), l_b);
     return 0;
 endfunction
-static function longint AbFileInputStream__m_read_3__pAII(longint this_, longint p_buffer, longint p_offset, longint p_count);
+static function longint AbFileInputStream__m_read_3__pAII__xbyteA_int_int(longint this_, longint p_buffer, longint p_offset, longint p_count);
     longint l_buffer = p_buffer;
     longint l_offset = p_offset;
     longint l_count = p_count;
-    return jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this_), l_buffer, l_offset, l_count);
+    return jm_read_3__hAII__xbyteA_int_int(AbFileInputStream__uget_fileInputStream(this_), l_buffer, l_offset, l_count);
     return 0;
 endfunction
 static function longint AbFileInputStream__m_skip_1__pL(longint this_, longint p_n);

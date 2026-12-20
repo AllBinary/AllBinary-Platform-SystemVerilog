@@ -19,7 +19,7 @@
 // jabstract RootCategoryPropertiesInterface getRootFilePath_0
 static longint RootCategoryPropertiesInterface__sinit = 0; // jglobal
 static function longint RootCategoryPropertiesInterface__clinit();
-    if ((RootCategoryPropertiesInterface__sinit != 0)) begin
+    if (RootCategoryPropertiesInterface__sinit != 0) begin
         return 0;
     end
     RootCategoryPropertiesInterface__sinit = 1;

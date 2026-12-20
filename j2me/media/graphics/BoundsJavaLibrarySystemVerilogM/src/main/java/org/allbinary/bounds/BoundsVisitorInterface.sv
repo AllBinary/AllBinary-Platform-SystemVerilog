@@ -23,7 +23,7 @@
 // jabstract BoundsVisitorInterface minY_0
 static longint BoundsVisitorInterface__sinit = 0; // jglobal
 static function longint BoundsVisitorInterface__clinit();
-    if ((BoundsVisitorInterface__sinit != 0)) begin
+    if (BoundsVisitorInterface__sinit != 0) begin
         return 0;
     end
     BoundsVisitorInterface__sinit = 1;

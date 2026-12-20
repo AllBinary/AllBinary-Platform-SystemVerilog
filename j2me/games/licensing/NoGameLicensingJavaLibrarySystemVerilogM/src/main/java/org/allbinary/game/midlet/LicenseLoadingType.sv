@@ -17,7 +17,7 @@
 // jclass LicenseLoadingType extends Object
 static longint LicenseLoadingType__sinit = 0; // jglobal
 static function longint LicenseLoadingType__clinit();
-    if ((LicenseLoadingType__sinit != 0)) begin
+    if (LicenseLoadingType__sinit != 0) begin
         return 0;
     end
     LicenseLoadingType__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint LicenseLoadingType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseLoadingType__initFields(this_));
@@ -41,7 +41,7 @@ static function longint LicenseLoadingType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_LicenseLoadingType, jsize_LicenseLoadingType);
         void'(LicenseLoadingType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

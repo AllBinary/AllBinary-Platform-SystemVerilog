@@ -76,7 +76,7 @@
 // jabstract ItemInterface getTotal_0
 static longint ItemInterface__sinit = 0; // jglobal
 static function longint ItemInterface__clinit();
-    if ((ItemInterface__sinit != 0)) begin
+    if (ItemInterface__sinit != 0) begin
         return 0;
     end
     ItemInterface__sinit = 1;

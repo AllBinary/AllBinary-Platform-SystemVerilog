@@ -13,7 +13,7 @@ static function longint SuperCrypt__sset_KEYMAX(longint v);
     return v;
 endfunction
 static function longint SuperCrypt__clinit();
-    if ((SuperCrypt__sinit != 0)) begin
+    if (SuperCrypt__sinit != 0) begin
         return 0;
     end
     SuperCrypt__sinit = 1;
@@ -27,7 +27,7 @@ endfunction
 static function longint SuperCrypt__init_1(longint this_, longint p_key);
     longint l_key = p_key;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SuperCrypt__initFields(this_));
@@ -38,7 +38,7 @@ static function longint SuperCrypt__new_1(longint p_key);
     begin
         longint this_ = jnew(jcid_SuperCrypt, jsize_SuperCrypt);
         void'(SuperCrypt__init_1(this_, p_key));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

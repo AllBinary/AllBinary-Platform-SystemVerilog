@@ -38,7 +38,7 @@ static function longint Orientation__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint Orientation__clinit();
-    if ((Orientation__sinit != 0)) begin
+    if (Orientation__sinit != 0) begin
         return 0;
     end
     Orientation__sinit = 1;
@@ -49,15 +49,15 @@ static function longint Orientation__clinit();
 endfunction
 static function longint Orientation__initFields(longint this_);
     void'(Orientation__uset_yaw(this_, BasicDecimal__new_1(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Orientation__uset_pitch(this_, BasicDecimal__new_1(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Orientation__uset_roll(this_, BasicDecimal__new_1(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -69,15 +69,15 @@ static function longint Orientation__s_getInstance_3__pIII(longint p_yaw, longin
         longint l_pitch = p_pitch;
         longint l_roll = p_roll;
         void'(jm_setint_1__hI(jgetf_yaw(Orientation__sget_SINGLETON()), l_yaw));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setint_1__hI(jgetf_pitch(Orientation__sget_SINGLETON()), l_pitch));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setint_1__hI(jgetf_roll(Orientation__sget_SINGLETON()), l_roll));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return Orientation__sget_SINGLETON();
@@ -89,20 +89,20 @@ static function longint Orientation__init_3(longint this_, longint p_yaw, longin
     longint l_pitch = p_pitch;
     longint l_roll = p_roll;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Orientation__initFields(this_));
     void'(jm_setint_1__hI(Orientation__uget_yaw(this_), l_yaw));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setint_1__hI(Orientation__uget_pitch(this_), l_pitch));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setint_1__hI(Orientation__uget_roll(this_), l_roll));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -112,7 +112,7 @@ static function longint Orientation__new_3(longint p_yaw, longint p_pitch, longi
     begin
         longint this_ = jnew(jcid_Orientation, jsize_Orientation);
         void'(Orientation__init_3(this_, p_yaw, p_pitch, p_roll));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -120,31 +120,31 @@ static function longint Orientation__new_3(longint p_yaw, longint p_pitch, longi
 endfunction
 static function longint Orientation__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("Y: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_yaw(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" P: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_pitch(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" R: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_roll(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

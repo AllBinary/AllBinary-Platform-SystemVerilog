@@ -25,7 +25,7 @@
 // jabstract PathFindingLayerInterface setTarget_1
 static longint PathFindingLayerInterface__sinit = 0; // jglobal
 static function longint PathFindingLayerInterface__clinit();
-    if ((PathFindingLayerInterface__sinit != 0)) begin
+    if (PathFindingLayerInterface__sinit != 0) begin
         return 0;
     end
     PathFindingLayerInterface__sinit = 1;

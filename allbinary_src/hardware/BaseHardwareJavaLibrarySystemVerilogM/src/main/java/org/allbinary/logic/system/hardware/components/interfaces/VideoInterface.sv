@@ -17,7 +17,7 @@
 // jinterface VideoInterface
 static longint VideoInterface__sinit = 0; // jglobal
 static function longint VideoInterface__clinit();
-    if ((VideoInterface__sinit != 0)) begin
+    if (VideoInterface__sinit != 0) begin
         return 0;
     end
     VideoInterface__sinit = 1;

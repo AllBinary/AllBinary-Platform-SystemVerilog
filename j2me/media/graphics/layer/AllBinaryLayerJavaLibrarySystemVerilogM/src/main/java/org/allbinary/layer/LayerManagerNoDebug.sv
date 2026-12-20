@@ -27,7 +27,7 @@ static function longint LayerManagerNoDebug__sset_instance(longint v);
     return v;
 endfunction
 static function longint LayerManagerNoDebug__clinit();
-    if ((LayerManagerNoDebug__sinit != 0)) begin
+    if (LayerManagerNoDebug__sinit != 0) begin
         return 0;
     end
     LayerManagerNoDebug__sinit = 1;
@@ -40,7 +40,7 @@ static function longint LayerManagerNoDebug__initFields(longint this_);
 endfunction
 static function longint LayerManagerNoDebug__init_0(longint this_);
     void'(LayerManagerLoggingBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LayerManagerNoDebug__initFields(this_);
@@ -50,7 +50,7 @@ static function longint LayerManagerNoDebug__new_0();
     begin
         longint this_ = jnew(jcid_LayerManagerNoDebug, jsize_LayerManagerNoDebug);
         void'(LayerManagerNoDebug__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

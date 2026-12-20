@@ -28,7 +28,7 @@ static function longint SWTProcessorUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint SWTProcessorUtil__clinit();
-    if ((SWTProcessorUtil__sinit != 0)) begin
+    if (SWTProcessorUtil__sinit != 0) begin
         return 0;
     end
     SWTProcessorUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint SWTProcessorUtil__clinit();
 endfunction
 static function longint SWTProcessorUtil__initFields(longint this_);
     void'(SWTProcessorUtil__uset_swtProcessor(this_, SWTProcessor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SWTProcessorUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SWTProcessorUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint SWTProcessorUtil__new_0();
     begin
         longint this_ = jnew(jcid_SWTProcessorUtil, jsize_SWTProcessorUtil);
         void'(SWTProcessorUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

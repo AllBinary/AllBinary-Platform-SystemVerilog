@@ -16,7 +16,7 @@
 // jclass VisualWaypointLayer extends WaypointLayer
 static longint VisualWaypointLayer__sinit = 0; // jglobal
 static function longint VisualWaypointLayer__clinit();
-    if ((VisualWaypointLayer__sinit != 0)) begin
+    if (VisualWaypointLayer__sinit != 0) begin
         return 0;
     end
     VisualWaypointLayer__sinit = 1;
@@ -38,7 +38,7 @@ static function longint VisualWaypointLayer__init_10(longint this_, longint p_re
     longint l_x = p_x;
     longint l_y = p_y;
     void'(WaypointLayer__init_10(this_, l_remoteInfo, l_parentLayer, l_groupInterface, l_rootName, l_name, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VisualWaypointLayer__initFields(this_));
@@ -49,7 +49,7 @@ static function longint VisualWaypointLayer__new_10(longint p_remoteInfo, longin
     begin
         longint this_ = jnew(jcid_VisualWaypointLayer, jsize_VisualWaypointLayer);
         void'(VisualWaypointLayer__init_10(this_, p_remoteInfo, p_parentLayer, p_groupInterface, p_rootName, p_name, p_animationInterfaceFactoryInterface, p_proceduralAnimationInterfaceFactoryInterface, p_rectangle, p_x, p_y));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -57,15 +57,15 @@ static function longint VisualWaypointLayer__new_10(longint p_remoteInfo, longin
 endfunction
 static function longint VisualWaypointLayer__m_createHudPaintable_0(longint this_);
     longint l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_rtsLayerHudPaintable;
@@ -73,7 +73,7 @@ static function longint VisualWaypointLayer__m_createHudPaintable_0(longint this
 endfunction
 static function longint VisualWaypointLayer__m_getHudPaintable_0(longint this_);
     longint l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_rtsLayerHudPaintable;

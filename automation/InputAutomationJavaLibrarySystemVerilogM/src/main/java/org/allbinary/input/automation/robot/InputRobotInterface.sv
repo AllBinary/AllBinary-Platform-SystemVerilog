@@ -38,7 +38,7 @@
 // jabstract InputRobotInterface mouseMoveToTarget_3
 static longint InputRobotInterface__sinit = 0; // jglobal
 static function longint InputRobotInterface__clinit();
-    if ((InputRobotInterface__sinit != 0)) begin
+    if (InputRobotInterface__sinit != 0) begin
         return 0;
     end
     InputRobotInterface__sinit = 1;

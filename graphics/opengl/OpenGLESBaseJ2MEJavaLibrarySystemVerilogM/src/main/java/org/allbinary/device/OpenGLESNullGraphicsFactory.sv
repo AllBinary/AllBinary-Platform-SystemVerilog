@@ -13,7 +13,7 @@ static function longint OpenGLESNullGraphicsFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLESNullGraphicsFactory__clinit();
-    if ((OpenGLESNullGraphicsFactory__sinit != 0)) begin
+    if (OpenGLESNullGraphicsFactory__sinit != 0) begin
         return 0;
     end
     OpenGLESNullGraphicsFactory__sinit = 1;
@@ -26,7 +26,7 @@ static function longint OpenGLESNullGraphicsFactory__initFields(longint this_);
 endfunction
 static function longint OpenGLESNullGraphicsFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLESNullGraphicsFactory__initFields(this_);
@@ -36,7 +36,7 @@ static function longint OpenGLESNullGraphicsFactory__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLESNullGraphicsFactory, jsize_OpenGLESNullGraphicsFactory);
         void'(OpenGLESNullGraphicsFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

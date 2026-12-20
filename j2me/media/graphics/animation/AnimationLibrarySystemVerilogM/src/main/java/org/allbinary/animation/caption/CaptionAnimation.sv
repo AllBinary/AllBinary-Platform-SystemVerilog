@@ -18,7 +18,7 @@
 // jfield CaptionAnimation animationInterface overlayAnimationInterface captionDx captionDy dx dy
 static longint CaptionAnimation__sinit = 0; // jglobal
 static function longint CaptionAnimation__clinit();
-    if ((CaptionAnimation__sinit != 0)) begin
+    if (CaptionAnimation__sinit != 0) begin
         return 0;
     end
     CaptionAnimation__sinit = 1;
@@ -36,7 +36,7 @@ static function longint CaptionAnimation__init_6(longint this_, longint p_animat
     longint l_dx = p_dx;
     longint l_dy = p_dy;
     void'(Animation__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CaptionAnimation__initFields(this_));
@@ -53,7 +53,7 @@ static function longint CaptionAnimation__new_6(longint p_animationInterface, lo
     begin
         longint this_ = jnew(jcid_CaptionAnimation, jsize_CaptionAnimation);
         void'(CaptionAnimation__init_6(this_, p_animationInterface, p_overlayAnimationInterface, p_captionDx, p_captionDy, p_dx, p_dy));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,31 +62,31 @@ endfunction
 static function longint CaptionAnimation__m_nextFrame_0(longint this_);
     return 0;
 endfunction
-static function longint CaptionAnimation__m_paintXY_3__pOII(longint this_, longint p_graphics, longint p_x, longint p_y);
+static function longint CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int(longint this_, longint p_graphics, longint p_x, longint p_y);
     longint l_graphics = p_graphics;
     longint l_x = p_x;
     longint l_y = p_y;
-    void'(jm_paintXY_3__hOII(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this_))), ji((l_y + CaptionAnimation__uget_captionDy(this_)))));
-    if ((jexc != 0)) begin
+    void'(jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji(l_x + CaptionAnimation__uget_captionDx(this_)), ji(l_y + CaptionAnimation__uget_captionDy(this_))));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paintXY_3__hOII(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this_))) + CaptionAnimation__uget_dx(this_))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this_))) + CaptionAnimation__uget_dy(this_)))));
-    if ((jexc != 0)) begin
+    void'(jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji(ji(l_x + CaptionAnimation__uget_captionDx(this_)) + CaptionAnimation__uget_dx(this_)), ji(ji(l_y + CaptionAnimation__uget_captionDy(this_)) + CaptionAnimation__uget_dy(this_))));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint CaptionAnimation__m_paintThreedXYZ_4__pOIII(longint this_, longint p_graphics, longint p_x, longint p_y, longint p_z);
+static function longint CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(longint this_, longint p_graphics, longint p_x, longint p_y, longint p_z);
     longint l_graphics = p_graphics;
     longint l_x = p_x;
     longint l_y = p_y;
     longint l_z = p_z;
-    void'(jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this_))), ji((l_y + CaptionAnimation__uget_captionDy(this_))), l_z));
-    if ((jexc != 0)) begin
+    void'(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji(l_x + CaptionAnimation__uget_captionDx(this_)), ji(l_y + CaptionAnimation__uget_captionDy(this_)), l_z));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this_))) + CaptionAnimation__uget_dx(this_))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this_))) + CaptionAnimation__uget_dy(this_))), l_z));
-    if ((jexc != 0)) begin
+    void'(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji(ji(l_x + CaptionAnimation__uget_captionDx(this_)) + CaptionAnimation__uget_dx(this_)), ji(ji(l_y + CaptionAnimation__uget_captionDy(this_)) + CaptionAnimation__uget_dy(this_)), l_z));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

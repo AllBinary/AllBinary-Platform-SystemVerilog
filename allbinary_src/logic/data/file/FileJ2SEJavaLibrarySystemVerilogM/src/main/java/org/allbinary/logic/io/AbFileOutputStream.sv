@@ -17,7 +17,7 @@
 // jclass AbFileOutputStream extends FileOutputStream
 static longint AbFileOutputStream__sinit = 0; // jglobal
 static function longint AbFileOutputStream__clinit();
-    if ((AbFileOutputStream__sinit != 0)) begin
+    if (AbFileOutputStream__sinit != 0) begin
         return 0;
     end
     AbFileOutputStream__sinit = 1;
@@ -65,7 +65,7 @@ static function longint AbFileOutputStream__init_2(longint this_, longint p_name
     longint l_name = p_name;
     longint l_append = p_append;
     void'(FileOutputStream__init_2(this_, l_name, l_append));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileOutputStream__initFields(this_));
@@ -76,7 +76,7 @@ static function longint AbFileOutputStream__new_2(longint p_name, longint p_appe
     begin
         longint this_ = jnew(jcid_AbFileOutputStream, jsize_AbFileOutputStream);
         void'(AbFileOutputStream__init_2(this_, p_name, p_append));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

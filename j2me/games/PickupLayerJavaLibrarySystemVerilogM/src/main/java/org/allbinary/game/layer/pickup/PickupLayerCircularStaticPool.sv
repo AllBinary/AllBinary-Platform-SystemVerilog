@@ -27,7 +27,7 @@ static function longint PickupLayerCircularStaticPool__sset_SINGLETON(longint v)
     return v;
 endfunction
 static function longint PickupLayerCircularStaticPool__clinit();
-    if ((PickupLayerCircularStaticPool__sinit != 0)) begin
+    if (PickupLayerCircularStaticPool__sinit != 0) begin
         return 0;
     end
     PickupLayerCircularStaticPool__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PickupLayerCircularStaticPool__initFields(longint this_)
 endfunction
 static function longint PickupLayerCircularStaticPool__init_0(longint this_);
     void'(AllBinaryLayerCircularPool__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickupLayerCircularStaticPool__initFields(this_));
@@ -51,7 +51,7 @@ static function longint PickupLayerCircularStaticPool__new_0();
     begin
         longint this_ = jnew(jcid_PickupLayerCircularStaticPool, jsize_PickupLayerCircularStaticPool);
         void'(PickupLayerCircularStaticPool__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,21 +62,21 @@ static function longint PickupLayerCircularStaticPool__s_getInstance_0();
     return PickupLayerCircularStaticPool__sget_SINGLETON();
     return 0;
 endfunction
-static function longint PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(longint this_, longint p_pickedUpLayerInterfaceFactoryInterface, longint p_x, longint p_y, longint p_z);
+static function longint PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(longint this_, longint p_pickedUpLayerInterfaceFactoryInterface, longint p_x, longint p_y, longint p_z);
     longint l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface;
     longint l_x = p_x;
     longint l_y = p_y;
     longint l_z = p_z;
     longint l_pickupLayer = jm_getNextInstance_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_initXYZ_3__hIII(l_pickupLayer, l_x, l_y, l_z));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_pickupLayer;

@@ -18,7 +18,7 @@
 // jfield HighScoreRunnable highScoresCanvas
 static longint HighScoreRunnable__sinit = 0; // jglobal
 static function longint HighScoreRunnable__clinit();
-    if ((HighScoreRunnable__sinit != 0)) begin
+    if (HighScoreRunnable__sinit != 0) begin
         return 0;
     end
     HighScoreRunnable__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint HighScoreRunnable__init_1(longint this_, longint p_highScoresCanvas);
     longint l_highScoresCanvas = p_highScoresCanvas;
     void'(ARunnable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScoreRunnable__initFields(this_));
@@ -43,7 +43,7 @@ static function longint HighScoreRunnable__new_1(longint p_highScoresCanvas);
     begin
         longint this_ = jnew(jcid_HighScoreRunnable, jsize_HighScoreRunnable);
         void'(HighScoreRunnable__init_1(this_, p_highScoresCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,19 +51,19 @@ static function longint HighScoreRunnable__new_1(longint p_highScoresCanvas);
 endfunction
 static function longint HighScoreRunnable__m_run_0(longint this_);
     longint l_commonStrings = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_logUtil = LogUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_highScoresCanvas = HighScoreRunnable__uget_highScoresCanvas(this_);
             while (1) begin
                 longint l_isHTML = J2MEUtil__s_isHTML_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 if (jt(jnot(l_isHTML))) begin
@@ -73,25 +73,25 @@ static function longint HighScoreRunnable__m_run_0(longint this_);
                 end
                 begin
                     longint l_stringMaker = StringMaker__new_0();
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     begin
                         longint l_systemWrapper = ABSystemWrapper__s_getInstance_0();
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         begin
                             longint l_currentTimeMillis = jm_currentTimeMillis_0(l_systemWrapper);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             void'(jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Request repaint to be sure: ")), l_currentTimeMillis)), this_, jgetf_RUN(l_commonStrings)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
-                            void'(jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas));
-                            if ((jexc != 0)) begin
+                            void'(jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas));
+                            if (jexc != 0) begin
                                 break;
                             end
                             if (jt(jnot(l_isHTML))) begin
@@ -99,15 +99,15 @@ static function longint HighScoreRunnable__m_run_0(longint this_);
                                 end
                             end
                             void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             void'(jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ")), l_currentTimeMillis)), this_, jgetf_RUN(l_commonStrings)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             void'(jm_executeUpdate_0(l_highScoresCanvas));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             break;
@@ -115,15 +115,15 @@ static function longint HighScoreRunnable__m_run_0(longint this_);
                     end
                 end
             end
-            if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+            if (jexc != 0 && (jr_catch(jcid_Exception))) begin
                 longint l_e = jexc;
                 jexc = 0;
                 void'(jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_, jgetf_RUN(l_commonStrings), l_e));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;

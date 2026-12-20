@@ -18,7 +18,7 @@
 // jfield BasicAdvertisementWebsite websiteId
 static longint BasicAdvertisementWebsite__sinit = 0; // jglobal
 static function longint BasicAdvertisementWebsite__clinit();
-    if ((BasicAdvertisementWebsite__sinit != 0)) begin
+    if (BasicAdvertisementWebsite__sinit != 0) begin
         return 0;
     end
     BasicAdvertisementWebsite__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint BasicAdvertisementWebsite__init_1(longint this_, longint p_websiteId);
     longint l_websiteId = p_websiteId;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicAdvertisementWebsite__initFields(this_));
@@ -43,7 +43,7 @@ static function longint BasicAdvertisementWebsite__new_1(longint p_websiteId);
     begin
         longint this_ = jnew(jcid_BasicAdvertisementWebsite, jsize_BasicAdvertisementWebsite);
         void'(BasicAdvertisementWebsite__init_1(this_, p_websiteId));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

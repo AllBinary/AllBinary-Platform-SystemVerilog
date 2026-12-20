@@ -21,7 +21,7 @@
 // jabstract InventoryViewSearchInterface getProduct_1
 static longint InventoryViewSearchInterface__sinit = 0; // jglobal
 static function longint InventoryViewSearchInterface__clinit();
-    if ((InventoryViewSearchInterface__sinit != 0)) begin
+    if (InventoryViewSearchInterface__sinit != 0) begin
         return 0;
     end
     InventoryViewSearchInterface__sinit = 1;

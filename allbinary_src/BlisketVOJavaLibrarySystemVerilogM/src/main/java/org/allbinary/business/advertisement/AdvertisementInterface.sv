@@ -40,7 +40,7 @@
 // jabstract AdvertisementInterface setThumbnail_1
 static longint AdvertisementInterface__sinit = 0; // jglobal
 static function longint AdvertisementInterface__clinit();
-    if ((AdvertisementInterface__sinit != 0)) begin
+    if (AdvertisementInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield CssPropertyView commonStrings cssProperty
 static longint CssPropertyView__sinit = 0; // jglobal
 static function longint CssPropertyView__clinit();
-    if ((CssPropertyView__sinit != 0)) begin
+    if (CssPropertyView__sinit != 0) begin
         return 0;
     end
     CssPropertyView__sinit = 1;
@@ -27,7 +27,7 @@ static function longint CssPropertyView__clinit();
 endfunction
 static function longint CssPropertyView__initFields(longint this_);
     void'(CssPropertyView__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,12 +35,12 @@ endfunction
 static function longint CssPropertyView__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CssPropertyView__initFields(this_));
     void'(CssPropertyView__uset_cssProperty(this_, CssProperty__new_1(l_name)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint CssPropertyView__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_CssPropertyView, jsize_CssPropertyView);
         void'(CssPropertyView__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,12 +59,12 @@ endfunction
 static function longint CssPropertyView__init_b_1(longint this_, longint p_node);
     longint l_node = p_node;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CssPropertyView__initFields(this_));
     void'(CssPropertyView__uset_cssProperty(this_, CssProperty__new_1(l_node)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -74,7 +74,7 @@ static function longint CssPropertyView__new_b_1(longint p_node);
     begin
         longint this_ = jnew(jcid_CssPropertyView, jsize_CssPropertyView);
         void'(CssPropertyView__init_b_1(this_, p_node));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -83,7 +83,7 @@ endfunction
 static function longint CssPropertyView__init_c_1(longint this_, longint p_cssProperty);
     longint l_cssProperty = p_cssProperty;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CssPropertyView__initFields(this_));
@@ -95,7 +95,7 @@ static function longint CssPropertyView__new_c_1(longint p_cssProperty);
     begin
         longint this_ = jnew(jcid_CssPropertyView, jsize_CssPropertyView);
         void'(CssPropertyView__init_c_1(this_, p_cssProperty));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -105,9 +105,9 @@ static function longint CssPropertyView__m_getProperty_0(longint this_);
     return CssPropertyView__uget_cssProperty(this_);
     return 0;
 endfunction
-static function longint CssPropertyView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint CssPropertyView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
-    return jm_toXmlNode_1__hO(CssPropertyView__uget_cssProperty(this_), l_document);
+    return jm_toXmlNode_1__hO__xDocument(CssPropertyView__uget_cssProperty(this_), l_document);
     return 0;
 endfunction
 

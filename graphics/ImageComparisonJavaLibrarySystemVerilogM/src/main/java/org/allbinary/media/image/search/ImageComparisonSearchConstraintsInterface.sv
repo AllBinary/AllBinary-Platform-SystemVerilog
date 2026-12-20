@@ -18,7 +18,7 @@
 // jabstract ImageComparisonSearchConstraintsInterface getStatisticalMatchConstraintsVector_0
 static longint ImageComparisonSearchConstraintsInterface__sinit = 0; // jglobal
 static function longint ImageComparisonSearchConstraintsInterface__clinit();
-    if ((ImageComparisonSearchConstraintsInterface__sinit != 0)) begin
+    if (ImageComparisonSearchConstraintsInterface__sinit != 0) begin
         return 0;
     end
     ImageComparisonSearchConstraintsInterface__sinit = 1;

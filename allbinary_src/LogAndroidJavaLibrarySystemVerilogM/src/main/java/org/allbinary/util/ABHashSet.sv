@@ -17,7 +17,7 @@
 // jclass ABHashSet extends HashSet
 static longint ABHashSet__sinit = 0; // jglobal
 static function longint ABHashSet__clinit();
-    if ((ABHashSet__sinit != 0)) begin
+    if (ABHashSet__sinit != 0) begin
         return 0;
     end
     ABHashSet__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ABHashSet__initFields(longint this_);
 endfunction
 static function longint ABHashSet__init_0(longint this_);
     void'(HashSet__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABHashSet__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ABHashSet__new_0();
     begin
         longint this_ = jnew(jcid_ABHashSet, jsize_ABHashSet);
         void'(ABHashSet__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

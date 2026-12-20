@@ -18,7 +18,7 @@
 // jabstract NamedInterface getName_0
 static longint NamedInterface__sinit = 0; // jglobal
 static function longint NamedInterface__clinit();
-    if ((NamedInterface__sinit != 0)) begin
+    if (NamedInterface__sinit != 0) begin
         return 0;
     end
     NamedInterface__sinit = 1;

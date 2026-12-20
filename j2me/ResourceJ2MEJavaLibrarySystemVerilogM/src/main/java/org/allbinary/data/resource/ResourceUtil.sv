@@ -28,7 +28,7 @@ static function longint ResourceUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ResourceUtil__clinit();
-    if ((ResourceUtil__sinit != 0)) begin
+    if (ResourceUtil__sinit != 0) begin
         return 0;
     end
     ResourceUtil__sinit = 1;
@@ -38,7 +38,7 @@ static function longint ResourceUtil__clinit();
 endfunction
 static function longint ResourceUtil__initFields(longint this_);
     void'(ResourceUtil__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint ResourceUtil__s_getInstance_0();
 endfunction
 static function longint ResourceUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ResourceUtil__initFields(this_));
@@ -61,7 +61,7 @@ static function longint ResourceUtil__new_0();
     begin
         longint this_ = jnew(jcid_ResourceUtil, jsize_ResourceUtil);
         void'(ResourceUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,7 +71,7 @@ static function longint ResourceUtil__m_setLoadingPaths_2__pSS(longint this_, lo
     longint l_path = p_path;
     longint l_ext = p_ext;
     void'(jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this_, jr_str("setLoadingPaths")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -79,135 +79,135 @@ endfunction
 static function longint ResourceUtil__m_getResourceAsStream_1__pS(longint this_, longint p_resource);
     longint l_resource = p_resource;
     longint l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resource);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((l_inputStream == 0)))) begin
+    if (jt(jb(l_inputStream == 0))) begin
         l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_, l_resource, 2);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_inputStream == 0)))) begin
+        if (jt(jb(l_inputStream == 0))) begin
             l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_, l_resource, 1);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((l_inputStream == 0)))) begin
+            if (jt(jb(l_inputStream == 0))) begin
                 longint l_stringMaker = StringMaker__new_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_index = String__m_lastIndexOfChar_1(l_resource, 47);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
-                        longint l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + 1)));
-                        if ((jexc != 0)) begin
+                        longint l_resourcePath = jm_substring_1__hI(l_resource, ji(l_index + 1));
+                        if (jexc != 0) begin
                             return 0;
                         end
                         l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
-                        if (jt(jb((l_inputStream == 0)))) begin
+                        if (jt(jb(l_inputStream == 0))) begin
                             l_resourcePath = jm_substring_1__hI(l_resource, l_index);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 return 0;
                             end
                             l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 return 0;
                             end
-                            if (jt(jb((l_inputStream == 0)))) begin
+                            if (jt(jb(l_inputStream == 0))) begin
                                 longint l_RES = jr_str("res");
                                 l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index)));
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     return 0;
                                 end
                                 l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     return 0;
                                 end
-                                if (jt(jb((l_inputStream == 0)))) begin
+                                if (jt(jb(l_inputStream == 0))) begin
                                     void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                    if ((jexc != 0)) begin
+                                    if (jexc != 0) begin
                                         return 0;
                                     end
                                     l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("/")), l_RES), jm_substring_1__hI(l_resource, l_index)));
-                                    if ((jexc != 0)) begin
+                                    if (jexc != 0) begin
                                         return 0;
                                     end
                                     l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                                    if ((jexc != 0)) begin
+                                    if (jexc != 0) begin
                                         return 0;
                                     end
                                     begin
                                         longint l_COLON = jgetf_COLON(CommonSeps__s_getInstance_0());
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             return 0;
                                         end
-                                        if (jt(jb((l_inputStream == 0)))) begin
+                                        if (jt(jb(l_inputStream == 0))) begin
                                             void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                            if ((jexc != 0)) begin
+                                            if (jexc != 0) begin
                                                 return 0;
                                             end
                                             l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index)));
-                                            if ((jexc != 0)) begin
+                                            if (jexc != 0) begin
                                                 return 0;
                                             end
                                             l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                                            if ((jexc != 0)) begin
+                                            if (jexc != 0) begin
                                                 return 0;
                                             end
-                                            if (jt(jb((l_inputStream == 0)))) begin
+                                            if (jt(jb(l_inputStream == 0))) begin
                                                 void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                                if ((jexc != 0)) begin
+                                                if (jexc != 0) begin
                                                     return 0;
                                                 end
-                                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1)))));
-                                                if ((jexc != 0)) begin
+                                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji(l_index + 1))));
+                                                if (jexc != 0) begin
                                                     return 0;
                                                 end
                                                 l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                                                if ((jexc != 0)) begin
+                                                if (jexc != 0) begin
                                                     return 0;
                                                 end
-                                                if (jt(jb((l_inputStream == 0)))) begin
+                                                if (jt(jb(l_inputStream == 0))) begin
                                                     longint l_RESOURCE_STRING = jr_str("resource");
                                                     void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                                    if ((jexc != 0)) begin
+                                                    if (jexc != 0) begin
                                                         return 0;
                                                     end
                                                     l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index)));
-                                                    if ((jexc != 0)) begin
+                                                    if (jexc != 0) begin
                                                         return 0;
                                                     end
                                                     l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                                                    if ((jexc != 0)) begin
+                                                    if (jexc != 0) begin
                                                         return 0;
                                                     end
-                                                    if (jt(jb((l_inputStream == 0)))) begin
+                                                    if (jt(jb(l_inputStream == 0))) begin
                                                         void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                                        if ((jexc != 0)) begin
+                                                        if (jexc != 0) begin
                                                             return 0;
                                                         end
-                                                        l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1)))));
-                                                        if ((jexc != 0)) begin
+                                                        l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji(l_index + 1))));
+                                                        if (jexc != 0) begin
                                                             return 0;
                                                         end
                                                         l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                                                        if ((jexc != 0)) begin
+                                                        if (jexc != 0) begin
                                                             return 0;
                                                         end
-                                                        if (jt(jb((l_inputStream == 0)))) begin
+                                                        if (jt(jb(l_inputStream == 0))) begin
                                                             void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                                            if ((jexc != 0)) begin
+                                                            if (jexc != 0) begin
                                                                 return 0;
                                                             end
                                                             void'(jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Unable to obtain: ")), l_resource)))));
-                                                            if ((jexc != 0)) begin
+                                                            if (jexc != 0) begin
                                                                 return 0;
                                                             end
                                                         end
@@ -231,25 +231,25 @@ static function longint ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(longin
     longint l_resource = p_resource;
     longint l_startIndex = p_startIndex;
     longint l_stringMaker = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_index = jm_indexOf_1__hS(l_resource, jgetf_COLON(CommonSeps__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + l_startIndex)));
-            if ((jexc != 0)) begin
+            longint l_resourcePath = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex));
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                if (jt(jb((l_inputStream != 0)))) begin
+                if (jt(jb(l_inputStream != 0))) begin
                     return l_inputStream;
                 end
                 return l_inputStream;
@@ -258,7 +258,7 @@ static function longint ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(longin
         end
     end
 endfunction
-static function longint ResourceUtil__m_addResource_2__pSO(longint this_, longint p_resource, longint p_value);
+static function longint ResourceUtil__m_addResource_2__pSO__xString_Integer(longint this_, longint p_resource, longint p_value);
     longint l_resource = p_resource;
     longint l_value = p_value;
     return 0;

@@ -28,7 +28,7 @@ static function longint HtmlMetaAttributesData__sset_instance(longint v);
     return v;
 endfunction
 static function longint HtmlMetaAttributesData__clinit();
-    if ((HtmlMetaAttributesData__sinit != 0)) begin
+    if (HtmlMetaAttributesData__sinit != 0) begin
         return 0;
     end
     HtmlMetaAttributesData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint HtmlMetaAttributesData__clinit();
 endfunction
 static function longint HtmlMetaAttributesData__initFields(longint this_);
     void'(HtmlMetaAttributesData__uset_NAME_VALUE(this_, jr_str("name")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetaAttributesData__uset_HTTP_EQUIV_VALUE(this_, jr_str("http-equiv")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint HtmlMetaAttributesData__s_getInstance_0();
 endfunction
 static function longint HtmlMetaAttributesData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetaAttributesData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint HtmlMetaAttributesData__new_0();
     begin
         longint this_ = jnew(jcid_HtmlMetaAttributesData, jsize_HtmlMetaAttributesData);
         void'(HtmlMetaAttributesData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

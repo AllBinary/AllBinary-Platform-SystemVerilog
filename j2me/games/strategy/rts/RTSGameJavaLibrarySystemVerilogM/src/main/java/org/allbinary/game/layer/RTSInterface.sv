@@ -29,7 +29,7 @@
 // jabstract RTSInterface upgrade_0
 static longint RTSInterface__sinit = 0; // jglobal
 static function longint RTSInterface__clinit();
-    if ((RTSInterface__sinit != 0)) begin
+    if (RTSInterface__sinit != 0) begin
         return 0;
     end
     RTSInterface__sinit = 1;

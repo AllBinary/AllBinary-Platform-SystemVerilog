@@ -28,7 +28,7 @@ static function longint HealthResources__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint HealthResources__clinit();
-    if ((HealthResources__sinit != 0)) begin
+    if (HealthResources__sinit != 0) begin
         return 0;
     end
     HealthResources__sinit = 1;
@@ -38,14 +38,14 @@ static function longint HealthResources__clinit();
 endfunction
 static function longint HealthResources__initFields(longint this_);
     void'(HealthResources__uset_RESOURCE(this_, jr_str("health_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint HealthResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HealthResources__initFields(this_));
@@ -56,7 +56,7 @@ static function longint HealthResources__new_0();
     begin
         longint this_ = jnew(jcid_HealthResources, jsize_HealthResources);
         void'(HealthResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

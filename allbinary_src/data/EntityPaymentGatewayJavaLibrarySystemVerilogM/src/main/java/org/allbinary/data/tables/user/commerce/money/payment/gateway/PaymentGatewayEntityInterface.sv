@@ -22,7 +22,7 @@
 // jabstract PaymentGatewayEntityInterface update_1
 static longint PaymentGatewayEntityInterface__sinit = 0; // jglobal
 static function longint PaymentGatewayEntityInterface__clinit();
-    if ((PaymentGatewayEntityInterface__sinit != 0)) begin
+    if (PaymentGatewayEntityInterface__sinit != 0) begin
         return 0;
     end
     PaymentGatewayEntityInterface__sinit = 1;

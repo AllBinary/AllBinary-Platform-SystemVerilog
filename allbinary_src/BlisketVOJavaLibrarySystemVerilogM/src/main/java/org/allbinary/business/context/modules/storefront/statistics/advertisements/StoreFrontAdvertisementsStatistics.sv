@@ -17,7 +17,7 @@
 // jclass StoreFrontAdvertisementsStatistics extends Object implements StoreFrontAdvertisementsStatisticsInterface
 static longint StoreFrontAdvertisementsStatistics__sinit = 0; // jglobal
 static function longint StoreFrontAdvertisementsStatistics__clinit();
-    if ((StoreFrontAdvertisementsStatistics__sinit != 0)) begin
+    if (StoreFrontAdvertisementsStatistics__sinit != 0) begin
         return 0;
     end
     StoreFrontAdvertisementsStatistics__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint StoreFrontAdvertisementsStatistics__init_1(longint this_, longint p_storeFrontInterface);
     longint l_storeFrontInterface = p_storeFrontInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontAdvertisementsStatistics__initFields(this_));
@@ -41,7 +41,7 @@ static function longint StoreFrontAdvertisementsStatistics__new_1(longint p_stor
     begin
         longint this_ = jnew(jcid_StoreFrontAdvertisementsStatistics, jsize_StoreFrontAdvertisementsStatistics);
         void'(StoreFrontAdvertisementsStatistics__init_1(this_, p_storeFrontInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ static function longint StoreFrontAdvertisementsStatistics__new_1(longint p_stor
 endfunction
 static function longint StoreFrontAdvertisementsStatistics__m_toHashMap_0(longint this_);
     longint l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_hashMap;

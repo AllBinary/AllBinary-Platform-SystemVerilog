@@ -18,7 +18,7 @@
 // jfield BufferedImageFrameCacheable frame bufferedImage
 static longint BufferedImageFrameCacheable__sinit = 0; // jglobal
 static function longint BufferedImageFrameCacheable__clinit();
-    if ((BufferedImageFrameCacheable__sinit != 0)) begin
+    if (BufferedImageFrameCacheable__sinit != 0) begin
         return 0;
     end
     BufferedImageFrameCacheable__sinit = 1;
@@ -32,13 +32,13 @@ static function longint BufferedImageFrameCacheable__init_2(longint this_, longi
     longint l_bufferedImage = p_bufferedImage;
     longint l_frame = p_frame;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BufferedImageFrameCacheable__initFields(this_));
     void'(BufferedImageFrameCacheable__uset_frame(this_, l_frame));
-    void'(jm_setBufferedImage_1__hO(this_, l_bufferedImage));
-    if ((jexc != 0)) begin
+    void'(jm_setBufferedImage_1__hO__xBufferedImage(this_, l_bufferedImage));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -48,7 +48,7 @@ static function longint BufferedImageFrameCacheable__new_2(longint p_bufferedIma
     begin
         longint this_ = jnew(jcid_BufferedImageFrameCacheable, jsize_BufferedImageFrameCacheable);
         void'(BufferedImageFrameCacheable__init_2(this_, p_bufferedImage, p_frame));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,7 +62,7 @@ static function longint BufferedImageFrameCacheable__m_getBufferedImage_0(longin
     return BufferedImageFrameCacheable__uget_bufferedImage(this_);
     return 0;
 endfunction
-static function longint BufferedImageFrameCacheable__m_setBufferedImage_1__pO(longint this_, longint p_bufferedImage);
+static function longint BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage(longint this_, longint p_bufferedImage);
     longint l_bufferedImage = p_bufferedImage;
     void'(BufferedImageFrameCacheable__uset_bufferedImage(this_, l_bufferedImage));
     return 0;
@@ -71,26 +71,26 @@ static function longint BufferedImageFrameCacheable__m_getFrame_0(longint this_)
     return BufferedImageFrameCacheable__uget_frame(this_);
     return 0;
 endfunction
-static function longint BufferedImageFrameCacheable__m_setFrame_1__pO(longint this_, longint p_frame);
+static function longint BufferedImageFrameCacheable__m_setFrame_1__pO__xLong(longint this_, longint p_frame);
     longint l_frame = p_frame;
     void'(BufferedImageFrameCacheable__uset_frame(this_, l_frame));
     return 0;
 endfunction
 static function longint BufferedImageFrameCacheable__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" Frame: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

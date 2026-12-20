@@ -18,7 +18,7 @@
 // jabstract CompleteMotionGestureInputEventListenerInterface onCompleteMotionGestureInputEvent_1
 static longint CompleteMotionGestureInputEventListenerInterface__sinit = 0; // jglobal
 static function longint CompleteMotionGestureInputEventListenerInterface__clinit();
-    if ((CompleteMotionGestureInputEventListenerInterface__sinit != 0)) begin
+    if (CompleteMotionGestureInputEventListenerInterface__sinit != 0) begin
         return 0;
     end
     CompleteMotionGestureInputEventListenerInterface__sinit = 1;

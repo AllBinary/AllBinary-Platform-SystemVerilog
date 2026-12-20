@@ -17,7 +17,7 @@
 // jclass MidletFactoryInterface extends Object
 static longint MidletFactoryInterface__sinit = 0; // jglobal
 static function longint MidletFactoryInterface__clinit();
-    if ((MidletFactoryInterface__sinit != 0)) begin
+    if (MidletFactoryInterface__sinit != 0) begin
         return 0;
     end
     MidletFactoryInterface__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MidletFactoryInterface__initFields(longint this_);
 endfunction
 static function longint MidletFactoryInterface__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MidletFactoryInterface__initFields(this_);
@@ -39,7 +39,7 @@ static function longint MidletFactoryInterface__new_0();
     begin
         longint this_ = jnew(jcid_MidletFactoryInterface, jsize_MidletFactoryInterface);
         void'(MidletFactoryInterface__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

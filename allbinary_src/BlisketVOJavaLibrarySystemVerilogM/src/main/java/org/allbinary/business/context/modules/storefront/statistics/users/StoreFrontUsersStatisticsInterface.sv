@@ -19,7 +19,7 @@
 // jabstract StoreFrontUsersStatisticsInterface getNumberOfUsersByRole_1
 static longint StoreFrontUsersStatisticsInterface__sinit = 0; // jglobal
 static function longint StoreFrontUsersStatisticsInterface__clinit();
-    if ((StoreFrontUsersStatisticsInterface__sinit != 0)) begin
+    if (StoreFrontUsersStatisticsInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontUsersStatisticsInterface__sinit = 1;

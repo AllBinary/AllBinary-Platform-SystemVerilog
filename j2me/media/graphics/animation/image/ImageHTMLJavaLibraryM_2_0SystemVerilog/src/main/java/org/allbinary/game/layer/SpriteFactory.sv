@@ -28,7 +28,7 @@ static function longint SpriteFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint SpriteFactory__clinit();
-    if ((SpriteFactory__sinit != 0)) begin
+    if (SpriteFactory__sinit != 0) begin
         return 0;
     end
     SpriteFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint SpriteFactory__clinit();
 endfunction
 static function longint SpriteFactory__initFields(longint this_);
     void'(SpriteFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SpriteFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SpriteFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint SpriteFactory__new_0();
     begin
         longint this_ = jnew(jcid_SpriteFactory, jsize_SpriteFactory);
         void'(SpriteFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint SpriteFactory__s_getInstance_0();
     return SpriteFactory__sget_instance();
     return 0;
 endfunction
-static function longint SpriteFactory__m_createSprite_3__pOII(longint this_, longint p_image, longint p_frameWidth, longint p_frameHeight);
+static function longint SpriteFactory__m_createSprite_3__pOII__xImage_int_int(longint this_, longint p_image, longint p_frameWidth, longint p_frameHeight);
     longint l_image = p_image;
     longint l_frameWidth = p_frameWidth;
     longint l_frameHeight = p_frameHeight;

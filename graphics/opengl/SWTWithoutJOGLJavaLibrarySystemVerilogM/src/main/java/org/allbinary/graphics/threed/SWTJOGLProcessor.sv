@@ -28,7 +28,7 @@ static function longint SWTJOGLProcessor__sset_instance(longint v);
     return v;
 endfunction
 static function longint SWTJOGLProcessor__clinit();
-    if ((SWTJOGLProcessor__sinit != 0)) begin
+    if (SWTJOGLProcessor__sinit != 0) begin
         return 0;
     end
     SWTJOGLProcessor__sinit = 1;
@@ -38,14 +38,14 @@ static function longint SWTJOGLProcessor__clinit();
 endfunction
 static function longint SWTJOGLProcessor__initFields(longint this_);
     void'(SWTJOGLProcessor__uset_glHolder(this_, SWTJOGLProcessor_1__new_1(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SWTJOGLProcessor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SWTJOGLProcessor__initFields(this_);
@@ -55,7 +55,7 @@ static function longint SWTJOGLProcessor__new_0();
     begin
         longint this_ = jnew(jcid_SWTJOGLProcessor, jsize_SWTJOGLProcessor);
         void'(SWTJOGLProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint SWTJOGLProcessor__s_getInstance_0();
     return SWTJOGLProcessor__sget_instance();
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_init_2__pOO(longint this_, longint p_display, longint p_comp);
+static function longint SWTJOGLProcessor__m_init_2__pOO__xAny_Any(longint this_, longint p_display, longint p_comp);
     longint l_display = p_display;
     longint l_comp = p_comp;
     return 0;
@@ -75,7 +75,7 @@ static function longint SWTJOGLProcessor__m_isHolderCreated_0(longint this_);
     return jgetf_isCreated(SWTJOGLProcessor__uget_glHolder(this_));
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_setRenderer_1__pO(longint this_, longint p_renderer);
+static function longint SWTJOGLProcessor__m_setRenderer_1__pO__xAny(longint this_, longint p_renderer);
     longint l_renderer = p_renderer;
     return 0;
 endfunction
@@ -89,7 +89,7 @@ endfunction
 static function longint SWTJOGLProcessor__m_onSurfaceCreated_0(longint this_);
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(longint this_, longint p_event);
+static function longint SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(longint this_, longint p_event);
     longint l_event = p_event;
     return 0;
 endfunction
@@ -104,7 +104,7 @@ endfunction
 static function longint SWTJOGLProcessor__m_addListener_0(longint this_);
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_addListeners_1__pO(longint this_, longint p_midlet);
+static function longint SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(longint this_, longint p_midlet);
     longint l_midlet = p_midlet;
     return 0;
 endfunction
@@ -120,46 +120,46 @@ static function longint SWTJOGLProcessor__m_setCustom_3__pIID(longint this_, lon
     longint l_ratio = p_ratio;
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_setRatioProcessor_1__pO(longint this_, longint p_ratioProcessor);
+static function longint SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(longint this_, longint p_ratioProcessor);
     longint l_ratioProcessor = p_ratioProcessor;
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_charWidth_2__pOC(longint this_, longint p_font, longint p_ch);
+static function longint SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(longint this_, longint p_font, longint p_ch);
     longint l_font = p_font;
     longint l_ch = p_ch;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_charsWidth_4__pOAII(longint this_, longint p_font, longint p_ch, longint p_offset, longint p_length);
+static function longint SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(longint this_, longint p_font, longint p_ch, longint p_offset, longint p_length);
     longint l_font = p_font;
     longint l_ch = p_ch;
     longint l_offset = p_offset;
     longint l_length = p_length;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_stringWidth_2__pOS(longint this_, longint p_font, longint p_str);
+static function longint SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(longint this_, longint p_font, longint p_str);
     longint l_font = p_font;
     longint l_str = p_str;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint SWTJOGLProcessor__m_substringWidth_4__pOSII(longint this_, longint p_font, longint p_str, longint p_offset, longint p_len);
+static function longint SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(longint this_, longint p_font, longint p_str, longint p_offset, longint p_len);
     longint l_font = p_font;
     longint l_str = p_str;
     longint l_offset = p_offset;
     longint l_len = p_len;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -177,16 +177,16 @@ static function longint SWTJOGLProcessor_1__new_1(longint p_jouter);
     longint this_ = jnew(jcid_SWTJOGLProcessor_1, jsize_SWTJOGLProcessor_1);
     void'(SWTJOGLProcessor_1__uset_jouter(this_, p_jouter));
     void'(GLHolder__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SWTJOGLProcessor_1__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint SWTJOGLProcessor_1__m_run_1__pO(longint this_, longint p_renderer);
+static function longint SWTJOGLProcessor_1__m_run_1__pO__xAny(longint this_, longint p_renderer);
     longint l_renderer = p_renderer;
     return 0;
 endfunction

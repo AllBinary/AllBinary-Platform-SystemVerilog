@@ -17,7 +17,7 @@
 // jabstract TechEventListenerInterface onTechEvent_1
 static longint TechEventListenerInterface__sinit = 0; // jglobal
 static function longint TechEventListenerInterface__clinit();
-    if ((TechEventListenerInterface__sinit != 0)) begin
+    if (TechEventListenerInterface__sinit != 0) begin
         return 0;
     end
     TechEventListenerInterface__sinit = 1;

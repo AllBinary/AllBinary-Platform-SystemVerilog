@@ -17,7 +17,7 @@
 // jclass ThirdPartyInApplicationPurchase extends Object implements ThirdPartyInApplicationPurchaseInterface
 static longint ThirdPartyInApplicationPurchase__sinit = 0; // jglobal
 static function longint ThirdPartyInApplicationPurchase__clinit();
-    if ((ThirdPartyInApplicationPurchase__sinit != 0)) begin
+    if (ThirdPartyInApplicationPurchase__sinit != 0) begin
         return 0;
     end
     ThirdPartyInApplicationPurchase__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ThirdPartyInApplicationPurchase__initFields(longint this
 endfunction
 static function longint ThirdPartyInApplicationPurchase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ThirdPartyInApplicationPurchase__initFields(this_);
@@ -39,18 +39,18 @@ static function longint ThirdPartyInApplicationPurchase__new_0();
     begin
         longint this_ = jnew(jcid_ThirdPartyInApplicationPurchase, jsize_ThirdPartyInApplicationPurchase);
         void'(ThirdPartyInApplicationPurchase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(longint this_, longint p_lockableFeature);
+static function longint ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(longint this_, longint p_lockableFeature);
     longint l_lockableFeature = p_lockableFeature;
     return 0;
     return 0;
 endfunction
-static function longint ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(longint this_, longint p_anyType, longint p_stateObject);
+static function longint ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(longint this_, longint p_anyType, longint p_stateObject);
     longint l_anyType = p_anyType;
     longint l_stateObject = p_stateObject;
     return 0;
@@ -61,27 +61,27 @@ endfunction
 static function longint ThirdPartyInApplicationPurchase__m_onStart_0(longint this_);
     return 0;
 endfunction
-static function longint ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(longint this_, longint p_requestCode, longint p_resultCode, longint p_dataObject);
+static function longint ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(longint this_, longint p_requestCode, longint p_resultCode, longint p_dataObject);
     longint l_requestCode = p_requestCode;
     longint l_resultCode = p_resultCode;
     longint l_dataObject = p_dataObject;
     return 0;
 endfunction
-static function longint ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(longint this_, longint p_anyType);
+static function longint ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     return 0;
 endfunction
 static function longint ThirdPartyInApplicationPurchase__m_onStop_0(longint this_);
     return 0;
 endfunction
-static function longint ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(longint this_, longint p_lockableFeature);
+static function longint ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(longint this_, longint p_lockableFeature);
     longint l_lockableFeature = p_lockableFeature;
     return 0;
 endfunction
 static function longint ThirdPartyInApplicationPurchase__m_requestReceipts_0(longint this_);
     return 0;
 endfunction
-static function longint ThirdPartyInApplicationPurchase__m_add_1__pO(longint this_, longint p_lockableFeature);
+static function longint ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(longint this_, longint p_lockableFeature);
     longint l_lockableFeature = p_lockableFeature;
     return 0;
 endfunction

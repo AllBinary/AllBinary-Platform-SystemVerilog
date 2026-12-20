@@ -17,7 +17,7 @@
 // jclass TerrainEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 static longint TerrainEventFactory__sinit = 0; // jglobal
 static function longint TerrainEventFactory__clinit();
-    if ((TerrainEventFactory__sinit != 0)) begin
+    if (TerrainEventFactory__sinit != 0) begin
         return 0;
     end
     TerrainEventFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TerrainEventFactory__initFields(longint this_);
 endfunction
 static function longint TerrainEventFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TerrainEventFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint TerrainEventFactory__new_0();
     begin
         longint this_ = jnew(jcid_TerrainEventFactory, jsize_TerrainEventFactory);
         void'(TerrainEventFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

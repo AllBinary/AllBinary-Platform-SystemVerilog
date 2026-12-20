@@ -18,7 +18,7 @@
 // jabstract EventListenerInterface onEvent_1
 static longint EventListenerInterface__sinit = 0; // jglobal
 static function longint EventListenerInterface__clinit();
-    if ((EventListenerInterface__sinit != 0)) begin
+    if (EventListenerInterface__sinit != 0) begin
         return 0;
     end
     EventListenerInterface__sinit = 1;

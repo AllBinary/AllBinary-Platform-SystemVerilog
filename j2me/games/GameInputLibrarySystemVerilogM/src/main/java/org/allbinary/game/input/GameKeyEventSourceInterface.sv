@@ -18,7 +18,7 @@
 // jabstract GameKeyEventSourceInterface getSourceId_0
 static longint GameKeyEventSourceInterface__sinit = 0; // jglobal
 static function longint GameKeyEventSourceInterface__clinit();
-    if ((GameKeyEventSourceInterface__sinit != 0)) begin
+    if (GameKeyEventSourceInterface__sinit != 0) begin
         return 0;
     end
     GameKeyEventSourceInterface__sinit = 1;

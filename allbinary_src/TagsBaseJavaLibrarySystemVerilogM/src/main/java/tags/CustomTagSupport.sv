@@ -18,7 +18,7 @@
 // jfield CustomTagSupport commonStrings tagStrings
 static longint CustomTagSupport__sinit = 0; // jglobal
 static function longint CustomTagSupport__clinit();
-    if ((CustomTagSupport__sinit != 0)) begin
+    if (CustomTagSupport__sinit != 0) begin
         return 0;
     end
     CustomTagSupport__sinit = 1;
@@ -27,18 +27,18 @@ static function longint CustomTagSupport__clinit();
 endfunction
 static function longint CustomTagSupport__initFields(longint this_);
     void'(CustomTagSupport__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomTagSupport__uset_tagStrings(this_, TagStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CustomTagSupport__init_0(longint this_);
     void'(TagSupport__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CustomTagSupport__initFields(this_);
@@ -48,7 +48,7 @@ static function longint CustomTagSupport__new_0();
     begin
         longint this_ = jnew(jcid_CustomTagSupport, jsize_CustomTagSupport);
         void'(CustomTagSupport__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

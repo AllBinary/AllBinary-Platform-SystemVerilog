@@ -19,7 +19,7 @@
 // jabstract PathFindingNodeCostInfoFactoryBaseInterface getTotalCost_3
 static longint PathFindingNodeCostInfoFactoryBaseInterface__sinit = 0; // jglobal
 static function longint PathFindingNodeCostInfoFactoryBaseInterface__clinit();
-    if ((PathFindingNodeCostInfoFactoryBaseInterface__sinit != 0)) begin
+    if (PathFindingNodeCostInfoFactoryBaseInterface__sinit != 0) begin
         return 0;
     end
     PathFindingNodeCostInfoFactoryBaseInterface__sinit = 1;

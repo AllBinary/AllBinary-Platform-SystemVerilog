@@ -20,7 +20,7 @@
 // jabstract PriorityRunnable reset_0
 static longint PriorityRunnable__sinit = 0; // jglobal
 static function longint PriorityRunnable__clinit();
-    if ((PriorityRunnable__sinit != 0)) begin
+    if (PriorityRunnable__sinit != 0) begin
         return 0;
     end
     PriorityRunnable__sinit = 1;

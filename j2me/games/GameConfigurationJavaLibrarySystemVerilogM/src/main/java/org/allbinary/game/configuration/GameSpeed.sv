@@ -27,7 +27,7 @@ static function longint GameSpeed__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameSpeed__clinit();
-    if ((GameSpeed__sinit != 0)) begin
+    if (GameSpeed__sinit != 0) begin
         return 0;
     end
     GameSpeed__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GameSpeed__initFields(longint this_);
 endfunction
 static function longint GameSpeed__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameSpeed__initFields(this_);
@@ -50,7 +50,7 @@ static function longint GameSpeed__new_0();
     begin
         longint this_ = jnew(jcid_GameSpeed, jsize_GameSpeed);
         void'(GameSpeed__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,18 +58,18 @@ static function longint GameSpeed__new_0();
 endfunction
 static function longint GameSpeed__m_getSpeed_0(longint this_);
     longint l_speedGameConfiguration = jgetf_SPEED(GameConfigurationCentral__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    return (ji((ji((jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))) + 1)));
+    return (ji(ji(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) + 1));
     return 0;
 endfunction
 static function longint GameSpeed__m_getDelay_0(longint this_);
     longint l_speedGameConfiguration = jgetf_SPEED(GameConfigurationCentral__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    return ji((19 * (ji((jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))))));
+    return ji(19 * (ji(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))));
     return 0;
 endfunction
 static function longint GameSpeed__s_getInstance_0();

@@ -18,7 +18,7 @@
 // jabstract ImageProcessedVisitor visit_3
 static longint ImageProcessedVisitor__sinit = 0; // jglobal
 static function longint ImageProcessedVisitor__clinit();
-    if ((ImageProcessedVisitor__sinit != 0)) begin
+    if (ImageProcessedVisitor__sinit != 0) begin
         return 0;
     end
     ImageProcessedVisitor__sinit = 1;

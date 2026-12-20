@@ -28,7 +28,7 @@ static function longint StoreFrontInventoryStatisticsData__sset_instance(longint
     return v;
 endfunction
 static function longint StoreFrontInventoryStatisticsData__clinit();
-    if ((StoreFrontInventoryStatisticsData__sinit != 0)) begin
+    if (StoreFrontInventoryStatisticsData__sinit != 0) begin
         return 0;
     end
     StoreFrontInventoryStatisticsData__sinit = 1;
@@ -38,15 +38,15 @@ static function longint StoreFrontInventoryStatisticsData__clinit();
 endfunction
 static function longint StoreFrontInventoryStatisticsData__initFields(longint this_);
     void'(StoreFrontInventoryStatisticsData__uset_NAME(this_, jr_str("STOREFRONT_INVENTORY_STATISTICS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontInventoryStatisticsData__uset_NUMBEROFITEMS(this_, jr_str("STOREFRONT_INVENTORY_STATISTICS_NUMBER_OF_ITEMS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontInventoryStatisticsData__uset_TOTALVALUE(this_, jr_str("STOREFRONT_INVENTORY_STATISTICS_TOTAL_VALUE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint StoreFrontInventoryStatisticsData__s_getInstance_0();
 endfunction
 static function longint StoreFrontInventoryStatisticsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontInventoryStatisticsData__initFields(this_));
@@ -69,7 +69,7 @@ static function longint StoreFrontInventoryStatisticsData__new_0();
     begin
         longint this_ = jnew(jcid_StoreFrontInventoryStatisticsData, jsize_StoreFrontInventoryStatisticsData);
         void'(StoreFrontInventoryStatisticsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

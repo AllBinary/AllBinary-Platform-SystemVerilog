@@ -37,7 +37,7 @@ static function longint XmlOptionItemData__sset_OPTION_XML_FILE(longint v);
     return v;
 endfunction
 static function longint XmlOptionItemData__clinit();
-    if ((XmlOptionItemData__sinit != 0)) begin
+    if (XmlOptionItemData__sinit != 0) begin
         return 0;
     end
     XmlOptionItemData__sinit = 1;
@@ -51,7 +51,7 @@ static function longint XmlOptionItemData__initFields(longint this_);
 endfunction
 static function longint XmlOptionItemData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return XmlOptionItemData__initFields(this_);
@@ -61,7 +61,7 @@ static function longint XmlOptionItemData__new_0();
     begin
         longint this_ = jnew(jcid_XmlOptionItemData, jsize_XmlOptionItemData);
         void'(XmlOptionItemData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

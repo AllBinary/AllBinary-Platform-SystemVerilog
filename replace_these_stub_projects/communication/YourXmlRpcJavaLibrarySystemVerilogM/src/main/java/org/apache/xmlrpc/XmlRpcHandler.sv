@@ -4,7 +4,7 @@
 // jabstract XmlRpcHandler execute_2
 static longint XmlRpcHandler__sinit = 0; // jglobal
 static function longint XmlRpcHandler__clinit();
-    if ((XmlRpcHandler__sinit != 0)) begin
+    if (XmlRpcHandler__sinit != 0) begin
         return 0;
     end
     XmlRpcHandler__sinit = 1;

@@ -18,7 +18,7 @@
 // jabstract KeyInputViewCompositeInterface setKeyInputView_1
 static longint KeyInputViewCompositeInterface__sinit = 0; // jglobal
 static function longint KeyInputViewCompositeInterface__clinit();
-    if ((KeyInputViewCompositeInterface__sinit != 0)) begin
+    if (KeyInputViewCompositeInterface__sinit != 0) begin
         return 0;
     end
     KeyInputViewCompositeInterface__sinit = 1;

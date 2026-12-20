@@ -19,7 +19,7 @@
 // jabstract GroupInterface getGroupId_0
 static longint GroupInterface__sinit = 0; // jglobal
 static function longint GroupInterface__clinit();
-    if ((GroupInterface__sinit != 0)) begin
+    if (GroupInterface__sinit != 0) begin
         return 0;
     end
     GroupInterface__sinit = 1;

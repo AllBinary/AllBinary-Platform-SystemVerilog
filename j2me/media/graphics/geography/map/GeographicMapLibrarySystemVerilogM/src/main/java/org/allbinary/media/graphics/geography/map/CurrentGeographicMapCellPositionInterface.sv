@@ -18,7 +18,7 @@
 // jabstract CurrentGeographicMapCellPositionInterface getCurrentGeographicMapCellPosition_0
 static longint CurrentGeographicMapCellPositionInterface__sinit = 0; // jglobal
 static function longint CurrentGeographicMapCellPositionInterface__clinit();
-    if ((CurrentGeographicMapCellPositionInterface__sinit != 0)) begin
+    if (CurrentGeographicMapCellPositionInterface__sinit != 0) begin
         return 0;
     end
     CurrentGeographicMapCellPositionInterface__sinit = 1;

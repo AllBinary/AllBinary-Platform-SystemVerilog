@@ -17,7 +17,7 @@
 // jclass GenericValidator extends ValidatorBase
 static longint GenericValidator__sinit = 0; // jglobal
 static function longint GenericValidator__clinit();
-    if ((GenericValidator__sinit != 0)) begin
+    if (GenericValidator__sinit != 0) begin
         return 0;
     end
     GenericValidator__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GenericValidator__initFields(longint this_);
 endfunction
 static function longint GenericValidator__init_0(longint this_);
     void'(ValidatorBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericValidator__initFields(this_));
@@ -40,7 +40,7 @@ static function longint GenericValidator__new_0();
     begin
         longint this_ = jnew(jcid_GenericValidator, jsize_GenericValidator);
         void'(GenericValidator__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,7 +50,7 @@ static function longint GenericValidator__m_toValidationInfoDoc_0(longint this_)
     return 0;
     return 0;
 endfunction
-static function longint GenericValidator__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint GenericValidator__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

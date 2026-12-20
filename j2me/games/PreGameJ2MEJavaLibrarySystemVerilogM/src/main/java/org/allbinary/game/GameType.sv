@@ -18,7 +18,7 @@
 // jfield GameType name
 static longint GameType__sinit = 0; // jglobal
 static function longint GameType__clinit();
-    if ((GameType__sinit != 0)) begin
+    if (GameType__sinit != 0) begin
         return 0;
     end
     GameType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint GameType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameType__initFields(this_));
@@ -43,7 +43,7 @@ static function longint GameType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_GameType, jsize_GameType);
         void'(GameType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

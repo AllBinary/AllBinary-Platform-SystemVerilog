@@ -18,7 +18,7 @@
 // jabstract InputAutomationRobotServiceInterface getInputRobotInterfaceArray_0
 static longint InputAutomationRobotServiceInterface__sinit = 0; // jglobal
 static function longint InputAutomationRobotServiceInterface__clinit();
-    if ((InputAutomationRobotServiceInterface__sinit != 0)) begin
+    if (InputAutomationRobotServiceInterface__sinit != 0) begin
         return 0;
     end
     InputAutomationRobotServiceInterface__sinit = 1;

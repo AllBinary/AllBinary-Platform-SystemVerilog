@@ -27,30 +27,30 @@ static function longint CapitalEventHandlerFactory__sset_capitalEventHandlerArra
     return v;
 endfunction
 static function longint CapitalEventHandlerFactory__clinit();
-    if ((CapitalEventHandlerFactory__sinit != 0)) begin
+    if (CapitalEventHandlerFactory__sinit != 0) begin
         return 0;
     end
     CapitalEventHandlerFactory__sinit = 1;
     void'(Object__clinit());
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10);
     begin
-        longint l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-        bit jfirst_N67645 = 1'b1;
+        longint l_index = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
+        bit jfirst_N68855 = 1'b1;
         while (1) begin
-            if ((!jfirst_N67645)) begin
-                l_index = ji((l_index - 1));
+            if (!jfirst_N68855) begin
+                l_index = ji(l_index - 1);
             end
-            jfirst_N67645 = 1'b0;
-            if ((!jt(jb((l_index >= 0))))) begin
+            jfirst_N68855 = 1'b0;
+            if (!jt(jb(l_index >= 0))) begin
                 break;
             end
             void'(jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -60,7 +60,7 @@ static function longint CapitalEventHandlerFactory__initFields(longint this_);
 endfunction
 static function longint CapitalEventHandlerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CapitalEventHandlerFactory__initFields(this_);
@@ -70,7 +70,7 @@ static function longint CapitalEventHandlerFactory__new_0();
     begin
         longint this_ = jnew(jcid_CapitalEventHandlerFactory, jsize_CapitalEventHandlerFactory);
         void'(CapitalEventHandlerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -81,7 +81,7 @@ static function longint CapitalEventHandlerFactory__s_getInstance_1__pO(longint 
     begin
         longint l_groupInterface = p_groupInterface;
         longint l_groupId = jm_getGroupId_0(l_groupInterface);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_groupId);
@@ -91,23 +91,23 @@ endfunction
 static function longint CapitalEventHandlerFactory__s_removeAll_0();
     void'(CapitalEventHandlerFactory__clinit());
     begin
-        longint l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-        bit jfirst_N67944 = 1'b1;
+        longint l_index = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
+        bit jfirst_N69154 = 1'b1;
         while (1) begin
-            if ((!jfirst_N67944)) begin
-                l_index = ji((l_index - 1));
+            if (!jfirst_N69154) begin
+                l_index = ji(l_index - 1);
             end
-            jfirst_N67944 = 1'b0;
-            if ((!jt(jb((l_index >= 0))))) begin
+            jfirst_N69154 = 1'b0;
+            if (!jt(jb(l_index >= 0))) begin
                 break;
             end
             void'(jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

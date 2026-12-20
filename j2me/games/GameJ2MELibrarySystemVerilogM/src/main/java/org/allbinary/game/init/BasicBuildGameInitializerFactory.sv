@@ -27,7 +27,7 @@ static function longint BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_G
     return v;
 endfunction
 static function longint BasicBuildGameInitializerFactory__clinit();
-    if ((BasicBuildGameInitializerFactory__sinit != 0)) begin
+    if (BasicBuildGameInitializerFactory__sinit != 0) begin
         return 0;
     end
     BasicBuildGameInitializerFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint BasicBuildGameInitializerFactory__initFields(longint thi
 endfunction
 static function longint BasicBuildGameInitializerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicBuildGameInitializerFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint BasicBuildGameInitializerFactory__new_0();
     begin
         longint this_ = jnew(jcid_BasicBuildGameInitializerFactory, jsize_BasicBuildGameInitializerFactory);
         void'(BasicBuildGameInitializerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

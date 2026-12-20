@@ -17,7 +17,7 @@
 // jclass AllBinaryPlatformImageRotationAnimationFactory extends AllBinaryAndroidImageRotationAnimationFactory
 static longint AllBinaryPlatformImageRotationAnimationFactory__sinit = 0; // jglobal
 static function longint AllBinaryPlatformImageRotationAnimationFactory__clinit();
-    if ((AllBinaryPlatformImageRotationAnimationFactory__sinit != 0)) begin
+    if (AllBinaryPlatformImageRotationAnimationFactory__sinit != 0) begin
         return 0;
     end
     AllBinaryPlatformImageRotationAnimationFactory__sinit = 1;
@@ -35,7 +35,7 @@ static function longint AllBinaryPlatformImageRotationAnimationFactory__init_6(l
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     longint l_resizeCanvasForRotation = p_resizeCanvasForRotation;
     void'(AllBinaryAndroidImageRotationAnimationFactory__init_6(this_, l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory, l_resizeCanvasForRotation));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryPlatformImageRotationAnimationFactory__initFields(this_));
@@ -46,7 +46,7 @@ static function longint AllBinaryPlatformImageRotationAnimationFactory__new_6(lo
     begin
         longint this_ = jnew(jcid_AllBinaryPlatformImageRotationAnimationFactory, jsize_AllBinaryPlatformImageRotationAnimationFactory);
         void'(AllBinaryPlatformImageRotationAnimationFactory__init_6(this_, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory, p_resizeCanvasForRotation));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

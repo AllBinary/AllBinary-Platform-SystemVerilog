@@ -18,7 +18,7 @@
 // jfield CustomGravityConstantVelocityMovement customGravity gravityUtil
 static longint CustomGravityConstantVelocityMovement__sinit = 0; // jglobal
 static function longint CustomGravityConstantVelocityMovement__clinit();
-    if ((CustomGravityConstantVelocityMovement__sinit != 0)) begin
+    if (CustomGravityConstantVelocityMovement__sinit != 0) begin
         return 0;
     end
     CustomGravityConstantVelocityMovement__sinit = 1;
@@ -27,7 +27,7 @@ static function longint CustomGravityConstantVelocityMovement__clinit();
 endfunction
 static function longint CustomGravityConstantVelocityMovement__initFields(longint this_);
     void'(CustomGravityConstantVelocityMovement__uset_gravityUtil(this_, GravityUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,7 +36,7 @@ static function longint CustomGravityConstantVelocityMovement__init_2(longint th
     longint l_speedBasicDecimal = p_speedBasicDecimal;
     longint l_customGravity = p_customGravity;
     void'(BasicConstantVelocityMovement__init_2(this_, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomGravityConstantVelocityMovement__initFields(this_));
@@ -48,29 +48,29 @@ static function longint CustomGravityConstantVelocityMovement__new_2(longint p_s
     begin
         longint this_ = jnew(jcid_CustomGravityConstantVelocityMovement, jsize_CustomGravityConstantVelocityMovement);
         void'(CustomGravityConstantVelocityMovement__init_2(this_, p_speedBasicDecimal, p_customGravity));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CustomGravityConstantVelocityMovement__m_process_1__pO(longint this_, longint p_layer);
+static function longint CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(longint this_, longint p_layer);
     longint l_layer = p_layer;
-    void'(BasicConstantVelocityMovement__m_process_1__hO(this_, l_layer));
-    if ((jexc != 0)) begin
+    void'(BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this_, l_layer));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this_), jm_getVelocityProperties_0(this_), CustomGravityConstantVelocityMovement__uget_customGravity(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_velocityProperties = jm_getVelocityProperties_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_limitMaxYForwardVelocity_0(l_velocityProperties));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

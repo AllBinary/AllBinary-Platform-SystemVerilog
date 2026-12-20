@@ -39,7 +39,7 @@
 // jabstract WaypointLayerInterface getWaypointRunnableLogHelper_0
 static longint WaypointLayerInterface__sinit = 0; // jglobal
 static function longint WaypointLayerInterface__clinit();
-    if ((WaypointLayerInterface__sinit != 0)) begin
+    if (WaypointLayerInterface__sinit != 0) begin
         return 0;
     end
     WaypointLayerInterface__sinit = 1;

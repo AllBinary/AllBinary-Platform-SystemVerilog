@@ -17,7 +17,7 @@
 // jclass CompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 static longint CompoundRotationAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint CompoundRotationAnimationInterfaceFactory__clinit();
-    if ((CompoundRotationAnimationInterfaceFactory__sinit != 0)) begin
+    if (CompoundRotationAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     CompoundRotationAnimationInterfaceFactory__sinit = 1;
@@ -31,13 +31,13 @@ static function longint CompoundRotationAnimationInterfaceFactory__init_2(longin
     longint l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(CompoundAnimationInterfaceFactory__init_2(this_, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompoundRotationAnimationInterfaceFactory__initFields(this_));
-    if (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())))) begin
+    if (jt(jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) begin
         void'(ForcedLogUtil__s_log_2__hSO(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -48,7 +48,7 @@ static function longint CompoundRotationAnimationInterfaceFactory__new_2(longint
     begin
         longint this_ = jnew(jcid_CompoundRotationAnimationInterfaceFactory, jsize_CompoundRotationAnimationInterfaceFactory);
         void'(CompoundRotationAnimationInterfaceFactory__init_2(this_, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,7 +59,7 @@ static function longint CompoundRotationAnimationInterfaceFactory__m_createArray
     return jr_newArray(l_size);
     return 0;
 endfunction
-static function longint CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(longint this_, longint p_animationInterfaceArray);
+static function longint CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(longint this_, longint p_animationInterfaceArray);
     longint l_animationInterfaceArray = p_animationInterfaceArray;
     return CompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(CompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)));
     return 0;

@@ -28,7 +28,7 @@ static function longint PageData__sset_instance(longint v);
     return v;
 endfunction
 static function longint PageData__clinit();
-    if ((PageData__sinit != 0)) begin
+    if (PageData__sinit != 0) begin
         return 0;
     end
     PageData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint PageData__clinit();
 endfunction
 static function longint PageData__initFields(longint this_);
     void'(PageData__uset_NAME(this_, jr_str("PAGE_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint PageData__s_getInstance_0();
 endfunction
 static function longint PageData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PageData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint PageData__new_0();
     begin
         longint this_ = jnew(jcid_PageData, jsize_PageData);
         void'(PageData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

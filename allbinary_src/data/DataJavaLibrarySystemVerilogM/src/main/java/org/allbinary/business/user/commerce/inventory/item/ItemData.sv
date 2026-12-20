@@ -27,7 +27,7 @@ static function longint ItemData__sset_ITEM(longint v);
     return v;
 endfunction
 static function longint ItemData__clinit();
-    if ((ItemData__sinit != 0)) begin
+    if (ItemData__sinit != 0) begin
         return 0;
     end
     ItemData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ItemData__initFields(longint this_);
 endfunction
 static function longint ItemData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ItemData__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ItemData__new_0();
     begin
         longint this_ = jnew(jcid_ItemData, jsize_ItemData);
         void'(ItemData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jabstract Controllable2 setVolume_2
 static longint Controllable2__sinit = 0; // jglobal
 static function longint Controllable2__clinit();
-    if ((Controllable2__sinit != 0)) begin
+    if (Controllable2__sinit != 0) begin
         return 0;
     end
     Controllable2__sinit = 1;

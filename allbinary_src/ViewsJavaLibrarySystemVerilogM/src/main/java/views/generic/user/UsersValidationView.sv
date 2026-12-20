@@ -18,7 +18,7 @@
 // jfield UsersValidationView logUtil
 static longint UsersValidationView__sinit = 0; // jglobal
 static function longint UsersValidationView__clinit();
-    if ((UsersValidationView__sinit != 0)) begin
+    if (UsersValidationView__sinit != 0) begin
         return 0;
     end
     UsersValidationView__sinit = 1;
@@ -27,7 +27,7 @@ static function longint UsersValidationView__clinit();
 endfunction
 static function longint UsersValidationView__initFields(longint this_);
     void'(UsersValidationView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,12 +35,12 @@ endfunction
 static function longint UsersValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(UsersView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UsersValidationView__initFields(this_));
     void'(UsersValidationView__uset_userVector(this_, jm_getCustomers_0(UserEntityFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint UsersValidationView__new_1(longint p_transformInfoInterf
     begin
         longint this_ = jnew(jcid_UsersValidationView, jsize_UsersValidationView);
         void'(UsersValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,25 +58,25 @@ static function longint UsersValidationView__new_1(longint p_transformInfoInterf
 endfunction
 static function longint UsersValidationView__m_isValid_0(longint this_);
     while (1) begin
-        if (jt(jb((jm_size_0(UsersValidationView__uget_userVector(this_)) > 0)))) begin
+        if (jt(jb(jm_size_0(UsersValidationView__uget_userVector(this_)) > 0))) begin
             return 1;
         end else begin
             return 0;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(UsersValidationView__uget_logUtil(this_), jr_str("Failed to validate"), this_, jgetf_IS_VALID(UsersValidationView__uget_commonStrings(this_)), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -86,18 +86,18 @@ static function longint UsersValidationView__m_validationInfo_0(longint this_);
         return jr_str("No Users");
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(UsersValidationView__uget_logUtil(this_), jr_str("Failed to generate validation error info"), this_, jr_str("validationInfo()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return jr_str("Error Getting Validation Info");
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -106,7 +106,7 @@ static function longint UsersValidationView__m_toValidationInfoDoc_0(longint thi
     return 0;
     return 0;
 endfunction
-static function longint UsersValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint UsersValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

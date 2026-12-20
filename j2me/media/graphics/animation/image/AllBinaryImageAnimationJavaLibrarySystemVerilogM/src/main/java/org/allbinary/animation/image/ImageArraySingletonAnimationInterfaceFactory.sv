@@ -17,7 +17,7 @@
 // jclass ImageArraySingletonAnimationInterfaceFactory extends SingletonAnimationInterfaceFactory
 static longint ImageArraySingletonAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint ImageArraySingletonAnimationInterfaceFactory__clinit();
-    if ((ImageArraySingletonAnimationInterfaceFactory__sinit != 0)) begin
+    if (ImageArraySingletonAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     ImageArraySingletonAnimationInterfaceFactory__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint ImageArraySingletonAnimationInterfaceFactory__init_1(longint this_, longint p_imageArray);
     longint l_imageArray = p_imageArray;
     void'(SingletonAnimationInterfaceFactory__init_1(this_, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageArraySingletonAnimationInterfaceFactory__initFields(this_));
@@ -41,7 +41,7 @@ static function longint ImageArraySingletonAnimationInterfaceFactory__new_1(long
     begin
         longint this_ = jnew(jcid_ImageArraySingletonAnimationInterfaceFactory, jsize_ImageArraySingletonAnimationInterfaceFactory);
         void'(ImageArraySingletonAnimationInterfaceFactory__init_1(this_, p_imageArray));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

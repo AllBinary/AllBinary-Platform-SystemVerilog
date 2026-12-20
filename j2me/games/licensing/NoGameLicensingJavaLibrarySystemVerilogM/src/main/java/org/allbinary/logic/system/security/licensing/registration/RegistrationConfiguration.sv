@@ -28,7 +28,7 @@ static function longint RegistrationConfiguration__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint RegistrationConfiguration__clinit();
-    if ((RegistrationConfiguration__sinit != 0)) begin
+    if (RegistrationConfiguration__sinit != 0) begin
         return 0;
     end
     RegistrationConfiguration__sinit = 1;
@@ -38,18 +38,18 @@ static function longint RegistrationConfiguration__clinit();
 endfunction
 static function longint RegistrationConfiguration__initFields(longint this_);
     void'(RegistrationConfiguration__uset_registrationCode(this_, jr_str("No Registration Code")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RegistrationConfiguration__uset_NAME(this_, jr_str("registrationid")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RegistrationConfiguration__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RegistrationConfiguration__initFields(this_));
@@ -60,7 +60,7 @@ static function longint RegistrationConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_RegistrationConfiguration, jsize_RegistrationConfiguration);
         void'(RegistrationConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint GravityUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint GravityUtil__clinit();
-    if ((GravityUtil__sinit != 0)) begin
+    if (GravityUtil__sinit != 0) begin
         return 0;
     end
     GravityUtil__sinit = 1;
@@ -38,18 +38,18 @@ static function longint GravityUtil__clinit();
 endfunction
 static function longint GravityUtil__initFields(longint this_);
     void'(GravityUtil__uset_GAME_GRAVITY_VELOCITY(this_, 1800));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GravityUtil__uset_MAX_GAME_VELOCITY(this_, 18000));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GravityUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GravityUtil__initFields(this_);
@@ -59,7 +59,7 @@ static function longint GravityUtil__new_0();
     begin
         longint this_ = jnew(jcid_GravityUtil, jsize_GravityUtil);
         void'(GravityUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -70,11 +70,11 @@ static function longint GravityUtil__s_getInstance_0();
     return GravityUtil__sget_instance();
     return 0;
 endfunction
-static function longint GravityUtil__m_process_2__pOI(longint this_, longint p_velocityProperties, longint p_customGravity);
+static function longint GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(longint this_, longint p_velocityProperties, longint p_customGravity);
     longint l_velocityProperties = p_velocityProperties;
     longint l_customGravity = p_customGravity;
     void'(jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

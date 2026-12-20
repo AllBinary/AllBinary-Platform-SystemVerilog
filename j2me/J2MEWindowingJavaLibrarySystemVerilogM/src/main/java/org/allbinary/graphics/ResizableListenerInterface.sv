@@ -18,7 +18,7 @@
 // jabstract ResizableListenerInterface onResizable_1
 static longint ResizableListenerInterface__sinit = 0; // jglobal
 static function longint ResizableListenerInterface__clinit();
-    if ((ResizableListenerInterface__sinit != 0)) begin
+    if (ResizableListenerInterface__sinit != 0) begin
         return 0;
     end
     ResizableListenerInterface__sinit = 1;

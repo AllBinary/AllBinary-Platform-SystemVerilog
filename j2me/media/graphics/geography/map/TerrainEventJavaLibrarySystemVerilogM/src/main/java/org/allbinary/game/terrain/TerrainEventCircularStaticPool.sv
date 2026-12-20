@@ -28,7 +28,7 @@ static function longint TerrainEventCircularStaticPool__sset_instance(longint v)
     return v;
 endfunction
 static function longint TerrainEventCircularStaticPool__clinit();
-    if ((TerrainEventCircularStaticPool__sinit != 0)) begin
+    if (TerrainEventCircularStaticPool__sinit != 0) begin
         return 0;
     end
     TerrainEventCircularStaticPool__sinit = 1;
@@ -38,14 +38,14 @@ static function longint TerrainEventCircularStaticPool__clinit();
 endfunction
 static function longint TerrainEventCircularStaticPool__initFields(longint this_);
     void'(TerrainEventCircularStaticPool__uset_EVENT_POOL(this_, AllBinaryEventCircularPool__new_1(20)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TerrainEventCircularStaticPool__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TerrainEventCircularStaticPool__initFields(this_);
@@ -55,7 +55,7 @@ static function longint TerrainEventCircularStaticPool__new_0();
     begin
         longint this_ = jnew(jcid_TerrainEventCircularStaticPool, jsize_TerrainEventCircularStaticPool);
         void'(TerrainEventCircularStaticPool__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,20 +67,20 @@ static function longint TerrainEventCircularStaticPool__s_getInstance_0();
     return 0;
 endfunction
 static function longint TerrainEventCircularStaticPool__m_init_0(longint this_);
-    void'(jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_), TerrainEventFactory__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_), TerrainEventFactory__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint TerrainEventCircularStaticPool__m_getNext_1__pO(longint this_, longint p_basicTerrainInfo);
+static function longint TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo(longint this_, longint p_basicTerrainInfo);
     longint l_basicTerrainInfo = p_basicTerrainInfo;
     longint l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo));
-    if ((jexc != 0)) begin
+    void'(jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo));
+    if (jexc != 0) begin
         return 0;
     end
     return l_trackingEvent;

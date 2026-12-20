@@ -13,7 +13,7 @@ static function longint OpenGLImageUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLImageUtil__clinit();
-    if ((OpenGLImageUtil__sinit != 0)) begin
+    if (OpenGLImageUtil__sinit != 0) begin
         return 0;
     end
     OpenGLImageUtil__sinit = 1;
@@ -26,7 +26,7 @@ static function longint OpenGLImageUtil__initFields(longint this_);
 endfunction
 static function longint OpenGLImageUtil__init_0(longint this_);
     void'(OpenGLImageUtilBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLImageUtil__initFields(this_);
@@ -36,7 +36,7 @@ static function longint OpenGLImageUtil__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLImageUtil, jsize_OpenGLImageUtil);
         void'(OpenGLImageUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass CollidableHelperFactory extends Object
 static longint CollidableHelperFactory__sinit = 0; // jglobal
 static function longint CollidableHelperFactory__clinit();
-    if ((CollidableHelperFactory__sinit != 0)) begin
+    if (CollidableHelperFactory__sinit != 0) begin
         return 0;
     end
     CollidableHelperFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CollidableHelperFactory__initFields(longint this_);
 endfunction
 static function longint CollidableHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CollidableHelperFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint CollidableHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_CollidableHelperFactory, jsize_CollidableHelperFactory);
         void'(CollidableHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

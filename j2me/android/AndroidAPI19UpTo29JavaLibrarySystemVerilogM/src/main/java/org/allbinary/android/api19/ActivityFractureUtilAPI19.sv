@@ -27,7 +27,7 @@ static function longint ActivityFractureUtilAPI19__sset_instance19(longint v);
     return v;
 endfunction
 static function longint ActivityFractureUtilAPI19__clinit();
-    if ((ActivityFractureUtilAPI19__sinit != 0)) begin
+    if (ActivityFractureUtilAPI19__sinit != 0) begin
         return 0;
     end
     ActivityFractureUtilAPI19__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ActivityFractureUtilAPI19__initFields(longint this_);
 endfunction
 static function longint ActivityFractureUtilAPI19__init_0(longint this_);
     void'(ActivityFractureUtilAPI5__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ActivityFractureUtilAPI19__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ActivityFractureUtilAPI19__new_0();
     begin
         longint this_ = jnew(jcid_ActivityFractureUtilAPI19, jsize_ActivityFractureUtilAPI19);
         void'(ActivityFractureUtilAPI19__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,16 +61,16 @@ static function longint ActivityFractureUtilAPI19__s_getInstance_0();
     return ActivityFractureUtilAPI19__sget_instance19();
     return 0;
 endfunction
-static function longint ActivityFractureUtilAPI19__m_setFullScreen_1__pO(longint this_, longint p_activity);
+static function longint ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity(longint this_, longint p_activity);
     longint l_activity = p_activity;
     longint l_decorView = jm_getDecorView_0(jm_getWindow_0(l_activity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_visibility = ((((View__sget_SYSTEM_UI_FLAG_IMMERSIVE_STICKY() | View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION())) | View__sget_SYSTEM_UI_FLAG_FULLSCREEN()));
+        longint l_visibility = ((View__sget_SYSTEM_UI_FLAG_IMMERSIVE_STICKY() | View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION()) | View__sget_SYSTEM_UI_FLAG_FULLSCREEN());
         void'(jm_setSystemUiVisibility_1__hI(l_decorView, l_visibility));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

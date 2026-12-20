@@ -17,7 +17,7 @@
 // jinterface MonitorInterface
 static longint MonitorInterface__sinit = 0; // jglobal
 static function longint MonitorInterface__clinit();
-    if ((MonitorInterface__sinit != 0)) begin
+    if (MonitorInterface__sinit != 0) begin
         return 0;
     end
     MonitorInterface__sinit = 1;

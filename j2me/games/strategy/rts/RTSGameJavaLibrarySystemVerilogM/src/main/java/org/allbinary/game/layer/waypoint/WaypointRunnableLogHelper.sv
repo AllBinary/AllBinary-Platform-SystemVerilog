@@ -27,7 +27,7 @@ static function longint WaypointRunnableLogHelper__sset_instance(longint v);
     return v;
 endfunction
 static function longint WaypointRunnableLogHelper__clinit();
-    if ((WaypointRunnableLogHelper__sinit != 0)) begin
+    if (WaypointRunnableLogHelper__sinit != 0) begin
         return 0;
     end
     WaypointRunnableLogHelper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint WaypointRunnableLogHelper__initFields(longint this_);
 endfunction
 static function longint WaypointRunnableLogHelper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return WaypointRunnableLogHelper__initFields(this_);
@@ -50,7 +50,7 @@ static function longint WaypointRunnableLogHelper__new_0();
     begin
         longint this_ = jnew(jcid_WaypointRunnableLogHelper, jsize_WaypointRunnableLogHelper);
         void'(WaypointRunnableLogHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,11 +61,11 @@ static function longint WaypointRunnableLogHelper__s_getInstance_0();
     return WaypointRunnableLogHelper__sget_instance();
     return 0;
 endfunction
-static function longint WaypointRunnableLogHelper__m_start_1__pO(longint this_, longint p_pathFindingLayerInterface);
+static function longint WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface(longint this_, longint p_pathFindingLayerInterface);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     return 0;
 endfunction
-static function longint WaypointRunnableLogHelper__m_end_1__pO(longint this_, longint p_pathFindingLayerInterface);
+static function longint WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface(longint this_, longint p_pathFindingLayerInterface);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     return 0;
 endfunction

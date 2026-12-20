@@ -20,7 +20,7 @@
 // jabstract HighScoresFactoryInterface createHighScoresHelper_0
 static longint HighScoresFactoryInterface__sinit = 0; // jglobal
 static function longint HighScoresFactoryInterface__clinit();
-    if ((HighScoresFactoryInterface__sinit != 0)) begin
+    if (HighScoresFactoryInterface__sinit != 0) begin
         return 0;
     end
     HighScoresFactoryInterface__sinit = 1;

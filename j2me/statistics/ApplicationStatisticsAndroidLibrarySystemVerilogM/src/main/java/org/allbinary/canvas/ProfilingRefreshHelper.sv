@@ -28,7 +28,7 @@ static function longint ProfilingRefreshHelper__sset_instance(longint v);
     return v;
 endfunction
 static function longint ProfilingRefreshHelper__clinit();
-    if ((ProfilingRefreshHelper__sinit != 0)) begin
+    if (ProfilingRefreshHelper__sinit != 0) begin
         return 0;
     end
     ProfilingRefreshHelper__sinit = 1;
@@ -38,7 +38,7 @@ static function longint ProfilingRefreshHelper__clinit();
 endfunction
 static function longint ProfilingRefreshHelper__initFields(longint this_);
     void'(ProfilingRefreshHelper__uset_firstTime(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint ProfilingRefreshHelper__s_getInstance_0();
 endfunction
 static function longint ProfilingRefreshHelper__init_0(longint this_);
     void'(AndroidGameStatistics__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProfilingRefreshHelper__initFields(this_));
@@ -61,20 +61,20 @@ static function longint ProfilingRefreshHelper__new_0();
     begin
         longint this_ = jnew(jcid_ProfilingRefreshHelper, jsize_ProfilingRefreshHelper);
         void'(ProfilingRefreshHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ProfilingRefreshHelper__m_initView_1__pO(longint this_, longint p_view);
+static function longint ProfilingRefreshHelper__m_initView_1__pO__xView(longint this_, longint p_view);
     longint l_view = p_view;
-    void'(AndroidGameStatistics__m_initView_1__hO(this_, l_view));
-    if ((jexc != 0)) begin
+    void'(AndroidGameStatistics__m_initView_1__hO__xView(this_, l_view));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProfilingRefreshHelper__uset_frameProcessingTimeElapsed(this_, jm_getStartTime_0(jm_getTimeDelayHelper_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProfilingRefreshHelper__uset_bestFrameProcessingTime(this_, Integer__sget_MAX_VALUE()));
@@ -83,21 +83,21 @@ static function longint ProfilingRefreshHelper__m_initView_1__pO(longint this_, 
 endfunction
 static function longint ProfilingRefreshHelper__m_nextFrame_0(longint this_);
     void'(ProfilingRefreshHelper__uset_frameProcessingTimeElapsed(this_, jlsub(System__s_currentTimeMillis_0(), ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((ProfilingRefreshHelper__uget_firstTime(this_) != 1)))) begin
-        if (jt(jb((ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_) > ProfilingRefreshHelper__uget_worstFrameProcessingTime(this_))))) begin
+    if (jt(jb(ProfilingRefreshHelper__uget_firstTime(this_) != 1))) begin
+        if (jt(jb(ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_) > ProfilingRefreshHelper__uget_worstFrameProcessingTime(this_)))) begin
             void'(ProfilingRefreshHelper__uset_worstFrameProcessingTime(this_, ji(ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_))));
         end
-        if (jt(jb((ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_) < ProfilingRefreshHelper__uget_bestFrameProcessingTime(this_))))) begin
+        if (jt(jb(ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_) < ProfilingRefreshHelper__uget_bestFrameProcessingTime(this_)))) begin
             void'(ProfilingRefreshHelper__uset_bestFrameProcessingTime(this_, ji(ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this_))));
         end
     end else begin
         void'(ProfilingRefreshHelper__uset_firstTime(this_, 0));
     end
     void'(AndroidGameStatistics__m_nextFrame_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

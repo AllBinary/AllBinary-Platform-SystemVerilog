@@ -17,7 +17,7 @@
 // jclass InputAutomationRobotServiceConsumer extends InputAutomationServiceConsumer
 static longint InputAutomationRobotServiceConsumer__sinit = 0; // jglobal
 static function longint InputAutomationRobotServiceConsumer__clinit();
-    if ((InputAutomationRobotServiceConsumer__sinit != 0)) begin
+    if (InputAutomationRobotServiceConsumer__sinit != 0) begin
         return 0;
     end
     InputAutomationRobotServiceConsumer__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint InputAutomationRobotServiceConsumer__init_1(longint this_, longint p_bundleContext);
     longint l_bundleContext = p_bundleContext;
     void'(InputAutomationServiceConsumer__init_3(this_, jm_getName_0(jr_str("InputAutomationRobotServiceInterface")), l_bundleContext, InputAutomationRobotOSGIServiceVisitor__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationRobotServiceConsumer__initFields(this_));
@@ -41,7 +41,7 @@ static function longint InputAutomationRobotServiceConsumer__new_1(longint p_bun
     begin
         longint this_ = jnew(jcid_InputAutomationRobotServiceConsumer, jsize_InputAutomationRobotServiceConsumer);
         void'(InputAutomationRobotServiceConsumer__init_1(this_, p_bundleContext));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

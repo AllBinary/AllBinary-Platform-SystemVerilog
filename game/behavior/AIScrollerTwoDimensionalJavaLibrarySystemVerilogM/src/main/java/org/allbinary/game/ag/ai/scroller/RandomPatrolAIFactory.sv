@@ -17,7 +17,7 @@
 // jclass RandomPatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 static longint RandomPatrolAIFactory__sinit = 0; // jglobal
 static function longint RandomPatrolAIFactory__clinit();
-    if ((RandomPatrolAIFactory__sinit != 0)) begin
+    if (RandomPatrolAIFactory__sinit != 0) begin
         return 0;
     end
     RandomPatrolAIFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint RandomPatrolAIFactory__initFields(longint this_);
 endfunction
 static function longint RandomPatrolAIFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RandomPatrolAIFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint RandomPatrolAIFactory__new_0();
     begin
         longint this_ = jnew(jcid_RandomPatrolAIFactory, jsize_RandomPatrolAIFactory);
         void'(RandomPatrolAIFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint RandomPatrolAIFactory__m_getInstance_3__pOOO(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
+static function longint RandomPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
     longint l_hashtable = p_hashtable;
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;

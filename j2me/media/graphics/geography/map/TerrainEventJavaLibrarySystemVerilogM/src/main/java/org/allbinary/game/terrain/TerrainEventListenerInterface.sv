@@ -18,7 +18,7 @@
 // jabstract TerrainEventListenerInterface onTerrainEvent_1
 static longint TerrainEventListenerInterface__sinit = 0; // jglobal
 static function longint TerrainEventListenerInterface__clinit();
-    if ((TerrainEventListenerInterface__sinit != 0)) begin
+    if (TerrainEventListenerInterface__sinit != 0) begin
         return 0;
     end
     TerrainEventListenerInterface__sinit = 1;

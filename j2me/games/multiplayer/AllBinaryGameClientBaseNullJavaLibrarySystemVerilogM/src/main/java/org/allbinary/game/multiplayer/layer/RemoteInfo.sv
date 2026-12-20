@@ -29,13 +29,13 @@ static function longint RemoteInfo__sset_REMOTE_INFO(longint v);
     return v;
 endfunction
 static function longint RemoteInfo__clinit();
-    if ((RemoteInfo__sinit != 0)) begin
+    if (RemoteInfo__sinit != 0) begin
         return 0;
     end
     RemoteInfo__sinit = 1;
     void'(Object__clinit());
     RemoteInfo__sv_NEW_PLAYER_ID = 0;
-    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1)), RemoteInfo__sget_NEW_PLAYER_ID());
+    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1), RemoteInfo__sget_NEW_PLAYER_ID());
     return 0;
 endfunction
 static function longint RemoteInfo__initFields(longint this_);
@@ -47,7 +47,7 @@ static function longint RemoteInfo__init_4(longint this_, longint p_username, lo
     longint l_playerInputId = p_playerInputId;
     longint l_id = p_id;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RemoteInfo__initFields(this_));
@@ -58,7 +58,7 @@ static function longint RemoteInfo__new_4(longint p_username, longint p_actorSes
     begin
         longint this_ = jnew(jcid_RemoteInfo, jsize_RemoteInfo);
         void'(RemoteInfo__init_4(this_, p_username, p_actorSessionId, p_playerInputId, p_id));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

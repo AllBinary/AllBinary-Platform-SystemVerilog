@@ -27,7 +27,7 @@ static function longint ChoiceGroupImageUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ChoiceGroupImageUtil__clinit();
-    if ((ChoiceGroupImageUtil__sinit != 0)) begin
+    if (ChoiceGroupImageUtil__sinit != 0) begin
         return 0;
     end
     ChoiceGroupImageUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ChoiceGroupImageUtil__initFields(longint this_);
 endfunction
 static function longint ChoiceGroupImageUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ChoiceGroupImageUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ChoiceGroupImageUtil__new_0();
     begin
         longint this_ = jnew(jcid_ChoiceGroupImageUtil, jsize_ChoiceGroupImageUtil);
         void'(ChoiceGroupImageUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,48 +63,48 @@ static function longint ChoiceGroupImageUtil__s_getInstance_0();
 endfunction
 static function longint ChoiceGroupImageUtil__m_init_0(longint this_);
     longint l_features = Features__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_choiceGroupFactory = ChoiceGroupImageFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_imageArray = jm_getImageArray_0(l_choiceGroupFactory);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) begin
                 longint l_preResourceImageUtil = PreResourceImageUtil__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_size = jr_alen(l_imageArray);
                     begin
                         longint l_index = 0;
-                        bit jfirst_N71876 = 1'b1;
+                        bit jfirst_N71903 = 1'b1;
                         while (1) begin
-                            if ((!jfirst_N71876)) begin
-                                l_index = ji((l_index + 1));
+                            if (!jfirst_N71903) begin
+                                l_index = ji(l_index + 1);
                             end
-                            jfirst_N71876 = 1'b0;
-                            if ((!jt(jb((l_index < l_size))))) begin
+                            jfirst_N71903 = 1'b0;
+                            if (!jt(jb(l_index < l_size))) begin
                                 break;
                             end
                             void'(jr_aset(l_imageArray, l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(l_imageArray, l_index))));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                         end
                     end
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
-                    void'(jm_init_1__hA(l_choiceGroupFactory, l_imageArray));
-                    if ((jexc != 0)) begin
+                    void'(jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray));
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
@@ -113,106 +113,106 @@ static function longint ChoiceGroupImageUtil__m_init_0(longint this_);
         end
     end
 endfunction
-static function longint ChoiceGroupImageUtil__m_update_1__pO(longint this_, longint p_gl);
+static function longint ChoiceGroupImageUtil__m_update_1__pO__xGL(longint this_, longint p_gl);
     longint l_gl = p_gl;
     longint l_features = Features__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_choiceGroupFactory = ChoiceGroupImageFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_imageArray = jm_getImageArray_0(l_choiceGroupFactory);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) begin
                 longint l_preResourceImageUtil = PreResourceImageUtil__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_size = jr_alen(l_imageArray);
                     begin
                         longint l_index = 0;
-                        bit jfirst_N72379 = 1'b1;
+                        bit jfirst_N72406 = 1'b1;
                         while (1) begin
-                            if ((!jfirst_N72379)) begin
-                                l_index = ji((l_index + 1));
+                            if (!jfirst_N72406) begin
+                                l_index = ji(l_index + 1);
                             end
-                            jfirst_N72379 = 1'b0;
-                            if ((!jt(jb((l_index < l_size))))) begin
+                            jfirst_N72406 = 1'b0;
+                            if (!jt(jb(l_index < l_size))) begin
                                 break;
                             end
                             void'(jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                         end
                     end
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
             end
-            void'(jm_init_1__hA(l_choiceGroupFactory, l_imageArray));
-            if ((jexc != 0)) begin
+            void'(jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
         end
     end
 endfunction
-static function longint ChoiceGroupImageUtil__m_update_1__pO(longint this_, longint p_graphics);
+static function longint ChoiceGroupImageUtil__m_update_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     longint l_features = Features__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_choiceGroupFactory = ChoiceGroupImageFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_imageArray = jm_getImageArray_0(l_choiceGroupFactory);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) begin
                 longint l_preResourceImageUtil = PreResourceImageUtil__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_size = jr_alen(l_imageArray);
                     begin
                         longint l_index = 0;
-                        bit jfirst_N72885 = 1'b1;
+                        bit jfirst_N72912 = 1'b1;
                         while (1) begin
-                            if ((!jfirst_N72885)) begin
-                                l_index = ji((l_index + 1));
+                            if (!jfirst_N72912) begin
+                                l_index = ji(l_index + 1);
                             end
-                            jfirst_N72885 = 1'b0;
-                            if ((!jt(jb((l_index < l_size))))) begin
+                            jfirst_N72912 = 1'b0;
+                            if (!jt(jb(l_index < l_size))) begin
                                 break;
                             end
                             void'(jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                         end
                     end
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
             end
-            void'(jm_init_1__hA(l_choiceGroupFactory, l_imageArray));
-            if ((jexc != 0)) begin
+            void'(jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;

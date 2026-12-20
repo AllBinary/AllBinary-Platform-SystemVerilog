@@ -28,7 +28,7 @@ static function longint BooleanFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint BooleanFactory__clinit();
-    if ((BooleanFactory__sinit != 0)) begin
+    if (BooleanFactory__sinit != 0) begin
         return 0;
     end
     BooleanFactory__sinit = 1;
@@ -38,34 +38,34 @@ static function longint BooleanFactory__clinit();
 endfunction
 static function longint BooleanFactory__initFields(longint this_);
     void'(BooleanFactory__uset_TRUE(this_, Boolean__new_1(1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BooleanFactory__uset_FALSE(this_, Boolean__new_1(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BooleanFactory__uset_TRUE_STRING(this_, jm_toString_0(BooleanFactory__uget_TRUE(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BooleanFactory__uset_FALSE_STRING(this_, jm_toString_0(BooleanFactory__uget_FALSE(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BooleanFactory__uset_YES(this_, jr_str("yes")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BooleanFactory__uset_NO(this_, jr_str("no")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BooleanFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BooleanFactory__initFields(this_);
@@ -75,7 +75,7 @@ static function longint BooleanFactory__new_0();
     begin
         longint this_ = jnew(jcid_BooleanFactory, jsize_BooleanFactory);
         void'(BooleanFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -77,7 +77,7 @@ static function longint PermissionItemData__sset_REMOTE_ADDR(longint v);
     return v;
 endfunction
 static function longint PermissionItemData__clinit();
-    if ((PermissionItemData__sinit != 0)) begin
+    if (PermissionItemData__sinit != 0) begin
         return 0;
     end
     PermissionItemData__sinit = 1;
@@ -95,7 +95,7 @@ static function longint PermissionItemData__initFields(longint this_);
 endfunction
 static function longint PermissionItemData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PermissionItemData__initFields(this_);
@@ -105,7 +105,7 @@ static function longint PermissionItemData__new_0();
     begin
         longint this_ = jnew(jcid_PermissionItemData, jsize_PermissionItemData);
         void'(PermissionItemData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

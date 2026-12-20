@@ -18,7 +18,7 @@
 // jfield AllBinaryScreenRelationalImageAnimationInterfaceFactory lastImage
 static longint AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit();
-    if ((AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit != 0)) begin
+    if (AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit = 1;
@@ -27,7 +27,7 @@ static function longint AllBinaryScreenRelationalImageAnimationInterfaceFactory_
 endfunction
 static function longint AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields(longint this_);
     void'(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this_, NullImage__sget_NULL_IMAGE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,24 +36,24 @@ static function longint AllBinaryScreenRelationalImageAnimationInterfaceFactory_
     longint l_image = p_image;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(BaseImageAnimationFactory__init_7(this_, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields(this_));
-    if (jt(jb((AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(this_) != NullImage__sget_NULL_IMAGE())))) begin
+    if (jt(jb(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(this_) != NullImage__sget_NULL_IMAGE()))) begin
         longint l_androidImageInterface = AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(this_);
         void'(jm_recycle_0(jm_getBitmap_0(l_androidImageInterface)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     begin
-        longint l_scale = jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image);
-        if ((jexc != 0)) begin
+        longint l_scale = jm_getScaleImage_1__hO__xImage(ScreenRelationalUtil__s_getInstance_0(), l_image);
+        if (jexc != 0) begin
             return 0;
         end
         void'(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this_, jm_createImage_5__hUUDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(this_), l_scale, l_scale, 0)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -64,7 +64,7 @@ static function longint AllBinaryScreenRelationalImageAnimationInterfaceFactory_
     begin
         longint this_ = jnew(jcid_AllBinaryScreenRelationalImageAnimationInterfaceFactory, jsize_AllBinaryScreenRelationalImageAnimationInterfaceFactory);
         void'(AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2(this_, p_image, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

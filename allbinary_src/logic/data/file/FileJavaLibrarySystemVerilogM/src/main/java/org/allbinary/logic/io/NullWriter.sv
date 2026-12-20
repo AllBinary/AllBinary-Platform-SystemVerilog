@@ -27,7 +27,7 @@ static function longint NullWriter__sset_NULL_WRITER(longint v);
     return v;
 endfunction
 static function longint NullWriter__clinit();
-    if ((NullWriter__sinit != 0)) begin
+    if (NullWriter__sinit != 0) begin
         return 0;
     end
     NullWriter__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullWriter__initFields(longint this_);
 endfunction
 static function longint NullWriter__init_0(longint this_);
     void'(Writer__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullWriter__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullWriter__new_0();
     begin
         longint this_ = jnew(jcid_NullWriter, jsize_NullWriter);
         void'(NullWriter__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,7 +60,7 @@ static function longint NullWriter__m_write_1__pI(longint this_, longint p_c);
     longint l_c = p_c;
     return 0;
 endfunction
-static function longint NullWriter__m_write_3__pAII(longint this_, longint p_cbuf, longint p_off, longint p_len);
+static function longint NullWriter__m_write_3__pAII__xcharA_int_int(longint this_, longint p_cbuf, longint p_off, longint p_len);
     longint l_cbuf = p_cbuf;
     longint l_off = p_off;
     longint l_len = p_len;

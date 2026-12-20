@@ -28,7 +28,7 @@ static function longint StoreFrontUsersStatisticsData__sset_instance(longint v);
     return v;
 endfunction
 static function longint StoreFrontUsersStatisticsData__clinit();
-    if ((StoreFrontUsersStatisticsData__sinit != 0)) begin
+    if (StoreFrontUsersStatisticsData__sinit != 0) begin
         return 0;
     end
     StoreFrontUsersStatisticsData__sinit = 1;
@@ -38,18 +38,18 @@ static function longint StoreFrontUsersStatisticsData__clinit();
 endfunction
 static function longint StoreFrontUsersStatisticsData__initFields(longint this_);
     void'(StoreFrontUsersStatisticsData__uset_NAME(this_, jr_str("STOREFRONT_USERS_STATISTICS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontUsersStatisticsData__uset_NUMBEROFUSERS(this_, jr_str("STOREFRONT_USERS_STATISTICS_NUMBER_OF_USERS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StoreFrontUsersStatisticsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontUsersStatisticsData__initFields(this_));
@@ -60,7 +60,7 @@ static function longint StoreFrontUsersStatisticsData__new_0();
     begin
         longint this_ = jnew(jcid_StoreFrontUsersStatisticsData, jsize_StoreFrontUsersStatisticsData);
         void'(StoreFrontUsersStatisticsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

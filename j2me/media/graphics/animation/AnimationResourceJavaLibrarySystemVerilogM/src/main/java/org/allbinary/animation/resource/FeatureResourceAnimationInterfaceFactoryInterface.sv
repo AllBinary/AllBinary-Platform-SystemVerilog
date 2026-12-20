@@ -18,7 +18,7 @@
 // jabstract FeatureResourceAnimationInterfaceFactoryInterface getHashtable_0
 static longint FeatureResourceAnimationInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint FeatureResourceAnimationInterfaceFactoryInterface__clinit();
-    if ((FeatureResourceAnimationInterfaceFactoryInterface__sinit != 0)) begin
+    if (FeatureResourceAnimationInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     FeatureResourceAnimationInterfaceFactoryInterface__sinit = 1;

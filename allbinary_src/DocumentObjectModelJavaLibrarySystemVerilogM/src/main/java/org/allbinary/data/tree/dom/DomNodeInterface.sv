@@ -18,7 +18,7 @@
 // jabstract DomNodeInterface toXmlNode_1
 static longint DomNodeInterface__sinit = 0; // jglobal
 static function longint DomNodeInterface__clinit();
-    if ((DomNodeInterface__sinit != 0)) begin
+    if (DomNodeInterface__sinit != 0) begin
         return 0;
     end
     DomNodeInterface__sinit = 1;

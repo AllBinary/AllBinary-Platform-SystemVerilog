@@ -27,7 +27,7 @@ static function longint ChangeColorProcessor__sset_instanceC(longint v);
     return v;
 endfunction
 static function longint ChangeColorProcessor__clinit();
-    if ((ChangeColorProcessor__sinit != 0)) begin
+    if (ChangeColorProcessor__sinit != 0) begin
         return 0;
     end
     ChangeColorProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ChangeColorProcessor__initFields(longint this_);
 endfunction
 static function longint ChangeColorProcessor__init_0(longint this_);
     void'(ModifierBaseProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ChangeColorProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ChangeColorProcessor__new_0();
     begin
         longint this_ = jnew(jcid_ChangeColorProcessor, jsize_ChangeColorProcessor);
         void'(ChangeColorProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,14 +61,14 @@ static function longint ChangeColorProcessor__s_getInstance_0();
     return ChangeColorProcessor__sget_instanceC();
     return 0;
 endfunction
-static function longint ChangeColorProcessor__m_updateColor_5__pOOOIO(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_index, longint p_basicColor);
+static function longint ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_index, longint p_basicColor);
     longint l_imageModifierUtil = p_imageModifierUtil;
     longint l_originalImage = p_originalImage;
     longint l_imageToShow = p_imageToShow;
     longint l_index = p_index;
     longint l_basicColor = p_basicColor;
-    void'(jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor));
-    if ((jexc != 0)) begin
+    void'(jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

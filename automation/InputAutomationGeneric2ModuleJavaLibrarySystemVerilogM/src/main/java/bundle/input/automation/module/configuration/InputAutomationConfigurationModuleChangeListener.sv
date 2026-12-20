@@ -19,7 +19,7 @@
 // jabstract InputAutomationConfigurationModuleChangeListener onRemove_1
 static longint InputAutomationConfigurationModuleChangeListener__sinit = 0; // jglobal
 static function longint InputAutomationConfigurationModuleChangeListener__clinit();
-    if ((InputAutomationConfigurationModuleChangeListener__sinit != 0)) begin
+    if (InputAutomationConfigurationModuleChangeListener__sinit != 0) begin
         return 0;
     end
     InputAutomationConfigurationModuleChangeListener__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass GameInputLayerManager extends LayerManager
 static longint GameInputLayerManager__sinit = 0; // jglobal
 static function longint GameInputLayerManager__clinit();
-    if ((GameInputLayerManager__sinit != 0)) begin
+    if (GameInputLayerManager__sinit != 0) begin
         return 0;
     end
     GameInputLayerManager__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GameInputLayerManager__initFields(longint this_);
 endfunction
 static function longint GameInputLayerManager__init_0(longint this_);
     void'(LayerManager__init_1(this_, LayerManagerNoDebug__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInputLayerManager__initFields(this_));
@@ -40,7 +40,7 @@ static function longint GameInputLayerManager__new_0();
     begin
         longint this_ = jnew(jcid_GameInputLayerManager, jsize_GameInputLayerManager);
         void'(GameInputLayerManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

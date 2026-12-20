@@ -167,7 +167,7 @@ static function longint ShippingAddressData__sset_TAX(longint v);
     return v;
 endfunction
 static function longint ShippingAddressData__clinit();
-    if ((ShippingAddressData__sinit != 0)) begin
+    if (ShippingAddressData__sinit != 0) begin
         return 0;
     end
     ShippingAddressData__sinit = 1;
@@ -194,7 +194,7 @@ static function longint ShippingAddressData__initFields(longint this_);
 endfunction
 static function longint ShippingAddressData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShippingAddressData__initFields(this_));
@@ -205,7 +205,7 @@ static function longint ShippingAddressData__new_0();
     begin
         longint this_ = jnew(jcid_ShippingAddressData, jsize_ShippingAddressData);
         void'(ShippingAddressData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

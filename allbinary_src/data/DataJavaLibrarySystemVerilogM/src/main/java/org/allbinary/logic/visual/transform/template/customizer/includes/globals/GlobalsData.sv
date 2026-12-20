@@ -27,7 +27,7 @@ static function longint GlobalsData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint GlobalsData__clinit();
-    if ((GlobalsData__sinit != 0)) begin
+    if (GlobalsData__sinit != 0) begin
         return 0;
     end
     GlobalsData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GlobalsData__initFields(longint this_);
 endfunction
 static function longint GlobalsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GlobalsData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GlobalsData__new_0();
     begin
         longint this_ = jnew(jcid_GlobalsData, jsize_GlobalsData);
         void'(GlobalsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

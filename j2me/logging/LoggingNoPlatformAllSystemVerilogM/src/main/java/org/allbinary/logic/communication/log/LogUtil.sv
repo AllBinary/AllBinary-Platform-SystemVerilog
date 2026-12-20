@@ -27,7 +27,7 @@ static function longint LogUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogUtil__clinit();
-    if ((LogUtil__sinit != 0)) begin
+    if (LogUtil__sinit != 0) begin
         return 0;
     end
     LogUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint LogUtil__s_getInstance_0();
 endfunction
 static function longint LogUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogUtil__initFields(this_));
@@ -56,35 +56,35 @@ static function longint LogUtil__new_0();
     begin
         longint this_ = jnew(jcid_LogUtil, jsize_LogUtil);
         void'(LogUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LogUtil__m_putL_1__pO(longint this_, longint p_log);
+static function longint LogUtil__m_putL_1__pO__xLog(longint this_, longint p_log);
     longint l_log = p_log;
     longint l_specialMessage = jm_getSpecialMessage_0(l_log);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_anyType = jm_getObject_0(l_log);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_functionName = jm_getFunctionName_0(l_log);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_exception = jm_getThrowable_0(l_log);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jthrow(RuntimeException__new_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return 0;
@@ -92,12 +92,12 @@ static function longint LogUtil__m_putL_1__pO(longint this_, longint p_log);
         end
     end
 endfunction
-static function longint LogUtil__m_putF_3__pSOS(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName);
+static function longint LogUtil__m_putF_3__pSOS__xString_Any_String(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName);
     longint l_specialMessage = p_specialMessage;
     longint l_anyType = p_anyType;
     longint l_functionName = p_functionName;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -107,18 +107,18 @@ static function longint LogUtil__m_putFS_3__pSSS(longint this_, longint p_specia
     longint l_className = p_className;
     longint l_functionName = p_functionName;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint LogUtil__m_put_4__pSOSO(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName, longint p_exception);
+static function longint LogUtil__m_put_4__pSOSO__xString_Any_String_Any(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName, longint p_exception);
     longint l_specialMessage = p_specialMessage;
     longint l_anyType = p_anyType;
     longint l_functionName = p_functionName;
     longint l_exception = p_exception;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

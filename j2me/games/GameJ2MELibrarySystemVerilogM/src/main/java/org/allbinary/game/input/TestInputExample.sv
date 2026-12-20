@@ -18,7 +18,7 @@
 // jfield TestInputExample testValue
 static longint TestInputExample__sinit = 0; // jglobal
 static function longint TestInputExample__clinit();
-    if ((TestInputExample__sinit != 0)) begin
+    if (TestInputExample__sinit != 0) begin
         return 0;
     end
     TestInputExample__sinit = 1;
@@ -30,7 +30,7 @@ static function longint TestInputExample__initFields(longint this_);
 endfunction
 static function longint TestInputExample__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TestInputExample__initFields(this_);
@@ -40,7 +40,7 @@ static function longint TestInputExample__new_0();
     begin
         longint this_ = jnew(jcid_TestInputExample, jsize_TestInputExample);
         void'(TestInputExample__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,11 +53,11 @@ static function longint TestInputExample__m_down_0(longint this_);
     return 0;
 endfunction
 static function longint TestInputExample__m_left_0(longint this_);
-    void'(TestInputExample__uset_testValue(this_, ji((TestInputExample__uget_testValue(this_) + 1))));
+    void'(TestInputExample__uset_testValue(this_, ji(TestInputExample__uget_testValue(this_) + 1)));
     return 0;
 endfunction
 static function longint TestInputExample__m_right_0(longint this_);
-    void'(TestInputExample__uset_testValue(this_, ji((TestInputExample__uget_testValue(this_) - 1))));
+    void'(TestInputExample__uset_testValue(this_, ji(TestInputExample__uget_testValue(this_) - 1)));
     return 0;
 endfunction
 static function longint TestInputExample__m_strafeLeft_0(longint this_);
@@ -66,11 +66,11 @@ endfunction
 static function longint TestInputExample__m_strafeRight_0(longint this_);
     return 0;
 endfunction
-static function longint TestInputExample__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint TestInputExample__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction
-static function longint TestInputExample__m_paintThreed_1__pO(longint this_, longint p_graphics);
+static function longint TestInputExample__m_paintThreed_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

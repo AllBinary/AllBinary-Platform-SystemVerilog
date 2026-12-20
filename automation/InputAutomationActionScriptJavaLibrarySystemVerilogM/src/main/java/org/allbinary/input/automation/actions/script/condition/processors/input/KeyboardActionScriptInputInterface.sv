@@ -28,7 +28,7 @@
 // jabstract KeyboardActionScriptInputInterface log_0
 static longint KeyboardActionScriptInputInterface__sinit = 0; // jglobal
 static function longint KeyboardActionScriptInputInterface__clinit();
-    if ((KeyboardActionScriptInputInterface__sinit != 0)) begin
+    if (KeyboardActionScriptInputInterface__sinit != 0) begin
         return 0;
     end
     KeyboardActionScriptInputInterface__sinit = 1;

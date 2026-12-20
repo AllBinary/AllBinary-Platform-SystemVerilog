@@ -18,7 +18,7 @@
 // jfield ScrollSelectionFormTempHorizontalPaintable scrollSelectionForm
 static longint ScrollSelectionFormTempHorizontalPaintable__sinit = 0; // jglobal
 static function longint ScrollSelectionFormTempHorizontalPaintable__clinit();
-    if ((ScrollSelectionFormTempHorizontalPaintable__sinit != 0)) begin
+    if (ScrollSelectionFormTempHorizontalPaintable__sinit != 0) begin
         return 0;
     end
     ScrollSelectionFormTempHorizontalPaintable__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ScrollSelectionFormTempHorizontalPaintable__init_1(longint this_, longint p_scrollSelectionForm);
     longint l_scrollSelectionForm = p_scrollSelectionForm;
     void'(ItemIndexPaintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScrollSelectionFormTempHorizontalPaintable__initFields(this_));
@@ -43,19 +43,19 @@ static function longint ScrollSelectionFormTempHorizontalPaintable__new_1(longin
     begin
         longint this_ = jnew(jcid_ScrollSelectionFormTempHorizontalPaintable, jsize_ScrollSelectionFormTempHorizontalPaintable);
         void'(ScrollSelectionFormTempHorizontalPaintable__init_1(this_, p_scrollSelectionForm));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII(longint this_, longint p_graphics, longint p_index, longint p_item, longint p_dx, longint p_dy);
+static function longint ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(longint this_, longint p_graphics, longint p_index, longint p_item, longint p_dx, longint p_dy);
     longint l_graphics = p_graphics;
     longint l_index = p_index;
     longint l_item = p_item;
     longint l_dx = p_dx;
     longint l_dy = p_dy;
-    return jm_paintItemTempHorizontal_5__hOIOII(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this_), l_graphics, l_index, l_item, l_dx, l_dy);
+    return jm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this_), l_graphics, l_index, l_item, l_dx, l_dy);
     return 0;
 endfunction
 

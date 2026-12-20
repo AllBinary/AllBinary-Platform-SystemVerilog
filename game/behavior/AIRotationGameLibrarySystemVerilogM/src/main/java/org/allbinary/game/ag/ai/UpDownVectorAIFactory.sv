@@ -17,7 +17,7 @@
 // jclass UpDownVectorAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 static longint UpDownVectorAIFactory__sinit = 0; // jglobal
 static function longint UpDownVectorAIFactory__clinit();
-    if ((UpDownVectorAIFactory__sinit != 0)) begin
+    if (UpDownVectorAIFactory__sinit != 0) begin
         return 0;
     end
     UpDownVectorAIFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint UpDownVectorAIFactory__initFields(longint this_);
 endfunction
 static function longint UpDownVectorAIFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return UpDownVectorAIFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint UpDownVectorAIFactory__new_0();
     begin
         longint this_ = jnew(jcid_UpDownVectorAIFactory, jsize_UpDownVectorAIFactory);
         void'(UpDownVectorAIFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint UpDownVectorAIFactory__m_getInstance_3__pOOO(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
+static function longint UpDownVectorAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
     longint l_hashtable = p_hashtable;
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;

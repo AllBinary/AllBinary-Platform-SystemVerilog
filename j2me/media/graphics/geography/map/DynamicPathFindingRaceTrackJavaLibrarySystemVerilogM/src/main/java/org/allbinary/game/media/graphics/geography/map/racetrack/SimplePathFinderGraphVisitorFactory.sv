@@ -18,7 +18,7 @@
 // jfield SimplePathFinderGraphVisitorFactory edgeMinimum minPathWeight maxPathWeight
 static longint SimplePathFinderGraphVisitorFactory__sinit = 0; // jglobal
 static function longint SimplePathFinderGraphVisitorFactory__clinit();
-    if ((SimplePathFinderGraphVisitorFactory__sinit != 0)) begin
+    if (SimplePathFinderGraphVisitorFactory__sinit != 0) begin
         return 0;
     end
     SimplePathFinderGraphVisitorFactory__sinit = 1;
@@ -33,7 +33,7 @@ static function longint SimplePathFinderGraphVisitorFactory__init_3(longint this
     longint l_minPathWeight = p_minPathWeight;
     longint l_maxPathWeight = p_maxPathWeight;
     void'(PathFinderGraphVisitorFactoryBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SimplePathFinderGraphVisitorFactory__initFields(this_));
@@ -47,13 +47,13 @@ static function longint SimplePathFinderGraphVisitorFactory__new_3(longint p_edg
     begin
         longint this_ = jnew(jcid_SimplePathFinderGraphVisitorFactory, jsize_SimplePathFinderGraphVisitorFactory);
         void'(SimplePathFinderGraphVisitorFactory__init_3(this_, p_edgeMinimum, p_minPathWeight, p_maxPathWeight));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO(longint this_, longint p_geographicMapInterface);
+static function longint SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap(longint this_, longint p_geographicMapInterface);
     longint l_geographicMapInterface = p_geographicMapInterface;
     return BasePathFinderGraphVisitor__new_4(l_geographicMapInterface, SimplePathFinderGraphVisitorFactory__uget_edgeMinimum(this_), SimplePathFinderGraphVisitorFactory__uget_minPathWeight(this_), SimplePathFinderGraphVisitorFactory__uget_maxPathWeight(this_));
     return 0;

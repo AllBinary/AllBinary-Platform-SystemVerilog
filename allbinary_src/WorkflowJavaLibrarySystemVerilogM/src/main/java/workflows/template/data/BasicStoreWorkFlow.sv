@@ -17,7 +17,7 @@
 // jclass BasicStoreWorkFlow extends BasicWorkFlow implements StoreWorkFlowInterface
 static longint BasicStoreWorkFlow__sinit = 0; // jglobal
 static function longint BasicStoreWorkFlow__clinit();
-    if ((BasicStoreWorkFlow__sinit != 0)) begin
+    if (BasicStoreWorkFlow__sinit != 0) begin
         return 0;
     end
     BasicStoreWorkFlow__sinit = 1;
@@ -31,7 +31,7 @@ static function longint BasicStoreWorkFlow__init_2(longint this_, longint p_prop
     longint l_propertiesHashMap = p_propertiesHashMap;
     longint l_pageContext = p_pageContext;
     void'(BasicWorkFlow__init_2(this_, l_propertiesHashMap, l_pageContext));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicStoreWorkFlow__initFields(this_));
@@ -42,7 +42,7 @@ static function longint BasicStoreWorkFlow__new_2(longint p_propertiesHashMap, l
     begin
         longint this_ = jnew(jcid_BasicStoreWorkFlow, jsize_BasicStoreWorkFlow);
         void'(BasicStoreWorkFlow__init_2(this_, p_propertiesHashMap, p_pageContext));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

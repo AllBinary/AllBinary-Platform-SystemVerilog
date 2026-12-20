@@ -17,7 +17,7 @@
 // jclass ResizableEmptyListener extends Object implements ResizableListenerInterface
 static longint ResizableEmptyListener__sinit = 0; // jglobal
 static function longint ResizableEmptyListener__clinit();
-    if ((ResizableEmptyListener__sinit != 0)) begin
+    if (ResizableEmptyListener__sinit != 0) begin
         return 0;
     end
     ResizableEmptyListener__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ResizableEmptyListener__initFields(longint this_);
 endfunction
 static function longint ResizableEmptyListener__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ResizableEmptyListener__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ResizableEmptyListener__new_0();
     begin
         longint this_ = jnew(jcid_ResizableEmptyListener, jsize_ResizableEmptyListener);
         void'(ResizableEmptyListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

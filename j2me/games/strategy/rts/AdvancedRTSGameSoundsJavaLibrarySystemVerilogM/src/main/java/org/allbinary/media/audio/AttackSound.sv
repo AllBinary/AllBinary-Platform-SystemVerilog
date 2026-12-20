@@ -26,7 +26,7 @@ static function longint AttackSound__sset_soundInterface(longint v);
     return v;
 endfunction
 static function longint AttackSound__clinit();
-    if ((AttackSound__sinit != 0)) begin
+    if (AttackSound__sinit != 0) begin
         return 0;
     end
     AttackSound__sinit = 1;
@@ -39,7 +39,7 @@ static function longint AttackSound__initFields(longint this_);
 endfunction
 static function longint AttackSound__init_0(longint this_);
     void'(CompositeSound__init_1(this_, jr_str("resource:/wav/attack.wav")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AttackSound__initFields(this_));
@@ -50,7 +50,7 @@ static function longint AttackSound__new_0();
     begin
         longint this_ = jnew(jcid_AttackSound, jsize_AttackSound);
         void'(AttackSound__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

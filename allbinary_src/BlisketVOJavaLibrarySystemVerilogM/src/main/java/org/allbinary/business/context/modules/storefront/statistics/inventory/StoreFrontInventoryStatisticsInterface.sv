@@ -19,7 +19,7 @@
 // jabstract StoreFrontInventoryStatisticsInterface getTotal_0
 static longint StoreFrontInventoryStatisticsInterface__sinit = 0; // jglobal
 static function longint StoreFrontInventoryStatisticsInterface__clinit();
-    if ((StoreFrontInventoryStatisticsInterface__sinit != 0)) begin
+    if (StoreFrontInventoryStatisticsInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontInventoryStatisticsInterface__sinit = 1;

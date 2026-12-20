@@ -37,7 +37,7 @@ static function longint AdminConfigurationHelperFactory__sset_FACTORYNAME(longin
     return v;
 endfunction
 static function longint AdminConfigurationHelperFactory__clinit();
-    if ((AdminConfigurationHelperFactory__sinit != 0)) begin
+    if (AdminConfigurationHelperFactory__sinit != 0) begin
         return 0;
     end
     AdminConfigurationHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint AdminConfigurationHelperFactory__initFields(longint this
 endfunction
 static function longint AdminConfigurationHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminConfigurationHelperFactory__initFields(this_));
@@ -62,16 +62,16 @@ static function longint AdminConfigurationHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_AdminConfigurationHelperFactory, jsize_AdminConfigurationHelperFactory);
         void'(AdminConfigurationHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AdminConfigurationHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_pageContext);
+static function longint AdminConfigurationHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(longint this_, longint p_hashMap, longint p_pageContext);
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
-    return HelperFactory__s_getInstance_4__hSSOO(AdminConfigurationHelperFactory__uget_FACTORYNAME(this_), AdminConfigurationHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
+    return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(AdminConfigurationHelperFactory__uget_FACTORYNAME(this_), AdminConfigurationHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
     return 0;
 endfunction
 

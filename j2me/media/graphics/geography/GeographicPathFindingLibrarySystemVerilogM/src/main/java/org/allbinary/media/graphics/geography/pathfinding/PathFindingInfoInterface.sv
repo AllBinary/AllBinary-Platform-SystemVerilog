@@ -20,7 +20,7 @@
 // jabstract PathFindingInfoInterface getPathFinder_0
 static longint PathFindingInfoInterface__sinit = 0; // jglobal
 static function longint PathFindingInfoInterface__clinit();
-    if ((PathFindingInfoInterface__sinit != 0)) begin
+    if (PathFindingInfoInterface__sinit != 0) begin
         return 0;
     end
     PathFindingInfoInterface__sinit = 1;

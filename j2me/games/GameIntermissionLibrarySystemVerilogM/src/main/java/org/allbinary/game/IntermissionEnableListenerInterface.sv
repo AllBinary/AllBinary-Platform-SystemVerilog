@@ -18,7 +18,7 @@
 // jabstract IntermissionEnableListenerInterface notifyIntermission_1
 static longint IntermissionEnableListenerInterface__sinit = 0; // jglobal
 static function longint IntermissionEnableListenerInterface__clinit();
-    if ((IntermissionEnableListenerInterface__sinit != 0)) begin
+    if (IntermissionEnableListenerInterface__sinit != 0) begin
         return 0;
     end
     IntermissionEnableListenerInterface__sinit = 1;

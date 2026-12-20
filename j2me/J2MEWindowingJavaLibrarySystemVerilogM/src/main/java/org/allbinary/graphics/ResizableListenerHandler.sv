@@ -27,7 +27,7 @@ static function longint ResizableListenerHandler__sset_instance(longint v);
     return v;
 endfunction
 static function longint ResizableListenerHandler__clinit();
-    if ((ResizableListenerHandler__sinit != 0)) begin
+    if (ResizableListenerHandler__sinit != 0) begin
         return 0;
     end
     ResizableListenerHandler__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ResizableListenerHandler__initFields(longint this_);
 endfunction
 static function longint ResizableListenerHandler__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ResizableListenerHandler__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ResizableListenerHandler__new_0();
     begin
         longint this_ = jnew(jcid_ResizableListenerHandler, jsize_ResizableListenerHandler);
         void'(ResizableListenerHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint ResizableListenerHandler__s_getInstance_0();
     return ResizableListenerHandler__sget_instance();
     return 0;
 endfunction
-static function longint ResizableListenerHandler__m_setListener_1__pO(longint this_, longint p_resizableListenerInterface);
+static function longint ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(longint this_, longint p_resizableListenerInterface);
     longint l_resizableListenerInterface = p_resizableListenerInterface;
     return 0;
 endfunction

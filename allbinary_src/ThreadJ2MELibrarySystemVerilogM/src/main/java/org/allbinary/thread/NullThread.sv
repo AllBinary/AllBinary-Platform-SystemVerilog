@@ -27,7 +27,7 @@ static function longint NullThread__sset_NULL_THREAD(longint v);
     return v;
 endfunction
 static function longint NullThread__clinit();
-    if ((NullThread__sinit != 0)) begin
+    if (NullThread__sinit != 0) begin
         return 0;
     end
     NullThread__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullThread__initFields(longint this_);
 endfunction
 static function longint NullThread__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullThread__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullThread__new_0();
     begin
         longint this_ = jnew(jcid_NullThread, jsize_NullThread);
         void'(NullThread__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

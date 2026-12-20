@@ -27,7 +27,7 @@ static function longint CaptionAnimationHelperBase__sset_INSTANCE(longint v);
     return v;
 endfunction
 static function longint CaptionAnimationHelperBase__clinit();
-    if ((CaptionAnimationHelperBase__sinit != 0)) begin
+    if (CaptionAnimationHelperBase__sinit != 0) begin
         return 0;
     end
     CaptionAnimationHelperBase__sinit = 1;
@@ -40,7 +40,7 @@ static function longint CaptionAnimationHelperBase__initFields(longint this_);
 endfunction
 static function longint CaptionAnimationHelperBase__init_0(longint this_);
     void'(Animation__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CaptionAnimationHelperBase__initFields(this_);
@@ -50,7 +50,7 @@ static function longint CaptionAnimationHelperBase__new_0();
     begin
         longint this_ = jnew(jcid_CaptionAnimationHelperBase, jsize_CaptionAnimationHelperBase);
         void'(CaptionAnimationHelperBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,12 +63,12 @@ endfunction
 static function longint CaptionAnimationHelperBase__m_tick_0(longint this_);
     return 0;
 endfunction
-static function longint CaptionAnimationHelperBase__m_update_2__pSO(longint this_, longint p_message, longint p_basicColor);
+static function longint CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor(longint this_, longint p_message, longint p_basicColor);
     longint l_message = p_message;
     longint l_basicColor = p_basicColor;
     return 0;
 endfunction
-static function longint CaptionAnimationHelperBase__m_paintXY_3__pOII(longint this_, longint p_graphics, longint p_x, longint p_y);
+static function longint CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int(longint this_, longint p_graphics, longint p_x, longint p_y);
     longint l_graphics = p_graphics;
     longint l_x = p_x;
     longint l_y = p_y;

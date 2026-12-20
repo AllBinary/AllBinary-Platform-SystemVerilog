@@ -20,7 +20,7 @@
 // jabstract QueueInterface remove_0
 static longint QueueInterface__sinit = 0; // jglobal
 static function longint QueueInterface__clinit();
-    if ((QueueInterface__sinit != 0)) begin
+    if (QueueInterface__sinit != 0) begin
         return 0;
     end
     QueueInterface__sinit = 1;

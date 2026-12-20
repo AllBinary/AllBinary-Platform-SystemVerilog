@@ -17,7 +17,7 @@
 // jclass DbInitInfo extends DbConnectionInfo
 static longint DbInitInfo__sinit = 0; // jglobal
 static function longint DbInitInfo__clinit();
-    if ((DbInitInfo__sinit != 0)) begin
+    if (DbInitInfo__sinit != 0) begin
         return 0;
     end
     DbInitInfo__sinit = 1;
@@ -31,7 +31,7 @@ static function longint DbInitInfo__init_2(longint this_, longint p_initFileName
     longint l_initFileName = p_initFileName;
     longint l_read = p_read;
     void'(DbConnectionInfo__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DbInitInfo__initFields(this_));
@@ -42,7 +42,7 @@ static function longint DbInitInfo__new_2(longint p_initFileName, longint p_read
     begin
         longint this_ = jnew(jcid_DbInitInfo, jsize_DbInitInfo);
         void'(DbInitInfo__init_2(this_, p_initFileName, p_read));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,11 +50,11 @@ static function longint DbInitInfo__new_2(longint p_initFileName, longint p_read
 endfunction
 static function longint DbInitInfo__m_getUrl_0(longint this_);
     longint l_url = DbConnectionInfo__m_getUrl_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Url: "), l_url), this_, jr_str("getUrl")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_url;

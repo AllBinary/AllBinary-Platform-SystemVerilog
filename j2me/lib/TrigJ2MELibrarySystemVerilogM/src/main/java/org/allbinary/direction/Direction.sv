@@ -28,7 +28,7 @@ static function longint Direction__sset_directionArray(longint v);
     return v;
 endfunction
 static function longint Direction__clinit();
-    if ((Direction__sinit != 0)) begin
+    if (Direction__sinit != 0) begin
         return 0;
     end
     Direction__sinit = 1;
@@ -45,7 +45,7 @@ static function longint Direction__init_4(longint this_, longint p_name, longint
     longint l_value = p_value;
     longint l_frameFactor = p_frameFactor;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Direction__initFields(this_));
@@ -54,7 +54,7 @@ static function longint Direction__init_4(longint this_, longint p_name, longint
     void'(Direction__uset_value(this_, l_value));
     void'(Direction__uset_frameFactor(this_, l_frameFactor));
     void'(jr_aset(Direction__sget_directionArray(), l_value, this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -64,7 +64,7 @@ static function longint Direction__new_4(longint p_name, longint p_otherName, lo
     begin
         longint this_ = jnew(jcid_Direction, jsize_Direction);
         void'(Direction__init_4(this_, p_name, p_otherName, p_value, p_frameFactor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -96,31 +96,31 @@ static function longint Direction__m_getName_0(longint this_);
 endfunction
 static function longint Direction__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("Direction: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_getName_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" Or: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" Value: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendint_1__hI(l_stringBuffer, Direction__uget_value(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

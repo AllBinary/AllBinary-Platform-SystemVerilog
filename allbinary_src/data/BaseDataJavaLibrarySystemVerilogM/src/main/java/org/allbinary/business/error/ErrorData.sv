@@ -28,7 +28,7 @@ static function longint ErrorData__sset_instance(longint v);
     return v;
 endfunction
 static function longint ErrorData__clinit();
-    if ((ErrorData__sinit != 0)) begin
+    if (ErrorData__sinit != 0) begin
         return 0;
     end
     ErrorData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint ErrorData__clinit();
 endfunction
 static function longint ErrorData__initFields(longint this_);
     void'(ErrorData__uset_NAME(this_, jr_str("ERROR_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ErrorData__uset_TEXT(this_, jr_str("ERROR_TEXT")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint ErrorData__s_getInstance_0();
 endfunction
 static function longint ErrorData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ErrorData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint ErrorData__new_0();
     begin
         longint this_ = jnew(jcid_ErrorData, jsize_ErrorData);
         void'(ErrorData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

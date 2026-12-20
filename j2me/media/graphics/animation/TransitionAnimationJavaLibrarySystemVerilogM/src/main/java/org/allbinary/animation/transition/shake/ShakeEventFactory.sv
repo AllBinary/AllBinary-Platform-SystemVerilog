@@ -28,7 +28,7 @@ static function longint ShakeEventFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ShakeEventFactory__clinit();
-    if ((ShakeEventFactory__sinit != 0)) begin
+    if (ShakeEventFactory__sinit != 0) begin
         return 0;
     end
     ShakeEventFactory__sinit = 1;
@@ -38,26 +38,26 @@ static function longint ShakeEventFactory__clinit();
 endfunction
 static function longint ShakeEventFactory__initFields(longint this_);
     void'(ShakeEventFactory__uset_MICRO(this_, ShakeEvent__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShakeEventFactory__uset_SMALL(this_, ShakeEvent__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShakeEventFactory__uset_MEDIUM(this_, ShakeEvent__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShakeEventFactory__uset_LARGE(this_, ShakeEvent__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ShakeEventFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ShakeEventFactory__initFields(this_);
@@ -67,7 +67,7 @@ static function longint ShakeEventFactory__new_0();
     begin
         longint this_ = jnew(jcid_ShakeEventFactory, jsize_ShakeEventFactory);
         void'(ShakeEventFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint InputAutomationGenericModuleServiceFactory__sset_inputAu
     return v;
 endfunction
 static function longint InputAutomationGenericModuleServiceFactory__clinit();
-    if ((InputAutomationGenericModuleServiceFactory__sinit != 0)) begin
+    if (InputAutomationGenericModuleServiceFactory__sinit != 0) begin
         return 0;
     end
     InputAutomationGenericModuleServiceFactory__sinit = 1;
@@ -38,41 +38,41 @@ static function longint InputAutomationGenericModuleServiceFactory__clinit();
 endfunction
 static function longint InputAutomationGenericModuleServiceFactory__initFields(longint this_);
     void'(InputAutomationGenericModuleServiceFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InputAutomationGenericModuleServiceFactory__init_0(longint this_);
     void'(InputAutomationModuleServiceFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationGenericModuleServiceFactory__initFields(this_));
     while (1) begin
         longint l_inputAutomationModuleInterfaceArray = jr_newArray(1);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jr_aset(l_inputAutomationModuleInterfaceArray, 0, GenericModuleFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setInputAutomationModuleInterfaceArray_1__hA(this_, l_inputAutomationModuleInterfaceArray));
-        if ((jexc != 0)) begin
+        void'(jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this_, l_inputAutomationModuleInterfaceArray));
+        if (jexc != 0) begin
             break;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(InputAutomationGenericModuleServiceFactory__uget_logUtil(this_), jgetf_EXCEPTION(InputAutomationGenericModuleServiceFactory__uget_commonStrings(this_)), this_, jgetf_CONSTRUCTOR(InputAutomationGenericModuleServiceFactory__uget_commonStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -82,7 +82,7 @@ static function longint InputAutomationGenericModuleServiceFactory__new_0();
     begin
         longint this_ = jnew(jcid_InputAutomationGenericModuleServiceFactory, jsize_InputAutomationGenericModuleServiceFactory);
         void'(InputAutomationGenericModuleServiceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

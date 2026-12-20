@@ -28,7 +28,7 @@ static function longint HudGraphicsPosition__sset_NULL_HUD_GRAPHICS_POSITION(lon
     return v;
 endfunction
 static function longint HudGraphicsPosition__clinit();
-    if ((HudGraphicsPosition__sinit != 0)) begin
+    if (HudGraphicsPosition__sinit != 0) begin
         return 0;
     end
     HudGraphicsPosition__sinit = 1;
@@ -38,7 +38,7 @@ static function longint HudGraphicsPosition__clinit();
 endfunction
 static function longint HudGraphicsPosition__initFields(longint this_);
     void'(HudGraphicsPosition__uset_point(this_, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,16 +47,16 @@ static function longint HudGraphicsPosition__init_2(longint this_, longint p_poi
     longint l_point = p_point;
     longint l_anchor = p_anchor;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HudGraphicsPosition__initFields(this_));
     void'(jm_setAnchor_1__hI(this_, l_anchor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setPoint_1__hO(this_, l_point));
-    if ((jexc != 0)) begin
+    void'(jm_setPoint_1__hO__xGPoint(this_, l_point));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -66,7 +66,7 @@ static function longint HudGraphicsPosition__new_2(longint p_point, longint p_an
     begin
         longint this_ = jnew(jcid_HudGraphicsPosition, jsize_HudGraphicsPosition);
         void'(HudGraphicsPosition__init_2(this_, p_point, p_anchor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -85,7 +85,7 @@ static function longint HudGraphicsPosition__m_getPoint_0(longint this_);
     return HudGraphicsPosition__uget_point(this_);
     return 0;
 endfunction
-static function longint HudGraphicsPosition__m_setPoint_1__pO(longint this_, longint p_point);
+static function longint HudGraphicsPosition__m_setPoint_1__pO__xGPoint(longint this_, longint p_point);
     longint l_point = p_point;
     void'(HudGraphicsPosition__uset_point(this_, l_point));
     return 0;

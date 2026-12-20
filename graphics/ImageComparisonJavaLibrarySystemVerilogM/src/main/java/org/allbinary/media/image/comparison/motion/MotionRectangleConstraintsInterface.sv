@@ -25,7 +25,7 @@
 // jabstract MotionRectangleConstraintsInterface isValid_3
 static longint MotionRectangleConstraintsInterface__sinit = 0; // jglobal
 static function longint MotionRectangleConstraintsInterface__clinit();
-    if ((MotionRectangleConstraintsInterface__sinit != 0)) begin
+    if (MotionRectangleConstraintsInterface__sinit != 0) begin
         return 0;
     end
     MotionRectangleConstraintsInterface__sinit = 1;

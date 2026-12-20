@@ -18,7 +18,7 @@
 // jfield ProgressPaintable progressCanvas
 static longint ProgressPaintable__sinit = 0; // jglobal
 static function longint ProgressPaintable__clinit();
-    if ((ProgressPaintable__sinit != 0)) begin
+    if (ProgressPaintable__sinit != 0) begin
         return 0;
     end
     ProgressPaintable__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ProgressPaintable__init_1(longint this_, longint p_progressCanvas);
     longint l_progressCanvas = p_progressCanvas;
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProgressPaintable__initFields(this_));
@@ -43,16 +43,16 @@ static function longint ProgressPaintable__new_1(longint p_progressCanvas);
     begin
         longint this_ = jnew(jcid_ProgressPaintable, jsize_ProgressPaintable);
         void'(ProgressPaintable__init_1(this_, p_progressCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ProgressPaintable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint ProgressPaintable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

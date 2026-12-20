@@ -13,7 +13,7 @@ static function longint OpenGLThreadUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLThreadUtil__clinit();
-    if ((OpenGLThreadUtil__sinit != 0)) begin
+    if (OpenGLThreadUtil__sinit != 0) begin
         return 0;
     end
     OpenGLThreadUtil__sinit = 1;
@@ -26,7 +26,7 @@ static function longint OpenGLThreadUtil__initFields(longint this_);
 endfunction
 static function longint OpenGLThreadUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLThreadUtil__initFields(this_);
@@ -36,7 +36,7 @@ static function longint OpenGLThreadUtil__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLThreadUtil, jsize_OpenGLThreadUtil);
         void'(OpenGLThreadUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -47,7 +47,7 @@ static function longint OpenGLThreadUtil__s_getInstance_0();
     return OpenGLThreadUtil__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLThreadUtil__m_set_1__pO(longint this_, longint p_glSurfaceView);
+static function longint OpenGLThreadUtil__m_set_1__pO__xAny(longint this_, longint p_glSurfaceView);
     longint l_glSurfaceView = p_glSurfaceView;
     return 0;
 endfunction

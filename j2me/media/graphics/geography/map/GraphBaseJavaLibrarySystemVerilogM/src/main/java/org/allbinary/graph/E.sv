@@ -13,7 +13,7 @@ static function longint E__sset_e(longint v);
     return v;
 endfunction
 static function longint E__clinit();
-    if ((E__sinit != 0)) begin
+    if (E__sinit != 0) begin
         return 0;
     end
     E__sinit = 1;
@@ -26,7 +26,7 @@ static function longint E__initFields(longint this_);
 endfunction
 static function longint E__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return E__initFields(this_);
@@ -36,7 +36,7 @@ static function longint E__new_0();
     begin
         longint this_ = jnew(jcid_E, jsize_E);
         void'(E__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

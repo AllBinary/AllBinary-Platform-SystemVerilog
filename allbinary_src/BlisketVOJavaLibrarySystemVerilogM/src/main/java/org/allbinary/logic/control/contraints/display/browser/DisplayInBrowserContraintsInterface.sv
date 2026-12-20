@@ -25,7 +25,7 @@
 // jabstract DisplayInBrowserContraintsInterface getMountedLink_0
 static longint DisplayInBrowserContraintsInterface__sinit = 0; // jglobal
 static function longint DisplayInBrowserContraintsInterface__clinit();
-    if ((DisplayInBrowserContraintsInterface__sinit != 0)) begin
+    if (DisplayInBrowserContraintsInterface__sinit != 0) begin
         return 0;
     end
     DisplayInBrowserContraintsInterface__sinit = 1;

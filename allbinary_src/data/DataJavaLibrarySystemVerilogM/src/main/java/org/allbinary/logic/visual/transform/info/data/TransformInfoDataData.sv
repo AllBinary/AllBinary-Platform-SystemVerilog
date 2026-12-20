@@ -28,7 +28,7 @@ static function longint TransformInfoDataData__sset_instance(longint v);
     return v;
 endfunction
 static function longint TransformInfoDataData__clinit();
-    if ((TransformInfoDataData__sinit != 0)) begin
+    if (TransformInfoDataData__sinit != 0) begin
         return 0;
     end
     TransformInfoDataData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint TransformInfoDataData__clinit();
 endfunction
 static function longint TransformInfoDataData__initFields(longint this_);
     void'(TransformInfoDataData__uset_UNCRYPTED_EXTENSION(this_, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoDataData__uset_ENCRYPTED_EXTENSION(this_, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint TransformInfoDataData__s_getInstance_0();
 endfunction
 static function longint TransformInfoDataData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoDataData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint TransformInfoDataData__new_0();
     begin
         longint this_ = jnew(jcid_TransformInfoDataData, jsize_TransformInfoDataData);
         void'(TransformInfoDataData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

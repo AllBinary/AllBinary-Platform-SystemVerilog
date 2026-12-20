@@ -27,7 +27,7 @@ static function longint MyFontProcessor__sset_instance(longint v);
     return v;
 endfunction
 static function longint MyFontProcessor__clinit();
-    if ((MyFontProcessor__sinit != 0)) begin
+    if (MyFontProcessor__sinit != 0) begin
         return 0;
     end
     MyFontProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MyFontProcessor__initFields(longint this_);
 endfunction
 static function longint MyFontProcessor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MyFontProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint MyFontProcessor__new_0();
     begin
         longint this_ = jnew(jcid_MyFontProcessor, jsize_MyFontProcessor);
         void'(MyFontProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -69,7 +69,7 @@ static function longint MyFontProcessor__s_defaultStringWidth_2__pOI(longint p_f
     begin
         longint l_font = p_font;
         longint l_size = p_size;
-        return ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size));
+        return ji(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size);
         return 0;
     end
 endfunction
@@ -78,7 +78,7 @@ static function longint MyFontProcessor__s_getInstance_0();
     return MyFontProcessor__sget_instance();
     return 0;
 endfunction
-static function longint MyFontProcessor__m_process_1__pO(longint this_, longint p_graphics);
+static function longint MyFontProcessor__m_process_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

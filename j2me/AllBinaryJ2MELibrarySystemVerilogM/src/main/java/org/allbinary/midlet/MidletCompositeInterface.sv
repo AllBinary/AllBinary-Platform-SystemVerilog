@@ -20,7 +20,7 @@
 // jabstract MidletCompositeInterface getDisplayable_0
 static longint MidletCompositeInterface__sinit = 0; // jglobal
 static function longint MidletCompositeInterface__clinit();
-    if ((MidletCompositeInterface__sinit != 0)) begin
+    if (MidletCompositeInterface__sinit != 0) begin
         return 0;
     end
     MidletCompositeInterface__sinit = 1;

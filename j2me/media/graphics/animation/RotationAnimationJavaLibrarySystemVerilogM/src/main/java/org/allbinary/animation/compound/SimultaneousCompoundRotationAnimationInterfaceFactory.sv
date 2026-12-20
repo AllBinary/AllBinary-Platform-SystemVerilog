@@ -17,7 +17,7 @@
 // jclass SimultaneousCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 static longint SimultaneousCompoundRotationAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint SimultaneousCompoundRotationAnimationInterfaceFactory__clinit();
-    if ((SimultaneousCompoundRotationAnimationInterfaceFactory__sinit != 0)) begin
+    if (SimultaneousCompoundRotationAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     SimultaneousCompoundRotationAnimationInterfaceFactory__sinit = 1;
@@ -31,13 +31,13 @@ static function longint SimultaneousCompoundRotationAnimationInterfaceFactory__i
     longint l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(CompoundAnimationInterfaceFactory__init_2(this_, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this_));
-    if (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())))) begin
+    if (jt(jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) begin
         void'(ForcedLogUtil__s_log_2__hSO(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -48,7 +48,7 @@ static function longint SimultaneousCompoundRotationAnimationInterfaceFactory__n
     begin
         longint this_ = jnew(jcid_SimultaneousCompoundRotationAnimationInterfaceFactory, jsize_SimultaneousCompoundRotationAnimationInterfaceFactory);
         void'(SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this_, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,7 +59,7 @@ static function longint SimultaneousCompoundRotationAnimationInterfaceFactory__m
     return jr_newArray(l_size);
     return 0;
 endfunction
-static function longint SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(longint this_, longint p_animationInterfaceArray);
+static function longint SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(longint this_, longint p_animationInterfaceArray);
     longint l_animationInterfaceArray = p_animationInterfaceArray;
     return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)));
     return 0;

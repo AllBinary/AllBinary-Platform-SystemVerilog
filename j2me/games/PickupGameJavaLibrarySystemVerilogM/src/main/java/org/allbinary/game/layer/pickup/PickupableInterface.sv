@@ -17,7 +17,7 @@
 // jinterface PickupableInterface
 static longint PickupableInterface__sinit = 0; // jglobal
 static function longint PickupableInterface__clinit();
-    if ((PickupableInterface__sinit != 0)) begin
+    if (PickupableInterface__sinit != 0) begin
         return 0;
     end
     PickupableInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass BoundsChangeEvent extends AllBinaryEventObject
 static longint BoundsChangeEvent__sinit = 0; // jglobal
 static function longint BoundsChangeEvent__clinit();
-    if ((BoundsChangeEvent__sinit != 0)) begin
+    if (BoundsChangeEvent__sinit != 0) begin
         return 0;
     end
     BoundsChangeEvent__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint BoundsChangeEvent__init_1(longint this_, longint p_rectangle);
     longint l_rectangle = p_rectangle;
     void'(AllBinaryEventObject__init_1(this_, l_rectangle));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BoundsChangeEvent__initFields(this_));
@@ -41,7 +41,7 @@ static function longint BoundsChangeEvent__new_1(longint p_rectangle);
     begin
         longint this_ = jnew(jcid_BoundsChangeEvent, jsize_BoundsChangeEvent);
         void'(BoundsChangeEvent__init_1(this_, p_rectangle));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

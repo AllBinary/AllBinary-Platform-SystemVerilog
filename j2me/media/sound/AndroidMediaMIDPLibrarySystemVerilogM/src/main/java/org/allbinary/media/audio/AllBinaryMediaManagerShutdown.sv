@@ -27,7 +27,7 @@ static function longint AllBinaryMediaManagerShutdown__sset_instance(longint v);
     return v;
 endfunction
 static function longint AllBinaryMediaManagerShutdown__clinit();
-    if ((AllBinaryMediaManagerShutdown__sinit != 0)) begin
+    if (AllBinaryMediaManagerShutdown__sinit != 0) begin
         return 0;
     end
     AllBinaryMediaManagerShutdown__sinit = 1;
@@ -40,7 +40,7 @@ static function longint AllBinaryMediaManagerShutdown__initFields(longint this_)
 endfunction
 static function longint AllBinaryMediaManagerShutdown__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AllBinaryMediaManagerShutdown__initFields(this_);
@@ -50,7 +50,7 @@ static function longint AllBinaryMediaManagerShutdown__new_0();
     begin
         longint this_ = jnew(jcid_AllBinaryMediaManagerShutdown, jsize_AllBinaryMediaManagerShutdown);
         void'(AllBinaryMediaManagerShutdown__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,11 +61,11 @@ static function longint AllBinaryMediaManagerShutdown__s_shutdown_1__pO(longint 
     begin
         longint l_soundsFactoryInterface = p_soundsFactoryInterface;
         longint l_logUtil = LogUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_putF_3__hSOS(l_logUtil, jr_str("No Media Shutdown for Android Process"), AllBinaryMediaManagerShutdown__sget_instance(), jr_str("shutdown")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

@@ -27,7 +27,7 @@ static function longint AllBinaryThreedTiledLayerFactory__sset_instance(longint 
     return v;
 endfunction
 static function longint AllBinaryThreedTiledLayerFactory__clinit();
-    if ((AllBinaryThreedTiledLayerFactory__sinit != 0)) begin
+    if (AllBinaryThreedTiledLayerFactory__sinit != 0) begin
         return 0;
     end
     AllBinaryThreedTiledLayerFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint AllBinaryThreedTiledLayerFactory__initFields(longint thi
 endfunction
 static function longint AllBinaryThreedTiledLayerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AllBinaryThreedTiledLayerFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint AllBinaryThreedTiledLayerFactory__new_0();
     begin
         longint this_ = jnew(jcid_AllBinaryThreedTiledLayerFactory, jsize_AllBinaryThreedTiledLayerFactory);
         void'(AllBinaryThreedTiledLayerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,11 +61,11 @@ static function longint AllBinaryThreedTiledLayerFactory__s_getInstance_0();
     return AllBinaryThreedTiledLayerFactory__sget_instance();
     return 0;
 endfunction
-static function longint AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(longint this_, longint p_raceTrackInfo, longint p_raceTrackData);
+static function longint AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(longint this_, longint p_raceTrackInfo, longint p_raceTrackData);
     longint l_raceTrackInfo = p_raceTrackInfo;
     longint l_raceTrackData = p_raceTrackData;
     void'(jthrow(Exception__new_1(jr_str("No Threed"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -18,7 +18,7 @@
 // jabstract CostLayerInterfaceFactoryInterface getCost_0
 static longint CostLayerInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint CostLayerInterfaceFactoryInterface__clinit();
-    if ((CostLayerInterfaceFactoryInterface__sinit != 0)) begin
+    if (CostLayerInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     CostLayerInterfaceFactoryInterface__sinit = 1;

@@ -27,7 +27,7 @@
 // jabstract MotionGestureEventListener released_1
 static longint MotionGestureEventListener__sinit = 0; // jglobal
 static function longint MotionGestureEventListener__clinit();
-    if ((MotionGestureEventListener__sinit != 0)) begin
+    if (MotionGestureEventListener__sinit != 0) begin
         return 0;
     end
     MotionGestureEventListener__sinit = 1;

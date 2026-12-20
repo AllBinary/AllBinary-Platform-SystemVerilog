@@ -17,7 +17,7 @@
 // jclass TimeLastModified extends Time
 static longint TimeLastModified__sinit = 0; // jglobal
 static function longint TimeLastModified__clinit();
-    if ((TimeLastModified__sinit != 0)) begin
+    if (TimeLastModified__sinit != 0) begin
         return 0;
     end
     TimeLastModified__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint TimeLastModified__init_1(longint this_, longint p_time);
     longint l_time = p_time;
     void'(Time__init_1(this_, Long__s_parseLong_1__hS(l_time)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TimeLastModified__initFields(this_));
@@ -41,7 +41,7 @@ static function longint TimeLastModified__new_1(longint p_time);
     begin
         longint this_ = jnew(jcid_TimeLastModified, jsize_TimeLastModified);
         void'(TimeLastModified__init_1(this_, p_time));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,7 +50,7 @@ endfunction
 static function longint TimeLastModified__init_b_1(longint this_, longint p_time);
     longint l_time = p_time;
     void'(Time__init_1(this_, l_time));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TimeLastModified__initFields(this_));
@@ -61,7 +61,7 @@ static function longint TimeLastModified__new_b_1(longint p_time);
     begin
         longint this_ = jnew(jcid_TimeLastModified, jsize_TimeLastModified);
         void'(TimeLastModified__init_b_1(this_, p_time));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

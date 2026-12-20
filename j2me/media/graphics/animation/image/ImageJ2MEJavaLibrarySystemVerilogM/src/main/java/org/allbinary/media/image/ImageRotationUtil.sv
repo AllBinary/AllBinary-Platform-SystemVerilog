@@ -28,7 +28,7 @@ static function longint ImageRotationUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageRotationUtil__clinit();
-    if ((ImageRotationUtil__sinit != 0)) begin
+    if (ImageRotationUtil__sinit != 0) begin
         return 0;
     end
     ImageRotationUtil__sinit = 1;
@@ -38,7 +38,7 @@ static function longint ImageRotationUtil__clinit();
 endfunction
 static function longint ImageRotationUtil__initFields(longint this_);
     void'(ImageRotationUtil__uset_anchor(this_, Anchor__sget_TOP_LEFT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint ImageRotationUtil__s_getInstance_0();
 endfunction
 static function longint ImageRotationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageRotationUtil__initFields(this_));
@@ -61,13 +61,13 @@ static function longint ImageRotationUtil__new_0();
     begin
         longint this_ = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
         void'(ImageRotationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ImageRotationUtil__m_createRotatedImage_2__pOI(longint this_, longint p_originalImage, longint p_rotationInDegrees);
+static function longint ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(longint this_, longint p_originalImage, longint p_rotationInDegrees);
     longint l_originalImage = p_originalImage;
     longint l_rotationInDegrees = p_rotationInDegrees;
     return l_originalImage;

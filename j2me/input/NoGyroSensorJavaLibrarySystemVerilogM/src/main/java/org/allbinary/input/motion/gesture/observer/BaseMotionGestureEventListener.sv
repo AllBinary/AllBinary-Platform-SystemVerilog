@@ -19,7 +19,7 @@
 // jabstract BaseMotionGestureEventListener onScrolledMotionGestureEvent_1
 static longint BaseMotionGestureEventListener__sinit = 0; // jglobal
 static function longint BaseMotionGestureEventListener__clinit();
-    if ((BaseMotionGestureEventListener__sinit != 0)) begin
+    if (BaseMotionGestureEventListener__sinit != 0) begin
         return 0;
     end
     BaseMotionGestureEventListener__sinit = 1;

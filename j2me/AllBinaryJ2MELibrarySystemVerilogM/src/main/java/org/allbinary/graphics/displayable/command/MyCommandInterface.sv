@@ -19,7 +19,7 @@
 // jabstract MyCommandInterface removeAllCommands_0
 static longint MyCommandInterface__sinit = 0; // jglobal
 static function longint MyCommandInterface__clinit();
-    if ((MyCommandInterface__sinit != 0)) begin
+    if (MyCommandInterface__sinit != 0) begin
         return 0;
     end
     MyCommandInterface__sinit = 1;

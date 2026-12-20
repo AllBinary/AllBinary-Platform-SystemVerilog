@@ -18,7 +18,7 @@
 // jabstract ScoreableInterfaceCompositeInterface getScoreableInterface_0
 static longint ScoreableInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint ScoreableInterfaceCompositeInterface__clinit();
-    if ((ScoreableInterfaceCompositeInterface__sinit != 0)) begin
+    if (ScoreableInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     ScoreableInterfaceCompositeInterface__sinit = 1;

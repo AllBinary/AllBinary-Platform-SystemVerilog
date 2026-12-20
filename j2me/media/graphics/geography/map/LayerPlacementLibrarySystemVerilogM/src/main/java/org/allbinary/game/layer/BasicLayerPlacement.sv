@@ -18,7 +18,7 @@
 // jfield BasicLayerPlacement layerType width height
 static longint BasicLayerPlacement__sinit = 0; // jglobal
 static function longint BasicLayerPlacement__clinit();
-    if ((BasicLayerPlacement__sinit != 0)) begin
+    if (BasicLayerPlacement__sinit != 0) begin
         return 0;
     end
     BasicLayerPlacement__sinit = 1;
@@ -33,7 +33,7 @@ static function longint BasicLayerPlacement__init_3(longint this_, longint p_lay
     longint l_width = p_width;
     longint l_height = p_height;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicLayerPlacement__initFields(this_));
@@ -47,7 +47,7 @@ static function longint BasicLayerPlacement__new_3(longint p_layerType, longint 
     begin
         longint this_ = jnew(jcid_BasicLayerPlacement, jsize_BasicLayerPlacement);
         void'(BasicLayerPlacement__init_3(this_, p_layerType, p_width, p_height));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,7 +65,7 @@ static function longint BasicLayerPlacement__m_getLayerType_0(longint this_);
     return BasicLayerPlacement__uget_layerType(this_);
     return 0;
 endfunction
-static function longint BasicLayerPlacement__m_setLayerType_1__pO(longint this_, longint p_layerType);
+static function longint BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(longint this_, longint p_layerType);
     longint l_layerType = p_layerType;
     void'(BasicLayerPlacement__uset_layerType(this_, l_layerType));
     return 0;

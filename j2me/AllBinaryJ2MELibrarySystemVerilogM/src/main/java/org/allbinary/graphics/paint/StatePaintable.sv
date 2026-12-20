@@ -17,7 +17,7 @@
 // jclass StatePaintable extends Paintable implements StateControlledInterface
 static longint StatePaintable__sinit = 0; // jglobal
 static function longint StatePaintable__clinit();
-    if ((StatePaintable__sinit != 0)) begin
+    if (StatePaintable__sinit != 0) begin
         return 0;
     end
     StatePaintable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint StatePaintable__initFields(longint this_);
 endfunction
 static function longint StatePaintable__init_0(longint this_);
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StatePaintable__initFields(this_));
@@ -40,7 +40,7 @@ static function longint StatePaintable__new_0();
     begin
         longint this_ = jnew(jcid_StatePaintable, jsize_StatePaintable);
         void'(StatePaintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

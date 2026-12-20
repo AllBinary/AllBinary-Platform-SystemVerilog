@@ -17,7 +17,7 @@
 // jclass ABHashtable extends Hashtable
 static longint ABHashtable__sinit = 0; // jglobal
 static function longint ABHashtable__clinit();
-    if ((ABHashtable__sinit != 0)) begin
+    if (ABHashtable__sinit != 0) begin
         return 0;
     end
     ABHashtable__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint ABHashtable__init_1(longint this_, longint p_initialCapacity);
     longint l_initialCapacity = p_initialCapacity;
     void'(Hashtable__init_1(this_, l_initialCapacity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABHashtable__initFields(this_));
@@ -41,7 +41,7 @@ static function longint ABHashtable__new_1(longint p_initialCapacity);
     begin
         longint this_ = jnew(jcid_ABHashtable, jsize_ABHashtable);
         void'(ABHashtable__init_1(this_, p_initialCapacity));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ static function longint ABHashtable__new_1(longint p_initialCapacity);
 endfunction
 static function longint ABHashtable__init_0(longint this_);
     void'(Hashtable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABHashtable__initFields(this_));
@@ -60,7 +60,7 @@ static function longint ABHashtable__new_0();
     begin
         longint this_ = jnew(jcid_ABHashtable, jsize_ABHashtable);
         void'(ABHashtable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

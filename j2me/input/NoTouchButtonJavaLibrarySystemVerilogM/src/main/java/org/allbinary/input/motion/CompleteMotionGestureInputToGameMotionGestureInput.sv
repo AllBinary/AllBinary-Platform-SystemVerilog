@@ -28,7 +28,7 @@ static function longint CompleteMotionGestureInputToGameMotionGestureInput__sset
     return v;
 endfunction
 static function longint CompleteMotionGestureInputToGameMotionGestureInput__clinit();
-    if ((CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0)) begin
+    if (CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0) begin
         return 0;
     end
     CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1;
@@ -38,14 +38,14 @@ static function longint CompleteMotionGestureInputToGameMotionGestureInput__clin
 endfunction
 static function longint CompleteMotionGestureInputToGameMotionGestureInput__initFields(longint this_);
     void'(CompleteMotionGestureInputToGameMotionGestureInput__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CompleteMotionGestureInputToGameMotionGestureInput__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CompleteMotionGestureInputToGameMotionGestureInput__initFields(this_);
@@ -55,7 +55,7 @@ static function longint CompleteMotionGestureInputToGameMotionGestureInput__new_
     begin
         longint this_ = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput);
         void'(CompleteMotionGestureInputToGameMotionGestureInput__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,7 +68,7 @@ static function longint CompleteMotionGestureInputToGameMotionGestureInput__s_ge
 endfunction
 static function longint CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(longint this_);
     void'(PreLogUtil__s_put_3__hSOS(jr_str("No Touch Button = No Compound Motion Gestures"), this_, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

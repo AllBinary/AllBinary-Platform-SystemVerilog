@@ -28,7 +28,7 @@ static function longint AboutPaintableFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AboutPaintableFactory__clinit();
-    if ((AboutPaintableFactory__sinit != 0)) begin
+    if (AboutPaintableFactory__sinit != 0) begin
         return 0;
     end
     AboutPaintableFactory__sinit = 1;
@@ -38,7 +38,7 @@ static function longint AboutPaintableFactory__clinit();
 endfunction
 static function longint AboutPaintableFactory__initFields(longint this_);
     void'(AboutPaintableFactory__uset_paintableArray(this_, jr_ai1(jr_newArray(1), 0, NullPaintable__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,19 +50,19 @@ static function longint AboutPaintableFactory__s_getInstance_0();
 endfunction
 static function longint AboutPaintableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AboutPaintableFactory__initFields(this_));
     begin
         longint l_INFO = jr_ai5(jr_newArray(5), 0, jr_str("Built with the"), jr_str("AllBinary Platform"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Comments or Questions:"), jr_str("support@allbinary.com"));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_DEVELOPERS = jr_ai2(jr_newArray(2), 0, jr_str("Developed By:"), jr_str("Travis Berthelot"));
-            void'(AboutPaintableFactory__uset_paintableArray(this_, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS))));
-            if ((jexc != 0)) begin
+            void'(AboutPaintableFactory__uset_paintableArray(this_, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO, l_DEVELOPERS))));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -74,7 +74,7 @@ static function longint AboutPaintableFactory__new_0();
     begin
         longint this_ = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
         void'(AboutPaintableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -38,7 +38,7 @@ static function longint ExceptionUtil__sset_PRETEND_EXCEPTION(longint v);
     return v;
 endfunction
 static function longint ExceptionUtil__clinit();
-    if ((ExceptionUtil__sinit != 0)) begin
+    if (ExceptionUtil__sinit != 0) begin
         return 0;
     end
     ExceptionUtil__sinit = 1;
@@ -49,7 +49,7 @@ static function longint ExceptionUtil__clinit();
 endfunction
 static function longint ExceptionUtil__initFields(longint this_);
     void'(ExceptionUtil__uset_NONE(this_, jr_str("No Stack Trace")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -61,7 +61,7 @@ static function longint ExceptionUtil__s_getInstance_0();
 endfunction
 static function longint ExceptionUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ExceptionUtil__initFields(this_));
@@ -72,16 +72,16 @@ static function longint ExceptionUtil__new_0();
     begin
         longint this_ = jnew(jcid_ExceptionUtil, jsize_ExceptionUtil);
         void'(ExceptionUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ExceptionUtil__m_getStackTrace_1__pO(longint this_, longint p_e);
+static function longint ExceptionUtil__m_getStackTrace_1__pO__xThrowable(longint this_, longint p_e);
     longint l_e = p_e;
     void'(jm_printStackTrace_0(l_e));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ExceptionUtil__uget_NONE(this_);

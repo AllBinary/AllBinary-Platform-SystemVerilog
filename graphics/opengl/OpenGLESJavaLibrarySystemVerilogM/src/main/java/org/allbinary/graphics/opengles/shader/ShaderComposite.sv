@@ -18,7 +18,7 @@
 // jfield ShaderComposite disableProgramShaderOpenGLProcessor requiresOpenGLVersion shaderArray shaderInitializer compositeShaderUpdater modelViewProjection colorOpenGLProcessor vertexOpenGLProcessor useProgramShaderOpenGLProcessor shaderMatrixOpenGLProcessor colorEnableVertexAttribArrayOpenGLProcessor normalEnableVertexAttribArrayOpenGLProcessor vertexEnableVertexAttribArrayOpenGLProcessor textureEnableVertexAttribArrayOpenGLProcessor colorDisableVertexAttribArrayOpenGLProcessor normalDisableVertexAttribArrayOpenGLProcessor vertexDisableVertexAttribArrayOpenGLProcessor textureDisableVertexAttribArrayOpenGLProcessor uniformLightPositionOpenGLProcessor uniformLightColorOpenGLProcessor uniformCameraPositionOpenGLProcessor uniformTextureUnitOpenGLProcessor programHandle
 static longint ShaderComposite__sinit = 0; // jglobal
 static function longint ShaderComposite__clinit();
-    if ((ShaderComposite__sinit != 0)) begin
+    if (ShaderComposite__sinit != 0) begin
         return 0;
     end
     ShaderComposite__sinit = 1;
@@ -27,59 +27,59 @@ static function longint ShaderComposite__clinit();
 endfunction
 static function longint ShaderComposite__initFields(longint this_);
     void'(ShaderComposite__uset_useProgramShaderOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_shaderMatrixOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_colorEnableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_normalEnableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_vertexEnableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_textureEnableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_colorDisableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_normalDisableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_vertexDisableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_textureDisableVertexAttribArrayOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_uniformLightPositionOpenGLProcessor(this_, NullOpenGLTextureProcessor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_uniformLightColorOpenGLProcessor(this_, NullOpenGLTextureProcessor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_uniformCameraPositionOpenGLProcessor(this_, NullOpenGLTextureProcessor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__uset_uniformTextureUnitOpenGLProcessor(this_, NullOpenGLTextureProcessor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -94,7 +94,7 @@ static function longint ShaderComposite__init_8(longint this_, longint p_require
     longint l_vertexOpenGLProcessor = p_vertexOpenGLProcessor;
     longint l_disableProgramShaderOpenGLProcessor = p_disableProgramShaderOpenGLProcessor;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderComposite__initFields(this_));
@@ -113,16 +113,16 @@ static function longint ShaderComposite__new_8(longint p_requiresOpenGLVersion, 
     begin
         longint this_ = jnew(jcid_ShaderComposite, jsize_ShaderComposite);
         void'(ShaderComposite__init_8(this_, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ShaderComposite__m_init_1__pO(longint this_, longint p_gl);
+static function longint ShaderComposite__m_init_1__pO__xGL10(longint this_, longint p_gl);
     longint l_gl = p_gl;
     void'(ShaderComposite__uset_programHandle(this_, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this_), l_gl, ShaderComposite__uget_shaderArray(this_), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

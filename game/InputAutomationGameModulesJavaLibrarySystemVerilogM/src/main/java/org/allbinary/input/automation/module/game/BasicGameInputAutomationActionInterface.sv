@@ -19,7 +19,7 @@
 // jabstract BasicGameInputAutomationActionInterface target_1
 static longint BasicGameInputAutomationActionInterface__sinit = 0; // jglobal
 static function longint BasicGameInputAutomationActionInterface__clinit();
-    if ((BasicGameInputAutomationActionInterface__sinit != 0)) begin
+    if (BasicGameInputAutomationActionInterface__sinit != 0) begin
         return 0;
     end
     BasicGameInputAutomationActionInterface__sinit = 1;

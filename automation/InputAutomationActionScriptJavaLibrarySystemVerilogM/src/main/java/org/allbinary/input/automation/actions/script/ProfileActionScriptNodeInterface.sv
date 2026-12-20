@@ -19,7 +19,7 @@
 // jabstract ProfileActionScriptNodeInterface removeCondition_1
 static longint ProfileActionScriptNodeInterface__sinit = 0; // jglobal
 static function longint ProfileActionScriptNodeInterface__clinit();
-    if ((ProfileActionScriptNodeInterface__sinit != 0)) begin
+    if (ProfileActionScriptNodeInterface__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptNodeInterface__sinit = 1;

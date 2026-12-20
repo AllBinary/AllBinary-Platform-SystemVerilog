@@ -27,7 +27,7 @@ static function longint ValidatorBase__sset_instance(longint v);
     return v;
 endfunction
 static function longint ValidatorBase__clinit();
-    if ((ValidatorBase__sinit != 0)) begin
+    if (ValidatorBase__sinit != 0) begin
         return 0;
     end
     ValidatorBase__sinit = 1;
@@ -45,7 +45,7 @@ static function longint ValidatorBase__s_getInstance_0();
 endfunction
 static function longint ValidatorBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ValidatorBase__initFields(this_));
@@ -56,7 +56,7 @@ static function longint ValidatorBase__new_0();
     begin
         longint this_ = jnew(jcid_ValidatorBase, jsize_ValidatorBase);
         void'(ValidatorBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

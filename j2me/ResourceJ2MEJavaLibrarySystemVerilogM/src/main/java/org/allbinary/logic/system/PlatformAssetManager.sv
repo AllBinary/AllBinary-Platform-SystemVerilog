@@ -27,7 +27,7 @@ static function longint PlatformAssetManager__sset_instance(longint v);
     return v;
 endfunction
 static function longint PlatformAssetManager__clinit();
-    if ((PlatformAssetManager__sinit != 0)) begin
+    if (PlatformAssetManager__sinit != 0) begin
         return 0;
     end
     PlatformAssetManager__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PlatformAssetManager__initFields(longint this_);
 endfunction
 static function longint PlatformAssetManager__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformAssetManager__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PlatformAssetManager__new_0();
     begin
         longint this_ = jnew(jcid_PlatformAssetManager, jsize_PlatformAssetManager);
         void'(PlatformAssetManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -64,12 +64,12 @@ endfunction
 static function longint PlatformAssetManager__m_getResourceAsStream_1__pS(longint this_, longint p_resource);
     longint l_resource = p_resource;
     longint l_resourceUtil = ResourceUtil__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_inputStream;

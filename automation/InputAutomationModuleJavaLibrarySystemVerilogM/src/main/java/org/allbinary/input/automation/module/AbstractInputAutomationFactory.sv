@@ -18,7 +18,7 @@
 // jfield AbstractInputAutomationFactory name jPanel helpSet
 static longint AbstractInputAutomationFactory__sinit = 0; // jglobal
 static function longint AbstractInputAutomationFactory__clinit();
-    if ((AbstractInputAutomationFactory__sinit != 0)) begin
+    if (AbstractInputAutomationFactory__sinit != 0) begin
         return 0;
     end
     AbstractInputAutomationFactory__sinit = 1;
@@ -33,7 +33,7 @@ static function longint AbstractInputAutomationFactory__init_3(longint this_, lo
     longint l_jPanel = p_jPanel;
     longint l_helpSet = p_helpSet;
     void'(InputAutomationModuleFactoryInterface__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbstractInputAutomationFactory__initFields(this_));
@@ -47,7 +47,7 @@ static function longint AbstractInputAutomationFactory__new_3(longint p_name, lo
     begin
         longint this_ = jnew(jcid_AbstractInputAutomationFactory, jsize_AbstractInputAutomationFactory);
         void'(AbstractInputAutomationFactory__init_3(this_, p_name, p_jPanel, p_helpSet));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -57,7 +57,7 @@ static function longint AbstractInputAutomationFactory__init_2(longint this_, lo
     longint l_name = p_name;
     longint l_jPanel = p_jPanel;
     void'(InputAutomationModuleFactoryInterface__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbstractInputAutomationFactory__initFields(this_));
@@ -65,11 +65,11 @@ static function longint AbstractInputAutomationFactory__init_2(longint this_, lo
     void'(AbstractInputAutomationFactory__uset_jPanel(this_, l_jPanel));
     begin
         longint l_url = jm_getResource_1__hS(jr_classNameOf(this_), jr_str("/help/Help.hs"));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(AbstractInputAutomationFactory__uset_helpSet(this_, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url)));
-        if ((jexc != 0)) begin
+        void'(AbstractInputAutomationFactory__uset_helpSet(this_, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url)));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -80,7 +80,7 @@ static function longint AbstractInputAutomationFactory__new_2(longint p_name, lo
     begin
         longint this_ = jnew(jcid_AbstractInputAutomationFactory, jsize_AbstractInputAutomationFactory);
         void'(AbstractInputAutomationFactory__init_2(this_, p_name, p_jPanel));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

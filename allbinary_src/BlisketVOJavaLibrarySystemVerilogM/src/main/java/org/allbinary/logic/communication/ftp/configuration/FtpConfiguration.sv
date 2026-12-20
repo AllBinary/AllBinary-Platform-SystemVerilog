@@ -18,7 +18,7 @@
 // jfield FtpConfiguration ftpServer ftpPath ftpUserName ftpPassword
 static longint FtpConfiguration__sinit = 0; // jglobal
 static function longint FtpConfiguration__clinit();
-    if ((FtpConfiguration__sinit != 0)) begin
+    if (FtpConfiguration__sinit != 0) begin
         return 0;
     end
     FtpConfiguration__sinit = 1;
@@ -30,7 +30,7 @@ static function longint FtpConfiguration__initFields(longint this_);
 endfunction
 static function longint FtpConfiguration__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FtpConfiguration__initFields(this_));
@@ -41,7 +41,7 @@ static function longint FtpConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_FtpConfiguration, jsize_FtpConfiguration);
         void'(FtpConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,24 +50,24 @@ endfunction
 static function longint FtpConfiguration__init_1(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FtpConfiguration__initFields(this_));
     void'(FtpConfiguration__uset_ftpServer(this_, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_SERVER())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FtpConfiguration__uset_ftpPath(this_, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PATH())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FtpConfiguration__uset_ftpUserName(this_, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_USERNAME())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FtpConfiguration__uset_ftpPassword(this_, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PASSWORD())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -77,7 +77,7 @@ static function longint FtpConfiguration__new_1(longint p_hashMap);
     begin
         longint this_ = jnew(jcid_FtpConfiguration, jsize_FtpConfiguration);
         void'(FtpConfiguration__init_1(this_, p_hashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

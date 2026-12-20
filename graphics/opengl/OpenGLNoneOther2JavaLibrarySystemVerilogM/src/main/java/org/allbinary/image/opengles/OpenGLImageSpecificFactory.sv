@@ -28,7 +28,7 @@ static function longint OpenGLImageSpecificFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLImageSpecificFactory__clinit();
-    if ((OpenGLImageSpecificFactory__sinit != 0)) begin
+    if (OpenGLImageSpecificFactory__sinit != 0) begin
         return 0;
     end
     OpenGLImageSpecificFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint OpenGLImageSpecificFactory__clinit();
 endfunction
 static function longint OpenGLImageSpecificFactory__initFields(longint this_);
     void'(OpenGLImageSpecificFactory__uset_updating(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OpenGLImageSpecificFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLImageSpecificFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint OpenGLImageSpecificFactory__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLImageSpecificFactory, jsize_OpenGLImageSpecificFactory);
         void'(OpenGLImageSpecificFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

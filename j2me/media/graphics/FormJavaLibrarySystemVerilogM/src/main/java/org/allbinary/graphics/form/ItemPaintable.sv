@@ -17,7 +17,7 @@
 // jclass ItemPaintable extends Object
 static longint ItemPaintable__sinit = 0; // jglobal
 static function longint ItemPaintable__clinit();
-    if ((ItemPaintable__sinit != 0)) begin
+    if (ItemPaintable__sinit != 0) begin
         return 0;
     end
     ItemPaintable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ItemPaintable__initFields(longint this_);
 endfunction
 static function longint ItemPaintable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ItemPaintable__initFields(this_);
@@ -39,13 +39,13 @@ static function longint ItemPaintable__new_0();
     begin
         longint this_ = jnew(jcid_ItemPaintable, jsize_ItemPaintable);
         void'(ItemPaintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ItemPaintable__m_paint_4__pOIII(longint this_, longint p_graphics, longint p_currentIndex, longint p_x, longint p_y);
+static function longint ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(longint this_, longint p_graphics, longint p_currentIndex, longint p_x, longint p_y);
     longint l_graphics = p_graphics;
     longint l_currentIndex = p_currentIndex;
     longint l_x = p_x;

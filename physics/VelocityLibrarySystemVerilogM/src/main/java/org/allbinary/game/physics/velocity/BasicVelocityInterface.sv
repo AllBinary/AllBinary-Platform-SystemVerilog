@@ -29,7 +29,7 @@
 // jabstract BasicVelocityInterface addVelocityi_3
 static longint BasicVelocityInterface__sinit = 0; // jglobal
 static function longint BasicVelocityInterface__clinit();
-    if ((BasicVelocityInterface__sinit != 0)) begin
+    if (BasicVelocityInterface__sinit != 0) begin
         return 0;
     end
     BasicVelocityInterface__sinit = 1;

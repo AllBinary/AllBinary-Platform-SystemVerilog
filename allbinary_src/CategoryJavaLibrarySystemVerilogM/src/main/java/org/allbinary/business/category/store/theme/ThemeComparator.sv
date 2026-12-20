@@ -17,7 +17,7 @@
 // jclass ThemeComparator extends Object implements Comparator
 static longint ThemeComparator__sinit = 0; // jglobal
 static function longint ThemeComparator__clinit();
-    if ((ThemeComparator__sinit != 0)) begin
+    if (ThemeComparator__sinit != 0) begin
         return 0;
     end
     ThemeComparator__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ThemeComparator__initFields(longint this_);
 endfunction
 static function longint ThemeComparator__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThemeComparator__initFields(this_));
@@ -40,13 +40,13 @@ static function longint ThemeComparator__new_0();
     begin
         longint this_ = jnew(jcid_ThemeComparator, jsize_ThemeComparator);
         void'(ThemeComparator__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ThemeComparator__m_compare_2__pOO(longint this_, longint p_anyType, longint p_object2);
+static function longint ThemeComparator__m_compare_2__pOO__xAny_Any(longint this_, longint p_anyType, longint p_object2);
     longint l_anyType = p_anyType;
     longint l_object2 = p_object2;
     longint l_string = l_anyType;

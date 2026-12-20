@@ -27,7 +27,7 @@ static function longint ABSystemWrapper__sset_instance(longint v);
     return v;
 endfunction
 static function longint ABSystemWrapper__clinit();
-    if ((ABSystemWrapper__sinit != 0)) begin
+    if (ABSystemWrapper__sinit != 0) begin
         return 0;
     end
     ABSystemWrapper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ABSystemWrapper__initFields(longint this_);
 endfunction
 static function longint ABSystemWrapper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABSystemWrapper__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ABSystemWrapper__new_0();
     begin
         longint this_ = jnew(jcid_ABSystemWrapper, jsize_ABSystemWrapper);
         void'(ABSystemWrapper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,14 +61,14 @@ static function longint ABSystemWrapper__s_getInstance_0();
     return ABSystemWrapper__sget_instance();
     return 0;
 endfunction
-static function longint ABSystemWrapper__m_arraycopy_5__pOIOII(longint this_, longint p_src, longint p_srcPos, longint p_dest, longint p_destPos, longint p_length);
+static function longint ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(longint this_, longint p_src, longint p_srcPos, longint p_dest, longint p_destPos, longint p_length);
     longint l_src = p_src;
     longint l_srcPos = p_srcPos;
     longint l_dest = p_dest;
     longint l_destPos = p_destPos;
     longint l_length = p_length;
     void'(jr_arraycopy(l_src, l_srcPos, l_dest, l_destPos, l_length));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

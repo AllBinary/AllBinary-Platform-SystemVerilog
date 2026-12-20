@@ -29,7 +29,7 @@
 // jabstract TransformInfoObjectConfigInterface toString_0
 static longint TransformInfoObjectConfigInterface__sinit = 0; // jglobal
 static function longint TransformInfoObjectConfigInterface__clinit();
-    if ((TransformInfoObjectConfigInterface__sinit != 0)) begin
+    if (TransformInfoObjectConfigInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoObjectConfigInterface__sinit = 1;

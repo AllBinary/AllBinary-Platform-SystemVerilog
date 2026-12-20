@@ -28,7 +28,7 @@ static function longint Life__sset_NO_LIFE(longint v);
     return v;
 endfunction
 static function longint Life__clinit();
-    if ((Life__sinit != 0)) begin
+    if (Life__sinit != 0) begin
         return 0;
     end
     Life__sinit = 1;
@@ -45,15 +45,15 @@ static function longint Life__s_createLife_0();
         return Life__new_2(jr_i16(0), jr_i16(0));
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jthrow(RuntimeException__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,14 +62,14 @@ static function longint Life__init_2(longint this_, longint p_lives, longint p_m
     longint l_lives = p_lives;
     longint l_maxlives = p_maxlives;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Life__initFields(this_));
     void'(Life__uset_maxlives(this_, l_maxlives));
-    if (jt(jb((l_lives > Life__uget_maxlives(this_))))) begin
+    if (jt(jb(l_lives > Life__uget_maxlives(this_)))) begin
         void'(jthrow(Exception__new_1(jr_str("To Many Lives"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -82,7 +82,7 @@ static function longint Life__new_2(longint p_lives, longint p_maxlives);
     begin
         longint this_ = jnew(jcid_Life, jsize_Life);
         void'(Life__init_2(this_, p_lives, p_maxlives));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -104,11 +104,11 @@ endfunction
 static function longint Life__m_add_1__pI(longint this_, longint p_lives);
     longint l_lives = p_lives;
     if (jt(jnot(jm_reachedLimit_0(this_)))) begin
-        if (jt(jb((ji((Life__uget_lives(this_) + l_lives)) <= jm_getMaxlives_0(this_))))) begin
-            void'(Life__uset_lives(this_, jr_i16((ji((Life__uget_lives(this_) + l_lives))))));
+        if (jt(jb(ji(Life__uget_lives(this_) + l_lives) <= jm_getMaxlives_0(this_)))) begin
+            void'(Life__uset_lives(this_, jr_i16((ji(Life__uget_lives(this_) + l_lives)))));
         end else begin
             void'(Life__uset_lives(this_, jm_getMaxlives_0(this_)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -116,7 +116,7 @@ static function longint Life__m_add_1__pI(longint this_, longint p_lives);
     return 0;
 endfunction
 static function longint Life__m_isAlive_0(longint this_);
-    if (jt(jb((Life__uget_lives(this_) <= 0)))) begin
+    if (jt(jb(Life__uget_lives(this_) <= 0))) begin
         return 0;
     end else begin
         return 1;
@@ -128,7 +128,7 @@ static function longint Life__m_getMaxlives_0(longint this_);
     return 0;
 endfunction
 static function longint Life__m_reachedLimit_0(longint this_);
-    if (jt(jb((jt(jb((Life__uget_lives(this_) > Life__uget_maxlives(this_)))) || jt(jb((Life__uget_lives(this_) < 0))))))) begin
+    if (jt(jb(jt(jb(Life__uget_lives(this_) > Life__uget_maxlives(this_))) || jt(jb(Life__uget_lives(this_) < 0))))) begin
         return 1;
     end else begin
         return 0;
@@ -138,8 +138,8 @@ endfunction
 static function longint Life__m_deaths_1__pI(longint this_, longint p_lives);
     longint l_lives = p_lives;
     if (jt(jnot(jm_reachedLimit_0(this_)))) begin
-        if (jt(jb((ji((Life__uget_lives(this_) - l_lives)) >= 0)))) begin
-            void'(Life__uset_lives(this_, jr_i16((ji((Life__uget_lives(this_) - l_lives))))));
+        if (jt(jb(ji(Life__uget_lives(this_) - l_lives) >= 0))) begin
+            void'(Life__uset_lives(this_, jr_i16((ji(Life__uget_lives(this_) - l_lives)))));
         end else begin
             void'(Life__uset_lives(this_, 0));
         end

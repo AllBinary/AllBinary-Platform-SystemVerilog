@@ -21,7 +21,7 @@
 // jabstract TransformInterface view_0
 static longint TransformInterface__sinit = 0; // jglobal
 static function longint TransformInterface__clinit();
-    if ((TransformInterface__sinit != 0)) begin
+    if (TransformInterface__sinit != 0) begin
         return 0;
     end
     TransformInterface__sinit = 1;

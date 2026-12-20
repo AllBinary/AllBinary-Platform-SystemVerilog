@@ -19,7 +19,7 @@
 // jabstract PaintableInterface paintThreed_1
 static longint PaintableInterface__sinit = 0; // jglobal
 static function longint PaintableInterface__clinit();
-    if ((PaintableInterface__sinit != 0)) begin
+    if (PaintableInterface__sinit != 0) begin
         return 0;
     end
     PaintableInterface__sinit = 1;

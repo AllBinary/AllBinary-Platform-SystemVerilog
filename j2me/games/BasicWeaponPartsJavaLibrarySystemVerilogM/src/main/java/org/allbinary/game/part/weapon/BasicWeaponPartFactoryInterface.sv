@@ -18,7 +18,7 @@
 // jabstract BasicWeaponPartFactoryInterface getInstance_0
 static longint BasicWeaponPartFactoryInterface__sinit = 0; // jglobal
 static function longint BasicWeaponPartFactoryInterface__clinit();
-    if ((BasicWeaponPartFactoryInterface__sinit != 0)) begin
+    if (BasicWeaponPartFactoryInterface__sinit != 0) begin
         return 0;
     end
     BasicWeaponPartFactoryInterface__sinit = 1;

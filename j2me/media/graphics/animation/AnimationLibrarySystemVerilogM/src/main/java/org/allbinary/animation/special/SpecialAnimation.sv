@@ -27,7 +27,7 @@ static function longint SpecialAnimation__sset_NULL_SPECIAL_ANIMATION(longint v)
     return v;
 endfunction
 static function longint SpecialAnimation__clinit();
-    if ((SpecialAnimation__sinit != 0)) begin
+    if (SpecialAnimation__sinit != 0) begin
         return 0;
     end
     SpecialAnimation__sinit = 1;
@@ -46,7 +46,7 @@ endfunction
 static function longint SpecialAnimation__init_1(longint this_, longint p_animationBehavior);
     longint l_animationBehavior = p_animationBehavior;
     void'(IndexedAnimation__init_1(this_, l_animationBehavior));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialAnimation__initFields(this_));
@@ -57,7 +57,7 @@ static function longint SpecialAnimation__new_1(longint p_animationBehavior);
     begin
         longint this_ = jnew(jcid_SpecialAnimation, jsize_SpecialAnimation);
         void'(SpecialAnimation__init_1(this_, p_animationBehavior));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,7 +65,7 @@ static function longint SpecialAnimation__new_1(longint p_animationBehavior);
 endfunction
 static function longint SpecialAnimation__m_nextFrame_0(longint this_);
     longint l_indexedAnimationBehavior = (SpecialAnimation__uget_animationBehaviorP(this_));
-    void'(jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1))));
+    void'(jsetf_loopIndex(l_indexedAnimationBehavior, ji(jgetf_loopIndex(l_indexedAnimationBehavior) + 1)));
     return 0;
 endfunction
 static function longint SpecialAnimation__m_setLastFrame_0(longint this_);

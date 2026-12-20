@@ -18,7 +18,7 @@
 // jfield ImageComparisonResultFrameCacheable frame imageComparisonResult
 static longint ImageComparisonResultFrameCacheable__sinit = 0; // jglobal
 static function longint ImageComparisonResultFrameCacheable__clinit();
-    if ((ImageComparisonResultFrameCacheable__sinit != 0)) begin
+    if (ImageComparisonResultFrameCacheable__sinit != 0) begin
         return 0;
     end
     ImageComparisonResultFrameCacheable__sinit = 1;
@@ -32,12 +32,12 @@ static function longint ImageComparisonResultFrameCacheable__init_2(longint this
     longint l_imageComparisonResult = p_imageComparisonResult;
     longint l_frame = p_frame;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResultFrameCacheable__initFields(this_));
-    void'(jm_setImageComparisonResult_1__hO(this_, l_imageComparisonResult));
-    if ((jexc != 0)) begin
+    void'(jm_setImageComparisonResult_1__hO__xImageComparisonResult(this_, l_imageComparisonResult));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResultFrameCacheable__uset_frame(this_, l_frame));
@@ -48,7 +48,7 @@ static function longint ImageComparisonResultFrameCacheable__new_2(longint p_ima
     begin
         longint this_ = jnew(jcid_ImageComparisonResultFrameCacheable, jsize_ImageComparisonResultFrameCacheable);
         void'(ImageComparisonResultFrameCacheable__init_2(this_, p_imageComparisonResult, p_frame));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,7 +62,7 @@ static function longint ImageComparisonResultFrameCacheable__m_getFrame_0(longin
     return ImageComparisonResultFrameCacheable__uget_frame(this_);
     return 0;
 endfunction
-static function longint ImageComparisonResultFrameCacheable__m_setFrame_1__pO(longint this_, longint p_frame);
+static function longint ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong(longint this_, longint p_frame);
     longint l_frame = p_frame;
     void'(ImageComparisonResultFrameCacheable__uset_frame(this_, l_frame));
     return 0;
@@ -71,26 +71,26 @@ static function longint ImageComparisonResultFrameCacheable__m_getImageCompariso
     return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this_);
     return 0;
 endfunction
-static function longint ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(longint this_, longint p_imageComparisonResult);
+static function longint ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult(longint this_, longint p_imageComparisonResult);
     longint l_imageComparisonResult = p_imageComparisonResult;
     void'(ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this_, l_imageComparisonResult));
     return 0;
 endfunction
 static function longint ImageComparisonResultFrameCacheable__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" Frame: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

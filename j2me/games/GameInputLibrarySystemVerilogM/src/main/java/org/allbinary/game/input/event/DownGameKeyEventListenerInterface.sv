@@ -18,7 +18,7 @@
 // jabstract DownGameKeyEventListenerInterface onDownGameKeyEvent_1
 static longint DownGameKeyEventListenerInterface__sinit = 0; // jglobal
 static function longint DownGameKeyEventListenerInterface__clinit();
-    if ((DownGameKeyEventListenerInterface__sinit != 0)) begin
+    if (DownGameKeyEventListenerInterface__sinit != 0) begin
         return 0;
     end
     DownGameKeyEventListenerInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jabstract PaymentProcessorInterface process_0
 static longint PaymentProcessorInterface__sinit = 0; // jglobal
 static function longint PaymentProcessorInterface__clinit();
-    if ((PaymentProcessorInterface__sinit != 0)) begin
+    if (PaymentProcessorInterface__sinit != 0) begin
         return 0;
     end
     PaymentProcessorInterface__sinit = 1;

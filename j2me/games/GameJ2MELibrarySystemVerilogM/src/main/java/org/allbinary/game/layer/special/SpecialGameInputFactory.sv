@@ -27,7 +27,7 @@ static function longint SpecialGameInputFactory__sset_NO_SPECIAL_GAME_INPUT(long
     return v;
 endfunction
 static function longint SpecialGameInputFactory__clinit();
-    if ((SpecialGameInputFactory__sinit != 0)) begin
+    if (SpecialGameInputFactory__sinit != 0) begin
         return 0;
     end
     SpecialGameInputFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SpecialGameInputFactory__initFields(longint this_);
 endfunction
 static function longint SpecialGameInputFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SpecialGameInputFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SpecialGameInputFactory__new_0();
     begin
         longint this_ = jnew(jcid_SpecialGameInputFactory, jsize_SpecialGameInputFactory);
         void'(SpecialGameInputFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

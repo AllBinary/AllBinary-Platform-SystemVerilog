@@ -17,7 +17,7 @@
 // jclass ToDomHelper extends Object
 static longint ToDomHelper__sinit = 0; // jglobal
 static function longint ToDomHelper__clinit();
-    if ((ToDomHelper__sinit != 0)) begin
+    if (ToDomHelper__sinit != 0) begin
         return 0;
     end
     ToDomHelper__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ToDomHelper__initFields(longint this_);
 endfunction
 static function longint ToDomHelper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToDomHelper__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ToDomHelper__new_0();
     begin
         longint this_ = jnew(jcid_ToDomHelper, jsize_ToDomHelper);
         void'(ToDomHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,9 +50,9 @@ static function longint ToDomHelper__s_convertNull_1__pS(longint p_value);
     void'(ToDomHelper__clinit());
     begin
         longint l_value = p_value;
-        if (jt(jb((l_value == 0)))) begin
+        if (jt(jb(l_value == 0))) begin
             l_value = jgetf_NULL_STRING(StringUtil__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

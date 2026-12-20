@@ -28,7 +28,7 @@ static function longint PickedUpLayerTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PickedUpLayerTypeFactory__clinit();
-    if ((PickedUpLayerTypeFactory__sinit != 0)) begin
+    if (PickedUpLayerTypeFactory__sinit != 0) begin
         return 0;
     end
     PickedUpLayerTypeFactory__sinit = 1;
@@ -38,50 +38,50 @@ static function longint PickedUpLayerTypeFactory__clinit();
 endfunction
 static function longint PickedUpLayerTypeFactory__initFields(longint this_);
     void'(PickedUpLayerTypeFactory__uset_NONE(this_, PickedUpLayerType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_BEAM(this_, PickedUpLayerType__new_1(jr_str("BEAM"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_MINE(this_, PickedUpLayerType__new_1(jr_str("MINE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_PROJECTILE(this_, PickedUpLayerType__new_1(jr_str("PROJECTILE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_ENHANCEMENT(this_, PickedUpLayerType__new_1(jr_str("Enhancement"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_MORPH(this_, PickedUpLayerType__new_1(jr_str("Morph"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_PART(this_, PickedUpLayerType__new_1(jr_str("Part"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_HEAL(this_, PickedUpLayerType__new_1(jr_str("Heal"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_LIFE(this_, PickedUpLayerType__new_1(jr_str("Life"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerTypeFactory__uset_POINTS(this_, PickedUpLayerType__new_1(jr_str("Points"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PickedUpLayerTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PickedUpLayerTypeFactory__initFields(this_);
@@ -91,7 +91,7 @@ static function longint PickedUpLayerTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_PickedUpLayerTypeFactory, jsize_PickedUpLayerTypeFactory);
         void'(PickedUpLayerTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

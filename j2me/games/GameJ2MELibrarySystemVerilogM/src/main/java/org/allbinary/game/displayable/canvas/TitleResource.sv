@@ -27,7 +27,7 @@ static function longint TitleResource__sset_RESOURCE_TITLE(longint v);
     return v;
 endfunction
 static function longint TitleResource__clinit();
-    if ((TitleResource__sinit != 0)) begin
+    if (TitleResource__sinit != 0) begin
         return 0;
     end
     TitleResource__sinit = 1;
@@ -40,7 +40,7 @@ static function longint TitleResource__initFields(longint this_);
 endfunction
 static function longint TitleResource__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TitleResource__initFields(this_);
@@ -50,7 +50,7 @@ static function longint TitleResource__new_0();
     begin
         longint this_ = jnew(jcid_TitleResource, jsize_TitleResource);
         void'(TitleResource__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

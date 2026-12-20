@@ -18,7 +18,7 @@
 // jfield Grid grid isGridOn isGridPossible zoom isChanged
 static longint Grid__sinit = 0; // jglobal
 static function longint Grid__clinit();
-    if ((Grid__sinit != 0)) begin
+    if (Grid__sinit != 0) begin
         return 0;
     end
     Grid__sinit = 1;
@@ -27,26 +27,26 @@ static function longint Grid__clinit();
 endfunction
 static function longint Grid__initFields(longint this_);
     void'(Grid__uset_isGridOn(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Grid__uset_isGridPossible(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Grid__uset_zoom(this_, 3));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Grid__uset_isChanged(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint Grid__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Grid__initFields(this_));
@@ -57,7 +57,7 @@ static function longint Grid__new_0();
     begin
         longint this_ = jnew(jcid_Grid, jsize_Grid);
         void'(Grid__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,18 +66,18 @@ endfunction
 static function longint Grid__init_1(longint this_, longint p_grid);
     longint l_grid = p_grid;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Grid__initFields(this_));
     void'(Grid__uset_grid(this_, jgetf_grid(l_grid)));
     void'(jm_showGrid_1__hU(this_, jgetf_isGridOn(l_grid)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Grid__uset_isGridPossible(this_, jgetf_isGridPossible(l_grid)));
     void'(jm_setZoom_1__hI(this_, jm_getZoom_0(l_grid)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -87,7 +87,7 @@ static function longint Grid__new_1(longint p_grid);
     begin
         longint this_ = jnew(jcid_Grid, jsize_Grid);
         void'(Grid__init_1(this_, p_grid));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -117,7 +117,7 @@ endfunction
 static function longint Grid__m_setZoom_1__pI(longint this_, longint p_zoom);
     longint l_zoom = p_zoom;
     void'(Grid__uset_zoom(this_, l_zoom));
-    if (jt(jb((Grid__uget_zoom(this_) < 1)))) begin
+    if (jt(jb(Grid__uget_zoom(this_) < 1))) begin
         l_zoom = 1;
     end
     void'(Grid__uset_isChanged(this_, 1));

@@ -28,7 +28,7 @@ static function longint ThirdPartyMessageFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ThirdPartyMessageFactory__clinit();
-    if ((ThirdPartyMessageFactory__sinit != 0)) begin
+    if (ThirdPartyMessageFactory__sinit != 0) begin
         return 0;
     end
     ThirdPartyMessageFactory__sinit = 1;
@@ -38,22 +38,22 @@ static function longint ThirdPartyMessageFactory__clinit();
 endfunction
 static function longint ThirdPartyMessageFactory__initFields(longint this_);
     void'(ThirdPartyMessageFactory__uset_AUTHORIZED(this_, jr_str("Authorized")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThirdPartyMessageFactory__uset_NOT_AUTHORIZED(this_, jr_str("Not Authorized")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThirdPartyMessageFactory__uset_LINKAGE_ERROR(this_, jr_str("Linkage Error")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ThirdPartyMessageFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ThirdPartyMessageFactory__initFields(this_);
@@ -63,7 +63,7 @@ static function longint ThirdPartyMessageFactory__new_0();
     begin
         longint this_ = jnew(jcid_ThirdPartyMessageFactory, jsize_ThirdPartyMessageFactory);
         void'(ThirdPartyMessageFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

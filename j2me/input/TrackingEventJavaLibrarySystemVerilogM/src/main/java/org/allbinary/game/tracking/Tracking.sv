@@ -17,7 +17,7 @@
 // jclass Tracking extends Object
 static longint Tracking__sinit = 0; // jglobal
 static function longint Tracking__clinit();
-    if ((Tracking__sinit != 0)) begin
+    if (Tracking__sinit != 0) begin
         return 0;
     end
     Tracking__sinit = 1;
@@ -29,7 +29,7 @@ static function longint Tracking__initFields(longint this_);
 endfunction
 static function longint Tracking__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Tracking__initFields(this_));
@@ -40,13 +40,13 @@ static function longint Tracking__new_0();
     begin
         longint this_ = jnew(jcid_Tracking, jsize_Tracking);
         void'(Tracking__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint Tracking__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint Tracking__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

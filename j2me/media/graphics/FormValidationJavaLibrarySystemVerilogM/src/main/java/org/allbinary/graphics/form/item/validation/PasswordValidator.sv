@@ -17,7 +17,7 @@
 // jclass PasswordValidator extends TextFieldItemValidator
 static longint PasswordValidator__sinit = 0; // jglobal
 static function longint PasswordValidator__clinit();
-    if ((PasswordValidator__sinit != 0)) begin
+    if (PasswordValidator__sinit != 0) begin
         return 0;
     end
     PasswordValidator__sinit = 1;
@@ -33,7 +33,7 @@ static function longint PasswordValidator__init_4(longint this_, longint p_textF
     longint l_max = p_max;
     longint l_allowOnEmpty = p_allowOnEmpty;
     void'(TextFieldItemValidator__init_4(this_, l_textFieldItem, l_min, l_max, l_allowOnEmpty));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PasswordValidator__initFields(this_));
@@ -44,7 +44,7 @@ static function longint PasswordValidator__new_4(longint p_textFieldItem, longin
     begin
         longint this_ = jnew(jcid_PasswordValidator, jsize_PasswordValidator);
         void'(PasswordValidator__init_4(this_, p_textFieldItem, p_min, p_max, p_allowOnEmpty));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

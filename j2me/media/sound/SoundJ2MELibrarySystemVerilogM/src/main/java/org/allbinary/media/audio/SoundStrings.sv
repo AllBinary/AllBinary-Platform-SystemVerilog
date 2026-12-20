@@ -28,7 +28,7 @@ static function longint SoundStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint SoundStrings__clinit();
-    if ((SoundStrings__sinit != 0)) begin
+    if (SoundStrings__sinit != 0) begin
         return 0;
     end
     SoundStrings__sinit = 1;
@@ -38,34 +38,34 @@ static function longint SoundStrings__clinit();
 endfunction
 static function longint SoundStrings__initFields(longint this_);
     void'(SoundStrings__uset_STOP_ALL(this_, jr_str("stopAll")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SoundStrings__uset_CLOSE_ALL(this_, jr_str("closeAll")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SoundStrings__uset_SOUND(this_, jr_str(" Sound: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SoundStrings__uset_INIT_SOUND(this_, jr_str("Initializing Sound: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SoundStrings__uset_STOPPING_SOUND(this_, jr_str("Stopping Sound: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SoundStrings__uset_CLOSING_SOUND(this_, jr_str("Closing Sound: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SoundStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SoundStrings__initFields(this_);
@@ -75,7 +75,7 @@ static function longint SoundStrings__new_0();
     begin
         longint this_ = jnew(jcid_SoundStrings, jsize_SoundStrings);
         void'(SoundStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

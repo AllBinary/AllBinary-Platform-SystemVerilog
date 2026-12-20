@@ -67,7 +67,7 @@ static function longint DisplayInBrowserContraintsData__sset_MOUNTABLELINK(longi
     return v;
 endfunction
 static function longint DisplayInBrowserContraintsData__clinit();
-    if ((DisplayInBrowserContraintsData__sinit != 0)) begin
+    if (DisplayInBrowserContraintsData__sinit != 0) begin
         return 0;
     end
     DisplayInBrowserContraintsData__sinit = 1;
@@ -84,7 +84,7 @@ static function longint DisplayInBrowserContraintsData__initFields(longint this_
 endfunction
 static function longint DisplayInBrowserContraintsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DisplayInBrowserContraintsData__initFields(this_));
@@ -95,7 +95,7 @@ static function longint DisplayInBrowserContraintsData__new_0();
     begin
         longint this_ = jnew(jcid_DisplayInBrowserContraintsData, jsize_DisplayInBrowserContraintsData);
         void'(DisplayInBrowserContraintsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

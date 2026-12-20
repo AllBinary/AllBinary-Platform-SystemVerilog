@@ -28,7 +28,7 @@ static function longint PersistanceStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint PersistanceStrings__clinit();
-    if ((PersistanceStrings__sinit != 0)) begin
+    if (PersistanceStrings__sinit != 0) begin
         return 0;
     end
     PersistanceStrings__sinit = 1;
@@ -38,54 +38,54 @@ static function longint PersistanceStrings__clinit();
 endfunction
 static function longint PersistanceStrings__initFields(longint this_);
     void'(PersistanceStrings__uset_SAVING(this_, jr_str("Saving: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_NUMBER_OF_RECORDS(this_, jr_str("Number of records: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_LOADING_ID(this_, jr_str("Loading data with id: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_LOAD_ALL(this_, jr_str("loadAll")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_DELETING_WITH_ID(this_, jr_str("Deleting data with id: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_CLOSING_RECORDSTORE(this_, jr_str("Closing RecordStore")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_NOT_SAVING(this_, jr_str("Not Saving: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_ERROR_LOADING(this_, jr_str("Error Loading gameActionInput: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_ERROR_LOADING_ID(this_, jr_str("Error Loading id: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_ID(this_, jr_str(" id: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PersistanceStrings__uset_GAME_ACTION_INPUT(this_, jr_str(" GameActionInput: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PersistanceStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PersistanceStrings__initFields(this_);
@@ -95,7 +95,7 @@ static function longint PersistanceStrings__new_0();
     begin
         longint this_ = jnew(jcid_PersistanceStrings, jsize_PersistanceStrings);
         void'(PersistanceStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

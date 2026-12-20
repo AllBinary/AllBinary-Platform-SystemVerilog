@@ -27,7 +27,7 @@ static function longint DisplaysUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint DisplaysUtil__clinit();
-    if ((DisplaysUtil__sinit != 0)) begin
+    if (DisplaysUtil__sinit != 0) begin
         return 0;
     end
     DisplaysUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint DisplaysUtil__initFields(longint this_);
 endfunction
 static function longint DisplaysUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DisplaysUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint DisplaysUtil__new_0();
     begin
         longint this_ = jnew(jcid_DisplaysUtil, jsize_DisplaysUtil);
         void'(DisplaysUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,7 +63,7 @@ static function longint DisplaysUtil__s_getInstance_0();
 endfunction
 static function longint DisplaysUtil__m_getPrimaryScreenSize_0(longint this_);
     longint l_dimension = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension));
@@ -71,12 +71,12 @@ static function longint DisplaysUtil__m_getPrimaryScreenSize_0(longint this_);
 endfunction
 static function longint DisplaysUtil__m_getScreenSizesAsRectangleArray_0(longint this_);
     longint l_graphicsEnvironment = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_graphicsDeviceArray = jm_getScreenDevices_0(l_graphicsEnvironment);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
@@ -85,39 +85,39 @@ static function longint DisplaysUtil__m_getScreenSizesAsRectangleArray_0(longint
             longint l_rectangle = 0;
             longint l_size = jr_alen(l_graphicsDeviceArray);
             longint l_rectangleArray = jr_newArray(l_size);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_index = 0;
-                bit jfirst_N67116 = 1'b1;
+                bit jfirst_N67128 = 1'b1;
                 while (1) begin
-                    if ((!jfirst_N67116)) begin
-                        l_index = ji((l_index + 1));
+                    if (!jfirst_N67128) begin
+                        l_index = ji(l_index + 1);
                     end
-                    jfirst_N67116 = 1'b0;
-                    if ((!jt(jb((l_index < l_size))))) begin
+                    jfirst_N67128 = 1'b0;
+                    if (!jt(jb(l_index < l_size))) begin
                         break;
                     end
                     l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     l_displayMode = jm_getDisplayMode_0(l_graphicsDevice);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jr_aset(l_rectangleArray, l_index, l_rectangle));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return l_rectangleArray;

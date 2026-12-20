@@ -18,7 +18,7 @@
 // jabstract DemoLockedWithCostLayerInterfaceFactoryInterface isDemoLocked_0
 static longint DemoLockedWithCostLayerInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint DemoLockedWithCostLayerInterfaceFactoryInterface__clinit();
-    if ((DemoLockedWithCostLayerInterfaceFactoryInterface__sinit != 0)) begin
+    if (DemoLockedWithCostLayerInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     DemoLockedWithCostLayerInterfaceFactoryInterface__sinit = 1;

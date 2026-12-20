@@ -37,7 +37,7 @@ static function longint TimeIntervalActionScriptConditionData__sset_TIME(longint
     return v;
 endfunction
 static function longint TimeIntervalActionScriptConditionData__clinit();
-    if ((TimeIntervalActionScriptConditionData__sinit != 0)) begin
+    if (TimeIntervalActionScriptConditionData__sinit != 0) begin
         return 0;
     end
     TimeIntervalActionScriptConditionData__sinit = 1;
@@ -51,7 +51,7 @@ static function longint TimeIntervalActionScriptConditionData__initFields(longin
 endfunction
 static function longint TimeIntervalActionScriptConditionData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TimeIntervalActionScriptConditionData__initFields(this_));
@@ -62,7 +62,7 @@ static function longint TimeIntervalActionScriptConditionData__new_0();
     begin
         longint this_ = jnew(jcid_TimeIntervalActionScriptConditionData, jsize_TimeIntervalActionScriptConditionData);
         void'(TimeIntervalActionScriptConditionData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

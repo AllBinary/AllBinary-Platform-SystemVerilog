@@ -27,7 +27,7 @@ static function longint GeologicalResourceInfoHudPaintableSingleton__sset_instan
     return v;
 endfunction
 static function longint GeologicalResourceInfoHudPaintableSingleton__clinit();
-    if ((GeologicalResourceInfoHudPaintableSingleton__sinit != 0)) begin
+    if (GeologicalResourceInfoHudPaintableSingleton__sinit != 0) begin
         return 0;
     end
     GeologicalResourceInfoHudPaintableSingleton__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GeologicalResourceInfoHudPaintableSingleton__initFields(
 endfunction
 static function longint GeologicalResourceInfoHudPaintableSingleton__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GeologicalResourceInfoHudPaintableSingleton__initFields(this_);
@@ -50,7 +50,7 @@ static function longint GeologicalResourceInfoHudPaintableSingleton__new_0();
     begin
         longint this_ = jnew(jcid_GeologicalResourceInfoHudPaintableSingleton, jsize_GeologicalResourceInfoHudPaintableSingleton);
         void'(GeologicalResourceInfoHudPaintableSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

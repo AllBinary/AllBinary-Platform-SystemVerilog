@@ -18,7 +18,7 @@
 // jfield LicenseInitInfo id serverVector
 static longint LicenseInitInfo__sinit = 0; // jglobal
 static function longint LicenseInitInfo__clinit();
-    if ((LicenseInitInfo__sinit != 0)) begin
+    if (LicenseInitInfo__sinit != 0) begin
         return 0;
     end
     LicenseInitInfo__sinit = 1;
@@ -27,18 +27,18 @@ static function longint LicenseInitInfo__clinit();
 endfunction
 static function longint LicenseInitInfo__initFields(longint this_);
     void'(LicenseInitInfo__uset_id(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseInitInfo__uset_serverVector(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LicenseInitInfo__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseInitInfo__initFields(this_));
@@ -49,7 +49,7 @@ static function longint LicenseInitInfo__new_0();
     begin
         longint this_ = jnew(jcid_LicenseInitInfo, jsize_LicenseInitInfo);
         void'(LicenseInitInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -75,7 +75,7 @@ static function longint LicenseInitInfo__m_setLicenseId_1__pS(longint this_, lon
 endfunction
 static function longint LicenseInitInfo__m_clearServers_0(longint this_);
     void'(LicenseInitInfo__uset_serverVector(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -84,7 +84,7 @@ static function longint LicenseInitInfo__m_setServer_2__pSI(longint this_, longi
     longint l_value = p_value;
     longint l_index = p_index;
     void'(jm_addAt_2__hIS(LicenseInitInfo__uget_serverVector(this_), l_index, l_value));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -92,7 +92,7 @@ endfunction
 static function longint LicenseInitInfo__m_addServer_1__pS(longint this_, longint p_value);
     longint l_value = p_value;
     void'(jm_add_1__hS(LicenseInitInfo__uget_serverVector(this_), l_value));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -101,9 +101,9 @@ static function longint LicenseInitInfo__m_getServerList_0(longint this_);
     return LicenseInitInfo__uget_serverVector(this_);
     return 0;
 endfunction
-static function longint LicenseInitInfo__m_setServerList_1__pO(longint this_, longint p_servers);
+static function longint LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(longint this_, longint p_servers);
     longint l_servers = p_servers;
-    if (jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())))) begin
+    if (jt(jb(DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()))) begin
         void'(LicenseInitInfo__uset_serverVector(this_, l_servers));
     end
     return 0;

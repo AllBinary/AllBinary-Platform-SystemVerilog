@@ -18,7 +18,7 @@
 // jabstract CompositeTransformInfoInterface getTransformInfoInterface_0
 static longint CompositeTransformInfoInterface__sinit = 0; // jglobal
 static function longint CompositeTransformInfoInterface__clinit();
-    if ((CompositeTransformInfoInterface__sinit != 0)) begin
+    if (CompositeTransformInfoInterface__sinit != 0) begin
         return 0;
     end
     CompositeTransformInfoInterface__sinit = 1;

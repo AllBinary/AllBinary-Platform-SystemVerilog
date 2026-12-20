@@ -18,7 +18,7 @@
 // jfield SelectedRTSLayersPlayerGameInputProcessor selectedRTSLayersPlayerGameInput
 static longint SelectedRTSLayersPlayerGameInputProcessor__sinit = 0; // jglobal
 static function longint SelectedRTSLayersPlayerGameInputProcessor__clinit();
-    if ((SelectedRTSLayersPlayerGameInputProcessor__sinit != 0)) begin
+    if (SelectedRTSLayersPlayerGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SelectedRTSLayersPlayerGameInputProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint SelectedRTSLayersPlayerGameInputProcessor__init_1(longint this_, longint p_selectedRTSLayersPlayerGameInput);
     longint l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput;
     void'(GameInputProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SelectedRTSLayersPlayerGameInputProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint SelectedRTSLayersPlayerGameInputProcessor__new_1(longint
     begin
         longint this_ = jnew(jcid_SelectedRTSLayersPlayerGameInputProcessor, jsize_SelectedRTSLayersPlayerGameInputProcessor);
         void'(SelectedRTSLayersPlayerGameInputProcessor__init_1(this_, p_selectedRTSLayersPlayerGameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

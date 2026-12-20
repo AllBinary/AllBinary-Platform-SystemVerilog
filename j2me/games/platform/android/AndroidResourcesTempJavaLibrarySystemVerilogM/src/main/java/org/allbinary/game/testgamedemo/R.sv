@@ -10,7 +10,7 @@
 // jclass R extends Object
 static longint R__sinit = 0; // jglobal
 static function longint R__clinit();
-    if ((R__sinit != 0)) begin
+    if (R__sinit != 0) begin
         return 0;
     end
     R__sinit = 1;
@@ -22,7 +22,7 @@ static function longint R__initFields(longint this_);
 endfunction
 static function longint R__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return R__initFields(this_);
@@ -32,7 +32,7 @@ static function longint R__new_0();
     begin
         longint this_ = jnew(jcid_R, jsize_R);
         void'(R__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -42,7 +42,7 @@ endfunction
 // jouter attr R
 static longint attr__sinit = 0; // jglobal
 static function longint attr__clinit();
-    if ((attr__sinit != 0)) begin
+    if (attr__sinit != 0) begin
         return 0;
     end
     attr__sinit = 1;
@@ -54,7 +54,7 @@ static function longint attr__initFields(longint this_);
 endfunction
 static function longint attr__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return attr__initFields(this_);
@@ -64,7 +64,7 @@ static function longint attr__new_0();
     begin
         longint this_ = jnew(jcid_attr, jsize_attr);
         void'(attr__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -74,7 +74,7 @@ endfunction
 // jouter drawable R
 static longint drawable__sinit = 0; // jglobal
 static function longint drawable__clinit();
-    if ((drawable__sinit != 0)) begin
+    if (drawable__sinit != 0) begin
         return 0;
     end
     drawable__sinit = 1;
@@ -86,7 +86,7 @@ static function longint drawable__initFields(longint this_);
 endfunction
 static function longint drawable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return drawable__initFields(this_);
@@ -96,7 +96,7 @@ static function longint drawable__new_0();
     begin
         longint this_ = jnew(jcid_drawable, jsize_drawable);
         void'(drawable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -156,7 +156,7 @@ static function longint id__sset_ad_area_top(longint v);
     return v;
 endfunction
 static function longint id__clinit();
-    if ((id__sinit != 0)) begin
+    if (id__sinit != 0) begin
         return 0;
     end
     id__sinit = 1;
@@ -173,7 +173,7 @@ static function longint id__initFields(longint this_);
 endfunction
 static function longint id__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return id__initFields(this_);
@@ -183,7 +183,7 @@ static function longint id__new_0();
     begin
         longint this_ = jnew(jcid_id, jsize_id);
         void'(id__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -203,7 +203,7 @@ static function longint layout__sset_webview_layout(longint v);
     return v;
 endfunction
 static function longint layout__clinit();
-    if ((layout__sinit != 0)) begin
+    if (layout__sinit != 0) begin
         return 0;
     end
     layout__sinit = 1;
@@ -216,7 +216,7 @@ static function longint layout__initFields(longint this_);
 endfunction
 static function longint layout__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return layout__initFields(this_);
@@ -226,7 +226,7 @@ static function longint layout__new_0();
     begin
         longint this_ = jnew(jcid_layout, jsize_layout);
         void'(layout__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -556,7 +556,7 @@ static function longint raw__sset_google_key(longint v);
     return v;
 endfunction
 static function longint raw__clinit();
-    if ((raw__sinit != 0)) begin
+    if (raw__sinit != 0) begin
         return 0;
     end
     raw__sinit = 1;
@@ -600,7 +600,7 @@ static function longint raw__initFields(longint this_);
 endfunction
 static function longint raw__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return raw__initFields(this_);
@@ -610,7 +610,7 @@ static function longint raw__new_0();
     begin
         longint this_ = jnew(jcid_raw, jsize_raw);
         void'(raw__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -630,7 +630,7 @@ static function longint string__sset_progressbar_in_title_string(longint v);
     return v;
 endfunction
 static function longint string__clinit();
-    if ((string__sinit != 0)) begin
+    if (string__sinit != 0) begin
         return 0;
     end
     string__sinit = 1;
@@ -643,7 +643,7 @@ static function longint string__initFields(longint this_);
 endfunction
 static function longint string__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return string__initFields(this_);
@@ -653,7 +653,7 @@ static function longint string__new_0();
     begin
         longint this_ = jnew(jcid_string, jsize_string);
         void'(string__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass MusicManagerFactory extends Object
 static longint MusicManagerFactory__sinit = 0; // jglobal
 static function longint MusicManagerFactory__clinit();
-    if ((MusicManagerFactory__sinit != 0)) begin
+    if (MusicManagerFactory__sinit != 0) begin
         return 0;
     end
     MusicManagerFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MusicManagerFactory__initFields(longint this_);
 endfunction
 static function longint MusicManagerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MusicManagerFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint MusicManagerFactory__new_0();
     begin
         longint this_ = jnew(jcid_MusicManagerFactory, jsize_MusicManagerFactory);
         void'(MusicManagerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

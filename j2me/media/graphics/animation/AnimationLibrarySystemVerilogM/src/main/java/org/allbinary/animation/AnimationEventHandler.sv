@@ -27,7 +27,7 @@ static function longint AnimationEventHandler__sset_eventHandler(longint v);
     return v;
 endfunction
 static function longint AnimationEventHandler__clinit();
-    if ((AnimationEventHandler__sinit != 0)) begin
+    if (AnimationEventHandler__sinit != 0) begin
         return 0;
     end
     AnimationEventHandler__sinit = 1;
@@ -40,7 +40,7 @@ static function longint AnimationEventHandler__initFields(longint this_);
 endfunction
 static function longint AnimationEventHandler__init_0(longint this_);
     void'(BasicEventHandler__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AnimationEventHandler__initFields(this_));
@@ -51,7 +51,7 @@ static function longint AnimationEventHandler__new_0();
     begin
         longint this_ = jnew(jcid_AnimationEventHandler, jsize_AnimationEventHandler);
         void'(AnimationEventHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

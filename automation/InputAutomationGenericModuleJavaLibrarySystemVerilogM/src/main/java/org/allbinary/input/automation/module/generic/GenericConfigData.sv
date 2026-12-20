@@ -77,7 +77,7 @@ static function longint GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PA
     return v;
 endfunction
 static function longint GenericConfigData__clinit();
-    if ((GenericConfigData__sinit != 0)) begin
+    if (GenericConfigData__sinit != 0) begin
         return 0;
     end
     GenericConfigData__sinit = 1;
@@ -95,7 +95,7 @@ static function longint GenericConfigData__initFields(longint this_);
 endfunction
 static function longint GenericConfigData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericConfigData__initFields(this_));
@@ -106,7 +106,7 @@ static function longint GenericConfigData__new_0();
     begin
         longint this_ = jnew(jcid_GenericConfigData, jsize_GenericConfigData);
         void'(GenericConfigData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

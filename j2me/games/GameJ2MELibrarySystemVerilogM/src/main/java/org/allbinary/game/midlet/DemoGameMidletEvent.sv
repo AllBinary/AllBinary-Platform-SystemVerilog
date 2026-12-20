@@ -18,7 +18,7 @@
 // jfield DemoGameMidletEvent demoGameMidletState
 static longint DemoGameMidletEvent__sinit = 0; // jglobal
 static function longint DemoGameMidletEvent__clinit();
-    if ((DemoGameMidletEvent__sinit != 0)) begin
+    if (DemoGameMidletEvent__sinit != 0) begin
         return 0;
     end
     DemoGameMidletEvent__sinit = 1;
@@ -32,7 +32,7 @@ static function longint DemoGameMidletEvent__init_2(longint this_, longint p_any
     longint l_anyType = p_anyType;
     longint l_demoGameMidletState = p_demoGameMidletState;
     void'(AllBinaryEventObject__init_1(this_, l_anyType));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DemoGameMidletEvent__initFields(this_));
@@ -44,21 +44,21 @@ static function longint DemoGameMidletEvent__new_2(longint p_anyType, longint p_
     begin
         longint this_ = jnew(jcid_DemoGameMidletEvent, jsize_DemoGameMidletEvent);
         void'(DemoGameMidletEvent__init_2(this_, p_anyType, p_demoGameMidletState));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint DemoGameMidletEvent__m_init_1__pO(longint this_, longint p_anyType);
+static function longint DemoGameMidletEvent__m_init_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
-    void'(jm_setSource_1__hO(this_, l_anyType));
-    if ((jexc != 0)) begin
+    void'(jm_setSource_1__hO__xAny(this_, l_anyType));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint DemoGameMidletEvent__m_setDemoGameMidletState_1__pO(longint this_, longint p_demoGameMidletState);
+static function longint DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState(longint this_, longint p_demoGameMidletState);
     longint l_demoGameMidletState = p_demoGameMidletState;
     void'(DemoGameMidletEvent__uset_demoGameMidletState(this_, l_demoGameMidletState));
     return 0;

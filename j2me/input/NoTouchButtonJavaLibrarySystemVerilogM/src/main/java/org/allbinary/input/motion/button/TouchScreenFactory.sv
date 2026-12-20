@@ -28,7 +28,7 @@ static function longint TouchScreenFactory__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint TouchScreenFactory__clinit();
-    if ((TouchScreenFactory__sinit != 0)) begin
+    if (TouchScreenFactory__sinit != 0) begin
         return 0;
     end
     TouchScreenFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint TouchScreenFactory__clinit();
 endfunction
 static function longint TouchScreenFactory__initFields(longint this_);
     void'(TouchScreenFactory__uset_touchScreenType(this_, jgetf_NOTOUCH(TouchScreenTypesFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TouchScreenFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchScreenFactory__initFields(this_));
@@ -56,7 +56,7 @@ static function longint TouchScreenFactory__new_0();
     begin
         longint this_ = jnew(jcid_TouchScreenFactory, jsize_TouchScreenFactory);
         void'(TouchScreenFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

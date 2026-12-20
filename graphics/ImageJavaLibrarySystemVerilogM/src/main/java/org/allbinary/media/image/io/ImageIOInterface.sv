@@ -18,7 +18,7 @@
 // jabstract ImageIOInterface save_1
 static longint ImageIOInterface__sinit = 0; // jglobal
 static function longint ImageIOInterface__clinit();
-    if ((ImageIOInterface__sinit != 0)) begin
+    if (ImageIOInterface__sinit != 0) begin
         return 0;
     end
     ImageIOInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield InterfaceCastProxy anyType
 static longint InterfaceCastProxy__sinit = 0; // jglobal
 static function longint InterfaceCastProxy__clinit();
-    if ((InterfaceCastProxy__sinit != 0)) begin
+    if (InterfaceCastProxy__sinit != 0) begin
         return 0;
     end
     InterfaceCastProxy__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint InterfaceCastProxy__init_1(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InterfaceCastProxy__initFields(this_));
@@ -43,7 +43,7 @@ static function longint InterfaceCastProxy__new_1(longint p_anyType);
     begin
         longint this_ = jnew(jcid_InterfaceCastProxy, jsize_InterfaceCastProxy);
         void'(InterfaceCastProxy__init_1(this_, p_anyType));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -57,22 +57,22 @@ static function longint InterfaceCastProxy__s_newInstance_1__pO(longint p_anyTyp
         return 0;
     end
 endfunction
-static function longint InterfaceCastProxy__m_invoke_3__pOOA(longint this_, longint p_proxyObject, longint p_proxyMethod, longint p_proxyArgs);
+static function longint InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA(longint this_, longint p_proxyObject, longint p_proxyMethod, longint p_proxyArgs);
     longint l_proxyObject = p_proxyObject;
     longint l_proxyMethod = p_proxyMethod;
     longint l_proxyArgs = p_proxyArgs;
     longint l_methodName = jm_getName_0(l_proxyMethod);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_realMethod = jm_getMethod_2__hSU(jr_classNameOf(InterfaceCastProxy__uget_anyType(this_)), l_methodName, jm_getParameterTypes_0(l_proxyMethod));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jnot(jm_isAccessible_0(l_realMethod)))) begin
             void'(jm_setAccessible_1__hZ(l_realMethod, 1));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

@@ -27,7 +27,7 @@ static function longint NullHealthListener__sset_NULL_HEALTH_LISTENER(longint v)
     return v;
 endfunction
 static function longint NullHealthListener__clinit();
-    if ((NullHealthListener__sinit != 0)) begin
+    if (NullHealthListener__sinit != 0) begin
         return 0;
     end
     NullHealthListener__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullHealthListener__initFields(longint this_);
 endfunction
 static function longint NullHealthListener__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullHealthListener__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullHealthListener__new_0();
     begin
         longint this_ = jnew(jcid_NullHealthListener, jsize_NullHealthListener);
         void'(NullHealthListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

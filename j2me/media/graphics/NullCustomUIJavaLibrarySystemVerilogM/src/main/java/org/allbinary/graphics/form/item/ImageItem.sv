@@ -3,7 +3,7 @@
 // jclass ImageItem extends Object
 static longint ImageItem__sinit = 0; // jglobal
 static function longint ImageItem__clinit();
-    if ((ImageItem__sinit != 0)) begin
+    if (ImageItem__sinit != 0) begin
         return 0;
     end
     ImageItem__sinit = 1;
@@ -15,7 +15,7 @@ static function longint ImageItem__initFields(longint this_);
 endfunction
 static function longint ImageItem__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ImageItem__initFields(this_);
@@ -25,7 +25,7 @@ static function longint ImageItem__new_0();
     begin
         longint this_ = jnew(jcid_ImageItem, jsize_ImageItem);
         void'(ImageItem__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

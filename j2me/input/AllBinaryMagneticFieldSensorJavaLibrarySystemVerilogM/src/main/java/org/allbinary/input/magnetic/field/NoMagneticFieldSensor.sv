@@ -17,7 +17,7 @@
 // jclass NoMagneticFieldSensor extends AllBinaryMagneticFieldSensor implements AllBinarySensorListener
 static longint NoMagneticFieldSensor__sinit = 0; // jglobal
 static function longint NoMagneticFieldSensor__clinit();
-    if ((NoMagneticFieldSensor__sinit != 0)) begin
+    if (NoMagneticFieldSensor__sinit != 0) begin
         return 0;
     end
     NoMagneticFieldSensor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoMagneticFieldSensor__initFields(longint this_);
 endfunction
 static function longint NoMagneticFieldSensor__init_0(longint this_);
     void'(AllBinaryMagneticFieldSensor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoMagneticFieldSensor__initFields(this_);
@@ -39,7 +39,7 @@ static function longint NoMagneticFieldSensor__new_0();
     begin
         longint this_ = jnew(jcid_NoMagneticFieldSensor, jsize_NoMagneticFieldSensor);
         void'(NoMagneticFieldSensor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint PathData__sset_instance(longint v);
     return v;
 endfunction
 static function longint PathData__clinit();
-    if ((PathData__sinit != 0)) begin
+    if (PathData__sinit != 0) begin
         return 0;
     end
     PathData__sinit = 1;
@@ -38,14 +38,14 @@ static function longint PathData__clinit();
 endfunction
 static function longint PathData__initFields(longint this_);
     void'(PathData__uset_OFFSET(this_, 400));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PathData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PathData__initFields(this_);
@@ -55,7 +55,7 @@ static function longint PathData__new_0();
     begin
         longint this_ = jnew(jcid_PathData, jsize_PathData);
         void'(PathData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

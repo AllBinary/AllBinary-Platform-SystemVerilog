@@ -17,7 +17,7 @@
 // jinterface CompleteMotionGestureInputInterface extends NamedInterface
 static longint CompleteMotionGestureInputInterface__sinit = 0; // jglobal
 static function longint CompleteMotionGestureInputInterface__clinit();
-    if ((CompleteMotionGestureInputInterface__sinit != 0)) begin
+    if (CompleteMotionGestureInputInterface__sinit != 0) begin
         return 0;
     end
     CompleteMotionGestureInputInterface__sinit = 1;

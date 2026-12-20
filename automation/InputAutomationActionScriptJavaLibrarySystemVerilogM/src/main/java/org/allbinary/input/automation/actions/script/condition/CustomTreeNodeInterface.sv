@@ -18,7 +18,7 @@
 // jabstract CustomTreeNodeInterface getJPopupMenu_0
 static longint CustomTreeNodeInterface__sinit = 0; // jglobal
 static function longint CustomTreeNodeInterface__clinit();
-    if ((CustomTreeNodeInterface__sinit != 0)) begin
+    if (CustomTreeNodeInterface__sinit != 0) begin
         return 0;
     end
     CustomTreeNodeInterface__sinit = 1;

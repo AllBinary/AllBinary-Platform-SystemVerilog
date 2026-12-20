@@ -28,7 +28,7 @@ static function longint LogConfigTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogConfigTypeFactory__clinit();
-    if ((LogConfigTypeFactory__sinit != 0)) begin
+    if (LogConfigTypeFactory__sinit != 0) begin
         return 0;
     end
     LogConfigTypeFactory__sinit = 1;
@@ -38,39 +38,39 @@ static function longint LogConfigTypeFactory__clinit();
 endfunction
 static function longint LogConfigTypeFactory__initFields(longint this_);
     void'(LogConfigTypeFactory__uset_NO_DESCRIPTION(this_, jr_str("No Description")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_OS(this_, LogConfigType__new_2(jr_str("Operating System"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_FACTORYERROR(this_, LogConfigType__new_2(jr_str("Factory Error"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_FILE(this_, LogConfigType__new_2(jr_str("File"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_FILEERROR(this_, LogConfigType__new_2(jr_str("File Error"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_IDLOGGING(this_, LogConfigType__new_2(jr_str("ID Logging"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_REPLACE(this_, LogConfigType__new_2(jr_str("Replace"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_REPLACE_INFO(this_, LogConfigType__new_2(jr_str("Replace Info"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_REPLACEERROR(this_, LogConfigType__new_2(jr_str("Replace Error"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -82,16 +82,16 @@ static function longint LogConfigTypeFactory__s_getInstance_0();
 endfunction
 static function longint LogConfigTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__initFields(this_));
-    void'(jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -101,7 +101,7 @@ static function longint LogConfigTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
         void'(LogConfigTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

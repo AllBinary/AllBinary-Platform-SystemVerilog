@@ -20,7 +20,7 @@
 // jabstract RemoteFramework getSystemProperties_1
 static longint RemoteFramework__sinit = 0; // jglobal
 static function longint RemoteFramework__clinit();
-    if ((RemoteFramework__sinit != 0)) begin
+    if (RemoteFramework__sinit != 0) begin
         return 0;
     end
     RemoteFramework__sinit = 1;

@@ -18,7 +18,7 @@
 // jabstract PoolInterface remove_1
 static longint PoolInterface__sinit = 0; // jglobal
 static function longint PoolInterface__clinit();
-    if ((PoolInterface__sinit != 0)) begin
+    if (PoolInterface__sinit != 0) begin
         return 0;
     end
     PoolInterface__sinit = 1;

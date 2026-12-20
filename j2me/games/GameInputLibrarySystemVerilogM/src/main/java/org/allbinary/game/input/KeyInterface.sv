@@ -21,7 +21,7 @@
 // jabstract KeyInterface keyReleasedByDevice_2
 static longint KeyInterface__sinit = 0; // jglobal
 static function longint KeyInterface__clinit();
-    if ((KeyInterface__sinit != 0)) begin
+    if (KeyInterface__sinit != 0) begin
         return 0;
     end
     KeyInterface__sinit = 1;

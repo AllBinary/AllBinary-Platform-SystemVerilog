@@ -30,7 +30,7 @@
 // jabstract AdvertisementSearchInterface setSearchParams_1
 static longint AdvertisementSearchInterface__sinit = 0; // jglobal
 static function longint AdvertisementSearchInterface__clinit();
-    if ((AdvertisementSearchInterface__sinit != 0)) begin
+    if (AdvertisementSearchInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementSearchInterface__sinit = 1;

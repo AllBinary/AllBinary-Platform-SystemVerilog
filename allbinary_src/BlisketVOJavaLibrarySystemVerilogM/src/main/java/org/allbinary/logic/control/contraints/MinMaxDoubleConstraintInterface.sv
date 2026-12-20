@@ -21,7 +21,7 @@
 // jabstract MinMaxDoubleConstraintInterface setMin_1
 static longint MinMaxDoubleConstraintInterface__sinit = 0; // jglobal
 static function longint MinMaxDoubleConstraintInterface__clinit();
-    if ((MinMaxDoubleConstraintInterface__sinit != 0)) begin
+    if (MinMaxDoubleConstraintInterface__sinit != 0) begin
         return 0;
     end
     MinMaxDoubleConstraintInterface__sinit = 1;

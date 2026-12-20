@@ -28,7 +28,7 @@ static function longint StdUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint StdUtil__clinit();
-    if ((StdUtil__sinit != 0)) begin
+    if (StdUtil__sinit != 0) begin
         return 0;
     end
     StdUtil__sinit = 1;
@@ -38,18 +38,18 @@ static function longint StdUtil__clinit();
 endfunction
 static function longint StdUtil__initFields(longint this_);
     void'(StdUtil__uset_EMPTY_VECTOR(this_, jm_createVector_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StdUtil__uset_NULL_TABLE(this_, jm_createHashtable_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StdUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return StdUtil__initFields(this_);
@@ -59,7 +59,7 @@ static function longint StdUtil__new_0();
     begin
         longint this_ = jnew(jcid_StdUtil, jsize_StdUtil);
         void'(StdUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

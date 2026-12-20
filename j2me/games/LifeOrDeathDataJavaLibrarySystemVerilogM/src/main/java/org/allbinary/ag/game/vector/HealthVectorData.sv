@@ -27,7 +27,7 @@ static function longint HealthVectorData__sset_points(longint v);
     return v;
 endfunction
 static function longint HealthVectorData__clinit();
-    if ((HealthVectorData__sinit != 0)) begin
+    if (HealthVectorData__sinit != 0) begin
         return 0;
     end
     HealthVectorData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint HealthVectorData__initFields(longint this_);
 endfunction
 static function longint HealthVectorData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return HealthVectorData__initFields(this_);
@@ -50,7 +50,7 @@ static function longint HealthVectorData__new_0();
     begin
         longint this_ = jnew(jcid_HealthVectorData, jsize_HealthVectorData);
         void'(HealthVectorData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

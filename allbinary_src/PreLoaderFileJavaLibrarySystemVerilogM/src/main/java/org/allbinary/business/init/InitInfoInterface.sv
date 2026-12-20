@@ -27,7 +27,7 @@
 // jabstract InitInfoInterface isMainPathValid_1
 static longint InitInfoInterface__sinit = 0; // jglobal
 static function longint InitInfoInterface__clinit();
-    if ((InitInfoInterface__sinit != 0)) begin
+    if (InitInfoInterface__sinit != 0) begin
         return 0;
     end
     InitInfoInterface__sinit = 1;

@@ -37,7 +37,7 @@ static function longint TaxData__sset_RATE(longint v);
     return v;
 endfunction
 static function longint TaxData__clinit();
-    if ((TaxData__sinit != 0)) begin
+    if (TaxData__sinit != 0) begin
         return 0;
     end
     TaxData__sinit = 1;
@@ -51,7 +51,7 @@ static function longint TaxData__initFields(longint this_);
 endfunction
 static function longint TaxData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TaxData__initFields(this_));
@@ -62,7 +62,7 @@ static function longint TaxData__new_0();
     begin
         longint this_ = jnew(jcid_TaxData, jsize_TaxData);
         void'(TaxData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

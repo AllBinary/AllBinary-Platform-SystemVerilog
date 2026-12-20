@@ -17,7 +17,7 @@
 // jclass FilePathUtil extends Object
 static longint FilePathUtil__sinit = 0; // jglobal
 static function longint FilePathUtil__clinit();
-    if ((FilePathUtil__sinit != 0)) begin
+    if (FilePathUtil__sinit != 0) begin
         return 0;
     end
     FilePathUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint FilePathUtil__initFields(longint this_);
 endfunction
 static function longint FilePathUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FilePathUtil__initFields(this_));
@@ -40,7 +40,7 @@ static function longint FilePathUtil__new_0();
     begin
         longint this_ = jnew(jcid_FilePathUtil, jsize_FilePathUtil);
         void'(FilePathUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,24 +51,24 @@ static function longint FilePathUtil__s_adjust_1__pS(longint p_path);
     begin
         longint l_path = p_path;
         longint l_abPathData = AbPathData__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_filePathData = FilePathData__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path))) begin
                     return jgetf_PATH_START(l_filePathData);
                 end
                 l_path = String__m_replaceChar_2(l_path, jgetf_SEPARATORCHAR(l_abPathData), jgetf_SEPARATORCHAR(l_filePathData));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_path;

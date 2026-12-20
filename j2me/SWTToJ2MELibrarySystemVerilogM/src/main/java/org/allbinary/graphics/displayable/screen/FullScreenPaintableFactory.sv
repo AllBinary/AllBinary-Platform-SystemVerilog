@@ -28,7 +28,7 @@ static function longint FullScreenPaintableFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint FullScreenPaintableFactory__clinit();
-    if ((FullScreenPaintableFactory__sinit != 0)) begin
+    if (FullScreenPaintableFactory__sinit != 0) begin
         return 0;
     end
     FullScreenPaintableFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint FullScreenPaintableFactory__clinit();
 endfunction
 static function longint FullScreenPaintableFactory__initFields(longint this_);
     void'(FullScreenPaintableFactory__uset_paintable(this_, FullScreenPaintable__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint FullScreenPaintableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FullScreenPaintableFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint FullScreenPaintableFactory__new_0();
     begin
         longint this_ = jnew(jcid_FullScreenPaintableFactory, jsize_FullScreenPaintableFactory);
         void'(FullScreenPaintableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

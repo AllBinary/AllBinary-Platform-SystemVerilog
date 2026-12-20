@@ -41,7 +41,7 @@
 // jabstract TransformInfoInterface isChild_0
 static longint TransformInfoInterface__sinit = 0; // jglobal
 static function longint TransformInfoInterface__clinit();
-    if ((TransformInfoInterface__sinit != 0)) begin
+    if (TransformInfoInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield ImageComparisonResult logUtil commonStrings bufferedImages name isSameHeight isSameWidth imageHeight imageWidth nonMatchingPixelVector frameOne frameTwo pixelsThatMatch pixelsIgnored tolerance matchingPercent
 static longint ImageComparisonResult__sinit = 0; // jglobal
 static function longint ImageComparisonResult__clinit();
-    if ((ImageComparisonResult__sinit != 0)) begin
+    if (ImageComparisonResult__sinit != 0) begin
         return 0;
     end
     ImageComparisonResult__sinit = 1;
@@ -27,19 +27,19 @@ static function longint ImageComparisonResult__clinit();
 endfunction
 static function longint ImageComparisonResult__initFields(longint this_);
     void'(ImageComparisonResult__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResult__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResult__uset_bufferedImages(this_, jr_newArray(2)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(ImageComparisonResult__uset_matchingPercent(this_, jd2f(jl2d(((-1))))));
-    if ((jexc != 0)) begin
+    void'(ImageComparisonResult__uset_matchingPercent(this_, jd2f(jl2d((-1)))));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -52,55 +52,55 @@ static function longint ImageComparisonResult__init_6(longint this_, longint p_n
     longint l_frameTwo = p_frameTwo;
     longint l_tolerance = p_tolerance;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResult__initFields(this_));
     void'(ImageComparisonResult__uset_name(this_, l_name));
     void'(ImageComparisonResult__uset_nonMatchingPixelVector(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jr_aset(ImageComparisonResult__uget_bufferedImages(this_), 0, l_bufferedImage));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jr_aset(ImageComparisonResult__uget_bufferedImages(this_), 1, l_bufferedImage2));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResult__uset_frameOne(this_, l_frameOne));
     void'(ImageComparisonResult__uset_frameTwo(this_, l_frameTwo));
     void'(jm_setTolerance_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_imageHeight = jm_getHeight_0(l_bufferedImage);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_imageWidth = jm_getWidth_0(l_bufferedImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2))))) begin
+            if (jt(jb(jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2)))) begin
                 void'(ImageComparisonResult__uset_isSameHeight(this_, 0));
-                if (jt(jb((l_imageHeight > jm_getHeight_0(l_bufferedImage2))))) begin
+                if (jt(jb(l_imageHeight > jm_getHeight_0(l_bufferedImage2)))) begin
                     l_imageHeight = jm_getHeight_0(l_bufferedImage2);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
             end else begin
                 void'(ImageComparisonResult__uset_isSameHeight(this_, 1));
             end
-            if (jt(jb((jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2))))) begin
+            if (jt(jb(jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2)))) begin
                 void'(ImageComparisonResult__uset_isSameWidth(this_, 0));
-                if (jt(jb((l_imageWidth > jm_getWidth_0(l_bufferedImage2))))) begin
+                if (jt(jb(l_imageWidth > jm_getWidth_0(l_bufferedImage2)))) begin
                     l_imageWidth = jm_getWidth_0(l_bufferedImage2);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
@@ -109,21 +109,21 @@ static function longint ImageComparisonResult__init_6(longint this_, longint p_n
             end
             void'(ImageComparisonResult__uset_imageWidth(this_, l_imageWidth));
             void'(ImageComparisonResult__uset_imageHeight(this_, l_imageHeight));
-            if (jt(jb((jt(jnot(ImageComparisonResult__uget_isSameWidth(this_))) || jt(jnot(ImageComparisonResult__uget_isSameHeight(this_))))))) begin
+            if (jt(jb(jt(jnot(ImageComparisonResult__uget_isSameWidth(this_))) || jt(jnot(ImageComparisonResult__uget_isSameHeight(this_)))))) begin
                 longint l_imageUtil = ImageUtil__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_str("Images were not the same size? Most likely a resolution change."), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str("1: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_))));
-                if ((jexc != 0)) begin
+                void'(jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str("1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_))));
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str("2: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_))));
-                if ((jexc != 0)) begin
+                void'(jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str("2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_))));
+                if (jexc != 0) begin
                     return 0;
                 end
             end
@@ -136,23 +136,23 @@ static function longint ImageComparisonResult__new_6(longint p_name, longint p_b
     begin
         longint this_ = jnew(jcid_ImageComparisonResult, jsize_ImageComparisonResult);
         void'(ImageComparisonResult__init_6(this_, p_name, p_bufferedImage, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint ImageComparisonResult__m_getMatchingPercent_0(longint this_);
-    if (jt(jb((jf(ImageComparisonResult__uget_matchingPercent(this_)) == jf(jd2f(jl2d(((-1))))))))) begin
-        void'(ImageComparisonResult__uset_matchingPercent(this_, jd2f(jd((jf(jd2f(jl2d(ImageComparisonResult__uget_pixelsThatMatch(this_)))) / jf(jd2f(jl2d((ji((ImageComparisonResult__uget_imageWidth(this_) * ImageComparisonResult__uget_imageHeight(this_))))))))))));
+    if (jt(jb(jf(ImageComparisonResult__uget_matchingPercent(this_)) == jf(jd2f(jl2d((-1))))))) begin
+        void'(ImageComparisonResult__uset_matchingPercent(this_, jd2f(jd(jf(jd2f(jl2d(ImageComparisonResult__uget_pixelsThatMatch(this_)))) / jf(jd2f(jl2d((ji(ImageComparisonResult__uget_imageWidth(this_) * ImageComparisonResult__uget_imageHeight(this_))))))))));
     end
     return ImageComparisonResult__uget_matchingPercent(this_);
     return 0;
 endfunction
-static function longint ImageComparisonResult__m_add_1__pO(longint this_, longint p_pixel);
+static function longint ImageComparisonResult__m_add_1__pO__xPixelDelta(longint this_, longint p_pixel);
     longint l_pixel = p_pixel;
-    void'(jm_add_1__hO(ImageComparisonResult__uget_nonMatchingPixelVector(this_), l_pixel));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this_), l_pixel));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

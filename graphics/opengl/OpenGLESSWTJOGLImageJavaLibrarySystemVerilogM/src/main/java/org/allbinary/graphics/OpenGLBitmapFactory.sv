@@ -14,7 +14,7 @@ static function longint OpenGLBitmapFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLBitmapFactory__clinit();
-    if ((OpenGLBitmapFactory__sinit != 0)) begin
+    if (OpenGLBitmapFactory__sinit != 0) begin
         return 0;
     end
     OpenGLBitmapFactory__sinit = 1;
@@ -24,14 +24,14 @@ static function longint OpenGLBitmapFactory__clinit();
 endfunction
 static function longint OpenGLBitmapFactory__initFields(longint this_);
     void'(OpenGLBitmapFactory__uset_ARGB_8888(this_, OpenGLBitmapConfig__new_1(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OpenGLBitmapFactory__init_0(longint this_);
     void'(PlatformBitmapBaseFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLBitmapFactory__initFields(this_);
@@ -41,7 +41,7 @@ static function longint OpenGLBitmapFactory__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLBitmapFactory, jsize_OpenGLBitmapFactory);
         void'(OpenGLBitmapFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -52,19 +52,19 @@ static function longint OpenGLBitmapFactory__s_getInstance_0();
     return OpenGLBitmapFactory__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLBitmapFactory__m_createBitmap_3__pIIO(longint this_, longint p_width, longint p_height, longint p_config);
+static function longint OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(longint this_, longint p_width, longint p_height, longint p_config);
     longint l_width = p_width;
     longint l_height = p_height;
     longint l_config = p_config;
     return OpenGLBitmap__new_1(Image__s_createImageWH_2(l_width, l_height));
     return 0;
 endfunction
-static function longint OpenGLBitmapFactory__m_decodeStream_1__pO(longint this_, longint p_inputStream);
+static function longint OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(longint this_, longint p_inputStream);
     longint l_inputStream = p_inputStream;
-    return OpenGLBitmap__new_1(jm_createImageFromInputStream_1__hO(ImageFactory__s_getInstance_0(), l_inputStream));
+    return OpenGLBitmap__new_1(jm_createImageFromInputStream_1__hO__xInputStream(ImageFactory__s_getInstance_0(), l_inputStream));
     return 0;
 endfunction
-static function longint OpenGLBitmapFactory__m_createBitmap_1__pO(longint this_, longint p_image);
+static function longint OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(longint this_, longint p_image);
     longint l_image = p_image;
     return OpenGLBitmap__new_1(l_image);
     return 0;

@@ -20,7 +20,7 @@
 // jabstract GeographicMapCompositeInterface setGeographicMapInterface_1
 static longint GeographicMapCompositeInterface__sinit = 0; // jglobal
 static function longint GeographicMapCompositeInterface__clinit();
-    if ((GeographicMapCompositeInterface__sinit != 0)) begin
+    if (GeographicMapCompositeInterface__sinit != 0) begin
         return 0;
     end
     GeographicMapCompositeInterface__sinit = 1;

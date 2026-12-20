@@ -20,7 +20,7 @@
 // jabstract LayerProcessorInterface isProcessorLayer_1
 static longint LayerProcessorInterface__sinit = 0; // jglobal
 static function longint LayerProcessorInterface__clinit();
-    if ((LayerProcessorInterface__sinit != 0)) begin
+    if (LayerProcessorInterface__sinit != 0) begin
         return 0;
     end
     LayerProcessorInterface__sinit = 1;

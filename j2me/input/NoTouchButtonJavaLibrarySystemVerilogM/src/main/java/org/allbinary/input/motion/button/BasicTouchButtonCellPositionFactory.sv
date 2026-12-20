@@ -17,7 +17,7 @@
 // jclass BasicTouchButtonCellPositionFactory extends Object
 static longint BasicTouchButtonCellPositionFactory__sinit = 0; // jglobal
 static function longint BasicTouchButtonCellPositionFactory__clinit();
-    if ((BasicTouchButtonCellPositionFactory__sinit != 0)) begin
+    if (BasicTouchButtonCellPositionFactory__sinit != 0) begin
         return 0;
     end
     BasicTouchButtonCellPositionFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BasicTouchButtonCellPositionFactory__initFields(longint 
 endfunction
 static function longint BasicTouchButtonCellPositionFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTouchButtonCellPositionFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint BasicTouchButtonCellPositionFactory__new_0();
     begin
         longint this_ = jnew(jcid_BasicTouchButtonCellPositionFactory, jsize_BasicTouchButtonCellPositionFactory);
         void'(BasicTouchButtonCellPositionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield RunAtEndAnimationListener runnable
 static longint RunAtEndAnimationListener__sinit = 0; // jglobal
 static function longint RunAtEndAnimationListener__clinit();
-    if ((RunAtEndAnimationListener__sinit != 0)) begin
+    if (RunAtEndAnimationListener__sinit != 0) begin
         return 0;
     end
     RunAtEndAnimationListener__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint RunAtEndAnimationListener__init_1(longint this_, longint p_runnable);
     longint l_runnable = p_runnable;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RunAtEndAnimationListener__initFields(this_));
@@ -43,7 +43,7 @@ static function longint RunAtEndAnimationListener__new_1(longint p_runnable);
     begin
         longint this_ = jnew(jcid_RunAtEndAnimationListener, jsize_RunAtEndAnimationListener);
         void'(RunAtEndAnimationListener__init_1(this_, p_runnable));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

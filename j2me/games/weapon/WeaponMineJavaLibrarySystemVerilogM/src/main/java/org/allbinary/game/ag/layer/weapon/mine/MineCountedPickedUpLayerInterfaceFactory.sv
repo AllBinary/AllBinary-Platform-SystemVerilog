@@ -28,7 +28,7 @@ static function longint MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpL
     return v;
 endfunction
 static function longint MineCountedPickedUpLayerInterfaceFactory__clinit();
-    if ((MineCountedPickedUpLayerInterfaceFactory__sinit != 0)) begin
+    if (MineCountedPickedUpLayerInterfaceFactory__sinit != 0) begin
         return 0;
     end
     MineCountedPickedUpLayerInterfaceFactory__sinit = 1;
@@ -38,15 +38,15 @@ static function longint MineCountedPickedUpLayerInterfaceFactory__clinit();
 endfunction
 static function longint MineCountedPickedUpLayerInterfaceFactory__initFields(longint this_);
     void'(MineCountedPickedUpLayerInterfaceFactory__uset_weaponLayerCircularStaticPool(this_, MineLayerCircularStaticPool__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties(this_, WeaponProperties__new_5(((-1)), ((-1)), 0, 8000, jr_i16(10))));
-    if ((jexc != 0)) begin
+    void'(MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties(this_, WeaponProperties__new_5((-1), (-1), 0, 8000, jr_i16(10))));
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineCountedPickedUpLayerInterfaceFactory__uset_smallIntegerSingletonFactory(this_, SmallIntegerSingletonFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,14 +54,14 @@ endfunction
 static function longint MineCountedPickedUpLayerInterfaceFactory__s_init_0();
     void'(MineCountedPickedUpLayerInterfaceFactory__clinit());
     void'(MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(MineCountedPickedUpLayerInterfaceFactory__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MineCountedPickedUpLayerInterfaceFactory__init_0(longint this_);
     void'(CountedPickedUpLayerInterfaceFactory__init_3(this_, jgetf_MINE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_ICON_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_RESOURCE(MineWeaponResources__s_getInstance_0())), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineCountedPickedUpLayerInterfaceFactory__initFields(this_));
@@ -72,7 +72,7 @@ static function longint MineCountedPickedUpLayerInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_MineCountedPickedUpLayerInterfaceFactory, jsize_MineCountedPickedUpLayerInterfaceFactory);
         void'(MineCountedPickedUpLayerInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,18 +87,18 @@ static function longint MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(l
     return 3;
     return 0;
 endfunction
-static function longint MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(longint this_, longint p_hashtable, longint p_x, longint p_y, longint p_z);
+static function longint MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(longint this_, longint p_hashtable, longint p_x, longint p_y, longint p_z);
     longint l_hashtable = p_hashtable;
     longint l_x = p_x;
     longint l_y = p_y;
     longint l_z = p_z;
-    longint l_sourceLayerInterface = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 0));
-    if ((jexc != 0)) begin
+    longint l_sourceLayerInterface = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 0));
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_angle = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 1));
-        if ((jexc != 0)) begin
+        longint l_angle = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 1));
+        if (jexc != 0) begin
             return 0;
         end
         begin

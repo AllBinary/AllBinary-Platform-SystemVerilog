@@ -17,7 +17,7 @@
 // jinterface FireWireInterface
 static longint FireWireInterface__sinit = 0; // jglobal
 static function longint FireWireInterface__clinit();
-    if ((FireWireInterface__sinit != 0)) begin
+    if (FireWireInterface__sinit != 0) begin
         return 0;
     end
     FireWireInterface__sinit = 1;

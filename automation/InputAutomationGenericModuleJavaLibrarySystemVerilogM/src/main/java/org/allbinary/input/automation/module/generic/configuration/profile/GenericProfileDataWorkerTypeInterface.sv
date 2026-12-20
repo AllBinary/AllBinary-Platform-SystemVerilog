@@ -21,7 +21,7 @@
 // jabstract GenericProfileDataWorkerTypeInterface toXmlNode_1
 static longint GenericProfileDataWorkerTypeInterface__sinit = 0; // jglobal
 static function longint GenericProfileDataWorkerTypeInterface__clinit();
-    if ((GenericProfileDataWorkerTypeInterface__sinit != 0)) begin
+    if (GenericProfileDataWorkerTypeInterface__sinit != 0) begin
         return 0;
     end
     GenericProfileDataWorkerTypeInterface__sinit = 1;

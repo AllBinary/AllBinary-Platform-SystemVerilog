@@ -18,7 +18,7 @@
 // jfield Log logFormatUtil specialMessage anyType functionName exception
 static longint Log__sinit = 0; // jglobal
 static function longint Log__clinit();
-    if ((Log__sinit != 0)) begin
+    if (Log__sinit != 0) begin
         return 0;
     end
     Log__sinit = 1;
@@ -27,7 +27,7 @@ static function longint Log__clinit();
 endfunction
 static function longint Log__initFields(longint this_);
     void'(Log__uset_logFormatUtil(this_, LogFormatUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -38,7 +38,7 @@ static function longint Log__init_4(longint this_, longint p_specialMessage, lon
     longint l_functionName = p_functionName;
     longint l_exception = p_exception;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Log__initFields(this_));
@@ -53,7 +53,7 @@ static function longint Log__new_4(longint p_specialMessage, longint p_anyType, 
     begin
         longint this_ = jnew(jcid_Log, jsize_Log);
         void'(Log__init_4(this_, p_specialMessage, p_anyType, p_functionName, p_exception));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -77,17 +77,17 @@ static function longint Log__m_getThrowable_0(longint this_);
 endfunction
 static function longint Log__m_toString_0(longint this_);
     longint l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_clazz = jr_classNameOf(Log__uget_anyType(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((jm_getName_0(l_clazz) != 0)))) begin
+        if (jt(jb(jm_getName_0(l_clazz) != 0))) begin
             l_className = jm_getName_0(l_clazz);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

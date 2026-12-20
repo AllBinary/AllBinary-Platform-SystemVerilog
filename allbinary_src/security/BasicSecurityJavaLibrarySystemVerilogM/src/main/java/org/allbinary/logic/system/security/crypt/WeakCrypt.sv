@@ -38,7 +38,7 @@ static function longint WeakCrypt__sset_KEYMAX(longint v);
     return v;
 endfunction
 static function longint WeakCrypt__clinit();
-    if ((WeakCrypt__sinit != 0)) begin
+    if (WeakCrypt__sinit != 0) begin
         return 0;
     end
     WeakCrypt__sinit = 1;
@@ -49,11 +49,11 @@ static function longint WeakCrypt__clinit();
 endfunction
 static function longint WeakCrypt__initFields(longint this_);
     void'(WeakCrypt__uset_tsUtil(this_, TsUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WeakCrypt__uset_abCrypt(this_, AbCrypt__new_1(jgetf_DES(KeySpecFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -61,32 +61,32 @@ endfunction
 static function longint WeakCrypt__init_1(longint this_, longint p_key);
     longint l_key = p_key;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WeakCrypt__initFields(this_));
     while (1) begin
         void'(jm_init_1__hU(WeakCrypt__uget_abCrypt(this_), jr_aget(WeakCrypt__sget_keys(), l_key)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this_, jr_str("SuperCrypt(key)"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -96,7 +96,7 @@ static function longint WeakCrypt__new_1(longint p_key);
     begin
         longint this_ = jnew(jcid_WeakCrypt, jsize_WeakCrypt);
         void'(WeakCrypt__init_1(this_, p_key));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -106,22 +106,22 @@ static function longint WeakCrypt__m_encrypt_1__pS(longint this_, longint p_valu
     longint l_value = p_value;
     while (1) begin
         longint l_crypted = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this_), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this_), l_value));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        return DatabaseEncoder__s_encode_1__hA(l_crypted);
+        return DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(PreLogUtil__s_putOE_4__hSOSU(jr_str("Encrypt Failed"), this_, jr_str("encrypt"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -130,22 +130,22 @@ static function longint WeakCrypt__m_decrypt_1__pS(longint this_, longint p_valu
     longint l_value = p_value;
     while (1) begin
         longint l_decrypted = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this_), DatabaseEncoder__s_decode_1__hS(l_value));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return jr_newString1(l_decrypted);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(PreLogUtil__s_putOE_4__hSOSU(jr_str("decrypt Failed"), this_, jr_str("decrypt"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

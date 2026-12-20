@@ -20,7 +20,7 @@
 // jabstract XmlOptionItemsEntityInterface update_1
 static longint XmlOptionItemsEntityInterface__sinit = 0; // jglobal
 static function longint XmlOptionItemsEntityInterface__clinit();
-    if ((XmlOptionItemsEntityInterface__sinit != 0)) begin
+    if (XmlOptionItemsEntityInterface__sinit != 0) begin
         return 0;
     end
     XmlOptionItemsEntityInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield ProgressRunnable midletActivity progressCanvas
 static longint ProgressRunnable__sinit = 0; // jglobal
 static function longint ProgressRunnable__clinit();
-    if ((ProgressRunnable__sinit != 0)) begin
+    if (ProgressRunnable__sinit != 0) begin
         return 0;
     end
     ProgressRunnable__sinit = 1;
@@ -32,7 +32,7 @@ static function longint ProgressRunnable__init_2(longint this_, longint p_midlet
     longint l_midletActivity = p_midletActivity;
     longint l_progressCanvas = p_progressCanvas;
     void'(ARunnable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProgressRunnable__initFields(this_));
@@ -48,7 +48,7 @@ static function longint ProgressRunnable__new_2(longint p_midletActivity, longin
     begin
         longint this_ = jnew(jcid_ProgressRunnable, jsize_ProgressRunnable);
         void'(ProgressRunnable__init_2(this_, p_midletActivity, p_progressCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

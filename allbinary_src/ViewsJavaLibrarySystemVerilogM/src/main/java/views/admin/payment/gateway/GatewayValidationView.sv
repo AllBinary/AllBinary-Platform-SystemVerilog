@@ -17,7 +17,7 @@
 // jclass GatewayValidationView extends HttpStoreComponentView implements ValidationComponentInterface
 static longint GatewayValidationView__sinit = 0; // jglobal
 static function longint GatewayValidationView__clinit();
-    if ((GatewayValidationView__sinit != 0)) begin
+    if (GatewayValidationView__sinit != 0) begin
         return 0;
     end
     GatewayValidationView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint GatewayValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(HttpStoreComponentView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GatewayValidationView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint GatewayValidationView__new_1(longint p_transformInfoInte
     begin
         longint this_ = jnew(jcid_GatewayValidationView, jsize_GatewayValidationView);
         void'(GatewayValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,14 +55,14 @@ static function longint GatewayValidationView__m_toValidationInfoDoc_0(longint t
     return 0;
     return 0;
 endfunction
-static function longint GatewayValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint GatewayValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;
 endfunction
 static function longint GatewayValidationView__m_validationInfo_0(longint this_);
     void'(jthrow(Exception__new_1(jr_str("validationInfo"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -71,7 +71,7 @@ static function longint GatewayValidationView__m_toXmlDoc_0(longint this_);
     return 0;
     return 0;
 endfunction
-static function longint GatewayValidationView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint GatewayValidationView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

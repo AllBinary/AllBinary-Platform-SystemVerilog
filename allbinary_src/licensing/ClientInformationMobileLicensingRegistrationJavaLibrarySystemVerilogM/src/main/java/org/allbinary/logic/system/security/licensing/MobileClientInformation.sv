@@ -37,7 +37,7 @@ static function longint MobileClientInformation__sset_ANDROID_DESC(longint v);
     return v;
 endfunction
 static function longint MobileClientInformation__clinit();
-    if ((MobileClientInformation__sinit != 0)) begin
+    if (MobileClientInformation__sinit != 0) begin
         return 0;
     end
     MobileClientInformation__sinit = 1;
@@ -55,39 +55,39 @@ static function longint MobileClientInformation__init_4(longint this_, longint p
     longint l_specialName = p_specialName;
     longint l_shortName = p_shortName;
     void'(AbeClientInformation__init_4(this_, l_name, l_version, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_specialName), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_0(PartnerIdentifierFileUtil__s_getInstance_0()))), l_shortName));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MobileClientInformation__initFields(this_));
     begin
         longint l_string = jm_getSpecialName_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_number = jm_substring_1__hI(l_string, ji((jm_length_0(l_string) - 1)));
-            if ((jexc != 0)) begin
+            longint l_number = jm_substring_1__hI(l_string, ji(jm_length_0(l_string) - 1));
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((Integer__s_getInteger_1__hS(l_number) == 0)))) begin
+            if (jt(jb(Integer__s_getInteger_1__hS(l_number) == 0))) begin
                 void'(jm_setHardSale_1__hZ(this_, 0));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
             begin
                 longint l_commonStrings = CommonStrings__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 if (jt(jm_isHardSale_0(this_))) begin
                     void'(jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this_), jr_str("Use Hard Coded Selling"), this_, jgetf_CONSTRUCTOR(l_commonStrings)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end else begin
                     void'(jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this_), jr_str("Don't Use Hard Coded Selling"), this_, jgetf_CONSTRUCTOR(l_commonStrings)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
@@ -101,7 +101,7 @@ static function longint MobileClientInformation__new_4(longint p_name, longint p
     begin
         longint this_ = jnew(jcid_MobileClientInformation, jsize_MobileClientInformation);
         void'(MobileClientInformation__init_4(this_, p_name, p_version, p_specialName, p_shortName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -109,16 +109,16 @@ static function longint MobileClientInformation__new_4(longint p_name, longint p
 endfunction
 static function longint MobileClientInformation__m_toHashtable_0(longint this_);
     longint l_hashtable = AbeClientInformation__m_toHashtable_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_registrationConfiguration = RegistrationConfiguration__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashtable, jgetf_NAME(l_registrationConfiguration), jm_getRegistrationCode_0(l_registrationConfiguration)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_hashtable;

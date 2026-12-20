@@ -18,7 +18,7 @@
 // jfield ImageCacheable name
 static longint ImageCacheable__sinit = 0; // jglobal
 static function longint ImageCacheable__clinit();
-    if ((ImageCacheable__sinit != 0)) begin
+    if (ImageCacheable__sinit != 0) begin
         return 0;
     end
     ImageCacheable__sinit = 1;
@@ -27,7 +27,7 @@ static function longint ImageCacheable__clinit();
 endfunction
 static function longint ImageCacheable__initFields(longint this_);
     void'(ImageCacheable__uset_name(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,7 +36,7 @@ static function longint ImageCacheable__init_2(longint this_, longint p_name, lo
     longint l_name = p_name;
     longint l_anyType = p_anyType;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageCacheable__initFields(this_));
@@ -47,7 +47,7 @@ static function longint ImageCacheable__new_2(longint p_name, longint p_anyType)
     begin
         longint this_ = jnew(jcid_ImageCacheable, jsize_ImageCacheable);
         void'(ImageCacheable__init_2(this_, p_name, p_anyType));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

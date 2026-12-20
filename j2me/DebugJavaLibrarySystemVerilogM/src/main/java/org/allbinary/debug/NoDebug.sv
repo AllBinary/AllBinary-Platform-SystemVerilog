@@ -27,7 +27,7 @@ static function longint NoDebug__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint NoDebug__clinit();
-    if ((NoDebug__sinit != 0)) begin
+    if (NoDebug__sinit != 0) begin
         return 0;
     end
     NoDebug__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoDebug__initFields(longint this_);
 endfunction
 static function longint NoDebug__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoDebug__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NoDebug__new_0();
     begin
         longint this_ = jnew(jcid_NoDebug, jsize_NoDebug);
         void'(NoDebug__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

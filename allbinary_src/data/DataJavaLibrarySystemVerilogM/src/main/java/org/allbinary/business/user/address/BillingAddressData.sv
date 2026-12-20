@@ -187,7 +187,7 @@ static function longint BillingAddressData__sset_COUNTRY(longint v);
     return v;
 endfunction
 static function longint BillingAddressData__clinit();
-    if ((BillingAddressData__sinit != 0)) begin
+    if (BillingAddressData__sinit != 0) begin
         return 0;
     end
     BillingAddressData__sinit = 1;
@@ -216,7 +216,7 @@ static function longint BillingAddressData__initFields(longint this_);
 endfunction
 static function longint BillingAddressData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BillingAddressData__initFields(this_));
@@ -227,7 +227,7 @@ static function longint BillingAddressData__new_0();
     begin
         longint this_ = jnew(jcid_BillingAddressData, jsize_BillingAddressData);
         void'(BillingAddressData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

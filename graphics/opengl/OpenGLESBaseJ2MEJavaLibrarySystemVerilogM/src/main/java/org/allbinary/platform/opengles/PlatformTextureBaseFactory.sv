@@ -28,7 +28,7 @@ static function longint PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_B
     return v;
 endfunction
 static function longint PlatformTextureBaseFactory__clinit();
-    if ((PlatformTextureBaseFactory__sinit != 0)) begin
+    if (PlatformTextureBaseFactory__sinit != 0) begin
         return 0;
     end
     PlatformTextureBaseFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint PlatformTextureBaseFactory__clinit();
 endfunction
 static function longint PlatformTextureBaseFactory__initFields(longint this_);
     void'(PlatformTextureBaseFactory__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlatformTextureBaseFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformTextureBaseFactory__initFields(this_);
@@ -55,13 +55,13 @@ static function longint PlatformTextureBaseFactory__new_0();
     begin
         longint this_ = jnew(jcid_PlatformTextureBaseFactory, jsize_PlatformTextureBaseFactory);
         void'(PlatformTextureBaseFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PlatformTextureBaseFactory__m_load_6__pOIIOIZ(longint this_, longint p_gl, longint p_target, longint p_level, longint p_image, longint p_border, longint p_flip);
+static function longint PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(longint this_, longint p_gl, longint p_target, longint p_level, longint p_image, longint p_border, longint p_flip);
     longint l_gl = p_gl;
     longint l_target = p_target;
     longint l_level = p_level;

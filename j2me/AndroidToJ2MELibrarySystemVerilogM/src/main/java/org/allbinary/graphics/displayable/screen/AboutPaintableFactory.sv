@@ -28,7 +28,7 @@ static function longint AboutPaintableFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AboutPaintableFactory__clinit();
-    if ((AboutPaintableFactory__sinit != 0)) begin
+    if (AboutPaintableFactory__sinit != 0) begin
         return 0;
     end
     AboutPaintableFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint AboutPaintableFactory__clinit();
 endfunction
 static function longint AboutPaintableFactory__initFields(longint this_);
     void'(AboutPaintableFactory__uset_paintableArray(this_, jr_ai1(jr_newArray(1), 0, NullPaintable__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AboutPaintableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AboutPaintableFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint AboutPaintableFactory__new_0();
     begin
         longint this_ = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
         void'(AboutPaintableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

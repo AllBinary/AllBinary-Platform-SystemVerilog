@@ -21,7 +21,7 @@
 // jabstract SoundsFactoryInterface isInitialized_0
 static longint SoundsFactoryInterface__sinit = 0; // jglobal
 static function longint SoundsFactoryInterface__clinit();
-    if ((SoundsFactoryInterface__sinit != 0)) begin
+    if (SoundsFactoryInterface__sinit != 0) begin
         return 0;
     end
     SoundsFactoryInterface__sinit = 1;

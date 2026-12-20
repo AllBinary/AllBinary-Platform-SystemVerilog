@@ -20,7 +20,7 @@
 // jabstract TransformInfoHttpInterface getPropertiesHashMap_0
 static longint TransformInfoHttpInterface__sinit = 0; // jglobal
 static function longint TransformInfoHttpInterface__clinit();
-    if ((TransformInfoHttpInterface__sinit != 0)) begin
+    if (TransformInfoHttpInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoHttpInterface__sinit = 1;

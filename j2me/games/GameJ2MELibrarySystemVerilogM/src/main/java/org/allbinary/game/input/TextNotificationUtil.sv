@@ -28,7 +28,7 @@ static function longint TextNotificationUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint TextNotificationUtil__clinit();
-    if ((TextNotificationUtil__sinit != 0)) begin
+    if (TextNotificationUtil__sinit != 0) begin
         return 0;
     end
     TextNotificationUtil__sinit = 1;
@@ -38,22 +38,22 @@ static function longint TextNotificationUtil__clinit();
 endfunction
 static function longint TextNotificationUtil__initFields(longint this_);
     void'(TextNotificationUtil__uset_TWO(this_, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TextNotificationUtil__uset_FALSE(this_, jgetf_FALSE(BooleanFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TextNotificationUtil__uset_gameNotificationEventHandler(this_, GameNotificationEventHandler__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TextNotificationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TextNotificationUtil__initFields(this_);
@@ -63,7 +63,7 @@ static function longint TextNotificationUtil__new_0();
     begin
         longint this_ = jnew(jcid_TextNotificationUtil, jsize_TextNotificationUtil);
         void'(TextNotificationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -77,11 +77,11 @@ endfunction
 static function longint TextNotificationUtil__m_fireError_1__pS(longint this_, longint p_message);
     longint l_message = p_message;
     void'(jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_fire_1__hS(this_, l_message));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -89,11 +89,11 @@ endfunction
 static function longint TextNotificationUtil__m_fireNew_1__pS(longint this_, longint p_message);
     longint l_message = p_message;
     void'(jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_fire_1__hS(this_, l_message));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -101,11 +101,11 @@ endfunction
 static function longint TextNotificationUtil__m_fireSuccess_1__pS(longint this_, longint p_message);
     longint l_message = p_message;
     void'(jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_fire_1__hS(this_, l_message));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -113,11 +113,11 @@ endfunction
 static function longint TextNotificationUtil__m_fire_1__pS(longint this_, longint p_message);
     longint l_message = p_message;
     longint l_gameNotificationEvent = GameNotificationEvent__new_5(this_, l_message, TextNotificationUtil__uget_TWO(this_), jgetf_RED(BasicColorFactory__s_getInstance_0()), TextNotificationUtil__uget_FALSE(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this_), l_gameNotificationEvent));
-    if ((jexc != 0)) begin
+    void'(jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this_), l_gameNotificationEvent));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

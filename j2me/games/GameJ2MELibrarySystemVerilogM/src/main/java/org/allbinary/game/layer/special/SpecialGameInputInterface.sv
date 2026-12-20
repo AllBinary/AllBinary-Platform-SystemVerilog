@@ -29,7 +29,7 @@
 // jabstract SpecialGameInputInterface special5_2
 static longint SpecialGameInputInterface__sinit = 0; // jglobal
 static function longint SpecialGameInputInterface__clinit();
-    if ((SpecialGameInputInterface__sinit != 0)) begin
+    if (SpecialGameInputInterface__sinit != 0) begin
         return 0;
     end
     SpecialGameInputInterface__sinit = 1;

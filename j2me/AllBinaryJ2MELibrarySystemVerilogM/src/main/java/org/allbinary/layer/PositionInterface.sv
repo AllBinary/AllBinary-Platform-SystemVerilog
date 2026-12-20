@@ -18,7 +18,7 @@
 // jabstract PositionInterface setPosition_3
 static longint PositionInterface__sinit = 0; // jglobal
 static function longint PositionInterface__clinit();
-    if ((PositionInterface__sinit != 0)) begin
+    if (PositionInterface__sinit != 0) begin
         return 0;
     end
     PositionInterface__sinit = 1;

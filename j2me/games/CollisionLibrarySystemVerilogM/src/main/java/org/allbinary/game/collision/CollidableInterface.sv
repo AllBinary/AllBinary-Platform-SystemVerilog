@@ -21,7 +21,7 @@
 // jabstract CollidableInterface getCollisionTypeWith_1
 static longint CollidableInterface__sinit = 0; // jglobal
 static function longint CollidableInterface__clinit();
-    if ((CollidableInterface__sinit != 0)) begin
+    if (CollidableInterface__sinit != 0) begin
         return 0;
     end
     CollidableInterface__sinit = 1;

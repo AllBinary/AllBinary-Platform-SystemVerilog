@@ -28,7 +28,7 @@ static function longint HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInt
     return v;
 endfunction
 static function longint HealPickedUpLayerInterfaceFactory__clinit();
-    if ((HealPickedUpLayerInterfaceFactory__sinit != 0)) begin
+    if (HealPickedUpLayerInterfaceFactory__sinit != 0) begin
         return 0;
     end
     HealPickedUpLayerInterfaceFactory__sinit = 1;
@@ -38,7 +38,7 @@ static function longint HealPickedUpLayerInterfaceFactory__clinit();
 endfunction
 static function longint HealPickedUpLayerInterfaceFactory__initFields(longint this_);
     void'(HealPickedUpLayerInterfaceFactory__uset_pool(this_, HealLayerCircularStaticPool__new_2(HealLayerFactory__new_0(), 1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,14 +46,14 @@ endfunction
 static function longint HealPickedUpLayerInterfaceFactory__s_init_0();
     void'(HealPickedUpLayerInterfaceFactory__clinit());
     void'(HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(HealPickedUpLayerInterfaceFactory__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint HealPickedUpLayerInterfaceFactory__init_0(longint this_);
     void'(PickedUpLayerInterfaceFactory__init_3(this_, jgetf_HEAL(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HealPickedUpLayerInterfaceFactory__initFields(this_));
@@ -64,7 +64,7 @@ static function longint HealPickedUpLayerInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_HealPickedUpLayerInterfaceFactory, jsize_HealPickedUpLayerInterfaceFactory);
         void'(HealPickedUpLayerInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -79,10 +79,10 @@ static function longint HealPickedUpLayerInterfaceFactory__s_getInstance_0();
     return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
     return 0;
 endfunction
-static function longint HealPickedUpLayerInterfaceFactory__m_process_1__pO(longint this_, longint p_sourceLayerInterface);
+static function longint HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(longint this_, longint p_sourceLayerInterface);
     longint l_sourceLayerInterface = p_sourceLayerInterface;
-    void'(jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface));
-    if ((jexc != 0)) begin
+    void'(jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

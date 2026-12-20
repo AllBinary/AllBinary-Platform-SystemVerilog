@@ -27,7 +27,7 @@ static function longint GeologicalGameResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint GeologicalGameResources__clinit();
-    if ((GeologicalGameResources__sinit != 0)) begin
+    if (GeologicalGameResources__sinit != 0) begin
         return 0;
     end
     GeologicalGameResources__sinit = 1;
@@ -40,9 +40,9 @@ static function longint GeologicalGameResources__initFields(longint this_);
 endfunction
 static function longint GeologicalGameResources__s_getInstance_0();
     void'(GeologicalGameResources__clinit());
-    if (jt(jb((GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(GeologicalGameResources__sset_instance(GeologicalGameResources__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint GeologicalGameResources__s_getInstance_0();
 endfunction
 static function longint GeologicalGameResources__init_0(longint this_);
     void'(BasicGameResources__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GeologicalGameResources__initFields(this_));
@@ -63,8 +63,8 @@ static function longint GeologicalGameResources__init_0(longint this_);
         longint l_SIZE_FIVE = l_SMALL;
         longint l_SIZE_SIX = l_SMALL;
         longint l_SIZE = jr_ai5(jr_newArray(5), 0, l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX);
-        void'(BasicGameResources__m_init_2__hSA(this_, l_ROOT, l_SIZE));
-        if ((jexc != 0)) begin
+        void'(BasicGameResources__m_init_2__hSA__xString_StringA(this_, l_ROOT, l_SIZE));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -75,7 +75,7 @@ static function longint GeologicalGameResources__new_0();
     begin
         longint this_ = jnew(jcid_GeologicalGameResources, jsize_GeologicalGameResources);
         void'(GeologicalGameResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -85,7 +85,7 @@ static function longint GeologicalGameResources__m_append_2__pSS(longint this_, 
     longint l_ROOT = p_ROOT;
     longint l_sizeString = p_sizeString;
     void'(BasicGameResources__m_append_2__hSS(this_, l_ROOT, l_sizeString));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -17,7 +17,7 @@
 // jclass LicenseServerInitFileUtil extends Object
 static longint LicenseServerInitFileUtil__sinit = 0; // jglobal
 static function longint LicenseServerInitFileUtil__clinit();
-    if ((LicenseServerInitFileUtil__sinit != 0)) begin
+    if (LicenseServerInitFileUtil__sinit != 0) begin
         return 0;
     end
     LicenseServerInitFileUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LicenseServerInitFileUtil__initFields(longint this_);
 endfunction
 static function longint LicenseServerInitFileUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LicenseServerInitFileUtil__initFields(this_);
@@ -39,7 +39,7 @@ static function longint LicenseServerInitFileUtil__new_0();
     begin
         longint this_ = jnew(jcid_LicenseServerInitFileUtil, jsize_LicenseServerInitFileUtil);
         void'(LicenseServerInitFileUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

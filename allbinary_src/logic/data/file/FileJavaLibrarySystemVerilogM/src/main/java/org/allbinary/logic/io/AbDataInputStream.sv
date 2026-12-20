@@ -17,7 +17,7 @@
 // jclass AbDataInputStream extends DataInputStream
 static longint AbDataInputStream__sinit = 0; // jglobal
 static function longint AbDataInputStream__clinit();
-    if ((AbDataInputStream__sinit != 0)) begin
+    if (AbDataInputStream__sinit != 0) begin
         return 0;
     end
     AbDataInputStream__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint AbDataInputStream__init_1(longint this_, longint p_out);
     longint l_out = p_out;
     void'(DataInputStream__init_1(this_, l_out));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbDataInputStream__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AbDataInputStream__new_1(longint p_out);
     begin
         longint this_ = jnew(jcid_AbDataInputStream, jsize_AbDataInputStream);
         void'(AbDataInputStream__init_1(this_, p_out));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

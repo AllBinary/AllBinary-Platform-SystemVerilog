@@ -26,7 +26,7 @@
 // jabstract BasketInterface getSubTotal_0
 static longint BasketInterface__sinit = 0; // jglobal
 static function longint BasketInterface__clinit();
-    if ((BasketInterface__sinit != 0)) begin
+    if (BasketInterface__sinit != 0) begin
         return 0;
     end
     BasketInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint AbeHttpRequestInfoData__sset_instance(longint v);
     return v;
 endfunction
 static function longint AbeHttpRequestInfoData__clinit();
-    if ((AbeHttpRequestInfoData__sinit != 0)) begin
+    if (AbeHttpRequestInfoData__sinit != 0) begin
         return 0;
     end
     AbeHttpRequestInfoData__sinit = 1;
@@ -38,27 +38,27 @@ static function longint AbeHttpRequestInfoData__clinit();
 endfunction
 static function longint AbeHttpRequestInfoData__initFields(longint this_);
     void'(AbeHttpRequestInfoData__uset_HTTP_USER_AGENT(this_, jr_str("HTTP_USER_AGENT")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeHttpRequestInfoData__uset_REMOTE_ADDRESS(this_, jr_str("REMOTE_ADDRESS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeHttpRequestInfoData__uset_REMOTE_HOST(this_, jr_str("REMOTE_HOST")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeHttpRequestInfoData__uset_REMOTE_HOST_BY_ADDRESS(this_, jr_str("REMOTE_HOST_BY_ADDRESS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeHttpRequestInfoData__uset_REMOTE_PORT(this_, jr_str("REMOTE_PORT")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeHttpRequestInfoData__uset_REQUEST_FILE_PATH(this_, jr_str("REQUEST_FILE_PATH")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint AbeHttpRequestInfoData__s_getInstance_0();
 endfunction
 static function longint AbeHttpRequestInfoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeHttpRequestInfoData__initFields(this_));
@@ -81,7 +81,7 @@ static function longint AbeHttpRequestInfoData__new_0();
     begin
         longint this_ = jnew(jcid_AbeHttpRequestInfoData, jsize_AbeHttpRequestInfoData);
         void'(AbeHttpRequestInfoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

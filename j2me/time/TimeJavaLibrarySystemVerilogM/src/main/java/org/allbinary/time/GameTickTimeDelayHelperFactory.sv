@@ -27,12 +27,12 @@ static function longint GameTickTimeDelayHelperFactory__sset_instance(longint v)
     return v;
 endfunction
 static function longint GameTickTimeDelayHelperFactory__clinit();
-    if ((GameTickTimeDelayHelperFactory__sinit != 0)) begin
+    if (GameTickTimeDelayHelperFactory__sinit != 0) begin
         return 0;
     end
     GameTickTimeDelayHelperFactory__sinit = 1;
     void'(Object__clinit());
-    GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1(((-1)));
+    GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1((-1));
     return 0;
 endfunction
 static function longint GameTickTimeDelayHelperFactory__initFields(longint this_);
@@ -45,7 +45,7 @@ static function longint GameTickTimeDelayHelperFactory__s_getInstance_0();
 endfunction
 static function longint GameTickTimeDelayHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickTimeDelayHelperFactory__initFields(this_));
@@ -56,7 +56,7 @@ static function longint GameTickTimeDelayHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameTickTimeDelayHelperFactory, jsize_GameTickTimeDelayHelperFactory);
         void'(GameTickTimeDelayHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

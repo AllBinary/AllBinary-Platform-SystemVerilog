@@ -18,7 +18,7 @@
 // jabstract HashMapJDialogListenerInterface onHashMap_1
 static longint HashMapJDialogListenerInterface__sinit = 0; // jglobal
 static function longint HashMapJDialogListenerInterface__clinit();
-    if ((HashMapJDialogListenerInterface__sinit != 0)) begin
+    if (HashMapJDialogListenerInterface__sinit != 0) begin
         return 0;
     end
     HashMapJDialogListenerInterface__sinit = 1;

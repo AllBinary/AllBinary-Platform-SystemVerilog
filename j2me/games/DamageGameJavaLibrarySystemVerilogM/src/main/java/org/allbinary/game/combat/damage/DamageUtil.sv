@@ -28,7 +28,7 @@ static function longint DamageUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint DamageUtil__clinit();
-    if ((DamageUtil__sinit != 0)) begin
+    if (DamageUtil__sinit != 0) begin
         return 0;
     end
     DamageUtil__sinit = 1;
@@ -38,11 +38,11 @@ static function longint DamageUtil__clinit();
 endfunction
 static function longint DamageUtil__initFields(longint this_);
     void'(DamageUtil__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DamageUtil__uset_COLLIDE(this_, jr_str("collide")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint DamageUtil__s_getInstance_0();
 endfunction
 static function longint DamageUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DamageUtil__initFields(this_));
@@ -65,60 +65,60 @@ static function longint DamageUtil__new_0();
     begin
         longint this_ = jnew(jcid_DamageUtil, jsize_DamageUtil);
         void'(DamageUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint DamageUtil__m_process_2__pOO(longint this_, longint p_damageableInterface, longint p_damageableInterface2);
+static function longint DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(longint this_, longint p_damageableInterface, longint p_damageableInterface2);
     longint l_damageableInterface = p_damageableInterface;
     longint l_damageableInterface2 = p_damageableInterface2;
     void'(jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint DamageUtil__m_debugDamage_2__pOO(longint this_, longint p_collidableInterfaceCompositeInterface1, longint p_collidableInterfaceCompositeInterface);
+static function longint DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(longint this_, longint p_collidableInterfaceCompositeInterface1, longint p_collidableInterfaceCompositeInterface);
     longint l_collidableInterfaceCompositeInterface1 = p_collidableInterfaceCompositeInterface1;
     longint l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
     longint l_collidableDestroyableDamageableLayer = l_collidableInterfaceCompositeInterface;
     longint l_damage = jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((l_damage > 20000)))) begin
+    if (jt(jb(l_damage > 20000))) begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Collision ")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str(" with: ")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str(" damage: ")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_appendint_1__hI(l_stringBuffer, l_damage));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_putF_3__hSOS(DamageUtil__uget_logUtil(this_), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this_)));
-        if ((jexc != 0)) begin
+        void'(jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this_), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this_)));
+        if (jexc != 0) begin
             return 0;
         end
     end

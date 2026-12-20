@@ -28,7 +28,7 @@ static function longint ScaleFactorFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ScaleFactorFactory__clinit();
-    if ((ScaleFactorFactory__sinit != 0)) begin
+    if (ScaleFactorFactory__sinit != 0) begin
         return 0;
     end
     ScaleFactorFactory__sinit = 1;
@@ -38,18 +38,18 @@ static function longint ScaleFactorFactory__clinit();
 endfunction
 static function longint ScaleFactorFactory__initFields(longint this_);
     void'(ScaleFactorFactory__uset_DEFAULT_SCALE_FACTOR(this_, 10));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScaleFactorFactory__uset_DEFAULT_SCALE_VALUE(this_, 1024));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ScaleFactorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ScaleFactorFactory__initFields(this_);
@@ -59,7 +59,7 @@ static function longint ScaleFactorFactory__new_0();
     begin
         longint this_ = jnew(jcid_ScaleFactorFactory, jsize_ScaleFactorFactory);
         void'(ScaleFactorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

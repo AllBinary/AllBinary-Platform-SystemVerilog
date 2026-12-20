@@ -20,7 +20,7 @@
 // jabstract AffiliateSalesEntityInterface update_1
 static longint AffiliateSalesEntityInterface__sinit = 0; // jglobal
 static function longint AffiliateSalesEntityInterface__clinit();
-    if ((AffiliateSalesEntityInterface__sinit != 0)) begin
+    if (AffiliateSalesEntityInterface__sinit != 0) begin
         return 0;
     end
     AffiliateSalesEntityInterface__sinit = 1;

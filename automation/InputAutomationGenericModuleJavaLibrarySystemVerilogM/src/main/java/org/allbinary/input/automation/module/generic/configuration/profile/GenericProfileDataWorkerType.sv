@@ -68,7 +68,7 @@ static function longint GenericProfileDataWorkerType__sset_MOTION(longint v);
     return v;
 endfunction
 static function longint GenericProfileDataWorkerType__clinit();
-    if ((GenericProfileDataWorkerType__sinit != 0)) begin
+    if (GenericProfileDataWorkerType__sinit != 0) begin
         return 0;
     end
     GenericProfileDataWorkerType__sinit = 1;
@@ -86,16 +86,16 @@ endfunction
 static function longint GenericProfileDataWorkerType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericProfileDataWorkerType__initFields(this_));
     void'(jm_setName_1__hS(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSO(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this_), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -105,7 +105,7 @@ static function longint GenericProfileDataWorkerType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_GenericProfileDataWorkerType, jsize_GenericProfileDataWorkerType);
         void'(GenericProfileDataWorkerType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -120,10 +120,10 @@ static function longint GenericProfileDataWorkerType__m_setName_1__pS(longint th
     void'(GenericProfileDataWorkerType__uset_name(this_, l_name));
     return 0;
 endfunction
-static function longint GenericProfileDataWorkerType__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
-    longint l_node = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this_));
-    if ((jexc != 0)) begin
+    longint l_node = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this_));
+    if (jexc != 0) begin
         return 0;
     end
     return l_node;
@@ -137,8 +137,8 @@ static function longint GenericProfileDataWorkerType__s_getInstance_1__pO(longin
     void'(GenericProfileDataWorkerType__clinit());
     begin
         longint l_node = p_node;
-        longint l_name = DomNodeHelper__s_getTextNodeValue_1__hO(l_node);
-        if ((jexc != 0)) begin
+        longint l_name = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node);
+        if (jexc != 0) begin
             return 0;
         end
         return jm_get_1__hS(GenericProfileDataWorkerType__sget_hashMap(), l_name);

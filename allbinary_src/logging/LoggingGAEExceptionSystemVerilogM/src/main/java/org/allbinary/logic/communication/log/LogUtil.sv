@@ -28,7 +28,7 @@ static function longint LogUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogUtil__clinit();
-    if ((LogUtil__sinit != 0)) begin
+    if (LogUtil__sinit != 0) begin
         return 0;
     end
     LogUtil__sinit = 1;
@@ -38,11 +38,11 @@ static function longint LogUtil__clinit();
 endfunction
 static function longint LogUtil__initFields(longint this_);
     void'(LogUtil__uset_logger(this_, Logger__s_getLogger_1__hS(jm_getName_0(jr_str("LogUtil")))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogUtil__uset_logFormatUtil(this_, LogFormatUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint LogUtil__s_getInstance_0();
 endfunction
 static function longint LogUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogUtil__initFields(this_));
@@ -65,7 +65,7 @@ static function longint LogUtil__new_0();
     begin
         longint this_ = jnew(jcid_LogUtil, jsize_LogUtil);
         void'(LogUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -73,56 +73,56 @@ static function longint LogUtil__new_0();
 endfunction
 static function longint LogUtil__m_init_0(longint this_);
     void'(PreLogUtil__s_put_3__hSOS(jr_str("Loggin Initialized"), this_, jr_str("init()")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint LogUtil__m_putL_1__pO(longint this_, longint p_log);
+static function longint LogUtil__m_putL_1__pO__xLog(longint this_, longint p_log);
     longint l_log = p_log;
     longint l_exception = jm_getThrowable_0(l_log);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     while (1) begin
-        if (jt(jb((l_exception != 0)))) begin
+        if (jt(jb(l_exception != 0))) begin
             longint l_specialMessage = jm_getSpecialMessage_0(l_log);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_anyType = jm_getObject_0(l_log);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 begin
                     longint l_functionName = jm_getFunctionName_0(l_log);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     begin
                         longint l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         begin
                             longint l_clazz = jr_classNameOf(l_anyType);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
-                            if (jt(jb((jm_getName_0(l_clazz) != 0)))) begin
+                            if (jt(jb(jm_getName_0(l_clazz) != 0))) begin
                                 l_className = jm_getName_0(l_clazz);
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
                             end
                             begin
-                                longint l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception);
-                                if ((jexc != 0)) begin
+                                longint l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception);
+                                if (jexc != 0) begin
                                     break;
                                 end
                                 void'(jm_log_2__hUS(LogUtil__uget_logger(this_), Level__sget_INFO(), l_message));
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
                             end
@@ -133,49 +133,49 @@ static function longint LogUtil__m_putL_1__pO(longint this_, longint p_log);
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint LogUtil__m_put_4__pSOSO(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName, longint p_exception);
+static function longint LogUtil__m_put_4__pSOSO__xString_Any_String_Any(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName, longint p_exception);
     longint l_specialMessage = p_specialMessage;
     longint l_anyType = p_anyType;
     longint l_functionName = p_functionName;
     longint l_exception = p_exception;
     while (1) begin
         longint l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_clazz = jr_classNameOf(l_anyType);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
-            if (jt(jb((jm_getName_0(l_clazz) != 0)))) begin
+            if (jt(jb(jm_getName_0(l_clazz) != 0))) begin
                 l_className = jm_getName_0(l_clazz);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             begin
                 longint l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                if (jt(jb((l_exception != 0)))) begin
+                if (jt(jb(l_exception != 0))) begin
                     void'(jm_log_3__hUSO(LogUtil__uget_logger(this_), Level__sget_SEVERE(), l_message, l_exception));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end else begin
                     void'(jm_log_2__hUS(LogUtil__uget_logger(this_), Level__sget_INFO(), l_message));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end
@@ -183,11 +183,11 @@ static function longint LogUtil__m_put_4__pSOSO(longint this_, longint p_special
             end
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

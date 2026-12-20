@@ -17,7 +17,7 @@
 // jclass InputAutomationGenericModuleBundleActivator extends InputAutomationModuleBundleActivator
 static longint InputAutomationGenericModuleBundleActivator__sinit = 0; // jglobal
 static function longint InputAutomationGenericModuleBundleActivator__clinit();
-    if ((InputAutomationGenericModuleBundleActivator__sinit != 0)) begin
+    if (InputAutomationGenericModuleBundleActivator__sinit != 0) begin
         return 0;
     end
     InputAutomationGenericModuleBundleActivator__sinit = 1;
@@ -29,7 +29,7 @@ static function longint InputAutomationGenericModuleBundleActivator__initFields(
 endfunction
 static function longint InputAutomationGenericModuleBundleActivator__init_0(longint this_);
     void'(InputAutomationModuleBundleActivator__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationGenericModuleBundleActivator__initFields(this_));
@@ -40,7 +40,7 @@ static function longint InputAutomationGenericModuleBundleActivator__new_0();
     begin
         longint this_ = jnew(jcid_InputAutomationGenericModuleBundleActivator, jsize_InputAutomationGenericModuleBundleActivator);
         void'(InputAutomationGenericModuleBundleActivator__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -48,15 +48,15 @@ static function longint InputAutomationGenericModuleBundleActivator__new_0();
 endfunction
 static function longint InputAutomationGenericModuleBundleActivator__m_init_0(longint this_);
     longint l_inputAutomationGenericModuleServiceFactory = InputAutomationGenericModuleServiceFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setInputAutomationModuleInterface_1__hU(this_, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setServiceFactory_1__hO(this_, l_inputAutomationGenericModuleServiceFactory));
-    if ((jexc != 0)) begin
+    void'(jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this_, l_inputAutomationGenericModuleServiceFactory));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

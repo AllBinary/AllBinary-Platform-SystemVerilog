@@ -25,7 +25,7 @@
 // jabstract VelocityInterface setMaxReverseVelocity_1
 static longint VelocityInterface__sinit = 0; // jglobal
 static function longint VelocityInterface__clinit();
-    if ((VelocityInterface__sinit != 0)) begin
+    if (VelocityInterface__sinit != 0) begin
         return 0;
     end
     VelocityInterface__sinit = 1;

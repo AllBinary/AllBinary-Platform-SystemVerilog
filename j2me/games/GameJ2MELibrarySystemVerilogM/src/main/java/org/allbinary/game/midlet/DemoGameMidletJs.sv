@@ -18,7 +18,7 @@
 // jabstract DemoGameMidletJs createDemoGameCanvasRunnableInterface_0
 static longint DemoGameMidletJs__sinit = 0; // jglobal
 static function longint DemoGameMidletJs__clinit();
-    if ((DemoGameMidletJs__sinit != 0)) begin
+    if (DemoGameMidletJs__sinit != 0) begin
         return 0;
     end
     DemoGameMidletJs__sinit = 1;

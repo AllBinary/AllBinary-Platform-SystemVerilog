@@ -35,7 +35,7 @@
 // jabstract LayerInterface getType_0
 static longint LayerInterface__sinit = 0; // jglobal
 static function longint LayerInterface__clinit();
-    if ((LayerInterface__sinit != 0)) begin
+    if (LayerInterface__sinit != 0) begin
         return 0;
     end
     LayerInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield LayerPlacementType type
 static longint LayerPlacementType__sinit = 0; // jglobal
 static function longint LayerPlacementType__clinit();
-    if ((LayerPlacementType__sinit != 0)) begin
+    if (LayerPlacementType__sinit != 0) begin
         return 0;
     end
     LayerPlacementType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint LayerPlacementType__init_1(longint this_, longint p_type);
     longint l_type = p_type;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LayerPlacementType__initFields(this_));
@@ -43,7 +43,7 @@ static function longint LayerPlacementType__new_1(longint p_type);
     begin
         longint this_ = jnew(jcid_LayerPlacementType, jsize_LayerPlacementType);
         void'(LayerPlacementType__init_1(this_, p_type));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

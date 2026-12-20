@@ -18,7 +18,7 @@
 // jabstract AnalogControllerConfigurationEventListenerInterface onAnalogControllerConfigurationEvent_1
 static longint AnalogControllerConfigurationEventListenerInterface__sinit = 0; // jglobal
 static function longint AnalogControllerConfigurationEventListenerInterface__clinit();
-    if ((AnalogControllerConfigurationEventListenerInterface__sinit != 0)) begin
+    if (AnalogControllerConfigurationEventListenerInterface__sinit != 0) begin
         return 0;
     end
     AnalogControllerConfigurationEventListenerInterface__sinit = 1;

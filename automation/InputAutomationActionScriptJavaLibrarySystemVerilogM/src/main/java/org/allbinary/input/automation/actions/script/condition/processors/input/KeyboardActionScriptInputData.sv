@@ -67,7 +67,7 @@ static function longint KeyboardActionScriptInputData__sset_RELEASE(longint v);
     return v;
 endfunction
 static function longint KeyboardActionScriptInputData__clinit();
-    if ((KeyboardActionScriptInputData__sinit != 0)) begin
+    if (KeyboardActionScriptInputData__sinit != 0) begin
         return 0;
     end
     KeyboardActionScriptInputData__sinit = 1;
@@ -84,7 +84,7 @@ static function longint KeyboardActionScriptInputData__initFields(longint this_)
 endfunction
 static function longint KeyboardActionScriptInputData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(KeyboardActionScriptInputData__initFields(this_));
@@ -95,7 +95,7 @@ static function longint KeyboardActionScriptInputData__new_0();
     begin
         longint this_ = jnew(jcid_KeyboardActionScriptInputData, jsize_KeyboardActionScriptInputData);
         void'(KeyboardActionScriptInputData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass ArtificialIntelligenceLayerManager extends LayerManager
 static longint ArtificialIntelligenceLayerManager__sinit = 0; // jglobal
 static function longint ArtificialIntelligenceLayerManager__clinit();
-    if ((ArtificialIntelligenceLayerManager__sinit != 0)) begin
+    if (ArtificialIntelligenceLayerManager__sinit != 0) begin
         return 0;
     end
     ArtificialIntelligenceLayerManager__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ArtificialIntelligenceLayerManager__initFields(longint t
 endfunction
 static function longint ArtificialIntelligenceLayerManager__init_0(longint this_);
     void'(LayerManager__init_1(this_, LayerManagerNoDebug__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ArtificialIntelligenceLayerManager__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ArtificialIntelligenceLayerManager__new_0();
     begin
         longint this_ = jnew(jcid_ArtificialIntelligenceLayerManager, jsize_ArtificialIntelligenceLayerManager);
         void'(ArtificialIntelligenceLayerManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

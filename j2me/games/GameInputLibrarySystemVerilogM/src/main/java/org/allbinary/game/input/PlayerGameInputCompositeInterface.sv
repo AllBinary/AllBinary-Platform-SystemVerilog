@@ -18,7 +18,7 @@
 // jabstract PlayerGameInputCompositeInterface getPlayerGameInput_0
 static longint PlayerGameInputCompositeInterface__sinit = 0; // jglobal
 static function longint PlayerGameInputCompositeInterface__clinit();
-    if ((PlayerGameInputCompositeInterface__sinit != 0)) begin
+    if (PlayerGameInputCompositeInterface__sinit != 0) begin
         return 0;
     end
     PlayerGameInputCompositeInterface__sinit = 1;

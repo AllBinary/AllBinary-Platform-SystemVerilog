@@ -31,7 +31,7 @@
 // jabstract AbeClientInformationInterface toShortString_0
 static longint AbeClientInformationInterface__sinit = 0; // jglobal
 static function longint AbeClientInformationInterface__clinit();
-    if ((AbeClientInformationInterface__sinit != 0)) begin
+    if (AbeClientInformationInterface__sinit != 0) begin
         return 0;
     end
     AbeClientInformationInterface__sinit = 1;

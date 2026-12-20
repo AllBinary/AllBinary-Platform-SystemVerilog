@@ -20,7 +20,7 @@
 // jabstract PickedUpLayerInterfaceFactoryInterface getAnimationInterface_0
 static longint PickedUpLayerInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint PickedUpLayerInterfaceFactoryInterface__clinit();
-    if ((PickedUpLayerInterfaceFactoryInterface__sinit != 0)) begin
+    if (PickedUpLayerInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     PickedUpLayerInterfaceFactoryInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint OpenGLImageCacheFactory__sset_IMAGE_CACHE(longint v);
     return v;
 endfunction
 static function longint OpenGLImageCacheFactory__clinit();
-    if ((OpenGLImageCacheFactory__sinit != 0)) begin
+    if (OpenGLImageCacheFactory__sinit != 0) begin
         return 0;
     end
     OpenGLImageCacheFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint OpenGLImageCacheFactory__initFields(longint this_);
 endfunction
 static function longint OpenGLImageCacheFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLImageCacheFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint OpenGLImageCacheFactory__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLImageCacheFactory, jsize_OpenGLImageCacheFactory);
         void'(OpenGLImageCacheFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,7 +63,7 @@ static function longint OpenGLImageCacheFactory__s_getInstance_0();
 endfunction
 static function longint OpenGLImageCacheFactory__s_init_0();
     void'(OpenGLImageCacheFactory__clinit());
-    if (jt(jb((OpenGLImageCacheFactory__sget_IMAGE_CACHE() == 0)))) begin
+    if (jt(jb(OpenGLImageCacheFactory__sget_IMAGE_CACHE() == 0))) begin
     end
     return 0;
 endfunction

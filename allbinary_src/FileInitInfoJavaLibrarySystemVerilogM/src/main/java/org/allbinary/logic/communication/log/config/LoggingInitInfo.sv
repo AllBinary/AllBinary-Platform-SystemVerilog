@@ -57,7 +57,7 @@ static function longint LoggingInitInfo__sset_hasRead(longint v);
     return v;
 endfunction
 static function longint LoggingInitInfo__clinit();
-    if ((LoggingInitInfo__sinit != 0)) begin
+    if (LoggingInitInfo__sinit != 0) begin
         return 0;
     end
     LoggingInitInfo__sinit = 1;
@@ -73,7 +73,7 @@ static function longint LoggingInitInfo__initFields(longint this_);
 endfunction
 static function longint LoggingInitInfo__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LoggingInitInfo__initFields(this_));
@@ -84,7 +84,7 @@ static function longint LoggingInitInfo__new_0();
     begin
         longint this_ = jnew(jcid_LoggingInitInfo, jsize_LoggingInitInfo);
         void'(LoggingInitInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -94,22 +94,22 @@ static function longint LoggingInitInfo__s_getDoc_0();
     void'(LoggingInitInfo__clinit());
     begin
         longint l_path = jr_concat(URLGLOBALS__s_getWebappPath_0(), LoggingInitInfo__sget_PACKAGE());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_FILEABPATH = AbPath__new_2(l_path, LoggingInitInfo__uget_INITFILENAME(0));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
-                longint l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
-                if ((jexc != 0)) begin
+                longint l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
-                    longint l_document = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file));
-                    if ((jexc != 0)) begin
+                    longint l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file));
+                    if (jexc != 0) begin
                         return 0;
                     end
                     return l_document;
@@ -125,15 +125,15 @@ static function longint LoggingInitInfo__s_write_0();
         void'(LoggingInitInfo__sset_hasRead(0));
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jthrow(l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -142,63 +142,63 @@ static function longint LoggingInitInfo__s_read_0();
     void'(LoggingInitInfo__clinit());
     while (1) begin
         longint l_document = LoggingInitInfo__s_getDoc_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_logConfigsNodeList = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(LogConfigsData__s_getInstance_0()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_logConfigsNode = jm_item_1__hI(l_logConfigsNodeList, 0);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 begin
                     longint l_logConfigNodeVector = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(LogConfigData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigsNode));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(LoggingInitInfo__sset_logConfigInfoList(BasicArrayListD__new_0()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     begin
                         longint l_size = jm_size_0(l_logConfigNodeVector);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         begin
                             longint l_i = 0;
-                            bit jfirst_N71818 = 1'b1;
+                            bit jfirst_N73116 = 1'b1;
                             while (1) begin
-                                if ((!jfirst_N71818)) begin
-                                    l_i = ji((l_i + 1));
+                                if (!jfirst_N73116) begin
+                                    l_i = ji(l_i + 1);
                                 end
-                                jfirst_N71818 = 1'b0;
-                                if ((!jt(jb((l_i < l_size))))) begin
+                                jfirst_N73116 = 1'b0;
+                                if (!jt(jb(l_i < l_size))) begin
                                     break;
                                 end
                                 begin
                                     longint l_node = jm_get_1__hI(l_logConfigNodeVector, l_i);
-                                    if ((jexc != 0)) begin
+                                    if (jexc != 0) begin
                                         break;
                                     end
                                     begin
                                         longint l_logConfigInfo = LogConfig__new_1(l_node);
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
-                                        void'(jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo));
-                                        if ((jexc != 0)) begin
+                                        void'(jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo));
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                     end
                                 end
                             end
                         end
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         break;
@@ -207,15 +207,15 @@ static function longint LoggingInitInfo__s_read_0();
             end
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jthrow(l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -232,13 +232,13 @@ static function longint LoggingInitInfo__s_updateIfNeeded_0();
     void'(LoggingInitInfo__clinit());
     if (jt(jnot(LoggingInitInfo__sget_hasRead()))) begin
         void'(LoggingInitInfo__s_read_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(LoggingInitInfo__sset_hasRead(1));
-        if (jt(jb((LoggingInitInfo__sget_logConfigInfoList() == 0)))) begin
+        if (jt(jb(LoggingInitInfo__sget_logConfigInfoList() == 0))) begin
             void'(jthrow(Exception__new_1(jr_str("Read Failed"))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -250,7 +250,7 @@ static function longint LoggingInitInfo__m_isValid_0(longint this_);
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         return 0;
@@ -268,7 +268,7 @@ endfunction
 static function longint LoggingInitInfo__s_get_0();
     void'(LoggingInitInfo__clinit());
     void'(LoggingInitInfo__s_updateIfNeeded_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LoggingInitInfo__sget_logConfigInfoList();
@@ -277,43 +277,43 @@ endfunction
 static function longint LoggingInitInfo__s_getTypeNameList_0();
     void'(LoggingInitInfo__clinit());
     void'(LoggingInitInfo__s_updateIfNeeded_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_allLogTypeVector = BasicArrayListD__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_size = jm_size_0(LoggingInitInfo__sget_logConfigInfoList());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_index = 0;
-                bit jfirst_N72777 = 1'b1;
+                bit jfirst_N74075 = 1'b1;
                 while (1) begin
-                    if ((!jfirst_N72777)) begin
-                        l_index = ji((l_index + 1));
+                    if (!jfirst_N74075) begin
+                        l_index = ji(l_index + 1);
                     end
-                    jfirst_N72777 = 1'b0;
-                    if ((!jt(jb((l_index < l_size))))) begin
+                    jfirst_N74075 = 1'b0;
+                    if (!jt(jb(l_index < l_size))) begin
                         break;
                     end
                     begin
                         longint l_logConfigInfo = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         begin
                             longint l_logTypeVector = jm_getTypeVector_0(l_logConfigInfo);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             if (jt(jm_isEnabled_0(l_logConfigInfo))) begin
-                                void'(jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector));
-                                if ((jexc != 0)) begin
+                                void'(jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector));
+                                if (jexc != 0) begin
                                     break;
                                 end
                             end
@@ -321,7 +321,7 @@ static function longint LoggingInitInfo__s_getTypeNameList_0();
                     end
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return l_allLogTypeVector;
@@ -332,43 +332,43 @@ endfunction
 static function longint LoggingInitInfo__s_getTypeList_0();
     void'(LoggingInitInfo__clinit());
     void'(LoggingInitInfo__s_updateIfNeeded_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_allLogTypeVector = BasicArrayListD__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_size = jm_size_0(LoggingInitInfo__sget_logConfigInfoList());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_index = 0;
-                bit jfirst_N73211 = 1'b1;
+                bit jfirst_N74509 = 1'b1;
                 while (1) begin
-                    if ((!jfirst_N73211)) begin
-                        l_index = ji((l_index + 1));
+                    if (!jfirst_N74509) begin
+                        l_index = ji(l_index + 1);
                     end
-                    jfirst_N73211 = 1'b0;
-                    if ((!jt(jb((l_index < l_size))))) begin
+                    jfirst_N74509 = 1'b0;
+                    if (!jt(jb(l_index < l_size))) begin
                         break;
                     end
                     begin
                         longint l_logConfigInfo = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         begin
                             longint l_logTypeVector = jm_getTypeVector_0(l_logConfigInfo);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             if (jt(jm_isEnabled_0(l_logConfigInfo))) begin
-                                void'(jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector));
-                                if ((jexc != 0)) begin
+                                void'(jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector));
+                                if (jexc != 0) begin
                                     break;
                                 end
                             end
@@ -376,7 +376,7 @@ static function longint LoggingInitInfo__s_getTypeList_0();
                     end
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return l_allLogTypeVector;
@@ -391,18 +391,18 @@ endfunction
 static function longint LoggingInitInfo__m_toString_0(longint this_);
     while (1) begin
         longint l_document = LoggingInitInfo__s_getDoc_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        return XmlDocumentHelper__s_toString_1__hO(l_document);
+        return XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         return jr_str("Error");
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

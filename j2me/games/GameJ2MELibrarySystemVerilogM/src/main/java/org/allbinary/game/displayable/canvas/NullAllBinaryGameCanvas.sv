@@ -27,7 +27,7 @@ static function longint NullAllBinaryGameCanvas__sset_NULL_ALLBINARY_GAME_CANVAS
     return v;
 endfunction
 static function longint NullAllBinaryGameCanvas__clinit();
-    if ((NullAllBinaryGameCanvas__sinit != 0)) begin
+    if (NullAllBinaryGameCanvas__sinit != 0) begin
         return 0;
     end
     NullAllBinaryGameCanvas__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullAllBinaryGameCanvas__initFields(longint this_);
 endfunction
 static function longint NullAllBinaryGameCanvas__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullAllBinaryGameCanvas__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullAllBinaryGameCanvas__new_0();
     begin
         longint this_ = jnew(jcid_NullAllBinaryGameCanvas, jsize_NullAllBinaryGameCanvas);
         void'(NullAllBinaryGameCanvas__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,45 +58,45 @@ static function longint NullAllBinaryGameCanvas__new_0();
 endfunction
 static function longint NullAllBinaryGameCanvas__m_getLayerManager_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullAllBinaryGameCanvas__m_addCommand_1__pO(longint this_, longint p_cmd);
+static function longint NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(longint this_, longint p_cmd);
     longint l_cmd = p_cmd;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullAllBinaryGameCanvas__m_getHeight_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullAllBinaryGameCanvas__m_getWidth_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullAllBinaryGameCanvas__m_removeCommand_1__pO(longint this_, longint p_cmd);
+static function longint NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(longint this_, longint p_cmd);
     longint l_cmd = p_cmd;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullAllBinaryGameCanvas__m_setCommandListener_1__pO(longint this_, longint p_l);
+static function longint NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(longint this_, longint p_l);
     longint l_l = p_l;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

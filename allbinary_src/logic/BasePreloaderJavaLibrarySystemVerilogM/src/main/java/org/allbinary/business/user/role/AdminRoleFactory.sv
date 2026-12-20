@@ -28,7 +28,7 @@ static function longint AdminRoleFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AdminRoleFactory__clinit();
-    if ((AdminRoleFactory__sinit != 0)) begin
+    if (AdminRoleFactory__sinit != 0) begin
         return 0;
     end
     AdminRoleFactory__sinit = 1;
@@ -38,47 +38,47 @@ static function longint AdminRoleFactory__clinit();
 endfunction
 static function longint AdminRoleFactory__initFields(longint this_);
     void'(AdminRoleFactory__uset_adminRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_storeAdminRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_storeManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_productManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_reviewManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_customerManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_workflowManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_orderManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_adjusterManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_shippingManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__uset_webManagementRoles(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -90,153 +90,153 @@ static function longint AdminRoleFactory__s_getInstance_0();
 endfunction
 static function longint AdminRoleFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdminRoleFactory__initFields(this_));
     begin
         longint l_basicUserRoleFactory = BasicUserRoleFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_adminRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeAdminRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeAdminRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_CUSTOMERMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_ADJUSTER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_PRODUCTMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_REVIEWER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_storeManagementRoles(this_), jgetf_SHIPPING(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_productManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_productManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_productManagementRoles(this_), jgetf_PRODUCTMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_reviewManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_reviewManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_reviewManagementRoles(this_), jgetf_REVIEWER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_customerManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_customerManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_customerManagementRoles(this_), jgetf_CUSTOMERMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_workflowManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_workflowManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_workflowManagementRoles(this_), jgetf_WORKFLOWEDITOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_orderManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_orderManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_adjusterManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_adjusterManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_adjusterManagementRoles(this_), jgetf_ADJUSTER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_shippingManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_shippingManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_shippingManagementRoles(this_), jgetf_SHIPPING(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_webManagementRoles(this_), jgetf_ADMINISTRATOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_webManagementRoles(this_), jgetf_STOREMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_webManagementRoles(this_), jgetf_WEBMANAGER(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_webManagementRoles(this_), jgetf_WORKFLOWEDITOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(AdminRoleFactory__uget_webManagementRoles(this_), jgetf_VIEWEDITOR(l_basicUserRoleFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -247,7 +247,7 @@ static function longint AdminRoleFactory__new_0();
     begin
         longint this_ = jnew(jcid_AdminRoleFactory, jsize_AdminRoleFactory);
         void'(AdminRoleFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

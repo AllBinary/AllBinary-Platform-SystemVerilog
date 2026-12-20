@@ -19,7 +19,7 @@
 // jabstract PickedUpLayerInterface setPickedUp_0
 static longint PickedUpLayerInterface__sinit = 0; // jglobal
 static function longint PickedUpLayerInterface__clinit();
-    if ((PickedUpLayerInterface__sinit != 0)) begin
+    if (PickedUpLayerInterface__sinit != 0) begin
         return 0;
     end
     PickedUpLayerInterface__sinit = 1;

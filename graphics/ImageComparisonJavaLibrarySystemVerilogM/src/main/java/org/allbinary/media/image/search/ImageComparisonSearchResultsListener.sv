@@ -18,7 +18,7 @@
 // jabstract ImageComparisonSearchResultsListener onImageComparisonResultsEvent_1
 static longint ImageComparisonSearchResultsListener__sinit = 0; // jglobal
 static function longint ImageComparisonSearchResultsListener__clinit();
-    if ((ImageComparisonSearchResultsListener__sinit != 0)) begin
+    if (ImageComparisonSearchResultsListener__sinit != 0) begin
         return 0;
     end
     ImageComparisonSearchResultsListener__sinit = 1;

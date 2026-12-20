@@ -27,7 +27,7 @@ static function longint WaypointInfoHudPaintableSingleton__sset_instance(longint
     return v;
 endfunction
 static function longint WaypointInfoHudPaintableSingleton__clinit();
-    if ((WaypointInfoHudPaintableSingleton__sinit != 0)) begin
+    if (WaypointInfoHudPaintableSingleton__sinit != 0) begin
         return 0;
     end
     WaypointInfoHudPaintableSingleton__sinit = 1;
@@ -40,7 +40,7 @@ static function longint WaypointInfoHudPaintableSingleton__initFields(longint th
 endfunction
 static function longint WaypointInfoHudPaintableSingleton__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return WaypointInfoHudPaintableSingleton__initFields(this_);
@@ -50,7 +50,7 @@ static function longint WaypointInfoHudPaintableSingleton__new_0();
     begin
         longint this_ = jnew(jcid_WaypointInfoHudPaintableSingleton, jsize_WaypointInfoHudPaintableSingleton);
         void'(WaypointInfoHudPaintableSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

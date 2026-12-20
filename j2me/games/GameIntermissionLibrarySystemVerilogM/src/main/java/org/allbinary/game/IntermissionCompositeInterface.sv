@@ -19,7 +19,7 @@
 // jabstract IntermissionCompositeInterface getEndLevelIntermissionInterface_0
 static longint IntermissionCompositeInterface__sinit = 0; // jglobal
 static function longint IntermissionCompositeInterface__clinit();
-    if ((IntermissionCompositeInterface__sinit != 0)) begin
+    if (IntermissionCompositeInterface__sinit != 0) begin
         return 0;
     end
     IntermissionCompositeInterface__sinit = 1;

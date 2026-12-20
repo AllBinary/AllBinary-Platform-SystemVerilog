@@ -3,7 +3,7 @@
 // jclass NullRotationAnimation extends RotationAnimation
 static longint NullRotationAnimation__sinit = 0; // jglobal
 static function longint NullRotationAnimation__clinit();
-    if ((NullRotationAnimation__sinit != 0)) begin
+    if (NullRotationAnimation__sinit != 0) begin
         return 0;
     end
     NullRotationAnimation__sinit = 1;
@@ -36,7 +36,7 @@ static function longint NullRotationAnimation__init_3(longint this_, longint p_a
     longint l_circularIndexUtil = p_circularIndexUtil;
     longint l_animationBehavior = p_animationBehavior;
     void'(RotationAnimation__init_3(this_, l_angleInfo, l_circularIndexUtil, l_animationBehavior));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullRotationAnimation__initFields(this_));
@@ -47,7 +47,7 @@ static function longint NullRotationAnimation__new_3(longint p_angleInfo, longin
     begin
         longint this_ = jnew(jcid_NullRotationAnimation, jsize_NullRotationAnimation);
         void'(NullRotationAnimation__init_3(this_, p_angleInfo, p_circularIndexUtil, p_animationBehavior));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass TouchButtonVisitor extends Object
 static longint TouchButtonVisitor__sinit = 0; // jglobal
 static function longint TouchButtonVisitor__clinit();
-    if ((TouchButtonVisitor__sinit != 0)) begin
+    if (TouchButtonVisitor__sinit != 0) begin
         return 0;
     end
     TouchButtonVisitor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TouchButtonVisitor__initFields(longint this_);
 endfunction
 static function longint TouchButtonVisitor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TouchButtonVisitor__initFields(this_);
@@ -39,13 +39,13 @@ static function longint TouchButtonVisitor__new_0();
     begin
         longint this_ = jnew(jcid_TouchButtonVisitor, jsize_TouchButtonVisitor);
         void'(TouchButtonVisitor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TouchButtonVisitor__m_process_2__pOS(longint this_, longint p_touchButtonInput, longint p_string);
+static function longint TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(longint this_, longint p_touchButtonInput, longint p_string);
     longint l_touchButtonInput = p_touchButtonInput;
     longint l_string = p_string;
     return 0;

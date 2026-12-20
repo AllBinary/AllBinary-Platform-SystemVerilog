@@ -17,7 +17,7 @@
 // jclass ArtificialIntelligenceFactory extends Object implements ArtificialIntelligenceFactoryInterface
 static longint ArtificialIntelligenceFactory__sinit = 0; // jglobal
 static function longint ArtificialIntelligenceFactory__clinit();
-    if ((ArtificialIntelligenceFactory__sinit != 0)) begin
+    if (ArtificialIntelligenceFactory__sinit != 0) begin
         return 0;
     end
     ArtificialIntelligenceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ArtificialIntelligenceFactory__initFields(longint this_)
 endfunction
 static function longint ArtificialIntelligenceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ArtificialIntelligenceFactory__initFields(this_);
@@ -39,16 +39,16 @@ static function longint ArtificialIntelligenceFactory__new_0();
     begin
         longint this_ = jnew(jcid_ArtificialIntelligenceFactory, jsize_ArtificialIntelligenceFactory);
         void'(ArtificialIntelligenceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ArtificialIntelligenceFactory__m_getInstance_1__pO(longint this_, longint p_anyType);
+static function longint ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

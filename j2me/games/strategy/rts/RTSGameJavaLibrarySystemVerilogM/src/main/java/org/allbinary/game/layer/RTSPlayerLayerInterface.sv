@@ -22,7 +22,7 @@
 // jabstract RTSPlayerLayerInterface implmentsArtificialIntelligenceCompositeInterface_0
 static longint RTSPlayerLayerInterface__sinit = 0; // jglobal
 static function longint RTSPlayerLayerInterface__clinit();
-    if ((RTSPlayerLayerInterface__sinit != 0)) begin
+    if (RTSPlayerLayerInterface__sinit != 0) begin
         return 0;
     end
     RTSPlayerLayerInterface__sinit = 1;

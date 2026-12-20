@@ -19,7 +19,7 @@
 // jabstract RaceTrackGeographicMapInterfaceFactoryInterface getTrackInstance_1
 static longint RaceTrackGeographicMapInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint RaceTrackGeographicMapInterfaceFactoryInterface__clinit();
-    if ((RaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0)) begin
+    if (RaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     RaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1;

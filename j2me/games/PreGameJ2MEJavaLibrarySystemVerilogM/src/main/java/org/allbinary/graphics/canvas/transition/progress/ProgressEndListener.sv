@@ -27,7 +27,7 @@ static function longint ProgressEndListener__sset_instance(longint v);
     return v;
 endfunction
 static function longint ProgressEndListener__clinit();
-    if ((ProgressEndListener__sinit != 0)) begin
+    if (ProgressEndListener__sinit != 0) begin
         return 0;
     end
     ProgressEndListener__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ProgressEndListener__initFields(longint this_);
 endfunction
 static function longint ProgressEndListener__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ProgressEndListener__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ProgressEndListener__new_0();
     begin
         longint this_ = jnew(jcid_ProgressEndListener, jsize_ProgressEndListener);
         void'(ProgressEndListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

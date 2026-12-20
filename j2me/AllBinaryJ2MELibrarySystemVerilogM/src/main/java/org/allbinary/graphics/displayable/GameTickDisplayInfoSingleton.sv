@@ -28,7 +28,7 @@ static function longint GameTickDisplayInfoSingleton__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameTickDisplayInfoSingleton__clinit();
-    if ((GameTickDisplayInfoSingleton__sinit != 0)) begin
+    if (GameTickDisplayInfoSingleton__sinit != 0) begin
         return 0;
     end
     GameTickDisplayInfoSingleton__sinit = 1;
@@ -38,30 +38,30 @@ static function longint GameTickDisplayInfoSingleton__clinit();
 endfunction
 static function longint GameTickDisplayInfoSingleton__initFields(longint this_);
     void'(GameTickDisplayInfoSingleton__uset_displayInfoSingleton(this_, DisplayInfoSingleton__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastWidth(this_, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastHeight(this_, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastHalfWidth(this_, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastHalfHeight(this_, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameTickDisplayInfoSingleton__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameTickDisplayInfoSingleton__initFields(this_);
@@ -71,7 +71,7 @@ static function longint GameTickDisplayInfoSingleton__new_0();
     begin
         longint this_ = jnew(jcid_GameTickDisplayInfoSingleton, jsize_GameTickDisplayInfoSingleton);
         void'(GameTickDisplayInfoSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -84,19 +84,19 @@ static function longint GameTickDisplayInfoSingleton__s_getInstance_0();
 endfunction
 static function longint GameTickDisplayInfoSingleton__m_update_0(longint this_);
     void'(GameTickDisplayInfoSingleton__uset_lastWidth(this_, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastHeight(this_, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastHalfWidth(this_, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTickDisplayInfoSingleton__uset_lastHalfHeight(this_, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

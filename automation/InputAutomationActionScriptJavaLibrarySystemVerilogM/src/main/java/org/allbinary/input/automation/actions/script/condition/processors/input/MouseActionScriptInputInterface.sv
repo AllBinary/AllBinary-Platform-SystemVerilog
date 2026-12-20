@@ -22,7 +22,7 @@
 // jabstract MouseActionScriptInputInterface log_0
 static longint MouseActionScriptInputInterface__sinit = 0; // jglobal
 static function longint MouseActionScriptInputInterface__clinit();
-    if ((MouseActionScriptInputInterface__sinit != 0)) begin
+    if (MouseActionScriptInputInterface__sinit != 0) begin
         return 0;
     end
     MouseActionScriptInputInterface__sinit = 1;

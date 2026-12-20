@@ -19,7 +19,7 @@
 // jabstract PickupBehaviorInterface doPickupLayer_1
 static longint PickupBehaviorInterface__sinit = 0; // jglobal
 static function longint PickupBehaviorInterface__clinit();
-    if ((PickupBehaviorInterface__sinit != 0)) begin
+    if (PickupBehaviorInterface__sinit != 0) begin
         return 0;
     end
     PickupBehaviorInterface__sinit = 1;

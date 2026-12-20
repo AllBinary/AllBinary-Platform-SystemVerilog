@@ -28,7 +28,7 @@ static function longint ColorFromEventUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ColorFromEventUtil__clinit();
-    if ((ColorFromEventUtil__sinit != 0)) begin
+    if (ColorFromEventUtil__sinit != 0) begin
         return 0;
     end
     ColorFromEventUtil__sinit = 1;
@@ -38,18 +38,18 @@ static function longint ColorFromEventUtil__clinit();
 endfunction
 static function longint ColorFromEventUtil__initFields(longint this_);
     void'(ColorFromEventUtil__uset_YELLOW(this_, jgetf_YELLOW(BasicColorFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorFromEventUtil__uset_COLOR_INT(this_, jm_intValue_0(ColorFromEventUtil__uget_YELLOW(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ColorFromEventUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ColorFromEventUtil__initFields(this_);
@@ -59,7 +59,7 @@ static function longint ColorFromEventUtil__new_0();
     begin
         longint this_ = jnew(jcid_ColorFromEventUtil, jsize_ColorFromEventUtil);
         void'(ColorFromEventUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -70,21 +70,21 @@ static function longint ColorFromEventUtil__s_getInstance_0();
     return ColorFromEventUtil__sget_instance();
     return 0;
 endfunction
-static function longint ColorFromEventUtil__m_getForegroundColor_1__pO(longint this_, longint p_gameCanvasInterface);
+static function longint ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(longint this_, longint p_gameCanvasInterface);
     longint l_gameCanvasInterface = p_gameCanvasInterface;
     longint l_color = ColorFromEventUtil__uget_YELLOW(this_);
     longint l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_geographicMapInterface != 0)))) begin
+        if (jt(jb(l_geographicMapInterface != 0))) begin
             longint l_foregroundBasicColor = jm_getForegroundBasicColor_0(l_geographicMapInterface);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             l_color = l_foregroundBasicColor;

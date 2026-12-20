@@ -27,7 +27,7 @@ static function longint ImageCreationUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageCreationUtil__clinit();
-    if ((ImageCreationUtil__sinit != 0)) begin
+    if (ImageCreationUtil__sinit != 0) begin
         return 0;
     end
     ImageCreationUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint ImageCreationUtil__s_getInstance_0();
 endfunction
 static function longint ImageCreationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageCreationUtil__initFields(this_));
@@ -56,7 +56,7 @@ static function longint ImageCreationUtil__new_0();
     begin
         longint this_ = jnew(jcid_ImageCreationUtil, jsize_ImageCreationUtil);
         void'(ImageCreationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint ImageCreationUtil__m_createImageWH_2__pII(longint this_,
     longint l_width = p_width;
     longint l_height = p_height;
     longint l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_), l_width, l_height);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_image;
@@ -77,8 +77,8 @@ static function longint ImageCreationUtil__m_createImage_4__pIIDD(longint this_,
     longint l_height = p_height;
     longint l_maxScaleX = p_maxScaleX;
     longint l_maxScaleY = p_maxScaleY;
-    longint l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX)))))) + 1)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY)))))) + 1)));
-    if ((jexc != 0)) begin
+    longint l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1));
+    if (jexc != 0) begin
         return 0;
     end
     return l_image;

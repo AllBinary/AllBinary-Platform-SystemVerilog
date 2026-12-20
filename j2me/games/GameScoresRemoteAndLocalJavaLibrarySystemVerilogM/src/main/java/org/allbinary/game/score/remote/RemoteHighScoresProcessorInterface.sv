@@ -18,7 +18,7 @@
 // jabstract RemoteHighScoresProcessorInterface process_3
 static longint RemoteHighScoresProcessorInterface__sinit = 0; // jglobal
 static function longint RemoteHighScoresProcessorInterface__clinit();
-    if ((RemoteHighScoresProcessorInterface__sinit != 0)) begin
+    if (RemoteHighScoresProcessorInterface__sinit != 0) begin
         return 0;
     end
     RemoteHighScoresProcessorInterface__sinit = 1;

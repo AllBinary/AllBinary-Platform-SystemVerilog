@@ -18,7 +18,7 @@
 // jabstract HighScoresCanvasInputProcessorFactoryInterface getInstance_1
 static longint HighScoresCanvasInputProcessorFactoryInterface__sinit = 0; // jglobal
 static function longint HighScoresCanvasInputProcessorFactoryInterface__clinit();
-    if ((HighScoresCanvasInputProcessorFactoryInterface__sinit != 0)) begin
+    if (HighScoresCanvasInputProcessorFactoryInterface__sinit != 0) begin
         return 0;
     end
     HighScoresCanvasInputProcessorFactoryInterface__sinit = 1;

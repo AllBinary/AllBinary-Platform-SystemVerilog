@@ -17,7 +17,7 @@
 // jclass ABCharacter extends Object
 static longint ABCharacter__sinit = 0; // jglobal
 static function longint ABCharacter__clinit();
-    if ((ABCharacter__sinit != 0)) begin
+    if (ABCharacter__sinit != 0) begin
         return 0;
     end
     ABCharacter__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ABCharacter__initFields(longint this_);
 endfunction
 static function longint ABCharacter__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABCharacter__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ABCharacter__new_0();
     begin
         longint this_ = jnew(jcid_ABCharacter, jsize_ABCharacter);
         void'(ABCharacter__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

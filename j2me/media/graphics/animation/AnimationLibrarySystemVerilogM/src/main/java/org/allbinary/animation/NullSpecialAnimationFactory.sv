@@ -27,7 +27,7 @@ static function longint NullSpecialAnimationFactory__sset_NULL_SPECIAL_ANIMATION
     return v;
 endfunction
 static function longint NullSpecialAnimationFactory__clinit();
-    if ((NullSpecialAnimationFactory__sinit != 0)) begin
+    if (NullSpecialAnimationFactory__sinit != 0) begin
         return 0;
     end
     NullSpecialAnimationFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullSpecialAnimationFactory__initFields(longint this_);
 endfunction
 static function longint NullSpecialAnimationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullSpecialAnimationFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint NullSpecialAnimationFactory__new_0();
     begin
         longint this_ = jnew(jcid_NullSpecialAnimationFactory, jsize_NullSpecialAnimationFactory);
         void'(NullSpecialAnimationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,12 +67,12 @@ static function longint NullSpecialAnimationFactory__m_getInstance_1__pI(longint
     return SpecialAnimation__s_getInstance_0();
     return 0;
 endfunction
-static function longint NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO(longint this_, longint p_animationInterface);
+static function longint NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     return SpecialAnimation__s_getInstance_0();
     return 0;
 endfunction
-static function longint NullSpecialAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

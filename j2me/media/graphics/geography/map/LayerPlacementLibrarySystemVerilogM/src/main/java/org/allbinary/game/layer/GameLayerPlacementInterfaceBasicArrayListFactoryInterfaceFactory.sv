@@ -19,7 +19,7 @@
 // jabstract GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory size_0
 static longint GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit = 0; // jglobal
 static function longint GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__clinit();
-    if ((GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit != 0)) begin
+    if (GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit != 0) begin
         return 0;
     end
     GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit = 1;

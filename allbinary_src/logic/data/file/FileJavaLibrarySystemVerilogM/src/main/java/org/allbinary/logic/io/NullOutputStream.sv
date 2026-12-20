@@ -27,7 +27,7 @@ static function longint NullOutputStream__sset_NULL_OUTPUT_STREAM(longint v);
     return v;
 endfunction
 static function longint NullOutputStream__clinit();
-    if ((NullOutputStream__sinit != 0)) begin
+    if (NullOutputStream__sinit != 0) begin
         return 0;
     end
     NullOutputStream__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullOutputStream__initFields(longint this_);
 endfunction
 static function longint NullOutputStream__init_0(longint this_);
     void'(OutputStream__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullOutputStream__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullOutputStream__new_0();
     begin
         longint this_ = jnew(jcid_NullOutputStream, jsize_NullOutputStream);
         void'(NullOutputStream__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,7 +60,7 @@ static function longint NullOutputStream__m_write_1__pI(longint this_, longint p
     longint l_b = p_b;
     return 0;
 endfunction
-static function longint NullOutputStream__m_write_3__pAII(longint this_, longint p_b, longint p_off, longint p_len);
+static function longint NullOutputStream__m_write_3__pAII__xbyteA_int_int(longint this_, longint p_b, longint p_off, longint p_len);
     longint l_b = p_b;
     longint l_off = p_off;
     longint l_len = p_len;

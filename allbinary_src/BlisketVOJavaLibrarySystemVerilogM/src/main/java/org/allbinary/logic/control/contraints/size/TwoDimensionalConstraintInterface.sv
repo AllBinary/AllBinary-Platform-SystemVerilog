@@ -21,7 +21,7 @@
 // jabstract TwoDimensionalConstraintInterface setWidth_1
 static longint TwoDimensionalConstraintInterface__sinit = 0; // jglobal
 static function longint TwoDimensionalConstraintInterface__clinit();
-    if ((TwoDimensionalConstraintInterface__sinit != 0)) begin
+    if (TwoDimensionalConstraintInterface__sinit != 0) begin
         return 0;
     end
     TwoDimensionalConstraintInterface__sinit = 1;

@@ -20,7 +20,7 @@
 // jabstract SoundInterface init_0
 static longint SoundInterface__sinit = 0; // jglobal
 static function longint SoundInterface__clinit();
-    if ((SoundInterface__sinit != 0)) begin
+    if (SoundInterface__sinit != 0) begin
         return 0;
     end
     SoundInterface__sinit = 1;

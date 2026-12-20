@@ -8,7 +8,7 @@
 // jabstract ABCustomItemInterface paintUnselected_3
 static longint ABCustomItemInterface__sinit = 0; // jglobal
 static function longint ABCustomItemInterface__clinit();
-    if ((ABCustomItemInterface__sinit != 0)) begin
+    if (ABCustomItemInterface__sinit != 0) begin
         return 0;
     end
     ABCustomItemInterface__sinit = 1;

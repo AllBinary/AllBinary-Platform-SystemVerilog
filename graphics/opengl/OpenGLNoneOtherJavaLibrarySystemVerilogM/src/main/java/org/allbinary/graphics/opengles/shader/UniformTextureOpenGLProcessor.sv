@@ -17,7 +17,7 @@
 // jclass UniformTextureOpenGLProcessor extends OpenGLObject3dProcessor
 static longint UniformTextureOpenGLProcessor__sinit = 0; // jglobal
 static function longint UniformTextureOpenGLProcessor__clinit();
-    if ((UniformTextureOpenGLProcessor__sinit != 0)) begin
+    if (UniformTextureOpenGLProcessor__sinit != 0) begin
         return 0;
     end
     UniformTextureOpenGLProcessor__sinit = 1;
@@ -31,7 +31,7 @@ static function longint UniformTextureOpenGLProcessor__init_2(longint this_, lon
     longint l_shaderComposite = p_shaderComposite;
     longint l_handleIndex = p_handleIndex;
     void'(OpenGLObject3dProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UniformTextureOpenGLProcessor__initFields(this_));
@@ -42,13 +42,13 @@ static function longint UniformTextureOpenGLProcessor__new_2(longint p_shaderCom
     begin
         longint this_ = jnew(jcid_UniformTextureOpenGLProcessor, jsize_UniformTextureOpenGLProcessor);
         void'(UniformTextureOpenGLProcessor__init_2(this_, p_shaderComposite, p_handleIndex));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint UniformTextureOpenGLProcessor__m_process_3__pOOI(longint this_, longint p_gl, longint p_unused, longint p_index);
+static function longint UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(longint this_, longint p_gl, longint p_unused, longint p_index);
     longint l_gl = p_gl;
     longint l_unused = p_unused;
     longint l_index = p_index;

@@ -28,7 +28,7 @@ static function longint CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON
     return v;
 endfunction
 static function longint CountedPickedUpLayerInterfaceFactoryPool__clinit();
-    if ((CountedPickedUpLayerInterfaceFactoryPool__sinit != 0)) begin
+    if (CountedPickedUpLayerInterfaceFactoryPool__sinit != 0) begin
         return 0;
     end
     CountedPickedUpLayerInterfaceFactoryPool__sinit = 1;
@@ -41,12 +41,12 @@ static function longint CountedPickedUpLayerInterfaceFactoryPool__initFields(lon
 endfunction
 static function longint CountedPickedUpLayerInterfaceFactoryPool__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CountedPickedUpLayerInterfaceFactoryPool__initFields(this_));
     void'(CountedPickedUpLayerInterfaceFactoryPool__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -56,7 +56,7 @@ static function longint CountedPickedUpLayerInterfaceFactoryPool__new_0();
     begin
         longint this_ = jnew(jcid_CountedPickedUpLayerInterfaceFactoryPool, jsize_CountedPickedUpLayerInterfaceFactoryPool);
         void'(CountedPickedUpLayerInterfaceFactoryPool__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -74,7 +74,7 @@ endfunction
 static function longint CountedPickedUpLayerInterfaceFactoryPool__s_init_0();
     void'(CountedPickedUpLayerInterfaceFactoryPool__clinit());
     void'(CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON(CountedPickedUpLayerInterfaceFactoryPool__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

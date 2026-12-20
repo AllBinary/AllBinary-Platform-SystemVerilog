@@ -19,7 +19,7 @@
 // jabstract BasicDataTableInterface dropTable_0
 static longint BasicDataTableInterface__sinit = 0; // jglobal
 static function longint BasicDataTableInterface__clinit();
-    if ((BasicDataTableInterface__sinit != 0)) begin
+    if (BasicDataTableInterface__sinit != 0) begin
         return 0;
     end
     BasicDataTableInterface__sinit = 1;

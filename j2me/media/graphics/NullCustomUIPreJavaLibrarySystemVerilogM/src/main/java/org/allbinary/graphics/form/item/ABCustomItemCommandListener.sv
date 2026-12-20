@@ -3,7 +3,7 @@
 // jinterface ABCustomItemCommandListener
 static longint ABCustomItemCommandListener__sinit = 0; // jglobal
 static function longint ABCustomItemCommandListener__clinit();
-    if ((ABCustomItemCommandListener__sinit != 0)) begin
+    if (ABCustomItemCommandListener__sinit != 0) begin
         return 0;
     end
     ABCustomItemCommandListener__sinit = 1;

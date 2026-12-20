@@ -17,7 +17,7 @@
 // jclass ABStack extends Stack
 static longint ABStack__sinit = 0; // jglobal
 static function longint ABStack__clinit();
-    if ((ABStack__sinit != 0)) begin
+    if (ABStack__sinit != 0) begin
         return 0;
     end
     ABStack__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ABStack__initFields(longint this_);
 endfunction
 static function longint ABStack__init_0(longint this_);
     void'(Stack__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABStack__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ABStack__new_0();
     begin
         longint this_ = jnew(jcid_ABStack, jsize_ABStack);
         void'(ABStack__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

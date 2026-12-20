@@ -28,7 +28,7 @@ static function longint HudResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint HudResources__clinit();
-    if ((HudResources__sinit != 0)) begin
+    if (HudResources__sinit != 0) begin
         return 0;
     end
     HudResources__sinit = 1;
@@ -38,11 +38,11 @@ static function longint HudResources__clinit();
 endfunction
 static function longint HudResources__initFields(longint this_);
     void'(HudResources__uset_RESOURCE_LIFE(this_, jr_str("/hud_life_10_by_10.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HudResources__uset_RESOURCE_HEALTH(this_, jr_str("/hud_health_10_by_10.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint HudResources__s_getInstance_0();
 endfunction
 static function longint HudResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HudResources__initFields(this_));
@@ -65,7 +65,7 @@ static function longint HudResources__new_0();
     begin
         longint this_ = jnew(jcid_HudResources, jsize_HudResources);
         void'(HudResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

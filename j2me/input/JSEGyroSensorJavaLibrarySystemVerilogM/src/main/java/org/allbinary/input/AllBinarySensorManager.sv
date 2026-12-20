@@ -28,7 +28,7 @@ static function longint AllBinarySensorManager__sset_instance(longint v);
     return v;
 endfunction
 static function longint AllBinarySensorManager__clinit();
-    if ((AllBinarySensorManager__sinit != 0)) begin
+    if (AllBinarySensorManager__sinit != 0) begin
         return 0;
     end
     AllBinarySensorManager__sinit = 1;
@@ -38,24 +38,24 @@ static function longint AllBinarySensorManager__clinit();
 endfunction
 static function longint AllBinarySensorManager__initFields(longint this_);
     void'(AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this_, jr_str("Orientation Sensor Input")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinarySensorManager__uset_ORIENTATION_TYPE(this_, jr_str("Orientation Type")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinarySensorManager__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AllBinarySensorManager__s_getInstance_0();
     void'(AllBinarySensorManager__clinit());
-    if (jt(jb((AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -64,7 +64,7 @@ static function longint AllBinarySensorManager__s_getInstance_0();
 endfunction
 static function longint AllBinarySensorManager__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinarySensorManager__initFields(this_));
@@ -75,7 +75,7 @@ static function longint AllBinarySensorManager__new_0();
     begin
         longint this_ = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager);
         void'(AllBinarySensorManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

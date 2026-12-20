@@ -19,7 +19,7 @@
 // jabstract WorkFlowInterface process_0
 static longint WorkFlowInterface__sinit = 0; // jglobal
 static function longint WorkFlowInterface__clinit();
-    if ((WorkFlowInterface__sinit != 0)) begin
+    if (WorkFlowInterface__sinit != 0) begin
         return 0;
     end
     WorkFlowInterface__sinit = 1;

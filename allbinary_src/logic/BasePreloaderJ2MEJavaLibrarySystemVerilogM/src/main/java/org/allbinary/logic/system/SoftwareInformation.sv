@@ -18,7 +18,7 @@
 // jfield SoftwareInformation name shortName version
 static longint SoftwareInformation__sinit = 0; // jglobal
 static function longint SoftwareInformation__clinit();
-    if ((SoftwareInformation__sinit != 0)) begin
+    if (SoftwareInformation__sinit != 0) begin
         return 0;
     end
     SoftwareInformation__sinit = 1;
@@ -33,14 +33,14 @@ static function longint SoftwareInformation__init_3(longint this_, longint p_nam
     longint l_version = p_version;
     longint l_shortName = p_shortName;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SoftwareInformation__initFields(this_));
     void'(SoftwareInformation__uset_name(this_, l_name));
     void'(SoftwareInformation__uset_version(this_, l_version));
     void'(SoftwareInformation__uset_shortName(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint SoftwareInformation__new_3(longint p_name, longint p_ver
     begin
         longint this_ = jnew(jcid_SoftwareInformation, jsize_SoftwareInformation);
         void'(SoftwareInformation__init_3(this_, p_name, p_version, p_shortName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,27 +72,27 @@ static function longint SoftwareInformation__m_toString_0(longint this_);
     longint l_NAME = jr_str("Name: ");
     longint l_VERSION = jr_str("Version: ");
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, l_NAME));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_getName_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, l_VERSION));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

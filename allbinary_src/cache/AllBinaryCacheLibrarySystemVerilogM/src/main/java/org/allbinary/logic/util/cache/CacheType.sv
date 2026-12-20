@@ -18,7 +18,7 @@
 // jfield CacheType vendor type
 static longint CacheType__sinit = 0; // jglobal
 static function longint CacheType__clinit();
-    if ((CacheType__sinit != 0)) begin
+    if (CacheType__sinit != 0) begin
         return 0;
     end
     CacheType__sinit = 1;
@@ -32,7 +32,7 @@ static function longint CacheType__init_2(longint this_, longint p_vendor, longi
     longint l_vendor = p_vendor;
     longint l_type = p_type;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CacheType__initFields(this_));
@@ -45,7 +45,7 @@ static function longint CacheType__new_2(longint p_vendor, longint p_type);
     begin
         longint this_ = jnew(jcid_CacheType, jsize_CacheType);
         void'(CacheType__init_2(this_, p_vendor, p_type));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,23 +61,23 @@ static function longint CacheType__m_getType_0(longint this_);
 endfunction
 static function longint CacheType__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("CacheType: Vendor: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" Type: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

@@ -27,7 +27,7 @@ static function longint NullXmlRpcHandler__sset_NULL_XML_RPC_HANDLER(longint v);
     return v;
 endfunction
 static function longint NullXmlRpcHandler__clinit();
-    if ((NullXmlRpcHandler__sinit != 0)) begin
+    if (NullXmlRpcHandler__sinit != 0) begin
         return 0;
     end
     NullXmlRpcHandler__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullXmlRpcHandler__initFields(longint this_);
 endfunction
 static function longint NullXmlRpcHandler__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullXmlRpcHandler__initFields(this_);
@@ -50,13 +50,13 @@ static function longint NullXmlRpcHandler__new_0();
     begin
         longint this_ = jnew(jcid_NullXmlRpcHandler, jsize_NullXmlRpcHandler);
         void'(NullXmlRpcHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NullXmlRpcHandler__m_execute_2__pSO(longint this_, longint p_method, longint p_params);
+static function longint NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(longint this_, longint p_method, longint p_params);
     longint l_method = p_method;
     longint l_params = p_params;
     return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());

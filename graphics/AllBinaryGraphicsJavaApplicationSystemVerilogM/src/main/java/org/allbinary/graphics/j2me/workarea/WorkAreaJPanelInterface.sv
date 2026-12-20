@@ -29,7 +29,7 @@
 // jabstract WorkAreaJPanelInterface toDocument_0
 static longint WorkAreaJPanelInterface__sinit = 0; // jglobal
 static function longint WorkAreaJPanelInterface__clinit();
-    if ((WorkAreaJPanelInterface__sinit != 0)) begin
+    if (WorkAreaJPanelInterface__sinit != 0) begin
         return 0;
     end
     WorkAreaJPanelInterface__sinit = 1;

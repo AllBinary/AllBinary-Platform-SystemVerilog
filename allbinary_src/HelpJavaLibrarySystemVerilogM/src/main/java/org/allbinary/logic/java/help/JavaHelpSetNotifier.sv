@@ -27,7 +27,7 @@ static function longint JavaHelpSetNotifier__sset_vector(longint v);
     return v;
 endfunction
 static function longint JavaHelpSetNotifier__clinit();
-    if ((JavaHelpSetNotifier__sinit != 0)) begin
+    if (JavaHelpSetNotifier__sinit != 0) begin
         return 0;
     end
     JavaHelpSetNotifier__sinit = 1;
@@ -40,7 +40,7 @@ static function longint JavaHelpSetNotifier__initFields(longint this_);
 endfunction
 static function longint JavaHelpSetNotifier__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(JavaHelpSetNotifier__initFields(this_));
@@ -51,7 +51,7 @@ static function longint JavaHelpSetNotifier__new_0();
     begin
         longint this_ = jnew(jcid_JavaHelpSetNotifier, jsize_JavaHelpSetNotifier);
         void'(JavaHelpSetNotifier__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,46 +68,46 @@ static function longint JavaHelpSetNotifier__s_isNotified_1__pO(longint p_helpSe
         longint l_helpSet = p_helpSet;
         longint l_isNotified = 0;
         longint l_url = jm_getHelpSetURL_0(l_helpSet);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_size = jm_size_0(JavaHelpSetNotifier__sget_vector());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_urlArray = jm_toArray_0(JavaHelpSetNotifier__sget_vector());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_i = 0;
                     bit jfirst_N67186 = 1'b1;
                     while (1) begin
-                        if ((!jfirst_N67186)) begin
-                            l_i = ji((l_i + 1));
+                        if (!jfirst_N67186) begin
+                            l_i = ji(l_i + 1);
                         end
                         jfirst_N67186 = 1'b0;
-                        if ((!jt(jb((l_i < l_size))))) begin
+                        if (!jt(jb(l_i < l_size))) begin
                             break;
                         end
                         begin
                             longint l_nextURL = jr_aget(l_urlArray, l_i);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
-                            if (jt(jb((jm_compareTo_1__hS(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0)))) begin
+                            if (jt(jb(jm_compareTo_1__hS(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0))) begin
                                 l_isNotified = 1;
                             end
                         end
                     end
                 end
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(jm_add_1__hO(JavaHelpSetNotifier__sget_vector(), l_url));
-                if ((jexc != 0)) begin
+                void'(jm_add_1__hO__xURL(JavaHelpSetNotifier__sget_vector(), l_url));
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_isNotified;

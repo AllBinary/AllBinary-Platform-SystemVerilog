@@ -97,7 +97,7 @@ static function longint MyCanvasEventService__sset_CENTER(longint v);
     return v;
 endfunction
 static function longint MyCanvasEventService__clinit();
-    if ((MyCanvasEventService__sinit != 0)) begin
+    if (MyCanvasEventService__sinit != 0) begin
         return 0;
     end
     MyCanvasEventService__sinit = 1;
@@ -117,7 +117,7 @@ static function longint MyCanvasEventService__initFields(longint this_);
 endfunction
 static function longint MyCanvasEventService__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MyCanvasEventService__initFields(this_));
@@ -128,7 +128,7 @@ static function longint MyCanvasEventService__new_0();
     begin
         longint this_ = jnew(jcid_MyCanvasEventService, jsize_MyCanvasEventService);
         void'(MyCanvasEventService__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -138,8 +138,8 @@ static function longint MyCanvasEventService__s_addListener_1__pO(longint p_list
     void'(MyCanvasEventService__clinit());
     begin
         longint l_listener = p_listener;
-        void'(jm_add_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener));
-        if ((jexc != 0)) begin
+        void'(jm_add_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -149,8 +149,8 @@ static function longint MyCanvasEventService__s_removeListener_1__pO(longint p_l
     void'(MyCanvasEventService__clinit());
     begin
         longint l_listener = p_listener;
-        void'(jm_remove_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener));
-        if ((jexc != 0)) begin
+        void'(jm_remove_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -161,61 +161,61 @@ static function longint MyCanvasEventService__s_fire_1__pO(longint p_evt);
     begin
         longint l_evt = p_evt;
         longint l_listeners = jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_i = 0;
             bit jfirst_N67262 = 1'b1;
             while (1) begin
-                if ((!jfirst_N67262)) begin
-                    l_i = ji((l_i + 2));
+                if (!jfirst_N67262) begin
+                    l_i = ji(l_i + 2);
                 end
                 jfirst_N67262 = 1'b0;
-                if ((!jt(jb((l_i < jr_alen(l_listeners)))))) begin
+                if (!jt(jb(l_i < jr_alen(l_listeners)))) begin
                     break;
                 end
-                if (jt(jb((jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1)))))))) begin
-                    if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0)))) begin
-                        void'(jm_delete_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                if (jt(jb(jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji(l_i + 1)))))) begin
+                    if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0))) begin
+                        void'(jm_delete_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
-                    end else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0)))) begin
-                        void'(jm_duplicate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                    end else if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0))) begin
+                        void'(jm_duplicate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
-                    end else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0)))) begin
-                        void'(jm_select_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                    end else if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0))) begin
+                        void'(jm_select_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
-                    end else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0)))) begin
-                        void'(jm_rotate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                    end else if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0))) begin
+                        void'(jm_rotate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
-                    end else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0)))) begin
-                        void'(jm_explode_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                    end else if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0))) begin
+                        void'(jm_explode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
-                    end else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0)))) begin
-                        void'(jm_autoExplode_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                    end else if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0))) begin
+                        void'(jm_autoExplode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
-                    end else if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0)))) begin
-                        void'(jm_center_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt));
-                        if ((jexc != 0)) begin
+                    end else if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0))) begin
+                        void'(jm_center_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt));
+                        if (jexc != 0) begin
                             break;
                         end
                     end
                 end
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

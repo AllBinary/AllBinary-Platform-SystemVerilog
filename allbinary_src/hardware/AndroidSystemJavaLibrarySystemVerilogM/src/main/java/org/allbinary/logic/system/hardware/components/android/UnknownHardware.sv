@@ -18,7 +18,7 @@
 // jfield UnknownHardware data
 static longint UnknownHardware__sinit = 0; // jglobal
 static function longint UnknownHardware__clinit();
-    if ((UnknownHardware__sinit != 0)) begin
+    if (UnknownHardware__sinit != 0) begin
         return 0;
     end
     UnknownHardware__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint UnknownHardware__init_1(longint this_, longint p_data);
     longint l_data = p_data;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnknownHardware__initFields(this_));
@@ -43,13 +43,13 @@ static function longint UnknownHardware__new_1(longint p_data);
     begin
         longint this_ = jnew(jcid_UnknownHardware, jsize_UnknownHardware);
         void'(UnknownHardware__init_1(this_, p_data));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint UnknownHardware__m_compareTo_1__pO(longint this_, longint p_componentInterface);
+static function longint UnknownHardware__m_compareTo_1__pO__xHardwareComponentInterface(longint this_, longint p_componentInterface);
     longint l_componentInterface = p_componentInterface;
     return 1;
     return 0;

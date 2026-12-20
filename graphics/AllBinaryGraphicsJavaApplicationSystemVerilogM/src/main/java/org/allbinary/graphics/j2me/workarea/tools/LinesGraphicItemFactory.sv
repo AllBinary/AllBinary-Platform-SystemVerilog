@@ -17,7 +17,7 @@
 // jclass LinesGraphicItemFactory extends Object implements GraphicsItemInterfaceFactoryInterface
 static longint LinesGraphicItemFactory__sinit = 0; // jglobal
 static function longint LinesGraphicItemFactory__clinit();
-    if ((LinesGraphicItemFactory__sinit != 0)) begin
+    if (LinesGraphicItemFactory__sinit != 0) begin
         return 0;
     end
     LinesGraphicItemFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LinesGraphicItemFactory__initFields(longint this_);
 endfunction
 static function longint LinesGraphicItemFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LinesGraphicItemFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint LinesGraphicItemFactory__new_0();
     begin
         longint this_ = jnew(jcid_LinesGraphicItemFactory, jsize_LinesGraphicItemFactory);
         void'(LinesGraphicItemFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LinesGraphicItemFactory__m_getInstance_1__pO(longint this_, longint p_canvasJPanel);
+static function longint LinesGraphicItemFactory__m_getInstance_1__pO__xCanvasJPanel(longint this_, longint p_canvasJPanel);
     longint l_canvasJPanel = p_canvasJPanel;
     return LinesGraphicItem__new_0();
     return 0;

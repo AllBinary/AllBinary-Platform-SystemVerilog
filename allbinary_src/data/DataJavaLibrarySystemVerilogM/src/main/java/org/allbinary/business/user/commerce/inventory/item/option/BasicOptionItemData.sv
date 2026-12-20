@@ -227,7 +227,7 @@ static function longint BasicOptionItemData__sset_OPTION_ONE_NINE_VALUE(longint 
     return v;
 endfunction
 static function longint BasicOptionItemData__clinit();
-    if ((BasicOptionItemData__sinit != 0)) begin
+    if (BasicOptionItemData__sinit != 0) begin
         return 0;
     end
     BasicOptionItemData__sinit = 1;
@@ -260,7 +260,7 @@ static function longint BasicOptionItemData__initFields(longint this_);
 endfunction
 static function longint BasicOptionItemData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicOptionItemData__initFields(this_);
@@ -270,7 +270,7 @@ static function longint BasicOptionItemData__new_0();
     begin
         longint this_ = jnew(jcid_BasicOptionItemData, jsize_BasicOptionItemData);
         void'(BasicOptionItemData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

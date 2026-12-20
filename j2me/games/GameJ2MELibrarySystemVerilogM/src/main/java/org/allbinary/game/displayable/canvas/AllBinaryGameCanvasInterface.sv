@@ -18,7 +18,7 @@
 // jabstract AllBinaryGameCanvasInterface getLayerManager_0
 static longint AllBinaryGameCanvasInterface__sinit = 0; // jglobal
 static function longint AllBinaryGameCanvasInterface__clinit();
-    if ((AllBinaryGameCanvasInterface__sinit != 0)) begin
+    if (AllBinaryGameCanvasInterface__sinit != 0) begin
         return 0;
     end
     AllBinaryGameCanvasInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint NoTimeDelayHelper__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint NoTimeDelayHelper__clinit();
-    if ((NoTimeDelayHelper__sinit != 0)) begin
+    if (NoTimeDelayHelper__sinit != 0) begin
         return 0;
     end
     NoTimeDelayHelper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoTimeDelayHelper__initFields(longint this_);
 endfunction
 static function longint NoTimeDelayHelper__init_0(longint this_);
     void'(TimeDelayHelper__init_1(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoTimeDelayHelper__initFields(this_));
@@ -51,7 +51,7 @@ static function longint NoTimeDelayHelper__new_0();
     begin
         longint this_ = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper);
         void'(NoTimeDelayHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -19,7 +19,7 @@
 // jabstract ScreenListenerInterface onFullScreenDisplay_0
 static longint ScreenListenerInterface__sinit = 0; // jglobal
 static function longint ScreenListenerInterface__clinit();
-    if ((ScreenListenerInterface__sinit != 0)) begin
+    if (ScreenListenerInterface__sinit != 0) begin
         return 0;
     end
     ScreenListenerInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint HistoryDbInitInfo__sset_INITFILE(longint v);
     return v;
 endfunction
 static function longint HistoryDbInitInfo__clinit();
-    if ((HistoryDbInitInfo__sinit != 0)) begin
+    if (HistoryDbInitInfo__sinit != 0) begin
         return 0;
     end
     HistoryDbInitInfo__sinit = 1;
@@ -40,7 +40,7 @@ static function longint HistoryDbInitInfo__initFields(longint this_);
 endfunction
 static function longint HistoryDbInitInfo__init_0(longint this_);
     void'(DbInitInfo__init_2(this_, HistoryDbInitInfo__uget_INITFILE(this_), 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HistoryDbInitInfo__initFields(this_));
@@ -51,7 +51,7 @@ static function longint HistoryDbInitInfo__new_0();
     begin
         longint this_ = jnew(jcid_HistoryDbInitInfo, jsize_HistoryDbInitInfo);
         void'(HistoryDbInitInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,7 +60,7 @@ endfunction
 static function longint HistoryDbInitInfo__init_1(longint this_, longint p_read);
     longint l_read = p_read;
     void'(DbInitInfo__init_2(this_, HistoryDbInitInfo__uget_INITFILE(this_), l_read));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HistoryDbInitInfo__initFields(this_));
@@ -71,7 +71,7 @@ static function longint HistoryDbInitInfo__new_1(longint p_read);
     begin
         longint this_ = jnew(jcid_HistoryDbInitInfo, jsize_HistoryDbInitInfo);
         void'(HistoryDbInitInfo__init_1(this_, p_read));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

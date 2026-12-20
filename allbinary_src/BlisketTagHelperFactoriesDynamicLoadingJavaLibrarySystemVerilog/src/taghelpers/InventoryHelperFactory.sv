@@ -37,7 +37,7 @@ static function longint InventoryHelperFactory__sset_FACTORYNAME(longint v);
     return v;
 endfunction
 static function longint InventoryHelperFactory__clinit();
-    if ((InventoryHelperFactory__sinit != 0)) begin
+    if (InventoryHelperFactory__sinit != 0) begin
         return 0;
     end
     InventoryHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint InventoryHelperFactory__initFields(longint this_);
 endfunction
 static function longint InventoryHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InventoryHelperFactory__initFields(this_));
@@ -62,7 +62,7 @@ static function longint InventoryHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_InventoryHelperFactory, jsize_InventoryHelperFactory);
         void'(InventoryHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -73,7 +73,7 @@ static function longint InventoryHelperFactory__s_getInstance_2__pOO(longint p_h
     begin
         longint l_hashMap = p_hashMap;
         longint l_pageContext = p_pageContext;
-        return HelperFactory__s_getInstance_4__hSSOO(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);
+        return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);
         return 0;
     end
 endfunction

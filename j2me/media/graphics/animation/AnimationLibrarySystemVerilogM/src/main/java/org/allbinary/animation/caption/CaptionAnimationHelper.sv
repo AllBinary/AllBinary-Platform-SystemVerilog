@@ -18,7 +18,7 @@
 // jfield CaptionAnimationHelper timeHelper textAnimation captionAnimation animation
 static longint CaptionAnimationHelper__sinit = 0; // jglobal
 static function longint CaptionAnimationHelper__clinit();
-    if ((CaptionAnimationHelper__sinit != 0)) begin
+    if (CaptionAnimationHelper__sinit != 0) begin
         return 0;
     end
     CaptionAnimationHelper__sinit = 1;
@@ -27,15 +27,15 @@ static function longint CaptionAnimationHelper__clinit();
 endfunction
 static function longint CaptionAnimationHelper__initFields(longint this_);
     void'(CaptionAnimationHelper__uset_timeHelper(this_, TimeDelayHelper__new_1(620)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CaptionAnimationHelper__uset_textAnimation(this_, TextAnimation__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AnimationBehavior__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CaptionAnimationHelper__uset_animation(this_, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,12 +47,12 @@ static function longint CaptionAnimationHelper__init_5(longint this_, longint p_
     longint l_dx = p_dx;
     longint l_dy = p_dy;
     void'(CaptionAnimationHelperBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CaptionAnimationHelper__initFields(this_));
     void'(CaptionAnimationHelper__uset_captionAnimation(this_, CaptionAnimation__new_6(l_captionAnimation, CaptionAnimationHelper__uget_textAnimation(this_), l_captionDx, l_captionDy, l_dx, l_dy)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,14 +62,14 @@ static function longint CaptionAnimationHelper__new_5(longint p_captionAnimation
     begin
         longint this_ = jnew(jcid_CaptionAnimationHelper, jsize_CaptionAnimationHelper);
         void'(CaptionAnimationHelper__init_5(this_, p_captionAnimation, p_captionDx, p_captionDy, p_dx, p_dy));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint CaptionAnimationHelper__m_isShowing_0(longint this_);
-    if (jt(jb((CaptionAnimationHelper__uget_animation(this_) == CaptionAnimationHelper__uget_captionAnimation(this_))))) begin
+    if (jt(jb(CaptionAnimationHelper__uget_animation(this_) == CaptionAnimationHelper__uget_captionAnimation(this_)))) begin
         return 1;
     end else begin
         return 0;
@@ -79,36 +79,36 @@ endfunction
 static function longint CaptionAnimationHelper__m_tick_0(longint this_);
     if (jt(jm_isTime_1__hL(CaptionAnimationHelper__uget_timeHelper(this_), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) begin
         void'(CaptionAnimationHelper__uset_animation(this_, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint CaptionAnimationHelper__m_update_2__pSO(longint this_, longint p_message, longint p_basicColor);
+static function longint CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor(longint this_, longint p_message, longint p_basicColor);
     longint l_message = p_message;
     longint l_basicColor = p_basicColor;
-    void'(jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(this_), l_basicColor));
-    if ((jexc != 0)) begin
+    void'(jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(this_), l_basicColor));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(CaptionAnimationHelper__uget_textAnimation(this_), l_message));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CaptionAnimationHelper__uset_animation(this_, CaptionAnimationHelper__uget_captionAnimation(this_)));
     void'(jm_setStartTimeTNT_0(CaptionAnimationHelper__uget_timeHelper(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint CaptionAnimationHelper__m_paintXY_3__pOII(longint this_, longint p_graphics, longint p_x, longint p_y);
+static function longint CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int(longint this_, longint p_graphics, longint p_x, longint p_y);
     longint l_graphics = p_graphics;
     longint l_x = p_x;
     longint l_y = p_y;
-    void'(jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(this_), l_graphics, l_x, l_y));
-    if ((jexc != 0)) begin
+    void'(jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(this_), l_graphics, l_x, l_y));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

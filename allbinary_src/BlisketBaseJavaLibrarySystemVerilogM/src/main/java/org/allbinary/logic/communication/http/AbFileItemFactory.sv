@@ -17,7 +17,7 @@
 // jclass AbFileItemFactory extends DefaultFileItemFactory
 static longint AbFileItemFactory__sinit = 0; // jglobal
 static function longint AbFileItemFactory__clinit();
-    if ((AbFileItemFactory__sinit != 0)) begin
+    if (AbFileItemFactory__sinit != 0) begin
         return 0;
     end
     AbFileItemFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AbFileItemFactory__initFields(longint this_);
 endfunction
 static function longint AbFileItemFactory__init_0(longint this_);
     void'(DefaultFileItemFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileItemFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint AbFileItemFactory__new_0();
     begin
         longint this_ = jnew(jcid_AbFileItemFactory, jsize_AbFileItemFactory);
         void'(AbFileItemFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

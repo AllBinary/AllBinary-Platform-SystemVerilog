@@ -27,7 +27,7 @@ static function longint NullPaintable__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint NullPaintable__clinit();
-    if ((NullPaintable__sinit != 0)) begin
+    if (NullPaintable__sinit != 0) begin
         return 0;
     end
     NullPaintable__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullPaintable__initFields(longint this_);
 endfunction
 static function longint NullPaintable__init_0(longint this_);
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullPaintable__initFields(this_));
@@ -51,7 +51,7 @@ static function longint NullPaintable__new_0();
     begin
         longint this_ = jnew(jcid_NullPaintable, jsize_NullPaintable);
         void'(NullPaintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

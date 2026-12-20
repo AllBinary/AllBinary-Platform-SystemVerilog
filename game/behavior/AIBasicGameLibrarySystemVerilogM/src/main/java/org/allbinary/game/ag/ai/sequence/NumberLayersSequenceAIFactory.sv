@@ -17,7 +17,7 @@
 // jclass NumberLayersSequenceAIFactory extends Object
 static longint NumberLayersSequenceAIFactory__sinit = 0; // jglobal
 static function longint NumberLayersSequenceAIFactory__clinit();
-    if ((NumberLayersSequenceAIFactory__sinit != 0)) begin
+    if (NumberLayersSequenceAIFactory__sinit != 0) begin
         return 0;
     end
     NumberLayersSequenceAIFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NumberLayersSequenceAIFactory__initFields(longint this_)
 endfunction
 static function longint NumberLayersSequenceAIFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NumberLayersSequenceAIFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint NumberLayersSequenceAIFactory__new_0();
     begin
         longint this_ = jnew(jcid_NumberLayersSequenceAIFactory, jsize_NumberLayersSequenceAIFactory);
         void'(NumberLayersSequenceAIFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(longint this_, longint p_numberOfEnemiesLeft, longint p_artificialIntelligenceInterface, longint p_ownerLayerInterface, longint p_gameInput);
+static function longint NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(longint this_, longint p_numberOfEnemiesLeft, longint p_artificialIntelligenceInterface, longint p_ownerLayerInterface, longint p_gameInput);
     longint l_numberOfEnemiesLeft = p_numberOfEnemiesLeft;
     longint l_artificialIntelligenceInterface = p_artificialIntelligenceInterface;
     longint l_ownerLayerInterface = p_ownerLayerInterface;

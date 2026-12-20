@@ -18,7 +18,7 @@
 // jfield DisplayInBrowserContraints frameable mountable quickFrameable mountedLink
 static longint DisplayInBrowserContraints__sinit = 0; // jglobal
 static function longint DisplayInBrowserContraints__clinit();
-    if ((DisplayInBrowserContraints__sinit != 0)) begin
+    if (DisplayInBrowserContraints__sinit != 0) begin
         return 0;
     end
     DisplayInBrowserContraints__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint DisplayInBrowserContraints__init_1(longint this_, longint p_node);
     longint l_node = p_node;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DisplayInBrowserContraints__initFields(this_));
@@ -42,7 +42,7 @@ static function longint DisplayInBrowserContraints__new_1(longint p_node);
     begin
         longint this_ = jnew(jcid_DisplayInBrowserContraints, jsize_DisplayInBrowserContraints);
         void'(DisplayInBrowserContraints__init_1(this_, p_node));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

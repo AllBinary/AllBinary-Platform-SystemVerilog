@@ -17,7 +17,7 @@
 // jinterface InputAutomationActionInterface
 static longint InputAutomationActionInterface__sinit = 0; // jglobal
 static function longint InputAutomationActionInterface__clinit();
-    if ((InputAutomationActionInterface__sinit != 0)) begin
+    if (InputAutomationActionInterface__sinit != 0) begin
         return 0;
     end
     InputAutomationActionInterface__sinit = 1;

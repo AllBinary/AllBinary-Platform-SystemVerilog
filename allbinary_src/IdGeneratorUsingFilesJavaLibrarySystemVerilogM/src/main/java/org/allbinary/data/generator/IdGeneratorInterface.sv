@@ -18,7 +18,7 @@
 // jabstract IdGeneratorInterface getNext_0
 static longint IdGeneratorInterface__sinit = 0; // jglobal
 static function longint IdGeneratorInterface__clinit();
-    if ((IdGeneratorInterface__sinit != 0)) begin
+    if (IdGeneratorInterface__sinit != 0) begin
         return 0;
     end
     IdGeneratorInterface__sinit = 1;

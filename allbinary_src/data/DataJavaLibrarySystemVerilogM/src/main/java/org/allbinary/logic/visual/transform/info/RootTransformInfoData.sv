@@ -27,7 +27,7 @@ static function longint RootTransformInfoData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint RootTransformInfoData__clinit();
-    if ((RootTransformInfoData__sinit != 0)) begin
+    if (RootTransformInfoData__sinit != 0) begin
         return 0;
     end
     RootTransformInfoData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RootTransformInfoData__initFields(longint this_);
 endfunction
 static function longint RootTransformInfoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RootTransformInfoData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint RootTransformInfoData__new_0();
     begin
         longint this_ = jnew(jcid_RootTransformInfoData, jsize_RootTransformInfoData);
         void'(RootTransformInfoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

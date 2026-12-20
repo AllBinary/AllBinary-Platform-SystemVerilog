@@ -38,7 +38,7 @@ static function longint GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMul
     return v;
 endfunction
 static function longint GameFeatureChoiceGroups__clinit();
-    if ((GameFeatureChoiceGroups__sinit != 0)) begin
+    if (GameFeatureChoiceGroups__sinit != 0) begin
         return 0;
     end
     GameFeatureChoiceGroups__sinit = 1;
@@ -49,14 +49,14 @@ static function longint GameFeatureChoiceGroups__clinit();
 endfunction
 static function longint GameFeatureChoiceGroups__initFields(longint this_);
     void'(GameFeatureChoiceGroups__uset_hashtable(this_, jm_createHashtable_0(StdUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameFeatureChoiceGroups__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameFeatureChoiceGroups__initFields(this_));
@@ -67,7 +67,7 @@ static function longint GameFeatureChoiceGroups__new_0();
     begin
         longint this_ = jnew(jcid_GameFeatureChoiceGroups, jsize_GameFeatureChoiceGroups);
         void'(GameFeatureChoiceGroups__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,11 +87,11 @@ static function longint GameFeatureChoiceGroups__m_get_0(longint this_);
     return GameFeatureChoiceGroups__uget_hashtable(this_);
     return 0;
 endfunction
-static function longint GameFeatureChoiceGroups__m_add_2__pSO(longint this_, longint p_name, longint p_list);
+static function longint GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(longint this_, longint p_name, longint p_list);
     longint l_name = p_name;
     longint l_list = p_list;
-    void'(jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this_), l_name, l_list));
-    if ((jexc != 0)) begin
+    void'(jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this_), l_name, l_list));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

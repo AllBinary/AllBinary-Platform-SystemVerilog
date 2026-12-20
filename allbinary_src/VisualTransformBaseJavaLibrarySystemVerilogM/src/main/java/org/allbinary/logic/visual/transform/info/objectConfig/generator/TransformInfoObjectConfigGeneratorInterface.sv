@@ -18,7 +18,7 @@
 // jabstract TransformInfoObjectConfigGeneratorInterface process_1
 static longint TransformInfoObjectConfigGeneratorInterface__sinit = 0; // jglobal
 static function longint TransformInfoObjectConfigGeneratorInterface__clinit();
-    if ((TransformInfoObjectConfigGeneratorInterface__sinit != 0)) begin
+    if (TransformInfoObjectConfigGeneratorInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoObjectConfigGeneratorInterface__sinit = 1;

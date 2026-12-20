@@ -25,7 +25,7 @@
 // jabstract AbeLicenseInterface toString_0
 static longint AbeLicenseInterface__sinit = 0; // jglobal
 static function longint AbeLicenseInterface__clinit();
-    if ((AbeLicenseInterface__sinit != 0)) begin
+    if (AbeLicenseInterface__sinit != 0) begin
         return 0;
     end
     AbeLicenseInterface__sinit = 1;

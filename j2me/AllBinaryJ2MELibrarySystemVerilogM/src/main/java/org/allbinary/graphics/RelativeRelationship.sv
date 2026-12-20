@@ -28,7 +28,7 @@ static function longint RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP(lo
     return v;
 endfunction
 static function longint RelativeRelationship__clinit();
-    if ((RelativeRelationship__sinit != 0)) begin
+    if (RelativeRelationship__sinit != 0) begin
         return 0;
     end
     RelativeRelationship__sinit = 1;
@@ -43,20 +43,20 @@ static function longint RelativeRelationship__init_2(longint this_, longint p_po
     longint l_point = p_point;
     longint l_typesAllowedList = p_typesAllowedList;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RelativeRelationship__initFields(this_));
     void'(RelativeRelationship__uset_x(this_, jm_getX_0(l_point)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RelativeRelationship__uset_y(this_, jm_getY_0(l_point)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RelativeRelationship__uset_z(this_, jm_getZ_0(l_point)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RelativeRelationship__uset_typesAllowedList(this_, l_typesAllowedList));
@@ -67,7 +67,7 @@ static function longint RelativeRelationship__new_2(longint p_point, longint p_t
     begin
         longint this_ = jnew(jcid_RelativeRelationship, jsize_RelativeRelationship);
         void'(RelativeRelationship__init_2(this_, p_point, p_typesAllowedList));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -89,7 +89,7 @@ static function longint RelativeRelationship__m_getTypesAllowedList_0(longint th
     return RelativeRelationship__uget_typesAllowedList(this_);
     return 0;
 endfunction
-static function longint RelativeRelationship__m_setTypesAllowedList_1__pO(longint this_, longint p_typesAllowedList);
+static function longint RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(longint this_, longint p_typesAllowedList);
     longint l_typesAllowedList = p_typesAllowedList;
     void'(RelativeRelationship__uset_typesAllowedList(this_, l_typesAllowedList));
     return 0;

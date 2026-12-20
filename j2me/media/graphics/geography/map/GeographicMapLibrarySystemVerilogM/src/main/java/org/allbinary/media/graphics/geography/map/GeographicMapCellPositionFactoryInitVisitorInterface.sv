@@ -18,7 +18,7 @@
 // jabstract GeographicMapCellPositionFactoryInitVisitorInterface visit_2
 static longint GeographicMapCellPositionFactoryInitVisitorInterface__sinit = 0; // jglobal
 static function longint GeographicMapCellPositionFactoryInitVisitorInterface__clinit();
-    if ((GeographicMapCellPositionFactoryInitVisitorInterface__sinit != 0)) begin
+    if (GeographicMapCellPositionFactoryInitVisitorInterface__sinit != 0) begin
         return 0;
     end
     GeographicMapCellPositionFactoryInitVisitorInterface__sinit = 1;

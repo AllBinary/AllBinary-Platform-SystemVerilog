@@ -27,7 +27,7 @@ static function longint FrameUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint FrameUtil__clinit();
-    if ((FrameUtil__sinit != 0)) begin
+    if (FrameUtil__sinit != 0) begin
         return 0;
     end
     FrameUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint FrameUtil__s_getInstance_0();
 endfunction
 static function longint FrameUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FrameUtil__initFields(this_));
@@ -56,7 +56,7 @@ static function longint FrameUtil__new_0();
     begin
         longint this_ = jnew(jcid_FrameUtil, jsize_FrameUtil);
         void'(FrameUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,26 +71,26 @@ endfunction
 static function longint FrameUtil__m_getFrameAngle_2__pII(longint this_, longint p_frame, longint p_angleIncrement);
     longint l_frame = p_frame;
     longint l_angleIncrement = p_angleIncrement;
-    longint l_frameAngle = ji((ji((l_angleIncrement * l_frame)) - 90));
+    longint l_frameAngle = ji(ji(l_angleIncrement * l_frame) - 90);
     return jm_adjustAngleToFrameAngle_1__hI(this_, l_frameAngle);
     return 0;
 endfunction
 static function longint FrameUtil__m_adjustAngleToFrameAngle_1__pI(longint this_, longint p_currentAngle);
     longint l_currentAngle = p_currentAngle;
     longint l_angleFactory = AngleFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((l_currentAngle > 359)))) begin
-        l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory))));
-        while (jt(jb((l_currentAngle > 359)))) begin
-            l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory))));
+    if (jt(jb(l_currentAngle > 359))) begin
+        l_currentAngle = (ji(l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory)));
+        while (jt(jb(l_currentAngle > 359))) begin
+            l_currentAngle = (ji(l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory)));
         end
     end
-    if (jt(jb((l_currentAngle < 0)))) begin
-        l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory))));
-        while (jt(jb((l_currentAngle < 0)))) begin
-            l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory))));
+    if (jt(jb(l_currentAngle < 0))) begin
+        l_currentAngle = (ji(l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory)));
+        while (jt(jb(l_currentAngle < 0))) begin
+            l_currentAngle = (ji(l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory)));
         end
     end
     return l_currentAngle;

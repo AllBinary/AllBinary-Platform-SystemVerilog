@@ -27,7 +27,7 @@ static function longint InventoryData__sset_INVENTORY(longint v);
     return v;
 endfunction
 static function longint InventoryData__clinit();
-    if ((InventoryData__sinit != 0)) begin
+    if (InventoryData__sinit != 0) begin
         return 0;
     end
     InventoryData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint InventoryData__initFields(longint this_);
 endfunction
 static function longint InventoryData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return InventoryData__initFields(this_);
@@ -50,7 +50,7 @@ static function longint InventoryData__new_0();
     begin
         longint this_ = jnew(jcid_InventoryData, jsize_InventoryData);
         void'(InventoryData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

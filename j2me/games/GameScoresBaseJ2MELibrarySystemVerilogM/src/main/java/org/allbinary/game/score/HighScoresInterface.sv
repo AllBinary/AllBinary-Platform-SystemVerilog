@@ -21,7 +21,7 @@
 // jabstract HighScoresInterface isBestScore_1
 static longint HighScoresInterface__sinit = 0; // jglobal
 static function longint HighScoresInterface__clinit();
-    if ((HighScoresInterface__sinit != 0)) begin
+    if (HighScoresInterface__sinit != 0) begin
         return 0;
     end
     HighScoresInterface__sinit = 1;

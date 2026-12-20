@@ -28,7 +28,7 @@ static function longint InputTypeData__sset_instance(longint v);
     return v;
 endfunction
 static function longint InputTypeData__clinit();
-    if ((InputTypeData__sinit != 0)) begin
+    if (InputTypeData__sinit != 0) begin
         return 0;
     end
     InputTypeData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint InputTypeData__clinit();
 endfunction
 static function longint InputTypeData__initFields(longint this_);
     void'(InputTypeData__uset_NAME(this_, jr_str("INPUT_TYPE_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint InputTypeData__s_getInstance_0();
 endfunction
 static function longint InputTypeData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputTypeData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint InputTypeData__new_0();
     begin
         longint this_ = jnew(jcid_InputTypeData, jsize_InputTypeData);
         void'(InputTypeData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

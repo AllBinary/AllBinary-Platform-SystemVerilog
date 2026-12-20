@@ -17,7 +17,7 @@
 // jinterface PriceConstraintInterface extends MinMaxDoubleConstraintInterface
 static longint PriceConstraintInterface__sinit = 0; // jglobal
 static function longint PriceConstraintInterface__clinit();
-    if ((PriceConstraintInterface__sinit != 0)) begin
+    if (PriceConstraintInterface__sinit != 0) begin
         return 0;
     end
     PriceConstraintInterface__sinit = 1;

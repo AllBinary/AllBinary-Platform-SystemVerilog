@@ -28,7 +28,7 @@ static function longint PlatformRecordIdUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint PlatformRecordIdUtil__clinit();
-    if ((PlatformRecordIdUtil__sinit != 0)) begin
+    if (PlatformRecordIdUtil__sinit != 0) begin
         return 0;
     end
     PlatformRecordIdUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint PlatformRecordIdUtil__clinit();
 endfunction
 static function longint PlatformRecordIdUtil__initFields(longint this_);
     void'(PlatformRecordIdUtil__uset_PLATFORM_SHORT_NAME(this_, jr_str("HTML")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlatformRecordIdUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformRecordIdUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint PlatformRecordIdUtil__new_0();
     begin
         longint this_ = jnew(jcid_PlatformRecordIdUtil, jsize_PlatformRecordIdUtil);
         void'(PlatformRecordIdUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint PlatformRecordIdUtil__s_getInstance_0();
     return PlatformRecordIdUtil__sget_instance();
     return 0;
 endfunction
-static function longint PlatformRecordIdUtil__m_getRecordId_2__pOS(longint this_, longint p_abeClientInformation, longint p_baseRecordId);
+static function longint PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(longint this_, longint p_abeClientInformation, longint p_baseRecordId);
     longint l_abeClientInformation = p_abeClientInformation;
     longint l_baseRecordId = p_baseRecordId;
     return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this_)), l_baseRecordId));

@@ -20,7 +20,7 @@
 // jabstract ProfileActionScriptConditionInterface shouldProcess_1
 static longint ProfileActionScriptConditionInterface__sinit = 0; // jglobal
 static function longint ProfileActionScriptConditionInterface__clinit();
-    if ((ProfileActionScriptConditionInterface__sinit != 0)) begin
+    if (ProfileActionScriptConditionInterface__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptConditionInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield CheckType types
 static longint CheckType__sinit = 0; // jglobal
 static function longint CheckType__clinit();
-    if ((CheckType__sinit != 0)) begin
+    if (CheckType__sinit != 0) begin
         return 0;
     end
     CheckType__sinit = 1;
@@ -27,14 +27,14 @@ static function longint CheckType__clinit();
 endfunction
 static function longint CheckType__initFields(longint this_);
     void'(CheckType__uset_types(this_, jr_ai3(jr_newArray(3), 0, jr_str("Check"), jr_str("Money Order"), jr_str("Cashiers Check"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CheckType__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CheckType__initFields(this_));
@@ -45,7 +45,7 @@ static function longint CheckType__new_0();
     begin
         longint this_ = jnew(jcid_CheckType, jsize_CheckType);
         void'(CheckType__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

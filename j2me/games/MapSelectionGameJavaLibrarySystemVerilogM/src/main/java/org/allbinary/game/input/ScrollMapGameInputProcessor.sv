@@ -18,7 +18,7 @@
 // jfield ScrollMapGameInputProcessor scrollMapPlayerGameInput
 static longint ScrollMapGameInputProcessor__sinit = 0; // jglobal
 static function longint ScrollMapGameInputProcessor__clinit();
-    if ((ScrollMapGameInputProcessor__sinit != 0)) begin
+    if (ScrollMapGameInputProcessor__sinit != 0) begin
         return 0;
     end
     ScrollMapGameInputProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ScrollMapGameInputProcessor__init_1(longint this_, longint p_scrollMapPlayerGameInput);
     longint l_scrollMapPlayerGameInput = p_scrollMapPlayerGameInput;
     void'(GameInputProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScrollMapGameInputProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint ScrollMapGameInputProcessor__new_1(longint p_scrollMapPl
     begin
         longint this_ = jnew(jcid_ScrollMapGameInputProcessor, jsize_ScrollMapGameInputProcessor);
         void'(ScrollMapGameInputProcessor__init_1(this_, p_scrollMapPlayerGameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

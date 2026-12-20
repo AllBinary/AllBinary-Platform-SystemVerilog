@@ -35,7 +35,7 @@
 // jabstract OrderInterface getStoreCancelComments_0
 static longint OrderInterface__sinit = 0; // jglobal
 static function longint OrderInterface__clinit();
-    if ((OrderInterface__sinit != 0)) begin
+    if (OrderInterface__sinit != 0) begin
         return 0;
     end
     OrderInterface__sinit = 1;

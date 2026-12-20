@@ -28,7 +28,7 @@ static function longint LastFetchHighScoresFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint LastFetchHighScoresFactory__clinit();
-    if ((LastFetchHighScoresFactory__sinit != 0)) begin
+    if (LastFetchHighScoresFactory__sinit != 0) begin
         return 0;
     end
     LastFetchHighScoresFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint LastFetchHighScoresFactory__clinit();
 endfunction
 static function longint LastFetchHighScoresFactory__initFields(longint this_);
     void'(LastFetchHighScoresFactory__uset_highScoresArray(this_, jgetf_NO_HIGH_SCORES(NoHighScoresFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LastFetchHighScoresFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LastFetchHighScoresFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint LastFetchHighScoresFactory__new_0();
     begin
         longint this_ = jnew(jcid_LastFetchHighScoresFactory, jsize_LastFetchHighScoresFactory);
         void'(LastFetchHighScoresFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,9 +63,9 @@ static function longint LastFetchHighScoresFactory__new_0();
 endfunction
 static function longint LastFetchHighScoresFactory__s_getInstance_0();
     void'(LastFetchHighScoresFactory__clinit());
-    if (jt(jb((LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

@@ -20,7 +20,7 @@
 // jabstract TableMappingInterface toHashMap_0
 static longint TableMappingInterface__sinit = 0; // jglobal
 static function longint TableMappingInterface__clinit();
-    if ((TableMappingInterface__sinit != 0)) begin
+    if (TableMappingInterface__sinit != 0) begin
         return 0;
     end
     TableMappingInterface__sinit = 1;

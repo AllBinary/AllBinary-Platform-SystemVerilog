@@ -27,7 +27,7 @@ static function longint ThirdPartyStoreFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ThirdPartyStoreFactory__clinit();
-    if ((ThirdPartyStoreFactory__sinit != 0)) begin
+    if (ThirdPartyStoreFactory__sinit != 0) begin
         return 0;
     end
     ThirdPartyStoreFactory__sinit = 1;
@@ -45,7 +45,7 @@ static function longint ThirdPartyStoreFactory__s_getInstance_0();
 endfunction
 static function longint ThirdPartyStoreFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThirdPartyStoreFactory__initFields(this_));
@@ -56,7 +56,7 @@ static function longint ThirdPartyStoreFactory__new_0();
     begin
         longint this_ = jnew(jcid_ThirdPartyStoreFactory, jsize_ThirdPartyStoreFactory);
         void'(ThirdPartyStoreFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

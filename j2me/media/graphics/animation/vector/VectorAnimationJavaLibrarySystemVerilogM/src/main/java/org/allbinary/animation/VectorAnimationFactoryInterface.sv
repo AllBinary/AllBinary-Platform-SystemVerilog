@@ -18,7 +18,7 @@
 // jabstract VectorAnimationFactoryInterface getInstance_2
 static longint VectorAnimationFactoryInterface__sinit = 0; // jglobal
 static function longint VectorAnimationFactoryInterface__clinit();
-    if ((VectorAnimationFactoryInterface__sinit != 0)) begin
+    if (VectorAnimationFactoryInterface__sinit != 0) begin
         return 0;
     end
     VectorAnimationFactoryInterface__sinit = 1;

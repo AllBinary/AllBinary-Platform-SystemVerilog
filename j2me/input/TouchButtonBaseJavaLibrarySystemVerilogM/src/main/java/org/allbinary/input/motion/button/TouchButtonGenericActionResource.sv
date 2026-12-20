@@ -27,7 +27,7 @@ static function longint TouchButtonGenericActionResource__sset_instance(longint 
     return v;
 endfunction
 static function longint TouchButtonGenericActionResource__clinit();
-    if ((TouchButtonGenericActionResource__sinit != 0)) begin
+    if (TouchButtonGenericActionResource__sinit != 0) begin
         return 0;
     end
     TouchButtonGenericActionResource__sinit = 1;
@@ -45,7 +45,7 @@ static function longint TouchButtonGenericActionResource__s_getInstance_0();
 endfunction
 static function longint TouchButtonGenericActionResource__init_0(longint this_);
     void'(TouchButtonResource__init_2(this_, jr_str("/touch_button_generic_action_64_by_64.png"), jr_str("/touch_button_generic_action_hint_64_by_64.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonGenericActionResource__initFields(this_));
@@ -56,7 +56,7 @@ static function longint TouchButtonGenericActionResource__new_0();
     begin
         longint this_ = jnew(jcid_TouchButtonGenericActionResource, jsize_TouchButtonGenericActionResource);
         void'(TouchButtonGenericActionResource__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jinterface CategoryLoaderFactoryInterface
 static longint CategoryLoaderFactoryInterface__sinit = 0; // jglobal
 static function longint CategoryLoaderFactoryInterface__clinit();
-    if ((CategoryLoaderFactoryInterface__sinit != 0)) begin
+    if (CategoryLoaderFactoryInterface__sinit != 0) begin
         return 0;
     end
     CategoryLoaderFactoryInterface__sinit = 1;

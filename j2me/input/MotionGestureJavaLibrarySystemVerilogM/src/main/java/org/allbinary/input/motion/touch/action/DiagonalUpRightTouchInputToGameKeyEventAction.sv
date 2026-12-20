@@ -27,7 +27,7 @@ static function longint DiagonalUpRightTouchInputToGameKeyEventAction__sset_inst
     return v;
 endfunction
 static function longint DiagonalUpRightTouchInputToGameKeyEventAction__clinit();
-    if ((DiagonalUpRightTouchInputToGameKeyEventAction__sinit != 0)) begin
+    if (DiagonalUpRightTouchInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     DiagonalUpRightTouchInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint DiagonalUpRightTouchInputToGameKeyEventAction__initField
 endfunction
 static function longint DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0();
     void'(DiagonalUpRightTouchInputToGameKeyEventAction__clinit());
-    if (jt(jb((DiagonalUpRightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(DiagonalUpRightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(DiagonalUpRightTouchInputToGameKeyEventAction__sset_instance(DiagonalUpRightTouchInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint DiagonalUpRightTouchInputToGameKeyEventAction__s_getInst
 endfunction
 static function longint DiagonalUpRightTouchInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Diagonal Up Right Action"), jgetf_DIAGONAL_UP_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DiagonalUpRightTouchInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint DiagonalUpRightTouchInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_DiagonalUpRightTouchInputToGameKeyEventAction, jsize_DiagonalUpRightTouchInputToGameKeyEventAction);
         void'(DiagonalUpRightTouchInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield CharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
 static longint CharacterFrictionProperties__sinit = 0; // jglobal
 static function longint CharacterFrictionProperties__clinit();
-    if ((CharacterFrictionProperties__sinit != 0)) begin
+    if (CharacterFrictionProperties__sinit != 0) begin
         return 0;
     end
     CharacterFrictionProperties__sinit = 1;
@@ -33,20 +33,20 @@ static function longint CharacterFrictionProperties__init_3(longint this_, longi
     longint l_waterFriction = p_waterFriction;
     longint l_collisionFriction = p_collisionFriction;
     void'(FrictionProperties__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterFrictionProperties__initFields(this_));
-    void'(CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction))));
-    if ((jexc != 0)) begin
+    void'(CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_airFriction)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_collisionFriction))));
-    if ((jexc != 0)) begin
+    void'(CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_collisionFriction)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_waterFriction))));
-    if ((jexc != 0)) begin
+    void'(CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_waterFriction)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -56,7 +56,7 @@ static function longint CharacterFrictionProperties__new_3(longint p_airFriction
     begin
         longint this_ = jnew(jcid_CharacterFrictionProperties, jsize_CharacterFrictionProperties);
         void'(CharacterFrictionProperties__init_3(this_, p_airFriction, p_waterFriction, p_collisionFriction));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

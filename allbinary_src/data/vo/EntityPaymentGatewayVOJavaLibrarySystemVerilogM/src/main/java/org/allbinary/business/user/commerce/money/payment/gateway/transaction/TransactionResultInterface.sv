@@ -40,7 +40,7 @@
 // jabstract TransactionResultInterface getException7_0
 static longint TransactionResultInterface__sinit = 0; // jglobal
 static function longint TransactionResultInterface__clinit();
-    if ((TransactionResultInterface__sinit != 0)) begin
+    if (TransactionResultInterface__sinit != 0) begin
         return 0;
     end
     TransactionResultInterface__sinit = 1;

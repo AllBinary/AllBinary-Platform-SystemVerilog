@@ -17,7 +17,7 @@
 // jinterface ProfileActionScriptOutputInterface extends ProfileActionScriptProcessorInterface
 static longint ProfileActionScriptOutputInterface__sinit = 0; // jglobal
 static function longint ProfileActionScriptOutputInterface__clinit();
-    if ((ProfileActionScriptOutputInterface__sinit != 0)) begin
+    if (ProfileActionScriptOutputInterface__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptOutputInterface__sinit = 1;

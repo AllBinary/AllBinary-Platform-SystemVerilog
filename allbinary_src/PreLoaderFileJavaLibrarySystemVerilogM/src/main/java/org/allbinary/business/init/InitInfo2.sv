@@ -28,7 +28,7 @@ static function longint InitInfo2__sset_instance(longint v);
     return v;
 endfunction
 static function longint InitInfo2__clinit();
-    if ((InitInfo2__sinit != 0)) begin
+    if (InitInfo2__sinit != 0) begin
         return 0;
     end
     InitInfo2__sinit = 1;
@@ -38,14 +38,14 @@ static function longint InitInfo2__clinit();
 endfunction
 static function longint InitInfo2__initFields(longint this_);
     void'(InitInfo2__uset_directory(this_, Directory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InitInfo2__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return InitInfo2__initFields(this_);
@@ -55,7 +55,7 @@ static function longint InitInfo2__new_0();
     begin
         longint this_ = jnew(jcid_InitInfo2, jsize_InitInfo2);
         void'(InitInfo2__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,14 +66,14 @@ static function longint InitInfo2__s_getInstance_0();
     return InitInfo2__sget_instance();
     return 0;
 endfunction
-static function longint InitInfo2__m_isTestHtmlPathValid_1__pO(longint this_, longint p_value);
+static function longint InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath(longint this_, longint p_value);
     longint l_value = p_value;
-    return jm_create_1__hO(InitInfo2__uget_directory(this_), l_value);
+    return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this_), l_value);
     return 0;
 endfunction
-static function longint InitInfo2__m_isMainPathValid_1__pO(longint this_, longint p_value);
+static function longint InitInfo2__m_isMainPathValid_1__pO__xAbPath(longint this_, longint p_value);
     longint l_value = p_value;
-    return jm_create_1__hO(InitInfo2__uget_directory(this_), l_value);
+    return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this_), l_value);
     return 0;
 endfunction
 

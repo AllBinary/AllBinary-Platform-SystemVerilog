@@ -18,7 +18,7 @@
 // jfield ResourceLoadingLevel name level
 static longint ResourceLoadingLevel__sinit = 0; // jglobal
 static function longint ResourceLoadingLevel__clinit();
-    if ((ResourceLoadingLevel__sinit != 0)) begin
+    if (ResourceLoadingLevel__sinit != 0) begin
         return 0;
     end
     ResourceLoadingLevel__sinit = 1;
@@ -32,7 +32,7 @@ static function longint ResourceLoadingLevel__init_2(longint this_, longint p_na
     longint l_name = p_name;
     longint l_level = p_level;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ResourceLoadingLevel__initFields(this_));
@@ -45,7 +45,7 @@ static function longint ResourceLoadingLevel__new_2(longint p_name, longint p_le
     begin
         longint this_ = jnew(jcid_ResourceLoadingLevel, jsize_ResourceLoadingLevel);
         void'(ResourceLoadingLevel__init_2(this_, p_name, p_level));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

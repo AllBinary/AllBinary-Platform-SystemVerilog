@@ -18,7 +18,7 @@
 // jabstract ScrollMapEventListenerInterface onMoveEvent_1
 static longint ScrollMapEventListenerInterface__sinit = 0; // jglobal
 static function longint ScrollMapEventListenerInterface__clinit();
-    if ((ScrollMapEventListenerInterface__sinit != 0)) begin
+    if (ScrollMapEventListenerInterface__sinit != 0) begin
         return 0;
     end
     ScrollMapEventListenerInterface__sinit = 1;

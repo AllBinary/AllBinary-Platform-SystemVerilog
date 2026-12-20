@@ -18,7 +18,7 @@
 // jabstract LifeVisitorInterface visit_1
 static longint LifeVisitorInterface__sinit = 0; // jglobal
 static function longint LifeVisitorInterface__clinit();
-    if ((LifeVisitorInterface__sinit != 0)) begin
+    if (LifeVisitorInterface__sinit != 0) begin
         return 0;
     end
     LifeVisitorInterface__sinit = 1;

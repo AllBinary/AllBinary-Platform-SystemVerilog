@@ -28,7 +28,7 @@ static function longint BasicPlayer__sset_CONTROL_TYPE(longint v);
     return v;
 endfunction
 static function longint BasicPlayer__clinit();
-    if ((BasicPlayer__sinit != 0)) begin
+    if (BasicPlayer__sinit != 0) begin
         return 0;
     end
     BasicPlayer__sinit = 1;
@@ -38,23 +38,23 @@ static function longint BasicPlayer__clinit();
 endfunction
 static function longint BasicPlayer__initFields(longint this_);
     void'(BasicPlayer__uset_listenersList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BasicPlayer__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicPlayer__initFields(this_));
     void'(jm_setLoopCount_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setState_1__hI(this_, Player__sget_UNREALIZED()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -64,7 +64,7 @@ static function longint BasicPlayer__new_0();
     begin
         longint this_ = jnew(jcid_BasicPlayer, jsize_BasicPlayer);
         void'(BasicPlayer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -86,20 +86,20 @@ endfunction
 static function longint BasicPlayer__m_close_0(longint this_);
     return 0;
 endfunction
-static function longint BasicPlayer__m_addPlayerListener_1__pO(longint this_, longint p_playerListener);
+static function longint BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(longint this_, longint p_playerListener);
     longint l_playerListener = p_playerListener;
-    if (jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this_), l_playerListener)))) begin
-        void'(jm_add_1__hO(BasicPlayer__uget_listenersList(this_), l_playerListener));
-        if ((jexc != 0)) begin
+    if (jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_), l_playerListener)))) begin
+        void'(jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_), l_playerListener));
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint BasicPlayer__m_removePlayerListener_1__pO(longint this_, longint p_playerListener);
+static function longint BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(longint this_, longint p_playerListener);
     longint l_playerListener = p_playerListener;
-    void'(jm_remove_1__hO(BasicPlayer__uget_listenersList(this_), l_playerListener));
-    if ((jexc != 0)) begin
+    void'(jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_), l_playerListener));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -125,7 +125,7 @@ static function longint BasicPlayer__m_getTimeBase_0(longint this_);
     return BasicPlayer__uget_timeBase(this_);
     return 0;
 endfunction
-static function longint BasicPlayer__m_setTimeBase_1__pO(longint this_, longint p_timeBase);
+static function longint BasicPlayer__m_setTimeBase_1__pO__xTimeBase(longint this_, longint p_timeBase);
     longint l_timeBase = p_timeBase;
     void'(BasicPlayer__uset_timeBase(this_, l_timeBase));
     return 0;
@@ -155,14 +155,14 @@ static function longint BasicPlayer__m_setMediaTime_1__pL(longint this_, longint
 endfunction
 static function longint BasicPlayer__m_start_0(longint this_);
     void'(jm_setState_1__hU(this_, Player__sget_STARTED()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BasicPlayer__m_stop_0(longint this_);
     void'(jm_setState_1__hI(this_, Player__sget_PREFETCHED()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

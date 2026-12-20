@@ -18,7 +18,7 @@
 // jfield PaymentGatewayMapping paymentGatewayInterface
 static longint PaymentGatewayMapping__sinit = 0; // jglobal
 static function longint PaymentGatewayMapping__clinit();
-    if ((PaymentGatewayMapping__sinit != 0)) begin
+    if (PaymentGatewayMapping__sinit != 0) begin
         return 0;
     end
     PaymentGatewayMapping__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint PaymentGatewayMapping__init_1(longint this_, longint p_paymentGatewayInterface);
     longint l_paymentGatewayInterface = p_paymentGatewayInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentGatewayMapping__initFields(this_));
@@ -43,7 +43,7 @@ static function longint PaymentGatewayMapping__new_1(longint p_paymentGatewayInt
     begin
         longint this_ = jnew(jcid_PaymentGatewayMapping, jsize_PaymentGatewayMapping);
         void'(PaymentGatewayMapping__init_1(this_, p_paymentGatewayInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

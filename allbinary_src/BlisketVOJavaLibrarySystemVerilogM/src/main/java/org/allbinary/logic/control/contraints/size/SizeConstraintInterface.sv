@@ -17,7 +17,7 @@
 // jinterface SizeConstraintInterface extends MinMaxIntConstraintInterface
 static longint SizeConstraintInterface__sinit = 0; // jglobal
 static function longint SizeConstraintInterface__clinit();
-    if ((SizeConstraintInterface__sinit != 0)) begin
+    if (SizeConstraintInterface__sinit != 0) begin
         return 0;
     end
     SizeConstraintInterface__sinit = 1;

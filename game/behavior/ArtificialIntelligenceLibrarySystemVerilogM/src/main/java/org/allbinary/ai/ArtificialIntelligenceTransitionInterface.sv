@@ -18,7 +18,7 @@
 // jabstract ArtificialIntelligenceTransitionInterface transition_0
 static longint ArtificialIntelligenceTransitionInterface__sinit = 0; // jglobal
 static function longint ArtificialIntelligenceTransitionInterface__clinit();
-    if ((ArtificialIntelligenceTransitionInterface__sinit != 0)) begin
+    if (ArtificialIntelligenceTransitionInterface__sinit != 0) begin
         return 0;
     end
     ArtificialIntelligenceTransitionInterface__sinit = 1;

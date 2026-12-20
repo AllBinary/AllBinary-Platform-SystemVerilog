@@ -18,7 +18,7 @@
 // jfield Angle value
 static longint Angle__sinit = 0; // jglobal
 static function longint Angle__clinit();
-    if ((Angle__sinit != 0)) begin
+    if (Angle__sinit != 0) begin
         return 0;
     end
     Angle__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint Angle__init_1(longint this_, longint p_angle);
     longint l_angle = p_angle;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Angle__initFields(this_));
@@ -43,7 +43,7 @@ static function longint Angle__new_1(longint p_angle);
     begin
         longint this_ = jnew(jcid_Angle, jsize_Angle);
         void'(Angle__init_1(this_, p_angle));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

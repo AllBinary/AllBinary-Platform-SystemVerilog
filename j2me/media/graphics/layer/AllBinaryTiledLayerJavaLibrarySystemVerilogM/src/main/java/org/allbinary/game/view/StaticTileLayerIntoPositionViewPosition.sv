@@ -37,7 +37,7 @@ static function longint StaticTileLayerIntoPositionViewPosition__sset_layer(long
     return v;
 endfunction
 static function longint StaticTileLayerIntoPositionViewPosition__clinit();
-    if ((StaticTileLayerIntoPositionViewPosition__sinit != 0)) begin
+    if (StaticTileLayerIntoPositionViewPosition__sinit != 0) begin
         return 0;
     end
     StaticTileLayerIntoPositionViewPosition__sinit = 1;
@@ -51,7 +51,7 @@ static function longint StaticTileLayerIntoPositionViewPosition__initFields(long
 endfunction
 static function longint StaticTileLayerIntoPositionViewPosition__init_0(longint this_);
     void'(ViewPosition__init_3(this_, 0, 0, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StaticTileLayerIntoPositionViewPosition__initFields(this_));
@@ -62,22 +62,22 @@ static function longint StaticTileLayerIntoPositionViewPosition__new_0();
     begin
         longint this_ = jnew(jcid_StaticTileLayerIntoPositionViewPosition, jsize_StaticTileLayerIntoPositionViewPosition);
         void'(StaticTileLayerIntoPositionViewPosition__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint StaticTileLayerIntoPositionViewPosition__m_getX_0(longint this_);
-    return ji((ViewPosition__m_getX_0(this_) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+    return ji(ViewPosition__m_getX_0(this_) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
     return 0;
 endfunction
 static function longint StaticTileLayerIntoPositionViewPosition__m_getY_0(longint this_);
-    return ji((ViewPosition__m_getY_0(this_) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+    return ji(ViewPosition__m_getY_0(this_) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
     return 0;
 endfunction
 static function longint StaticTileLayerIntoPositionViewPosition__m_getZ_0(longint this_);
-    return ji((ViewPosition__m_getZ_0(this_) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+    return ji(ViewPosition__m_getZ_0(this_) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
     return 0;
 endfunction
 static function longint StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO(longint p_tiledLayer);

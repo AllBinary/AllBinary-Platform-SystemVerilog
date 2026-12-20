@@ -27,7 +27,7 @@ static function longint ProcessPaintableSingletonFactory__sset_SINGLETON(longint
     return v;
 endfunction
 static function longint ProcessPaintableSingletonFactory__clinit();
-    if ((ProcessPaintableSingletonFactory__sinit != 0)) begin
+    if (ProcessPaintableSingletonFactory__sinit != 0) begin
         return 0;
     end
     ProcessPaintableSingletonFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ProcessPaintableSingletonFactory__initFields(longint thi
 endfunction
 static function longint ProcessPaintableSingletonFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProcessPaintableSingletonFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint ProcessPaintableSingletonFactory__new_0();
     begin
         longint this_ = jnew(jcid_ProcessPaintableSingletonFactory, jsize_ProcessPaintableSingletonFactory);
         void'(ProcessPaintableSingletonFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield MotionGestureConfiguration diagonalMotionGestureAllowed diagonalTolerance minimumMotionGesture button color executingActions mouseButtonMask activeCommands
 static longint MotionGestureConfiguration__sinit = 0; // jglobal
 static function longint MotionGestureConfiguration__clinit();
-    if ((MotionGestureConfiguration__sinit != 0)) begin
+    if (MotionGestureConfiguration__sinit != 0) begin
         return 0;
     end
     MotionGestureConfiguration__sinit = 1;
@@ -27,42 +27,42 @@ static function longint MotionGestureConfiguration__clinit();
 endfunction
 static function longint MotionGestureConfiguration__initFields(longint this_);
     void'(MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_diagonalTolerance(this_, 7));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_minimumMotionGesture(this_, 9));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_button(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_color(this_, jgetf_BLUE(BasicColorFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_executingActions(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_mouseButtonMask(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__uset_activeCommands(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MotionGestureConfiguration__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfiguration__initFields(this_));
@@ -73,24 +73,24 @@ static function longint MotionGestureConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_MotionGestureConfiguration, jsize_MotionGestureConfiguration);
         void'(MotionGestureConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(longint this_, longint p_list, longint p_commandAction);
+static function longint MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(longint this_, longint p_list, longint p_commandAction);
     longint l_list = p_list;
     longint l_commandAction = p_commandAction;
-    void'(jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this_), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this_), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MotionGestureConfiguration__m_clearMotionGestureAction_0(longint this_);
     void'(jm_clear_0(MotionGestureConfiguration__uget_activeCommands(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -148,7 +148,7 @@ static function longint MotionGestureConfiguration__m_getColor_0(longint this_);
     return MotionGestureConfiguration__uget_color(this_);
     return 0;
 endfunction
-static function longint MotionGestureConfiguration__m_setColor_1__pO(longint this_, longint p_color);
+static function longint MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(longint this_, longint p_color);
     longint l_color = p_color;
     void'(MotionGestureConfiguration__uset_color(this_, l_color));
     return 0;

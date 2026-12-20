@@ -37,7 +37,7 @@ static function longint AndroidUtil__sset_version(longint v);
     return v;
 endfunction
 static function longint AndroidUtil__clinit();
-    if ((AndroidUtil__sinit != 0)) begin
+    if (AndroidUtil__sinit != 0) begin
         return 0;
     end
     AndroidUtil__sinit = 1;
@@ -51,7 +51,7 @@ static function longint AndroidUtil__initFields(longint this_);
 endfunction
 static function longint AndroidUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AndroidUtil__initFields(this_);
@@ -61,7 +61,7 @@ static function longint AndroidUtil__new_0();
     begin
         longint this_ = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
         void'(AndroidUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -69,7 +69,7 @@ static function longint AndroidUtil__new_0();
 endfunction
 static function longint AndroidUtil__s_isMemoryRestrictive_0();
     void'(AndroidUtil__clinit());
-    if (jt(jb((AndroidUtil__sget_version() < 30)))) begin
+    if (jt(jb(AndroidUtil__sget_version() < 30))) begin
         return 1;
     end
     return 0;

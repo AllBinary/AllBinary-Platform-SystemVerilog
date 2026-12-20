@@ -28,7 +28,7 @@ static function longint LicenseInitInfoUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint LicenseInitInfoUtil__clinit();
-    if ((LicenseInitInfoUtil__sinit != 0)) begin
+    if (LicenseInitInfoUtil__sinit != 0) begin
         return 0;
     end
     LicenseInitInfoUtil__sinit = 1;
@@ -38,19 +38,19 @@ static function longint LicenseInitInfoUtil__clinit();
 endfunction
 static function longint LicenseInitInfoUtil__initFields(longint this_);
     void'(LicenseInitInfoUtil__uset_INITFILENAME(this_, jr_str("licenseinitdata.dat")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseInitInfoUtil__uset_ABOUT(this_, jr_str("about")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseInitInfoUtil__uset_PRIVACY_POLICY(this_, jr_str("privacy_policy")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseInitInfoUtil__uset_OFFICIAL_ALLBINARY_SERVICES_SERVER(this_, jr_str("https://services.allbinary.com/LicServ/serverssl.php")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -66,7 +66,7 @@ static function longint LicenseInitInfoUtil__m_setFilePath_1__pS(longint this_, 
 endfunction
 static function longint LicenseInitInfoUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseInitInfoUtil__initFields(this_));
@@ -77,13 +77,13 @@ static function longint LicenseInitInfoUtil__new_0();
     begin
         longint this_ = jnew(jcid_LicenseInitInfoUtil, jsize_LicenseInitInfoUtil);
         void'(LicenseInitInfoUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LicenseInitInfoUtil__m_write_1__pO(longint this_, longint p_initData);
+static function longint LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(longint this_, longint p_initData);
     longint l_initData = p_initData;
     return 0;
 endfunction
@@ -94,15 +94,15 @@ endfunction
 static function longint LicenseInitInfoUtil__m_readAgain_1__pI(longint this_, longint p_initializeCounter);
     longint l_initializeCounter = p_initializeCounter;
     longint l_licenseInitInfo = LicenseInitInfo__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_clearServers_0(l_licenseInitInfo));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_licenseInitInfo;

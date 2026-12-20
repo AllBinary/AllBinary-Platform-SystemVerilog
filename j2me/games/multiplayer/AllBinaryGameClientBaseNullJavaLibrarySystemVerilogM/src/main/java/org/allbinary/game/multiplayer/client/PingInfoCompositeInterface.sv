@@ -18,7 +18,7 @@
 // jabstract PingInfoCompositeInterface setPingInfo_1
 static longint PingInfoCompositeInterface__sinit = 0; // jglobal
 static function longint PingInfoCompositeInterface__clinit();
-    if ((PingInfoCompositeInterface__sinit != 0)) begin
+    if (PingInfoCompositeInterface__sinit != 0) begin
         return 0;
     end
     PingInfoCompositeInterface__sinit = 1;

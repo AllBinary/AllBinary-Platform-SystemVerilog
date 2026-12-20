@@ -18,7 +18,7 @@
 // jfield DeleteFileValidationView id
 static longint DeleteFileValidationView__sinit = 0; // jglobal
 static function longint DeleteFileValidationView__clinit();
-    if ((DeleteFileValidationView__sinit != 0)) begin
+    if (DeleteFileValidationView__sinit != 0) begin
         return 0;
     end
     DeleteFileValidationView__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint DeleteFileValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(InventoryItemView__init_2(this_, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DeleteFileValidationView__initFields(this_));
     void'(jm_getFormData_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint DeleteFileValidationView__new_1(longint p_transformInfoI
     begin
         longint this_ = jnew(jcid_DeleteFileValidationView, jsize_DeleteFileValidationView);
         void'(DeleteFileValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,42 +54,42 @@ static function longint DeleteFileValidationView__new_1(longint p_transformInfoI
 endfunction
 static function longint DeleteFileValidationView__m_getFormData_0(longint this_);
     longint l_hashMap = jm_toHashMap_0(RequestParams__new_1(DeleteFileValidationView__uget_request(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((l_hashMap == 0)))) begin
+    if (jt(jb(l_hashMap == 0))) begin
         void'(jthrow(Exception__new_1(jr_str("No Request Params Found"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(DeleteFileValidationView__uset_id(this_, jm_get_1__hS(l_hashMap, jgetf_ID(DeleteFileValidationView__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint DeleteFileValidationView__m_isValid_0(longint this_);
     while (1) begin
-        if (jt(jb((jt(jb((DeleteFileValidationView__uget_id(this_) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this_)))))))) begin
+        if (jt(jb(jt(jb(DeleteFileValidationView__uget_id(this_) == 0)) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this_))))))) begin
             return 0;
         end
         void'(DeleteFileValidationView__uset_itemInterface(this_, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((DeleteFileValidationView__uget_itemInterface(this_) == 0)))) begin
+        if (jt(jb(DeleteFileValidationView__uget_itemInterface(this_) == 0))) begin
             return 0;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -98,7 +98,7 @@ static function longint DeleteFileValidationView__m_toValidationInfoDoc_0(longin
     return 0;
     return 0;
 endfunction
-static function longint DeleteFileValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;
@@ -106,30 +106,30 @@ endfunction
 static function longint DeleteFileValidationView__m_validationInfo_0(longint this_);
     while (1) begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((jt(jb((DeleteFileValidationView__uget_id(this_) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this_)))))))) begin
+        if (jt(jb(jt(jb(DeleteFileValidationView__uget_id(this_) == 0)) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this_))))))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_str("Id is not valid.<br />")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
-        if (jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this_)) == 0)))) begin
+        if (jt(jb(jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this_)) == 0))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_str("Item does not exist.<br />")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         return jm_toString_0(l_stringBuffer);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         return jr_str("Unkown Validation Error.<br />");
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

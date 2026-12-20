@@ -28,7 +28,7 @@ static function longint IntermissionFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint IntermissionFactory__clinit();
-    if ((IntermissionFactory__sinit != 0)) begin
+    if (IntermissionFactory__sinit != 0) begin
         return 0;
     end
     IntermissionFactory__sinit = 1;
@@ -38,26 +38,26 @@ static function longint IntermissionFactory__clinit();
 endfunction
 static function longint IntermissionFactory__initFields(longint this_);
     void'(IntermissionFactory__uset_START_LEVEL_INTERMISSION_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("START_LEVEL_INTERMISSION_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(IntermissionFactory__uset_WAIT_LEVEL_INTERMISSION_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("WAIT_LEVEL_INTERMISSION_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(IntermissionFactory__uset_SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(IntermissionFactory__uset_SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint IntermissionFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return IntermissionFactory__initFields(this_);
@@ -67,7 +67,7 @@ static function longint IntermissionFactory__new_0();
     begin
         longint this_ = jnew(jcid_IntermissionFactory, jsize_IntermissionFactory);
         void'(IntermissionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

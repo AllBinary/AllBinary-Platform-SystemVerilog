@@ -17,7 +17,7 @@
 // jinterface HardDriveControllerInterface
 static longint HardDriveControllerInterface__sinit = 0; // jglobal
 static function longint HardDriveControllerInterface__clinit();
-    if ((HardDriveControllerInterface__sinit != 0)) begin
+    if (HardDriveControllerInterface__sinit != 0) begin
         return 0;
     end
     HardDriveControllerInterface__sinit = 1;

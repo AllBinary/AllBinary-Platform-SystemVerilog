@@ -28,7 +28,7 @@ static function longint InputProbability__sset_INPUT_PROBABILITY(longint v);
     return v;
 endfunction
 static function longint InputProbability__clinit();
-    if ((InputProbability__sinit != 0)) begin
+    if (InputProbability__sinit != 0) begin
         return 0;
     end
     InputProbability__sinit = 1;
@@ -45,7 +45,7 @@ static function longint InputProbability__init_4(longint this_, longint p_likely
     longint l_max = p_max;
     longint l_timeDelayHelper = p_timeDelayHelper;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputProbability__initFields(this_));
@@ -60,7 +60,7 @@ static function longint InputProbability__new_4(longint p_likelyhoodIntegerArray
     begin
         longint this_ = jnew(jcid_InputProbability, jsize_InputProbability);
         void'(InputProbability__init_4(this_, p_likelyhoodIntegerArray, p_repeatLikelyhoodIntegerArray, p_max, p_timeDelayHelper));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -84,11 +84,11 @@ static function longint InputProbability__m_getTimeDelayHelper_0(longint this_);
 endfunction
 static function longint InputProbability__m_toHashtable_0(longint this_);
     longint l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hOO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_hashtable;

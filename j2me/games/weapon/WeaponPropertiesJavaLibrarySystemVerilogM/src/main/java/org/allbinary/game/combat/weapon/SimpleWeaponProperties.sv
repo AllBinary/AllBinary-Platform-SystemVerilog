@@ -18,7 +18,7 @@
 // jfield SimpleWeaponProperties damage dissipation range
 static longint SimpleWeaponProperties__sinit = 0; // jglobal
 static function longint SimpleWeaponProperties__clinit();
-    if ((SimpleWeaponProperties__sinit != 0)) begin
+    if (SimpleWeaponProperties__sinit != 0) begin
         return 0;
     end
     SimpleWeaponProperties__sinit = 1;
@@ -30,7 +30,7 @@ static function longint SimpleWeaponProperties__initFields(longint this_);
 endfunction
 static function longint SimpleWeaponProperties__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SimpleWeaponProperties__initFields(this_);
@@ -40,24 +40,24 @@ static function longint SimpleWeaponProperties__new_0();
     begin
         longint this_ = jnew(jcid_SimpleWeaponProperties, jsize_SimpleWeaponProperties);
         void'(SimpleWeaponProperties__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SimpleWeaponProperties__m_set_1__pO(longint this_, longint p_simpleWeaponProperties);
+static function longint SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(longint this_, longint p_simpleWeaponProperties);
     longint l_simpleWeaponProperties = p_simpleWeaponProperties;
     void'(jm_setDamage_1__hI(this_, jm_getDamage_0(l_simpleWeaponProperties)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setDissipation_1__hI(this_, jm_getDissipation_0(l_simpleWeaponProperties)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setRange_1__hI(this_, jm_getRange_0(l_simpleWeaponProperties)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

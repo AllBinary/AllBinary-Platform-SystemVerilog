@@ -10,7 +10,7 @@
 // jabstract ChallengerInterface setWinner_1
 static longint ChallengerInterface__sinit = 0; // jglobal
 static function longint ChallengerInterface__clinit();
-    if ((ChallengerInterface__sinit != 0)) begin
+    if (ChallengerInterface__sinit != 0) begin
         return 0;
     end
     ChallengerInterface__sinit = 1;

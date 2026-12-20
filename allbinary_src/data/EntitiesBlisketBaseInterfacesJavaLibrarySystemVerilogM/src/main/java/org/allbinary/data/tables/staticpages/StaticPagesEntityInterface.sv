@@ -21,7 +21,7 @@
 // jabstract StaticPagesEntityInterface update_1
 static longint StaticPagesEntityInterface__sinit = 0; // jglobal
 static function longint StaticPagesEntityInterface__clinit();
-    if ((StaticPagesEntityInterface__sinit != 0)) begin
+    if (StaticPagesEntityInterface__sinit != 0) begin
         return 0;
     end
     StaticPagesEntityInterface__sinit = 1;

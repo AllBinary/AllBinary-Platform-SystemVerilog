@@ -47,7 +47,7 @@ static function longint UserConfigurationData__sset_ENCRYPTED_EXTENSION(longint 
     return v;
 endfunction
 static function longint UserConfigurationData__clinit();
-    if ((UserConfigurationData__sinit != 0)) begin
+    if (UserConfigurationData__sinit != 0) begin
         return 0;
     end
     UserConfigurationData__sinit = 1;
@@ -62,7 +62,7 @@ static function longint UserConfigurationData__initFields(longint this_);
 endfunction
 static function longint UserConfigurationData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserConfigurationData__initFields(this_));
@@ -73,7 +73,7 @@ static function longint UserConfigurationData__new_0();
     begin
         longint this_ = jnew(jcid_UserConfigurationData, jsize_UserConfigurationData);
         void'(UserConfigurationData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

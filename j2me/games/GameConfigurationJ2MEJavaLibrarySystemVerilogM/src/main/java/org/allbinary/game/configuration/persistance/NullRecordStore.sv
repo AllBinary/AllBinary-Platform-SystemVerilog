@@ -27,7 +27,7 @@ static function longint NullRecordStore__sset_NULL_RECORD_STORE(longint v);
     return v;
 endfunction
 static function longint NullRecordStore__clinit();
-    if ((NullRecordStore__sinit != 0)) begin
+    if (NullRecordStore__sinit != 0) begin
         return 0;
     end
     NullRecordStore__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullRecordStore__initFields(longint this_);
 endfunction
 static function longint NullRecordStore__init_0(longint this_);
     void'(RecordStore__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullRecordStore__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullRecordStore__new_0();
     begin
         longint this_ = jnew(jcid_NullRecordStore, jsize_NullRecordStore);
         void'(NullRecordStore__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

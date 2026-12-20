@@ -22,7 +22,7 @@
 // jabstract WorkFlowEntityInterface update_1
 static longint WorkFlowEntityInterface__sinit = 0; // jglobal
 static function longint WorkFlowEntityInterface__clinit();
-    if ((WorkFlowEntityInterface__sinit != 0)) begin
+    if (WorkFlowEntityInterface__sinit != 0) begin
         return 0;
     end
     WorkFlowEntityInterface__sinit = 1;

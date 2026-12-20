@@ -18,7 +18,7 @@
 // jabstract AllBinaryEventObjectFactoryInterface getInstance_0
 static longint AllBinaryEventObjectFactoryInterface__sinit = 0; // jglobal
 static function longint AllBinaryEventObjectFactoryInterface__clinit();
-    if ((AllBinaryEventObjectFactoryInterface__sinit != 0)) begin
+    if (AllBinaryEventObjectFactoryInterface__sinit != 0) begin
         return 0;
     end
     AllBinaryEventObjectFactoryInterface__sinit = 1;

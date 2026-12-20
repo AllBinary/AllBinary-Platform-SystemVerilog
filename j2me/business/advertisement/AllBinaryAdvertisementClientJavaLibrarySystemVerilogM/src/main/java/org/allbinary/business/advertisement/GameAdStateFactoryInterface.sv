@@ -18,7 +18,7 @@
 // jabstract GameAdStateFactoryInterface getInstanceForApp_1
 static longint GameAdStateFactoryInterface__sinit = 0; // jglobal
 static function longint GameAdStateFactoryInterface__clinit();
-    if ((GameAdStateFactoryInterface__sinit != 0)) begin
+    if (GameAdStateFactoryInterface__sinit != 0) begin
         return 0;
     end
     GameAdStateFactoryInterface__sinit = 1;

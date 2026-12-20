@@ -21,7 +21,7 @@
 // jabstract HardwareInterface difference_1
 static longint HardwareInterface__sinit = 0; // jglobal
 static function longint HardwareInterface__clinit();
-    if ((HardwareInterface__sinit != 0)) begin
+    if (HardwareInterface__sinit != 0) begin
         return 0;
     end
     HardwareInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jabstract DirectionCompositeInterface getDirection_0
 static longint DirectionCompositeInterface__sinit = 0; // jglobal
 static function longint DirectionCompositeInterface__clinit();
-    if ((DirectionCompositeInterface__sinit != 0)) begin
+    if (DirectionCompositeInterface__sinit != 0) begin
         return 0;
     end
     DirectionCompositeInterface__sinit = 1;

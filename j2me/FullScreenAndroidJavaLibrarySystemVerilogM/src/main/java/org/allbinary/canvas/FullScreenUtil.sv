@@ -27,7 +27,7 @@ static function longint FullScreenUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint FullScreenUtil__clinit();
-    if ((FullScreenUtil__sinit != 0)) begin
+    if (FullScreenUtil__sinit != 0) begin
         return 0;
     end
     FullScreenUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint FullScreenUtil__initFields(longint this_);
 endfunction
 static function longint FullScreenUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FullScreenUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint FullScreenUtil__new_0();
     begin
         longint this_ = jnew(jcid_FullScreenUtil, jsize_FullScreenUtil);
         void'(FullScreenUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,12 +61,12 @@ static function longint FullScreenUtil__s_getInstance_0();
     return FullScreenUtil__sget_instance();
     return 0;
 endfunction
-static function longint FullScreenUtil__m_initOnRun_2__pOO(longint this_, longint p_fullScreenInterface, longint p_commandListener);
+static function longint FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(longint this_, longint p_fullScreenInterface, longint p_commandListener);
     longint l_fullScreenInterface = p_fullScreenInterface;
     longint l_commandListener = p_commandListener;
     return 0;
 endfunction
-static function longint FullScreenUtil__m_init_1__pO(longint this_, longint p_fullScreenInterface);
+static function longint FullScreenUtil__m_init_1__pO__xCanvas(longint this_, longint p_fullScreenInterface);
     longint l_fullScreenInterface = p_fullScreenInterface;
     return 0;
 endfunction
@@ -75,7 +75,7 @@ static function longint FullScreenUtil__m_isScreenChange_1__pZ(longint this_, lo
     return 0;
     return 0;
 endfunction
-static function longint FullScreenUtil__m_isScreenChangeCanvas_1__pO(longint this_, longint p_fullScreenInterface);
+static function longint FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(longint this_, longint p_fullScreenInterface);
     longint l_fullScreenInterface = p_fullScreenInterface;
     return jm_isScreenChange_1__hZ(this_, jm_isFullScreenMode_0(l_fullScreenInterface));
     return 0;

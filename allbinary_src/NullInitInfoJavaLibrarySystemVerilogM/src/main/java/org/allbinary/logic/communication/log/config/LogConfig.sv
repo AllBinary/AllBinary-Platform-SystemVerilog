@@ -18,7 +18,7 @@
 // jfield LogConfig isEnabled name description path fileName
 static longint LogConfig__sinit = 0; // jglobal
 static function longint LogConfig__clinit();
-    if ((LogConfig__sinit != 0)) begin
+    if (LogConfig__sinit != 0) begin
         return 0;
     end
     LogConfig__sinit = 1;
@@ -34,7 +34,7 @@ static function longint LogConfig__init_4(longint this_, longint p_aName, longin
     longint l_aPath = p_aPath;
     longint l_aFileName = p_aFileName;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfig__initFields(this_));
@@ -50,7 +50,7 @@ static function longint LogConfig__new_4(longint p_aName, longint p_aDescription
     begin
         longint this_ = jnew(jcid_LogConfig, jsize_LogConfig);
         void'(LogConfig__init_4(this_, p_aName, p_aDescription, p_aPath, p_aFileName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,54 +59,54 @@ endfunction
 static function longint LogConfig__init_1(longint this_, longint p_node);
     longint l_node = p_node;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfig__initFields(this_));
     begin
         longint l_enabledValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_isEnabledString = DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode);
-            if ((jexc != 0)) begin
+            longint l_isEnabledString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode);
+            if (jexc != 0) begin
                 return 0;
             end
             void'(LogConfig__uset_isEnabled(this_, jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), l_isEnabledString)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_logConfigData = LogConfigData__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_nameValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
-                    void'(LogConfig__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode)));
-                    if ((jexc != 0)) begin
+                    void'(LogConfig__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode)));
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
                         longint l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
-                        void'(LogConfig__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode)));
-                        if ((jexc != 0)) begin
+                        void'(LogConfig__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode)));
+                        if (jexc != 0) begin
                             return 0;
                         end
                         begin
                             longint l_fileValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 return 0;
                             end
-                            void'(LogConfig__uset_fileName(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode)));
-                            if ((jexc != 0)) begin
+                            void'(LogConfig__uset_fileName(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode)));
+                            if (jexc != 0) begin
                                 return 0;
                             end
                             return 0;
@@ -122,7 +122,7 @@ static function longint LogConfig__new_1(longint p_node);
     begin
         longint this_ = jnew(jcid_LogConfig, jsize_LogConfig);
         void'(LogConfig__init_1(this_, p_node));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -174,7 +174,7 @@ static function longint LogConfig__m_setFileName_1__pS(longint this_, longint p_
 endfunction
 static function longint LogConfig__m_getTypeVector_0(longint this_);
     longint l_logKeyVector = BasicArrayListD__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_logKeyVector;

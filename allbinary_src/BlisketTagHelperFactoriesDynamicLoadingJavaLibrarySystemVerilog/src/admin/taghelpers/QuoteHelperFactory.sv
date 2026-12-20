@@ -37,7 +37,7 @@ static function longint QuoteHelperFactory__sset_FACTORYNAME(longint v);
     return v;
 endfunction
 static function longint QuoteHelperFactory__clinit();
-    if ((QuoteHelperFactory__sinit != 0)) begin
+    if (QuoteHelperFactory__sinit != 0) begin
         return 0;
     end
     QuoteHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint QuoteHelperFactory__initFields(longint this_);
 endfunction
 static function longint QuoteHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteHelperFactory__initFields(this_));
@@ -62,16 +62,16 @@ static function longint QuoteHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_QuoteHelperFactory, jsize_QuoteHelperFactory);
         void'(QuoteHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint QuoteHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_pageContext);
+static function longint QuoteHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(longint this_, longint p_hashMap, longint p_pageContext);
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
-    return HelperFactory__s_getInstance_4__hSSOO(QuoteHelperFactory__uget_FACTORYNAME(this_), QuoteHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
+    return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(QuoteHelperFactory__uget_FACTORYNAME(this_), QuoteHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
     return 0;
 endfunction
 

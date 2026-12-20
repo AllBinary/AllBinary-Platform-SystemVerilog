@@ -28,7 +28,7 @@ static function longint HighScoreCommands__sset_instance(longint v);
     return v;
 endfunction
 static function longint HighScoreCommands__clinit();
-    if ((HighScoreCommands__sinit != 0)) begin
+    if (HighScoreCommands__sinit != 0) begin
         return 0;
     end
     HighScoreCommands__sinit = 1;
@@ -38,22 +38,22 @@ static function longint HighScoreCommands__clinit();
 endfunction
 static function longint HighScoreCommands__initFields(longint this_);
     void'(HighScoreCommands__uset_DISPLAY(this_, Command__new_4(jr_str("Scores"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScoreCommands__uset_PERSONAL(this_, Command__new_4(jr_str("Personal"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScoreCommands__uset_WORLD(this_, Command__new_4(jr_str("World"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint HighScoreCommands__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return HighScoreCommands__initFields(this_);
@@ -63,7 +63,7 @@ static function longint HighScoreCommands__new_0();
     begin
         longint this_ = jnew(jcid_HighScoreCommands, jsize_HighScoreCommands);
         void'(HighScoreCommands__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

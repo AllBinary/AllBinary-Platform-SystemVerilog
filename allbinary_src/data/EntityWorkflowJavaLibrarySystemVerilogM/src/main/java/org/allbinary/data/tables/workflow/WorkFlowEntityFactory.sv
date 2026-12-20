@@ -28,7 +28,7 @@ static function longint WorkFlowEntityFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint WorkFlowEntityFactory__clinit();
-    if ((WorkFlowEntityFactory__sinit != 0)) begin
+    if (WorkFlowEntityFactory__sinit != 0) begin
         return 0;
     end
     WorkFlowEntityFactory__sinit = 1;
@@ -38,7 +38,7 @@ static function longint WorkFlowEntityFactory__clinit();
 endfunction
 static function longint WorkFlowEntityFactory__initFields(longint this_);
     void'(WorkFlowEntityFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint WorkFlowEntityFactory__s_getInstance_0();
 endfunction
 static function longint WorkFlowEntityFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WorkFlowEntityFactory__initFields(this_));
@@ -61,7 +61,7 @@ static function longint WorkFlowEntityFactory__new_0();
     begin
         longint this_ = jnew(jcid_WorkFlowEntityFactory, jsize_WorkFlowEntityFactory);
         void'(WorkFlowEntityFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,24 +72,24 @@ static function longint WorkFlowEntityFactory__m_create2_0(longint this_);
         return WorkFlowEntity__new_0();
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
                 void'(jm_put_4__hSOSU(WorkFlowEntityFactory__uget_logUtil(this_), jgetf_EXCEPTION(l_commonStrings), this_, jgetf_GET_INSTANCE(l_commonStrings), l_e));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

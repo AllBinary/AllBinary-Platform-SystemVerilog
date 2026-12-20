@@ -17,7 +17,7 @@
 // jclass SpecialAnalogRightTriggerGameInputProcessor extends SpecialGameInputProcessor
 static longint SpecialAnalogRightTriggerGameInputProcessor__sinit = 0; // jglobal
 static function longint SpecialAnalogRightTriggerGameInputProcessor__clinit();
-    if ((SpecialAnalogRightTriggerGameInputProcessor__sinit != 0)) begin
+    if (SpecialAnalogRightTriggerGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SpecialAnalogRightTriggerGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SpecialAnalogRightTriggerGameInputProcessor__init_1(longint this_, longint p_collidableDestroyableDamageableLayer);
     longint l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
     void'(SpecialGameInputProcessor__init_1(this_, l_collidableDestroyableDamageableLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialAnalogRightTriggerGameInputProcessor__initFields(this_));
@@ -41,18 +41,18 @@ static function longint SpecialAnalogRightTriggerGameInputProcessor__new_1(longi
     begin
         longint this_ = jnew(jcid_SpecialAnalogRightTriggerGameInputProcessor, jsize_SpecialAnalogRightTriggerGameInputProcessor);
         void'(SpecialAnalogRightTriggerGameInputProcessor__init_1(this_, p_collidableDestroyableDamageableLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent, longint p_yAnalogValue);
+static function longint SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent, longint p_yAnalogValue);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     longint l_yAnalogValue = p_yAnalogValue;
-    void'(jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue));
-    if ((jexc != 0)) begin
+    void'(jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

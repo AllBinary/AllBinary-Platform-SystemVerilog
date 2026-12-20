@@ -27,7 +27,7 @@ static function longint RectangleCollisionUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint RectangleCollisionUtil__clinit();
-    if ((RectangleCollisionUtil__sinit != 0)) begin
+    if (RectangleCollisionUtil__sinit != 0) begin
         return 0;
     end
     RectangleCollisionUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint RectangleCollisionUtil__s_getInstance_0();
 endfunction
 static function longint RectangleCollisionUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RectangleCollisionUtil__initFields(this_));
@@ -56,7 +56,7 @@ static function longint RectangleCollisionUtil__new_0();
     begin
         longint this_ = jnew(jcid_RectangleCollisionUtil, jsize_RectangleCollisionUtil);
         void'(RectangleCollisionUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,7 +71,7 @@ static function longint RectangleCollisionUtil__m_isCollision_8__pIIIIIIII(longi
     longint l_rect2Y1 = p_rect2Y1;
     longint l_rect2X2 = p_rect2X2;
     longint l_rect2Y2 = p_rect2Y2;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_rect2X1 >= l_rectX2))) || jt(jb((l_rect2Y1 >= l_rectY2)))))) || jt(jb((l_rect2X2 <= l_rectX1)))))) || jt(jb((l_rect2Y2 <= l_rectY1))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2)))) || jt(jb(l_rect2X2 <= l_rectX1)))) || jt(jb(l_rect2Y2 <= l_rectY1))))) begin
         return 0;
     end else begin
         return 1;
@@ -85,7 +85,7 @@ static function longint RectangleCollisionUtil__m_isInside_6__pIIIIII(longint th
     longint l_rectY2 = p_rectY2;
     longint l_x = p_x;
     longint l_y = p_y;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_x >= l_rectX2))) || jt(jb((l_y >= l_rectY2)))))) || jt(jb((l_x <= l_rectX1)))))) || jt(jb((l_y <= l_rectY1))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jt(jb(l_x >= l_rectX2)) || jt(jb(l_y >= l_rectY2)))) || jt(jb(l_x <= l_rectX1)))) || jt(jb(l_y <= l_rectY1))))) begin
         return 0;
     end else begin
         return 1;

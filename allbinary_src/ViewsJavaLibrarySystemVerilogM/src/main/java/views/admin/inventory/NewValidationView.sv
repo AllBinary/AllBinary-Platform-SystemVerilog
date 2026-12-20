@@ -17,7 +17,7 @@
 // jclass NewValidationView extends InventoryItemView implements ValidationComponentInterface
 static longint NewValidationView__sinit = 0; // jglobal
 static function longint NewValidationView__clinit();
-    if ((NewValidationView__sinit != 0)) begin
+    if (NewValidationView__sinit != 0) begin
         return 0;
     end
     NewValidationView__sinit = 1;
@@ -30,12 +30,12 @@ endfunction
 static function longint NewValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(InventoryItemView__init_2(this_, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NewValidationView__initFields(this_));
     void'(NewValidationView__uset_itemInterface(this_, BasicItem__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -45,7 +45,7 @@ static function longint NewValidationView__new_1(longint p_transformInfoInterfac
     begin
         longint this_ = jnew(jcid_NewValidationView, jsize_NewValidationView);
         void'(NewValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -56,7 +56,7 @@ static function longint NewValidationView__m_isValid_0(longint this_);
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         return 0;
@@ -67,7 +67,7 @@ static function longint NewValidationView__m_toValidationInfoDoc_0(longint this_
     return 0;
     return 0;
 endfunction
-static function longint NewValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint NewValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

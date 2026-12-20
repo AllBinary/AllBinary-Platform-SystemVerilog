@@ -21,7 +21,7 @@
 // jabstract IdGeneratorEntityInterface update_1
 static longint IdGeneratorEntityInterface__sinit = 0; // jglobal
 static function longint IdGeneratorEntityInterface__clinit();
-    if ((IdGeneratorEntityInterface__sinit != 0)) begin
+    if (IdGeneratorEntityInterface__sinit != 0) begin
         return 0;
     end
     IdGeneratorEntityInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint SpecialMessageUtil__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint SpecialMessageUtil__clinit();
-    if ((SpecialMessageUtil__sinit != 0)) begin
+    if (SpecialMessageUtil__sinit != 0) begin
         return 0;
     end
     SpecialMessageUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SpecialMessageUtil__initFields(longint this_);
 endfunction
 static function longint SpecialMessageUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SpecialMessageUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SpecialMessageUtil__new_0();
     begin
         longint this_ = jnew(jcid_SpecialMessageUtil, jsize_SpecialMessageUtil);
         void'(SpecialMessageUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,37 +63,37 @@ static function longint SpecialMessageUtil__s_getInstance_0();
 endfunction
 static function longint SpecialMessageUtil__m_get_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, Memory__s_getInfo_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(GameStatisticsFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" Option: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())))) begin
         void'(jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end else begin
         void'(jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_MINIMUM(OpenGLFeatureFactory__s_getInstance_0()))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

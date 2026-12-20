@@ -28,7 +28,7 @@ static function longint AppUrlGlobals__sset_NULL_APP_URL_GLOBALS(longint v);
     return v;
 endfunction
 static function longint AppUrlGlobals__clinit();
-    if ((AppUrlGlobals__sinit != 0)) begin
+    if (AppUrlGlobals__sinit != 0) begin
         return 0;
     end
     AppUrlGlobals__sinit = 1;
@@ -38,14 +38,14 @@ static function longint AppUrlGlobals__clinit();
 endfunction
 static function longint AppUrlGlobals__initFields(longint this_);
     void'(AppUrlGlobals__uset_path(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AppUrlGlobals__init_0(longint this_);
     void'(UrlGlobalsInterface__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AppUrlGlobals__initFields(this_);
@@ -55,7 +55,7 @@ static function longint AppUrlGlobals__new_0();
     begin
         longint this_ = jnew(jcid_AppUrlGlobals, jsize_AppUrlGlobals);
         void'(AppUrlGlobals__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,7 +72,7 @@ endfunction
 static function longint AppUrlGlobals__m_setWebappPath_1__pS(longint this_, longint p_path);
     longint l_path = p_path;
     void'(AppUrlGlobals__uset_path(this_, l_path));
-    if (jt(jnot((jb((jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_), jr_str("\\"))) || jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_), jr_str("/"))))))))) begin
+    if (jt(jnot((jb(jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_), jr_str("\\"))) || jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_), jr_str("/")))))))) begin
         void'(AppUrlGlobals__uset_path(this_, jr_concat(AppUrlGlobals__uget_path(this_), jr_str("\\"))));
     end
     return 0;

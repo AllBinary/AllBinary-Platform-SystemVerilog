@@ -28,7 +28,7 @@ static function longint GameFeatureFormUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameFeatureFormUtil__clinit();
-    if ((GameFeatureFormUtil__sinit != 0)) begin
+    if (GameFeatureFormUtil__sinit != 0) begin
         return 0;
     end
     GameFeatureFormUtil__sinit = 1;
@@ -38,18 +38,18 @@ static function longint GameFeatureFormUtil__clinit();
 endfunction
 static function longint GameFeatureFormUtil__initFields(longint this_);
     void'(GameFeatureFormUtil__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameFeatureFormUtil__uset_meUtil(this_, MIDPUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameFeatureFormUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameFeatureFormUtil__initFields(this_);
@@ -59,7 +59,7 @@ static function longint GameFeatureFormUtil__new_0();
     begin
         longint this_ = jnew(jcid_GameFeatureFormUtil, jsize_GameFeatureFormUtil);
         void'(GameFeatureFormUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -70,74 +70,74 @@ static function longint GameFeatureFormUtil__s_getInstance_0();
     return GameFeatureFormUtil__sget_instance();
     return 0;
 endfunction
-static function longint GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(longint this_, longint p_hashtable, longint p_name, longint p_option);
+static function longint GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(longint this_, longint p_hashtable, longint p_name, longint p_option);
     longint l_hashtable = p_hashtable;
     longint l_name = p_name;
     longint l_option = p_option;
     longint l_stringMaker = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_choiceGroup = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_list = jm_get_1__hO(l_hashtable, l_name);
-            if ((jexc != 0)) begin
+            longint l_list = jm_get_1__hO__xAny(l_hashtable, l_name);
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_features = Features__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_ADD_CHOICE = jr_str(": Adding Choice: ");
                     longint l_GET_CHOICE_GROUP = jr_str("getChoiceGroup");
                     longint l_size = jm_size_0(l_list);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
                         longint l_index = 0;
-                        bit jfirst_N80676 = 1'b1;
+                        bit jfirst_N81198 = 1'b1;
                         while (1) begin
-                            if ((!jfirst_N80676)) begin
-                                l_index = ji((l_index + 1));
+                            if (!jfirst_N81198) begin
+                                l_index = ji(l_index + 1);
                             end
-                            jfirst_N80676 = 1'b0;
-                            if ((!jt(jb((l_index < l_size))))) begin
+                            jfirst_N81198 = 1'b0;
+                            if (!jt(jb(l_index < l_size))) begin
                                 break;
                             end
                             begin
                                 longint l_gameFeature = jr_aget(jgetf_objectArray(l_list), l_index);
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
                                 void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
                                 void'(jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), l_ADD_CHOICE), jm_toString_0(l_gameFeature))), this_, l_GET_CHOICE_GROUP));
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
                                 void'(jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE()));
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
-                                if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) begin
+                                if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) begin
                                     void'(jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1));
-                                    if ((jexc != 0)) begin
+                                    if (jexc != 0) begin
                                         break;
                                     end
                                 end
                             end
                         end
                     end
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     return l_choiceGroup;
@@ -147,58 +147,58 @@ static function longint GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(longint th
         end
     end
 endfunction
-static function longint GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(longint this_, longint p_form, longint p_hashtable, longint p_option);
+static function longint GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(longint this_, longint p_form, longint p_hashtable, longint p_option);
     longint l_form = p_form;
     longint l_hashtable = p_hashtable;
     longint l_option = p_option;
     longint l_stringMaker = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_ADDING_CHOICE_GROUP = jr_str("Adding Choice Group: ");
         longint l_ADD_CHOICE_GROUP = jr_str("addChoiceGroup");
         longint l_size = jm_size_0(l_hashtable);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
-            if ((jexc != 0)) begin
+            longint l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_name = 0;
                 begin
                     longint l_index = 0;
-                    bit jfirst_N81493 = 1'b1;
+                    bit jfirst_N82015 = 1'b1;
                     while (1) begin
-                        if ((!jfirst_N81493)) begin
-                            l_index = ji((l_index + 1));
+                        if (!jfirst_N82015) begin
+                            l_index = ji(l_index + 1);
                         end
-                        jfirst_N81493 = 1'b0;
-                        if ((!jt(jb((l_index < l_size))))) begin
+                        jfirst_N82015 = 1'b0;
+                        if (!jt(jb(l_index < l_size))) begin
                             break;
                         end
                         l_name = jr_aget(l_objectArray, l_index);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this_, l_ADD_CHOICE_GROUP));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
-                        void'(jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this_), l_form, jm_getChoiceGroup_3__hOSI(this_, l_hashtable, l_name, l_option)));
-                        if ((jexc != 0)) begin
+                        void'(jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this_), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this_, l_hashtable, l_name, l_option)));
+                        if (jexc != 0) begin
                             break;
                         end
                     end
                 end
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return 0;
@@ -206,43 +206,43 @@ static function longint GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(longint th
         end
     end
 endfunction
-static function longint GameFeatureFormUtil__m_setDefault_1__pO(longint this_, longint p_form);
+static function longint GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(longint this_, longint p_form);
     longint l_form = p_form;
     longint l_size = jm_size_0(l_form);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_index = 0;
-        bit jfirst_N81983 = 1'b1;
+        bit jfirst_N82505 = 1'b1;
         while (1) begin
-            if ((!jfirst_N81983)) begin
-                l_index = ji((l_index + 1));
+            if (!jfirst_N82505) begin
+                l_index = ji(l_index + 1);
             end
-            jfirst_N81983 = 1'b0;
-            if ((!jt(jb((l_index < l_size))))) begin
+            jfirst_N82505 = 1'b0;
+            if (!jt(jb(l_index < l_size))) begin
                 break;
             end
             begin
                 longint l_item = jm_get_1__hI(l_form, l_index);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 if (jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge)))) begin
-                    void'(jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item));
-                    if ((jexc != 0)) begin
+                    void'(jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item));
+                    if (jexc != 0) begin
                         break;
                     end
                 end else if (jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup)))) begin
-                    void'(jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item));
-                    if ((jexc != 0)) begin
+                    void'(jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), l_item));
+                    if (jexc != 0) begin
                         break;
                     end
                 end
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

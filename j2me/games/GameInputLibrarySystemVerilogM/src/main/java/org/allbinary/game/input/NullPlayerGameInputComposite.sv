@@ -27,7 +27,7 @@ static function longint NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPU
     return v;
 endfunction
 static function longint NullPlayerGameInputComposite__clinit();
-    if ((NullPlayerGameInputComposite__sinit != 0)) begin
+    if (NullPlayerGameInputComposite__sinit != 0) begin
         return 0;
     end
     NullPlayerGameInputComposite__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullPlayerGameInputComposite__initFields(longint this_);
 endfunction
 static function longint NullPlayerGameInputComposite__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullPlayerGameInputComposite__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullPlayerGameInputComposite__new_0();
     begin
         longint this_ = jnew(jcid_NullPlayerGameInputComposite, jsize_NullPlayerGameInputComposite);
         void'(NullPlayerGameInputComposite__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,7 +60,7 @@ static function longint NullPlayerGameInputComposite__m_getName_0(longint this_)
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 endfunction
-static function longint NullPlayerGameInputComposite__m_processInput_1__pO(longint this_, longint p_layerManager);
+static function longint NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(longint this_, longint p_layerManager);
     longint l_layerManager = p_layerManager;
     return 0;
 endfunction

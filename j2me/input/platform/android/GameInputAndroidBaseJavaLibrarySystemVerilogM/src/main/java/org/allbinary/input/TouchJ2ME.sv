@@ -17,7 +17,7 @@
 // jclass TouchJ2ME extends Object
 static longint TouchJ2ME__sinit = 0; // jglobal
 static function longint TouchJ2ME__clinit();
-    if ((TouchJ2ME__sinit != 0)) begin
+    if (TouchJ2ME__sinit != 0) begin
         return 0;
     end
     TouchJ2ME__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TouchJ2ME__initFields(longint this_);
 endfunction
 static function longint TouchJ2ME__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchJ2ME__initFields(this_));
@@ -40,7 +40,7 @@ static function longint TouchJ2ME__new_0();
     begin
         longint this_ = jnew(jcid_TouchJ2ME, jsize_TouchJ2ME);
         void'(TouchJ2ME__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

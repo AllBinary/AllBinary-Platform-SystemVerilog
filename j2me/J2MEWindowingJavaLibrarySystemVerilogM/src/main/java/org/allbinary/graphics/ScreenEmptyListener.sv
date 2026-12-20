@@ -17,7 +17,7 @@
 // jclass ScreenEmptyListener extends Object implements ScreenListenerInterface
 static longint ScreenEmptyListener__sinit = 0; // jglobal
 static function longint ScreenEmptyListener__clinit();
-    if ((ScreenEmptyListener__sinit != 0)) begin
+    if (ScreenEmptyListener__sinit != 0) begin
         return 0;
     end
     ScreenEmptyListener__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ScreenEmptyListener__initFields(longint this_);
 endfunction
 static function longint ScreenEmptyListener__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ScreenEmptyListener__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ScreenEmptyListener__new_0();
     begin
         longint this_ = jnew(jcid_ScreenEmptyListener, jsize_ScreenEmptyListener);
         void'(ScreenEmptyListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

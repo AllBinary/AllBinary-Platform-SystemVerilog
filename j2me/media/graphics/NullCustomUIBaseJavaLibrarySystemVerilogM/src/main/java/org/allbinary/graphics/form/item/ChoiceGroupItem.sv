@@ -3,7 +3,7 @@
 // jclass ChoiceGroupItem extends Object
 static longint ChoiceGroupItem__sinit = 0; // jglobal
 static function longint ChoiceGroupItem__clinit();
-    if ((ChoiceGroupItem__sinit != 0)) begin
+    if (ChoiceGroupItem__sinit != 0) begin
         return 0;
     end
     ChoiceGroupItem__sinit = 1;
@@ -15,7 +15,7 @@ static function longint ChoiceGroupItem__initFields(longint this_);
 endfunction
 static function longint ChoiceGroupItem__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ChoiceGroupItem__initFields(this_);
@@ -25,7 +25,7 @@ static function longint ChoiceGroupItem__new_0();
     begin
         longint this_ = jnew(jcid_ChoiceGroupItem, jsize_ChoiceGroupItem);
         void'(ChoiceGroupItem__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

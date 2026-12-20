@@ -27,7 +27,7 @@ static function longint NoPlayer__sset_NO_PLAYER(longint v);
     return v;
 endfunction
 static function longint NoPlayer__clinit();
-    if ((NoPlayer__sinit != 0)) begin
+    if (NoPlayer__sinit != 0) begin
         return 0;
     end
     NoPlayer__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoPlayer__initFields(longint this_);
 endfunction
 static function longint NoPlayer__init_0(longint this_);
     void'(BasicPlayer__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoPlayer__initFields(this_));
@@ -51,7 +51,7 @@ static function longint NoPlayer__new_0();
     begin
         longint this_ = jnew(jcid_NoPlayer, jsize_NoPlayer);
         void'(NoPlayer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

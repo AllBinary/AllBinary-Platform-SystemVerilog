@@ -17,7 +17,7 @@
 // jclass SelectedRTSLayersPlayerUpgradeGameInputProcessor extends SelectedRTSLayersPlayerGameInputProcessor
 static longint SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit = 0; // jglobal
 static function longint SelectedRTSLayersPlayerUpgradeGameInputProcessor__clinit();
-    if ((SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit != 0)) begin
+    if (SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SelectedRTSLayersPlayerUpgradeGameInputProcessor__init_1(longint this_, longint p_selectedRTSLayersPlayerGameInput);
     longint l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput;
     void'(SelectedRTSLayersPlayerGameInputProcessor__init_1(this_, l_selectedRTSLayersPlayerGameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SelectedRTSLayersPlayerUpgradeGameInputProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint SelectedRTSLayersPlayerUpgradeGameInputProcessor__new_1(
     begin
         longint this_ = jnew(jcid_SelectedRTSLayersPlayerUpgradeGameInputProcessor, jsize_SelectedRTSLayersPlayerUpgradeGameInputProcessor);
         void'(SelectedRTSLayersPlayerUpgradeGameInputProcessor__init_1(this_, p_selectedRTSLayersPlayerGameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     void'(jm_upgrade_0(SelectedRTSLayersPlayerUpgradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -18,7 +18,7 @@
 // jabstract LongArrayIdentifierInterface getLongArrayIdentifier_0
 static longint LongArrayIdentifierInterface__sinit = 0; // jglobal
 static function longint LongArrayIdentifierInterface__clinit();
-    if ((LongArrayIdentifierInterface__sinit != 0)) begin
+    if (LongArrayIdentifierInterface__sinit != 0) begin
         return 0;
     end
     LongArrayIdentifierInterface__sinit = 1;

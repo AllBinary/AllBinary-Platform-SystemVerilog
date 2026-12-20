@@ -27,7 +27,7 @@ static function longint LogFactory__sset_LOG(longint v);
     return v;
 endfunction
 static function longint LogFactory__clinit();
-    if ((LogFactory__sinit != 0)) begin
+    if (LogFactory__sinit != 0) begin
         return 0;
     end
     LogFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint LogFactory__initFields(longint this_);
 endfunction
 static function longint LogFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LogFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint LogFactory__new_0();
     begin
         longint this_ = jnew(jcid_LogFactory, jsize_LogFactory);
         void'(LogFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -64,7 +64,7 @@ static function longint LogFactory__s_getInstance_4__pSOSO(longint p_specialMess
         longint l_functionName = p_functionName;
         longint l_exception = p_exception;
         void'(jthrow(RuntimeException__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -77,7 +77,7 @@ static function longint LogFactory__s_getInstanceF_3__pSOS(longint p_specialMess
         longint l_anyType = p_anyType;
         longint l_functionName = p_functionName;
         void'(jthrow(RuntimeException__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

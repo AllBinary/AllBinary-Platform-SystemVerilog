@@ -18,7 +18,7 @@
 // jfield MineLayerFactory viewPositionFactoryInterface
 static longint MineLayerFactory__sinit = 0; // jglobal
 static function longint MineLayerFactory__clinit();
-    if ((MineLayerFactory__sinit != 0)) begin
+    if (MineLayerFactory__sinit != 0) begin
         return 0;
     end
     MineLayerFactory__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint MineLayerFactory__init_1(longint this_, longint p_viewPositionFactoryInterface);
     longint l_viewPositionFactoryInterface = p_viewPositionFactoryInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineLayerFactory__initFields(this_));
@@ -43,7 +43,7 @@ static function longint MineLayerFactory__new_1(longint p_viewPositionFactoryInt
     begin
         longint this_ = jnew(jcid_MineLayerFactory, jsize_MineLayerFactory);
         void'(MineLayerFactory__init_1(this_, p_viewPositionFactoryInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint GameKeyMappingFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameKeyMappingFactory__clinit();
-    if ((GameKeyMappingFactory__sinit != 0)) begin
+    if (GameKeyMappingFactory__sinit != 0) begin
         return 0;
     end
     GameKeyMappingFactory__sinit = 1;
@@ -38,16 +38,16 @@ static function longint GameKeyMappingFactory__clinit();
 endfunction
 static function longint GameKeyMappingFactory__initFields(longint this_);
     void'(GameKeyMappingFactory__uset_intKeyToGameKey(this_, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameKeyMappingFactory__s_getInstance_0();
     void'(GameKeyMappingFactory__clinit());
-    if (jt(jb((GameKeyMappingFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(GameKeyMappingFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(GameKeyMappingFactory__sset_instance(GameKeyMappingFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -56,109 +56,109 @@ static function longint GameKeyMappingFactory__s_getInstance_0();
 endfunction
 static function longint GameKeyMappingFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameKeyMappingFactory__initFields(this_));
     begin
         longint l_gameKeyFactory = GameKeyFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_NONE(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_UP(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_DOWN(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_LEFT(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_RIGHT(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_POUND(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_STAR(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM0(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM1(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM2(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM3(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM4(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM5(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM6(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM7(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM8(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_KEY_NUM9(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_GAME_A(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_GAME_B(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_GAME_C(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_GAME_D(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_FIRE(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_LEVEL_DOWN(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setGameKey_1__hU(this_, jgetf_LEVEL_UP(l_gameKeyFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -169,7 +169,7 @@ static function longint GameKeyMappingFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameKeyMappingFactory, jsize_GameKeyMappingFactory);
         void'(GameKeyMappingFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -180,10 +180,10 @@ static function longint GameKeyMappingFactory__m_getGameKey_1__pI(longint this_,
     return jr_aget(GameKeyMappingFactory__uget_intKeyToGameKey(this_), l_key);
     return 0;
 endfunction
-static function longint GameKeyMappingFactory__m_setGameKey_1__pO(longint this_, longint p_gameKey);
+static function longint GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(longint this_, longint p_gameKey);
     longint l_gameKey = p_gameKey;
     void'(jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this_), jm_getId_0(l_gameKey), l_gameKey));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

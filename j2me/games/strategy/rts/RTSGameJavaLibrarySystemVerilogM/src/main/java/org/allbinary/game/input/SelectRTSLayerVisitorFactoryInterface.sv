@@ -18,7 +18,7 @@
 // jabstract SelectRTSLayerVisitorFactoryInterface create_1
 static longint SelectRTSLayerVisitorFactoryInterface__sinit = 0; // jglobal
 static function longint SelectRTSLayerVisitorFactoryInterface__clinit();
-    if ((SelectRTSLayerVisitorFactoryInterface__sinit != 0)) begin
+    if (SelectRTSLayerVisitorFactoryInterface__sinit != 0) begin
         return 0;
     end
     SelectRTSLayerVisitorFactoryInterface__sinit = 1;

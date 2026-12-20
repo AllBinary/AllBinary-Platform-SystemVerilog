@@ -18,7 +18,7 @@
 // jabstract GameInitializedListenerInterface onGameInitialized_1
 static longint GameInitializedListenerInterface__sinit = 0; // jglobal
 static function longint GameInitializedListenerInterface__clinit();
-    if ((GameInitializedListenerInterface__sinit != 0)) begin
+    if (GameInitializedListenerInterface__sinit != 0) begin
         return 0;
     end
     GameInitializedListenerInterface__sinit = 1;

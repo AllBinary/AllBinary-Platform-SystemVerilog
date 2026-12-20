@@ -26,7 +26,7 @@ static function longint AdvancedRTSLayerUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint AdvancedRTSLayerUtil__clinit();
-    if ((AdvancedRTSLayerUtil__sinit != 0)) begin
+    if (AdvancedRTSLayerUtil__sinit != 0) begin
         return 0;
     end
     AdvancedRTSLayerUtil__sinit = 1;
@@ -39,7 +39,7 @@ static function longint AdvancedRTSLayerUtil__initFields(longint this_);
 endfunction
 static function longint AdvancedRTSLayerUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AdvancedRTSLayerUtil__initFields(this_);
@@ -49,7 +49,7 @@ static function longint AdvancedRTSLayerUtil__new_0();
     begin
         longint this_ = jnew(jcid_AdvancedRTSLayerUtil, jsize_AdvancedRTSLayerUtil);
         void'(AdvancedRTSLayerUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,14 +60,14 @@ static function longint AdvancedRTSLayerUtil__s_getInstance_0();
     return AdvancedRTSLayerUtil__sget_instance();
     return 0;
 endfunction
-static function longint AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(longint this_, longint p_baseRaceTrackGeographicMap);
+static function longint AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(longint this_, longint p_baseRaceTrackGeographicMap);
     longint l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap;
-    longint l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
-    if ((jexc != 0)) begin
+    longint l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_hashtable;

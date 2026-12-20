@@ -18,7 +18,7 @@
 // jfield NextUnremoveableProcessor updateMeasurementProcessor
 static longint NextUnremoveableProcessor__sinit = 0; // jglobal
 static function longint NextUnremoveableProcessor__clinit();
-    if ((NextUnremoveableProcessor__sinit != 0)) begin
+    if (NextUnremoveableProcessor__sinit != 0) begin
         return 0;
     end
     NextUnremoveableProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint NextUnremoveableProcessor__init_1(longint this_, longint p_updateMeasurementProcessor);
     longint l_updateMeasurementProcessor = p_updateMeasurementProcessor;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NextUnremoveableProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint NextUnremoveableProcessor__new_1(longint p_updateMeasure
     begin
         longint this_ = jnew(jcid_NextUnremoveableProcessor, jsize_NextUnremoveableProcessor);
         void'(NextUnremoveableProcessor__init_1(this_, p_updateMeasurementProcessor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint NextUnremoveableProcessor__new_1(longint p_updateMeasure
 endfunction
 static function longint NextUnremoveableProcessor__m_process_0(longint this_);
     void'(jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

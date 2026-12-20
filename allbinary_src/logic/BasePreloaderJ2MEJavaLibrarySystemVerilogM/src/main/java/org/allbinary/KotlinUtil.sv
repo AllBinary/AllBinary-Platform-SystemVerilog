@@ -3,7 +3,7 @@
 // jclass KotlinUtil extends Object
 static longint KotlinUtil__sinit = 0; // jglobal
 static function longint KotlinUtil__clinit();
-    if ((KotlinUtil__sinit != 0)) begin
+    if (KotlinUtil__sinit != 0) begin
         return 0;
     end
     KotlinUtil__sinit = 1;
@@ -15,7 +15,7 @@ static function longint KotlinUtil__initFields(longint this_);
 endfunction
 static function longint KotlinUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return KotlinUtil__initFields(this_);
@@ -25,7 +25,7 @@ static function longint KotlinUtil__new_0();
     begin
         longint this_ = jnew(jcid_KotlinUtil, jsize_KotlinUtil);
         void'(KotlinUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

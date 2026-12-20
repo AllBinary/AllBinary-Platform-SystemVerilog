@@ -18,7 +18,7 @@
 // jfield ItemInfo type view data creationDate lastModified
 static longint ItemInfo__sinit = 0; // jglobal
 static function longint ItemInfo__clinit();
-    if ((ItemInfo__sinit != 0)) begin
+    if (ItemInfo__sinit != 0) begin
         return 0;
     end
     ItemInfo__sinit = 1;
@@ -30,7 +30,7 @@ static function longint ItemInfo__initFields(longint this_);
 endfunction
 static function longint ItemInfo__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ItemInfo__initFields(this_));
@@ -41,7 +41,7 @@ static function longint ItemInfo__new_0();
     begin
         longint this_ = jnew(jcid_ItemInfo, jsize_ItemInfo);
         void'(ItemInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

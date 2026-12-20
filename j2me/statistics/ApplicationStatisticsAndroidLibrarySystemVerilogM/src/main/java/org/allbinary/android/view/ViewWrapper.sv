@@ -18,7 +18,7 @@
 // jfield ViewWrapper view
 static longint ViewWrapper__sinit = 0; // jglobal
 static function longint ViewWrapper__clinit();
-    if ((ViewWrapper__sinit != 0)) begin
+    if (ViewWrapper__sinit != 0) begin
         return 0;
     end
     ViewWrapper__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ViewWrapper__init_1(longint this_, longint p_view);
     longint l_view = p_view;
     void'(BaseViewWrapper__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ViewWrapper__initFields(this_));
@@ -43,7 +43,7 @@ static function longint ViewWrapper__new_1(longint p_view);
     begin
         longint this_ = jnew(jcid_ViewWrapper, jsize_ViewWrapper);
         void'(ViewWrapper__init_1(this_, p_view));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,14 +51,14 @@ static function longint ViewWrapper__new_1(longint p_view);
 endfunction
 static function longint ViewWrapper__m_invalidate_0(longint this_);
     void'(jm_invalidate_0(ViewWrapper__uget_view(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ViewWrapper__m_postInvalidate_0(longint this_);
     void'(jm_postInvalidate_0(ViewWrapper__uget_view(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

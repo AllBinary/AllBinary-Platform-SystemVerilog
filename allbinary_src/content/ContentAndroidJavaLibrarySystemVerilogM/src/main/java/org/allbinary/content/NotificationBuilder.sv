@@ -27,7 +27,7 @@ static function longint NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER(long
     return v;
 endfunction
 static function longint NotificationBuilder__clinit();
-    if ((NotificationBuilder__sinit != 0)) begin
+    if (NotificationBuilder__sinit != 0) begin
         return 0;
     end
     NotificationBuilder__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NotificationBuilder__initFields(longint this_);
 endfunction
 static function longint NotificationBuilder__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NotificationBuilder__initFields(this_);
@@ -50,13 +50,13 @@ static function longint NotificationBuilder__new_0();
     begin
         longint this_ = jnew(jcid_NotificationBuilder, jsize_NotificationBuilder);
         void'(NotificationBuilder__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NotificationBuilder__m_build_5__pOOSOO(longint this_, longint p_context, longint p_command, longint p_message, longint p_integer, longint p_pendingIntent);
+static function longint NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent(longint this_, longint p_context, longint p_command, longint p_message, longint p_integer, longint p_pendingIntent);
     longint l_context = p_context;
     longint l_command = p_command;
     longint l_message = p_message;

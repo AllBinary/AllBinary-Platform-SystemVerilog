@@ -18,7 +18,7 @@
 // jabstract GraphicsInterface setFontDebug_2
 static longint GraphicsInterface__sinit = 0; // jglobal
 static function longint GraphicsInterface__clinit();
-    if ((GraphicsInterface__sinit != 0)) begin
+    if (GraphicsInterface__sinit != 0) begin
         return 0;
     end
     GraphicsInterface__sinit = 1;

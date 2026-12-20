@@ -19,7 +19,7 @@
 // jabstract GenericModuleConfigurationInterface setSelectedGenericProfile_1
 static longint GenericModuleConfigurationInterface__sinit = 0; // jglobal
 static function longint GenericModuleConfigurationInterface__clinit();
-    if ((GenericModuleConfigurationInterface__sinit != 0)) begin
+    if (GenericModuleConfigurationInterface__sinit != 0) begin
         return 0;
     end
     GenericModuleConfigurationInterface__sinit = 1;

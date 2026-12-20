@@ -67,7 +67,7 @@
 // jabstract UserInterface isSessionValid_0
 static longint UserInterface__sinit = 0; // jglobal
 static function longint UserInterface__clinit();
-    if ((UserInterface__sinit != 0)) begin
+    if (UserInterface__sinit != 0) begin
         return 0;
     end
     UserInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint GameGlobalsFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameGlobalsFactory__clinit();
-    if ((GameGlobalsFactory__sinit != 0)) begin
+    if (GameGlobalsFactory__sinit != 0) begin
         return 0;
     end
     GameGlobalsFactory__sinit = 1;
@@ -38,22 +38,22 @@ static function longint GameGlobalsFactory__clinit();
 endfunction
 static function longint GameGlobalsFactory__initFields(longint this_);
     void'(GameGlobalsFactory__uset_newCanvas(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameGlobalsFactory__uset_newDisplaybleTime(this_, Integer__sget_MIN_VALUE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameGlobalsFactory__uset_point(this_, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameGlobalsFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameGlobalsFactory__initFields(this_);
@@ -63,7 +63,7 @@ static function longint GameGlobalsFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameGlobalsFactory, jsize_GameGlobalsFactory);
         void'(GameGlobalsFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

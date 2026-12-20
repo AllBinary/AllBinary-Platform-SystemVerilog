@@ -18,7 +18,7 @@
 // jfield VectorInfo width height points totalFrames
 static longint VectorInfo__sinit = 0; // jglobal
 static function longint VectorInfo__clinit();
-    if ((VectorInfo__sinit != 0)) begin
+    if (VectorInfo__sinit != 0) begin
         return 0;
     end
     VectorInfo__sinit = 1;
@@ -34,7 +34,7 @@ static function longint VectorInfo__init_4(longint this_, longint p_width, longi
     longint l_points = p_points;
     longint l_totalFrames = p_totalFrames;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VectorInfo__initFields(this_));
@@ -49,7 +49,7 @@ static function longint VectorInfo__new_4(longint p_width, longint p_height, lon
     begin
         longint this_ = jnew(jcid_VectorInfo, jsize_VectorInfo);
         void'(VectorInfo__init_4(this_, p_width, p_height, p_points, p_totalFrames));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -77,7 +77,7 @@ static function longint VectorInfo__m_getPoints_0(longint this_);
     return VectorInfo__uget_points(this_);
     return 0;
 endfunction
-static function longint VectorInfo__m_setPoints_1__pA(longint this_, longint p_points);
+static function longint VectorInfo__m_setPoints_1__pA__xintAA(longint this_, longint p_points);
     longint l_points = p_points;
     void'(VectorInfo__uset_points(this_, l_points));
     return 0;

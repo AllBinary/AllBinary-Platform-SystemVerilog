@@ -18,7 +18,7 @@
 // jfield PathFindingNodeCostInfo pathFindingNodeCostInfoData costFromStartP costToEndP totalCostP
 static longint PathFindingNodeCostInfo__sinit = 0; // jglobal
 static function longint PathFindingNodeCostInfo__clinit();
-    if ((PathFindingNodeCostInfo__sinit != 0)) begin
+    if (PathFindingNodeCostInfo__sinit != 0) begin
         return 0;
     end
     PathFindingNodeCostInfo__sinit = 1;
@@ -27,7 +27,7 @@ static function longint PathFindingNodeCostInfo__clinit();
 endfunction
 static function longint PathFindingNodeCostInfo__initFields(longint this_);
     void'(PathFindingNodeCostInfo__uset_pathFindingNodeCostInfoData(this_, PathFindingNodeCostInfoData__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,14 +36,14 @@ static function longint PathFindingNodeCostInfo__init_2(longint this_, longint p
     longint l_costFromStart = p_costFromStart;
     longint l_costToGoal = p_costToGoal;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PathFindingNodeCostInfo__initFields(this_));
     void'(PathFindingNodeCostInfo__uset_costFromStartP(this_, l_costFromStart));
     void'(PathFindingNodeCostInfo__uset_costToEndP(this_, l_costToGoal));
     void'(jm_setCalculatedTotalCost_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -53,7 +53,7 @@ static function longint PathFindingNodeCostInfo__new_2(longint p_costFromStart, 
     begin
         longint this_ = jnew(jcid_PathFindingNodeCostInfo, jsize_PathFindingNodeCostInfo);
         void'(PathFindingNodeCostInfo__init_2(this_, p_costFromStart, p_costToGoal));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,9 +71,9 @@ static function longint PathFindingNodeCostInfo__m_setTotalCost_1__pL(longint th
 endfunction
 static function longint PathFindingNodeCostInfo__m_setCalculatedTotalCost_0(longint this_);
     void'(PathFindingNodeCostInfo__uset_totalCostP(this_, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_), PathFindingNodeCostInfo__uget_costToEndP(this_))));
-    if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this_) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this_)))))) begin
+    if (jt(jb(PathFindingNodeCostInfo__uget_totalCostP(this_) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this_))))) begin
         void'(jthrow(Exception__new_1(jr_str("Max Cost Exceeded"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -89,11 +89,11 @@ static function longint PathFindingNodeCostInfo__m_addCostFromStart_1__pL(longin
     void'(PathFindingNodeCostInfo__uset_costFromStartP(this_, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_), l_cost)));
     return 0;
 endfunction
-static function longint PathFindingNodeCostInfo__m_compareTo_1__pO(longint this_, longint p_pathFindingNodeCostInfo);
+static function longint PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo(longint this_, longint p_pathFindingNodeCostInfo);
     longint l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo;
-    if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this_) < jgetf_totalCostP(l_pathFindingNodeCostInfo))))) begin
-        return ((-1));
-    end else if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this_) > jgetf_totalCostP(l_pathFindingNodeCostInfo))))) begin
+    if (jt(jb(PathFindingNodeCostInfo__uget_totalCostP(this_) < jgetf_totalCostP(l_pathFindingNodeCostInfo)))) begin
+        return (-1);
+    end else if (jt(jb(PathFindingNodeCostInfo__uget_totalCostP(this_) > jgetf_totalCostP(l_pathFindingNodeCostInfo)))) begin
         return 1;
     end
     return 0;
@@ -101,39 +101,39 @@ static function longint PathFindingNodeCostInfo__m_compareTo_1__pO(longint this_
 endfunction
 static function longint PathFindingNodeCostInfo__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("CostFromStart: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costFromStartP(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" CostToEnd: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costToEndP(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(" TotalCost: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_totalCostP(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

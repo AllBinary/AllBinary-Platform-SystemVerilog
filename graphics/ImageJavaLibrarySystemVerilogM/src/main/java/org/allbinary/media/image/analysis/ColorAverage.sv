@@ -18,7 +18,7 @@
 // jfield ColorAverage avgRed avgGreen avgBlue
 static longint ColorAverage__sinit = 0; // jglobal
 static function longint ColorAverage__clinit();
-    if ((ColorAverage__sinit != 0)) begin
+    if (ColorAverage__sinit != 0) begin
         return 0;
     end
     ColorAverage__sinit = 1;
@@ -30,20 +30,20 @@ static function longint ColorAverage__initFields(longint this_);
 endfunction
 static function longint ColorAverage__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorAverage__initFields(this_));
     void'(jm_setAvgRed_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setAvgGreen_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setAvgBlue_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -53,7 +53,7 @@ static function longint ColorAverage__new_0();
     begin
         longint this_ = jnew(jcid_ColorAverage, jsize_ColorAverage);
         void'(ColorAverage__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,43 +61,43 @@ static function longint ColorAverage__new_0();
 endfunction
 static function longint ColorAverage__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("getAvgRed(): ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendfloat_1__hD(l_stringBuffer, jm_getAvgRed_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("getAvgRed(): ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendfloat_1__hD(l_stringBuffer, jm_getAvgRed_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("getAvgGreen(): ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendfloat_1__hD(l_stringBuffer, jm_getAvgGreen_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

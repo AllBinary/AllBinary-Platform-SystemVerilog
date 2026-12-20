@@ -18,7 +18,7 @@
 // jabstract VisitorInterface visit_1
 static longint VisitorInterface__sinit = 0; // jglobal
 static function longint VisitorInterface__clinit();
-    if ((VisitorInterface__sinit != 0)) begin
+    if (VisitorInterface__sinit != 0) begin
         return 0;
     end
     VisitorInterface__sinit = 1;

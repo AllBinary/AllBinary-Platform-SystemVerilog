@@ -18,7 +18,7 @@
 // jfield ColorCompositeSpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
 static longint ColorCompositeSpriteIndexedAnimationFactory__sinit = 0; // jglobal
 static function longint ColorCompositeSpriteIndexedAnimationFactory__clinit();
-    if ((ColorCompositeSpriteIndexedAnimationFactory__sinit != 0)) begin
+    if (ColorCompositeSpriteIndexedAnimationFactory__sinit != 0) begin
         return 0;
     end
     ColorCompositeSpriteIndexedAnimationFactory__sinit = 1;
@@ -27,7 +27,7 @@ static function longint ColorCompositeSpriteIndexedAnimationFactory__clinit();
 endfunction
 static function longint ColorCompositeSpriteIndexedAnimationFactory__initFields(longint this_);
     void'(ColorCompositeSpriteIndexedAnimationFactory__uset_animationFactorySpriteScaleUtil(this_, AnimationFactorySpriteScaleUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -39,7 +39,7 @@ static function longint ColorCompositeSpriteIndexedAnimationFactory__init_5(long
     longint l_height = p_height;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(BaseImageAnimationFactory__init_7(this_, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorCompositeSpriteIndexedAnimationFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint ColorCompositeSpriteIndexedAnimationFactory__new_5(longi
     begin
         longint this_ = jnew(jcid_ColorCompositeSpriteIndexedAnimationFactory, jsize_ColorCompositeSpriteIndexedAnimationFactory);
         void'(ColorCompositeSpriteIndexedAnimationFactory__init_5(this_, p_image, p_basicColorArray, p_width, p_height, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,13 +60,13 @@ endfunction
 static function longint ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(longint this_, longint p_instanceId);
     longint l_instanceId = p_instanceId;
     longint l_sprite = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this_), jm_getImage_0(this_), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this_)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this_), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this_), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this_)));
     return 0;
 endfunction
-static function longint ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(longint this_, longint p_animationInterface);
+static function longint ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     return jm_getInstance_1__hI(this_, 0);
     return 0;

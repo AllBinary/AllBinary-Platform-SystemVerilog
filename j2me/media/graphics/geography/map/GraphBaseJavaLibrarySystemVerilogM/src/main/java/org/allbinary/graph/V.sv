@@ -3,7 +3,7 @@
 // jclass V extends Object
 static longint V__sinit = 0; // jglobal
 static function longint V__clinit();
-    if ((V__sinit != 0)) begin
+    if (V__sinit != 0) begin
         return 0;
     end
     V__sinit = 1;
@@ -15,7 +15,7 @@ static function longint V__initFields(longint this_);
 endfunction
 static function longint V__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return V__initFields(this_);
@@ -25,7 +25,7 @@ static function longint V__new_0();
     begin
         longint this_ = jnew(jcid_V, jsize_V);
         void'(V__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

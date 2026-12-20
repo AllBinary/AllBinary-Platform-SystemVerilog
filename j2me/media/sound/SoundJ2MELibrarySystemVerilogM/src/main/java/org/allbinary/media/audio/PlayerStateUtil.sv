@@ -28,7 +28,7 @@ static function longint PlayerStateUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint PlayerStateUtil__clinit();
-    if ((PlayerStateUtil__sinit != 0)) begin
+    if (PlayerStateUtil__sinit != 0) begin
         return 0;
     end
     PlayerStateUtil__sinit = 1;
@@ -38,34 +38,34 @@ static function longint PlayerStateUtil__clinit();
 endfunction
 static function longint PlayerStateUtil__initFields(longint this_);
     void'(PlayerStateUtil__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerStateUtil__uset_UNREALIZED(this_, jr_str("UNREALIZED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerStateUtil__uset_REALIZED(this_, jr_str("REALIZED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerStateUtil__uset_PREFETCHED(this_, jr_str("PREFETCHED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerStateUtil__uset_STARTED(this_, jr_str("STARTED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerStateUtil__uset_CLOSED(this_, jr_str("CLOSED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlayerStateUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlayerStateUtil__initFields(this_);
@@ -75,7 +75,7 @@ static function longint PlayerStateUtil__new_0();
     begin
         longint this_ = jnew(jcid_PlayerStateUtil, jsize_PlayerStateUtil);
         void'(PlayerStateUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -88,15 +88,15 @@ static function longint PlayerStateUtil__s_getInstance_0();
 endfunction
 static function longint PlayerStateUtil__m_convert_1__pI(longint this_, longint p_state);
     longint l_state = p_state;
-    if (jt(jb((l_state == Player__sget_UNREALIZED())))) begin
+    if (jt(jb(l_state == Player__sget_UNREALIZED()))) begin
         return PlayerStateUtil__uget_UNREALIZED(this_);
-    end else if (jt(jb((l_state == Player__sget_REALIZED())))) begin
+    end else if (jt(jb(l_state == Player__sget_REALIZED()))) begin
         return PlayerStateUtil__uget_REALIZED(this_);
-    end else if (jt(jb((l_state == Player__sget_PREFETCHED())))) begin
+    end else if (jt(jb(l_state == Player__sget_PREFETCHED()))) begin
         return PlayerStateUtil__uget_PREFETCHED(this_);
-    end else if (jt(jb((l_state == Player__sget_STARTED())))) begin
+    end else if (jt(jb(l_state == Player__sget_STARTED()))) begin
         return PlayerStateUtil__uget_STARTED(this_);
-    end else if (jt(jb((l_state == Player__sget_CLOSED())))) begin
+    end else if (jt(jb(l_state == Player__sget_CLOSED()))) begin
         return PlayerStateUtil__uget_CLOSED(this_);
     end
     return jgetf_UNKNOWN(PlayerStateUtil__uget_commonStrings(this_));

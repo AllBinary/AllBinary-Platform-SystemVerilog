@@ -18,7 +18,7 @@
 // jfield BufferedImageInfo width height type
 static longint BufferedImageInfo__sinit = 0; // jglobal
 static function longint BufferedImageInfo__clinit();
-    if ((BufferedImageInfo__sinit != 0)) begin
+    if (BufferedImageInfo__sinit != 0) begin
         return 0;
     end
     BufferedImageInfo__sinit = 1;
@@ -33,7 +33,7 @@ static function longint BufferedImageInfo__init_3(longint this_, longint p_width
     longint l_height = p_height;
     longint l_type = p_type;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BufferedImageInfo__initFields(this_));
@@ -47,7 +47,7 @@ static function longint BufferedImageInfo__new_3(longint p_width, longint p_heig
     begin
         longint this_ = jnew(jcid_BufferedImageInfo, jsize_BufferedImageInfo);
         void'(BufferedImageInfo__init_3(this_, p_width, p_height, p_type));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -82,40 +82,40 @@ static function longint BufferedImageInfo__m_setType_1__pI(longint this_, longin
 endfunction
 static function longint BufferedImageInfo__m_toString_0(longint this_);
     longint l_commonLabels = CommonLabels__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("BufferedImageInfo -")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str(" Type: ")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jm_toString_0(l_stringBuffer);

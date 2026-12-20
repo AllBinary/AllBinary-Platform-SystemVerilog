@@ -22,7 +22,7 @@
 // jabstract AdvertisementAreasEntityInterface update_1
 static longint AdvertisementAreasEntityInterface__sinit = 0; // jglobal
 static function longint AdvertisementAreasEntityInterface__clinit();
-    if ((AdvertisementAreasEntityInterface__sinit != 0)) begin
+    if (AdvertisementAreasEntityInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementAreasEntityInterface__sinit = 1;

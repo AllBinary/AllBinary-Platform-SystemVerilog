@@ -17,7 +17,7 @@
 // jabstract WaypointEventListenerInterface onWaypointEvent_1
 static longint WaypointEventListenerInterface__sinit = 0; // jglobal
 static function longint WaypointEventListenerInterface__clinit();
-    if ((WaypointEventListenerInterface__sinit != 0)) begin
+    if (WaypointEventListenerInterface__sinit != 0) begin
         return 0;
     end
     WaypointEventListenerInterface__sinit = 1;

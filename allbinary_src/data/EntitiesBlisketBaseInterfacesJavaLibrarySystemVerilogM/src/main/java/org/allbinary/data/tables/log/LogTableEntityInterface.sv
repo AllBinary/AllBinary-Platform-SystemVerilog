@@ -19,7 +19,7 @@
 // jabstract LogTableEntityInterface insert_1
 static longint LogTableEntityInterface__sinit = 0; // jglobal
 static function longint LogTableEntityInterface__clinit();
-    if ((LogTableEntityInterface__sinit != 0)) begin
+    if (LogTableEntityInterface__sinit != 0) begin
         return 0;
     end
     LogTableEntityInterface__sinit = 1;

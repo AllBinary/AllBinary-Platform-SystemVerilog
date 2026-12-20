@@ -19,7 +19,7 @@
 // jabstract InputAutomationBundleActivatorListenerInterface useServices_0
 static longint InputAutomationBundleActivatorListenerInterface__sinit = 0; // jglobal
 static function longint InputAutomationBundleActivatorListenerInterface__clinit();
-    if ((InputAutomationBundleActivatorListenerInterface__sinit != 0)) begin
+    if (InputAutomationBundleActivatorListenerInterface__sinit != 0) begin
         return 0;
     end
     InputAutomationBundleActivatorListenerInterface__sinit = 1;

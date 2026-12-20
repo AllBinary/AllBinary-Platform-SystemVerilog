@@ -28,7 +28,7 @@ static function longint ABToGBUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ABToGBUtil__clinit();
-    if ((ABToGBUtil__sinit != 0)) begin
+    if (ABToGBUtil__sinit != 0) begin
         return 0;
     end
     ABToGBUtil__sinit = 1;
@@ -38,18 +38,18 @@ static function longint ABToGBUtil__clinit();
 endfunction
 static function longint ABToGBUtil__initFields(longint this_);
     void'(ABToGBUtil__uset_abCanvas(this_, NullCanvas__sget_NULL_CANVAS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABToGBUtil__uset_allBinaryGameLayerManager(this_, AllBinaryGameLayerManager__s_getNullInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ABToGBUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABToGBUtil__initFields(this_);
@@ -59,7 +59,7 @@ static function longint ABToGBUtil__new_0();
     begin
         longint this_ = jnew(jcid_ABToGBUtil, jsize_ABToGBUtil);
         void'(ABToGBUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

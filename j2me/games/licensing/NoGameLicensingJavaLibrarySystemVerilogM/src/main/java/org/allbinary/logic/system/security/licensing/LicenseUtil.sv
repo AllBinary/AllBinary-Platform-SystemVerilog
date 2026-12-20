@@ -27,7 +27,7 @@ static function longint LicenseUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint LicenseUtil__clinit();
-    if ((LicenseUtil__sinit != 0)) begin
+    if (LicenseUtil__sinit != 0) begin
         return 0;
     end
     LicenseUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint LicenseUtil__initFields(longint this_);
 endfunction
 static function longint LicenseUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LicenseUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint LicenseUtil__new_0();
     begin
         longint this_ = jnew(jcid_LicenseUtil, jsize_LicenseUtil);
         void'(LicenseUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,7 +72,7 @@ static function longint LicenseUtil__m_setRunning_1__pZ(longint this_, longint p
     longint l_running = p_running;
     return 0;
 endfunction
-static function longint LicenseUtil__m_shouldWait_1__pO(longint this_, longint p_commandListener);
+static function longint LicenseUtil__m_shouldWait_1__pO__xCommandListener(longint this_, longint p_commandListener);
     longint l_commandListener = p_commandListener;
     return jm_isRunning_0(this_);
     return 0;

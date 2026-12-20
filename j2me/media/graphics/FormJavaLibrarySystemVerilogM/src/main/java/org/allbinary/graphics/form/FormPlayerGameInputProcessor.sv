@@ -18,7 +18,7 @@
 // jfield FormPlayerGameInputProcessor playerGameInputCompositeInterface
 static longint FormPlayerGameInputProcessor__sinit = 0; // jglobal
 static function longint FormPlayerGameInputProcessor__clinit();
-    if ((FormPlayerGameInputProcessor__sinit != 0)) begin
+    if (FormPlayerGameInputProcessor__sinit != 0) begin
         return 0;
     end
     FormPlayerGameInputProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint FormPlayerGameInputProcessor__init_1(longint this_, longint p_playerGameInputCompositeInterface);
     longint l_playerGameInputCompositeInterface = p_playerGameInputCompositeInterface;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormPlayerGameInputProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint FormPlayerGameInputProcessor__new_1(longint p_playerGame
     begin
         longint this_ = jnew(jcid_FormPlayerGameInputProcessor, jsize_FormPlayerGameInputProcessor);
         void'(FormPlayerGameInputProcessor__init_1(this_, p_playerGameInputCompositeInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint FormPlayerGameInputProcessor__new_1(longint p_playerGame
 endfunction
 static function longint FormPlayerGameInputProcessor__m_process_0(longint this_);
     void'(jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

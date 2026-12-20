@@ -28,7 +28,7 @@ static function longint GameNotification__sset_NULL_GAME_NOTIFICATION_EVENT(long
     return v;
 endfunction
 static function longint GameNotification__clinit();
-    if ((GameNotification__sinit != 0)) begin
+    if (GameNotification__sinit != 0) begin
         return 0;
     end
     GameNotification__sinit = 1;
@@ -38,22 +38,22 @@ static function longint GameNotification__clinit();
 endfunction
 static function longint GameNotification__initFields(longint this_);
     void'(GameNotification__uset_stringList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameNotification__uset_timeList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameNotification__uset_colorList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameNotification__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameNotification__initFields(this_);
@@ -63,27 +63,27 @@ static function longint GameNotification__new_0();
     begin
         longint this_ = jnew(jcid_GameNotification, jsize_GameNotification);
         void'(GameNotification__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint GameNotification__m_add_3__pSOO(longint this_, longint p_string, longint p_seconds, longint p_basicColor);
+static function longint GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(longint this_, longint p_string, longint p_seconds, longint p_basicColor);
     longint l_string = p_string;
     longint l_seconds = p_seconds;
     longint l_basicColor = p_basicColor;
     if (jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this_), l_string)))) begin
         void'(jm_add_1__hS(GameNotification__uget_stringList(this_), l_string));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_add_1__hO(GameNotification__uget_timeList(this_), l_seconds));
-        if ((jexc != 0)) begin
+        void'(jm_add_1__hO__xInteger(GameNotification__uget_timeList(this_), l_seconds));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_add_1__hO(GameNotification__uget_colorList(this_), l_basicColor));
-        if ((jexc != 0)) begin
+        void'(jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this_), l_basicColor));
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -91,15 +91,15 @@ static function longint GameNotification__m_add_3__pSOO(longint this_, longint p
 endfunction
 static function longint GameNotification__m_clear_0(longint this_);
     void'(jm_clear_0(GameNotification__uget_stringList(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_clear_0(GameNotification__uget_timeList(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_clear_0(GameNotification__uget_colorList(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -28,7 +28,7 @@ static function longint MineWeaponResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint MineWeaponResources__clinit();
-    if ((MineWeaponResources__sinit != 0)) begin
+    if (MineWeaponResources__sinit != 0) begin
         return 0;
     end
     MineWeaponResources__sinit = 1;
@@ -38,24 +38,24 @@ static function longint MineWeaponResources__clinit();
 endfunction
 static function longint MineWeaponResources__initFields(longint this_);
     void'(MineWeaponResources__uset_DROP_TEXT_RESOURCE(this_, jr_str("/mine_drop_text_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineWeaponResources__uset_DROP_RESOURCE(this_, jr_str("/mine_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineWeaponResources__uset_DROP_ICON_RESOURCE(this_, jr_str("/mine_drop_icon_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MineWeaponResources__s_getInstance_0();
     void'(MineWeaponResources__clinit());
-    if (jt(jb((MineWeaponResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(MineWeaponResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(MineWeaponResources__sset_instance(MineWeaponResources__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -64,7 +64,7 @@ static function longint MineWeaponResources__s_getInstance_0();
 endfunction
 static function longint MineWeaponResources__init_0(longint this_);
     void'(BasicGameResources__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineWeaponResources__initFields(this_));
@@ -76,8 +76,8 @@ static function longint MineWeaponResources__init_0(longint this_);
         longint l_SIZE_FIVE = l_SMALL;
         longint l_SIZE_SIX = l_SMALL;
         longint l_SIZE = jr_ai5(jr_newArray(5), 0, l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX);
-        void'(BasicGameResources__m_init_2__hSA(this_, l_ROOT, l_SIZE));
-        if ((jexc != 0)) begin
+        void'(BasicGameResources__m_init_2__hSA__xString_StringA(this_, l_ROOT, l_SIZE));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -88,7 +88,7 @@ static function longint MineWeaponResources__new_0();
     begin
         longint this_ = jnew(jcid_MineWeaponResources, jsize_MineWeaponResources);
         void'(MineWeaponResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

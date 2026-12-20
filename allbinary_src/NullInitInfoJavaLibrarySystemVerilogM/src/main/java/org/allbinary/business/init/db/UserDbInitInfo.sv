@@ -17,7 +17,7 @@
 // jclass UserDbInitInfo extends DbInitInfo
 static longint UserDbInitInfo__sinit = 0; // jglobal
 static function longint UserDbInitInfo__clinit();
-    if ((UserDbInitInfo__sinit != 0)) begin
+    if (UserDbInitInfo__sinit != 0) begin
         return 0;
     end
     UserDbInitInfo__sinit = 1;
@@ -29,7 +29,7 @@ static function longint UserDbInitInfo__initFields(longint this_);
 endfunction
 static function longint UserDbInitInfo__init_0(longint this_);
     void'(DbInitInfo__init_2(this_, 0, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserDbInitInfo__initFields(this_));
@@ -40,7 +40,7 @@ static function longint UserDbInitInfo__new_0();
     begin
         longint this_ = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
         void'(UserDbInitInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ endfunction
 static function longint UserDbInitInfo__init_1(longint this_, longint p_read);
     longint l_read = p_read;
     void'(DbInitInfo__init_2(this_, 0, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserDbInitInfo__initFields(this_));
@@ -60,7 +60,7 @@ static function longint UserDbInitInfo__new_1(longint p_read);
     begin
         longint this_ = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
         void'(UserDbInitInfo__init_1(this_, p_read));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

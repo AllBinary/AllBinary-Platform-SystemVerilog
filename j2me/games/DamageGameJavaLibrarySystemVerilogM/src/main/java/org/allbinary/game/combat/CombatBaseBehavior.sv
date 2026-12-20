@@ -28,7 +28,7 @@ static function longint CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR(longint v)
     return v;
 endfunction
 static function longint CombatBaseBehavior__clinit();
-    if ((CombatBaseBehavior__sinit != 0)) begin
+    if (CombatBaseBehavior__sinit != 0) begin
         return 0;
     end
     CombatBaseBehavior__sinit = 1;
@@ -43,7 +43,7 @@ static function longint CombatBaseBehavior__init_2(longint this_, longint p_dama
     longint l_damageableBaseBehavior = p_damageableBaseBehavior;
     longint l_destroyableBaseBehavior = p_destroyableBaseBehavior;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CombatBaseBehavior__initFields(this_));
@@ -56,7 +56,7 @@ static function longint CombatBaseBehavior__new_2(longint p_damageableBaseBehavi
     begin
         longint this_ = jnew(jcid_CombatBaseBehavior, jsize_CombatBaseBehavior);
         void'(CombatBaseBehavior__init_2(this_, p_damageableBaseBehavior, p_destroyableBaseBehavior));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

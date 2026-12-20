@@ -17,7 +17,7 @@
 // jclass ARunnable extends Object implements Runnable
 static longint ARunnable__sinit = 0; // jglobal
 static function longint ARunnable__clinit();
-    if ((ARunnable__sinit != 0)) begin
+    if (ARunnable__sinit != 0) begin
         return 0;
     end
     ARunnable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ARunnable__initFields(longint this_);
 endfunction
 static function longint ARunnable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ARunnable__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ARunnable__new_0();
     begin
         longint this_ = jnew(jcid_ARunnable, jsize_ARunnable);
         void'(ARunnable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

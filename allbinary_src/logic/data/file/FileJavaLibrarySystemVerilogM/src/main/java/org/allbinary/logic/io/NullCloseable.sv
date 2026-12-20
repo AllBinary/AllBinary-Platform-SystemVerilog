@@ -27,7 +27,7 @@ static function longint NullCloseable__sset_NULL_CLOSEABLE(longint v);
     return v;
 endfunction
 static function longint NullCloseable__clinit();
-    if ((NullCloseable__sinit != 0)) begin
+    if (NullCloseable__sinit != 0) begin
         return 0;
     end
     NullCloseable__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullCloseable__initFields(longint this_);
 endfunction
 static function longint NullCloseable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullCloseable__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullCloseable__new_0();
     begin
         longint this_ = jnew(jcid_NullCloseable, jsize_NullCloseable);
         void'(NullCloseable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

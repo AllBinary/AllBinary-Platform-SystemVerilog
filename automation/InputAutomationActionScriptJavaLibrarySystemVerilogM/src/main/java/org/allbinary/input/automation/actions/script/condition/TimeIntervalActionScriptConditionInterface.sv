@@ -19,7 +19,7 @@
 // jabstract TimeIntervalActionScriptConditionInterface log_0
 static longint TimeIntervalActionScriptConditionInterface__sinit = 0; // jglobal
 static function longint TimeIntervalActionScriptConditionInterface__clinit();
-    if ((TimeIntervalActionScriptConditionInterface__sinit != 0)) begin
+    if (TimeIntervalActionScriptConditionInterface__sinit != 0) begin
         return 0;
     end
     TimeIntervalActionScriptConditionInterface__sinit = 1;

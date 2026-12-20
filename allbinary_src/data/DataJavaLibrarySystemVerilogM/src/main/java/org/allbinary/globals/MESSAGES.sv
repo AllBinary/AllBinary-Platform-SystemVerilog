@@ -27,7 +27,7 @@ static function longint MESSAGES__sset_CONTACTADMIN(longint v);
     return v;
 endfunction
 static function longint MESSAGES__clinit();
-    if ((MESSAGES__sinit != 0)) begin
+    if (MESSAGES__sinit != 0) begin
         return 0;
     end
     MESSAGES__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MESSAGES__initFields(longint this_);
 endfunction
 static function longint MESSAGES__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MESSAGES__initFields(this_));
@@ -51,7 +51,7 @@ static function longint MESSAGES__new_0();
     begin
         longint this_ = jnew(jcid_MESSAGES, jsize_MESSAGES);
         void'(MESSAGES__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

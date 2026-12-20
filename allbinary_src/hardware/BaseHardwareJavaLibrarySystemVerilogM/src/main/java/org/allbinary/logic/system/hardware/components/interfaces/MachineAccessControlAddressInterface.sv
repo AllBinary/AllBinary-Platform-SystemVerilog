@@ -17,7 +17,7 @@
 // jinterface MachineAccessControlAddressInterface
 static longint MachineAccessControlAddressInterface__sinit = 0; // jglobal
 static function longint MachineAccessControlAddressInterface__clinit();
-    if ((MachineAccessControlAddressInterface__sinit != 0)) begin
+    if (MachineAccessControlAddressInterface__sinit != 0) begin
         return 0;
     end
     MachineAccessControlAddressInterface__sinit = 1;

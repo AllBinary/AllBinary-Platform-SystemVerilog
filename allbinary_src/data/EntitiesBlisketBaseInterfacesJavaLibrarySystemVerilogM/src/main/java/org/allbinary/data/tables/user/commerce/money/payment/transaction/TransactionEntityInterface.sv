@@ -19,7 +19,7 @@
 // jabstract TransactionEntityInterface add_3
 static longint TransactionEntityInterface__sinit = 0; // jglobal
 static function longint TransactionEntityInterface__clinit();
-    if ((TransactionEntityInterface__sinit != 0)) begin
+    if (TransactionEntityInterface__sinit != 0) begin
         return 0;
     end
     TransactionEntityInterface__sinit = 1;

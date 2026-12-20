@@ -21,7 +21,7 @@
 // jabstract ThemeInterface getPreviewImagePath_0
 static longint ThemeInterface__sinit = 0; // jglobal
 static function longint ThemeInterface__clinit();
-    if ((ThemeInterface__sinit != 0)) begin
+    if (ThemeInterface__sinit != 0) begin
         return 0;
     end
     ThemeInterface__sinit = 1;

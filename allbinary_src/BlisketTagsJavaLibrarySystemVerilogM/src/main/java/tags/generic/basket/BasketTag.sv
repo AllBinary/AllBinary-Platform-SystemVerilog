@@ -17,7 +17,7 @@
 // jclass BasketTag extends StoreValidationTransformTag
 static longint BasketTag__sinit = 0; // jglobal
 static function longint BasketTag__clinit();
-    if ((BasketTag__sinit != 0)) begin
+    if (BasketTag__sinit != 0) begin
         return 0;
     end
     BasketTag__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BasketTag__initFields(longint this_);
 endfunction
 static function longint BasketTag__init_0(longint this_);
     void'(StoreValidationTransformTag__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasketTag__initFields(this_));
@@ -40,7 +40,7 @@ static function longint BasketTag__new_0();
     begin
         longint this_ = jnew(jcid_BasketTag, jsize_BasketTag);
         void'(BasketTag__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,39 +49,39 @@ endfunction
 static function longint BasketTag__m_doStartTag_0(longint this_);
     while (1) begin
         void'(jm_setName_1__hS(this_, jr_str("Basic Basket View")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_setObjectFile_1__hS(this_, jr_str("views.generic.basket.ValidationView")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((jm_getCommand_0(this_) != 0)))) begin
-            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this_), GLOBALS2__sget_VIEW()) == 0)))) begin
+        if (jt(jb(jm_getCommand_0(this_) != 0))) begin
+            if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this_), GLOBALS2__sget_VIEW()) == 0))) begin
             end else begin
                 void'(jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jr_strOf(jm_getCommand_0(this_))))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             return StoreValidationTransformTag__m_doStartTag_0(this_);
         end
         void'(jthrow(Exception__new_1(jr_str("Command Null"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(AbResponseHandler__s_sendJspTagRedirect_2__hUU(BasketTag__uget_pageContext(this_), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return BasketTag__uget_SKIP_BODY(this_);
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

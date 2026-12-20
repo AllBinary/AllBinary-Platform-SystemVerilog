@@ -27,7 +27,7 @@ static function longint RightTrackballInputToGameKeyEventAction__sset_instance(l
     return v;
 endfunction
 static function longint RightTrackballInputToGameKeyEventAction__clinit();
-    if ((RightTrackballInputToGameKeyEventAction__sinit != 0)) begin
+    if (RightTrackballInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     RightTrackballInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint RightTrackballInputToGameKeyEventAction__initFields(long
 endfunction
 static function longint RightTrackballInputToGameKeyEventAction__s_getInstance_0();
     void'(RightTrackballInputToGameKeyEventAction__clinit());
-    if (jt(jb((RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(RightTrackballInputToGameKeyEventAction__sset_instance(RightTrackballInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint RightTrackballInputToGameKeyEventAction__s_getInstance_0
 endfunction
 static function longint RightTrackballInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Right Action"), jgetf_RIGHT(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RightTrackballInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint RightTrackballInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_RightTrackballInputToGameKeyEventAction, jsize_RightTrackballInputToGameKeyEventAction);
         void'(RightTrackballInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

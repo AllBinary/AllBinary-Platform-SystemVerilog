@@ -17,7 +17,7 @@
 // jclass CommandCurrentSelectionFormFactory extends Object
 static longint CommandCurrentSelectionFormFactory__sinit = 0; // jglobal
 static function longint CommandCurrentSelectionFormFactory__clinit();
-    if ((CommandCurrentSelectionFormFactory__sinit != 0)) begin
+    if (CommandCurrentSelectionFormFactory__sinit != 0) begin
         return 0;
     end
     CommandCurrentSelectionFormFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CommandCurrentSelectionFormFactory__initFields(longint t
 endfunction
 static function longint CommandCurrentSelectionFormFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CommandCurrentSelectionFormFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint CommandCurrentSelectionFormFactory__new_0();
     begin
         longint this_ = jnew(jcid_CommandCurrentSelectionFormFactory, jsize_CommandCurrentSelectionFormFactory);
         void'(CommandCurrentSelectionFormFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,11 +58,11 @@ static function longint CommandCurrentSelectionFormFactory__s_getInstance_8__pSA
         longint l_foregroundBasicColor = p_foregroundBasicColor;
         if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0())))) begin
             longint l_scrollSelectionForm = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType));
-            if ((jexc != 0)) begin
+            void'(jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType));
+            if (jexc != 0) begin
                 return 0;
             end
             return l_scrollSelectionForm;

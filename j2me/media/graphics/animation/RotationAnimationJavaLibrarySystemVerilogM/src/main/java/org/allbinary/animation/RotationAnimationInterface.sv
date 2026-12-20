@@ -20,7 +20,7 @@
 // jabstract RotationAnimationInterface previousRotation_0
 static longint RotationAnimationInterface__sinit = 0; // jglobal
 static function longint RotationAnimationInterface__clinit();
-    if ((RotationAnimationInterface__sinit != 0)) begin
+    if (RotationAnimationInterface__sinit != 0) begin
         return 0;
     end
     RotationAnimationInterface__sinit = 1;

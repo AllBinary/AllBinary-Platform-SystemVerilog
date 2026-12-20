@@ -13,7 +13,7 @@ static function longint OpenGLGLU__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLGLU__clinit();
-    if ((OpenGLGLU__sinit != 0)) begin
+    if (OpenGLGLU__sinit != 0) begin
         return 0;
     end
     OpenGLGLU__sinit = 1;
@@ -26,7 +26,7 @@ static function longint OpenGLGLU__initFields(longint this_);
 endfunction
 static function longint OpenGLGLU__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLGLU__initFields(this_);
@@ -36,7 +36,7 @@ static function longint OpenGLGLU__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLGLU, jsize_OpenGLGLU);
         void'(OpenGLGLU__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -47,7 +47,7 @@ static function longint OpenGLGLU__s_getInstance_0();
     return OpenGLGLU__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(longint this_, longint p_gl, longint p_eyeX, longint p_eyeY, longint p_eyeZ, longint p_centerX, longint p_centerY, longint p_centerZ, longint p_upX, longint p_upY, longint p_upZ);
+static function longint OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(longint this_, longint p_gl, longint p_eyeX, longint p_eyeY, longint p_eyeZ, longint p_centerX, longint p_centerY, longint p_centerZ, longint p_upX, longint p_upY, longint p_upZ);
     longint l_gl = p_gl;
     longint l_eyeX = p_eyeX;
     longint l_eyeY = p_eyeY;
@@ -59,12 +59,12 @@ static function longint OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(longint this_, lo
     longint l_upY = p_upY;
     longint l_upZ = p_upZ;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(longint this_, longint p_gl, longint p_objX, longint p_objY, longint p_objZ, longint p_model, longint p_modelOffset, longint p_project, longint p_projectOffset, longint p_view, longint p_viewOffset, longint p_win, longint p_winOffset);
+static function longint OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(longint this_, longint p_gl, longint p_objX, longint p_objY, longint p_objZ, longint p_model, longint p_modelOffset, longint p_project, longint p_projectOffset, longint p_view, longint p_viewOffset, longint p_win, longint p_winOffset);
     longint l_gl = p_gl;
     longint l_objX = p_objX;
     longint l_objY = p_objY;
@@ -78,12 +78,12 @@ static function longint OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(longint this_,
     longint l_win = p_win;
     longint l_winOffset = p_winOffset;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(longint this_, longint p_gl, longint p_winX, longint p_winY, longint p_winZ, longint p_model, longint p_modelOffset, longint p_project, longint p_projectOffset, longint p_view, longint p_viewOffset, longint p_obj, longint p_objOffset);
+static function longint OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(longint this_, longint p_gl, longint p_winX, longint p_winY, longint p_winZ, longint p_model, longint p_modelOffset, longint p_project, longint p_projectOffset, longint p_view, longint p_viewOffset, longint p_obj, longint p_objOffset);
     longint l_gl = p_gl;
     longint l_winX = p_winX;
     longint l_winY = p_winY;
@@ -97,12 +97,12 @@ static function longint OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(longint this
     longint l_obj = p_obj;
     longint l_objOffset = p_objOffset;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint OpenGLGLU__m_glFrustumf_7__pODDDDDD(longint this_, longint p_gl, longint p_lt, longint p_rt, longint p_btm, longint p_top, longint p_zNear, longint p_zFar);
+static function longint OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(longint this_, longint p_gl, longint p_lt, longint p_rt, longint p_btm, longint p_top, longint p_zNear, longint p_zFar);
     longint l_gl = p_gl;
     longint l_lt = p_lt;
     longint l_rt = p_rt;
@@ -111,7 +111,7 @@ static function longint OpenGLGLU__m_glFrustumf_7__pODDDDDD(longint this_, longi
     longint l_zNear = p_zNear;
     longint l_zFar = p_zFar;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

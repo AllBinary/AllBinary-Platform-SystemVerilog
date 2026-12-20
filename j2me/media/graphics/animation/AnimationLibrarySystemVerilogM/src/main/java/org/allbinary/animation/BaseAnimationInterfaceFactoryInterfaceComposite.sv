@@ -18,7 +18,7 @@
 // jfield BaseAnimationInterfaceFactoryInterfaceComposite basicAnimationInterfaceFactoryInterfaceArray
 static longint BaseAnimationInterfaceFactoryInterfaceComposite__sinit = 0; // jglobal
 static function longint BaseAnimationInterfaceFactoryInterfaceComposite__clinit();
-    if ((BaseAnimationInterfaceFactoryInterfaceComposite__sinit != 0)) begin
+    if (BaseAnimationInterfaceFactoryInterfaceComposite__sinit != 0) begin
         return 0;
     end
     BaseAnimationInterfaceFactoryInterfaceComposite__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint BaseAnimationInterfaceFactoryInterfaceComposite__init_1(longint this_, longint p_basicAnimationInterfaceFactoryInterfaceArray);
     longint l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BaseAnimationInterfaceFactoryInterfaceComposite__initFields(this_));
@@ -43,7 +43,7 @@ static function longint BaseAnimationInterfaceFactoryInterfaceComposite__new_1(l
     begin
         longint this_ = jnew(jcid_BaseAnimationInterfaceFactoryInterfaceComposite, jsize_BaseAnimationInterfaceFactoryInterfaceComposite);
         void'(BaseAnimationInterfaceFactoryInterfaceComposite__init_1(this_, p_basicAnimationInterfaceFactoryInterfaceArray));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,12 +58,12 @@ static function longint BaseAnimationInterfaceFactoryInterfaceComposite__m_getBa
     return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this_);
     return 0;
 endfunction
-static function longint BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(longint this_, longint p_basicAnimationInterfaceFactoryInterfaceArray);
+static function longint BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(longint this_, longint p_basicAnimationInterfaceFactoryInterfaceArray);
     longint l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
     void'(BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this_, l_basicAnimationInterfaceFactoryInterfaceArray));
     return 0;
 endfunction
-static function longint BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

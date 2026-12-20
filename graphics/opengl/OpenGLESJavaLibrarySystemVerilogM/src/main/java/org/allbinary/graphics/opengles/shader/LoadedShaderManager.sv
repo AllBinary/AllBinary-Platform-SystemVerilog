@@ -27,12 +27,12 @@ static function longint LoadedShaderManager__sset_instance(longint v);
     return v;
 endfunction
 static function longint LoadedShaderManager__clinit();
-    if ((LoadedShaderManager__sinit != 0)) begin
+    if (LoadedShaderManager__sinit != 0) begin
         return 0;
     end
     LoadedShaderManager__sinit = 1;
     void'(Object__clinit());
-    LoadedShaderManager__sv_instance = ShaderManager__new_2(((-1)), ((-1)));
+    LoadedShaderManager__sv_instance = ShaderManager__new_2((-1), (-1));
     return 0;
 endfunction
 static function longint LoadedShaderManager__initFields(longint this_);
@@ -40,7 +40,7 @@ static function longint LoadedShaderManager__initFields(longint this_);
 endfunction
 static function longint LoadedShaderManager__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LoadedShaderManager__initFields(this_);
@@ -50,7 +50,7 @@ static function longint LoadedShaderManager__new_0();
     begin
         longint this_ = jnew(jcid_LoadedShaderManager, jsize_LoadedShaderManager);
         void'(LoadedShaderManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

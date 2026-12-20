@@ -22,7 +22,7 @@
 // jabstract QuoteRequestEntityInterface update_2
 static longint QuoteRequestEntityInterface__sinit = 0; // jglobal
 static function longint QuoteRequestEntityInterface__clinit();
-    if ((QuoteRequestEntityInterface__sinit != 0)) begin
+    if (QuoteRequestEntityInterface__sinit != 0) begin
         return 0;
     end
     QuoteRequestEntityInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint NullABRunnable__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullABRunnable__clinit();
-    if ((NullABRunnable__sinit != 0)) begin
+    if (NullABRunnable__sinit != 0) begin
         return 0;
     end
     NullABRunnable__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullABRunnable__initFields(longint this_);
 endfunction
 static function longint NullABRunnable__init_0(longint this_);
     void'(ABRunnable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullABRunnable__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullABRunnable__new_0();
     begin
         longint this_ = jnew(jcid_NullABRunnable, jsize_NullABRunnable);
         void'(NullABRunnable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

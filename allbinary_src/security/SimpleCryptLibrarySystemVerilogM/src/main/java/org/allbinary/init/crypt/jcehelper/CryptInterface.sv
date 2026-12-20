@@ -19,7 +19,7 @@
 // jabstract CryptInterface decrypt_1
 static longint CryptInterface__sinit = 0; // jglobal
 static function longint CryptInterface__clinit();
-    if ((CryptInterface__sinit != 0)) begin
+    if (CryptInterface__sinit != 0) begin
         return 0;
     end
     CryptInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jabstract HealthVisitorInterface visit_1
 static longint HealthVisitorInterface__sinit = 0; // jglobal
 static function longint HealthVisitorInterface__clinit();
-    if ((HealthVisitorInterface__sinit != 0)) begin
+    if (HealthVisitorInterface__sinit != 0) begin
         return 0;
     end
     HealthVisitorInterface__sinit = 1;

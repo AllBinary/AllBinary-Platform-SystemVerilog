@@ -18,7 +18,7 @@
 // jabstract CloseJDialogListenerInterface onClose_0
 static longint CloseJDialogListenerInterface__sinit = 0; // jglobal
 static function longint CloseJDialogListenerInterface__clinit();
-    if ((CloseJDialogListenerInterface__sinit != 0)) begin
+    if (CloseJDialogListenerInterface__sinit != 0) begin
         return 0;
     end
     CloseJDialogListenerInterface__sinit = 1;

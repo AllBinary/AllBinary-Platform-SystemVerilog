@@ -20,7 +20,7 @@
 // jabstract CategoryEntityInterface update_1
 static longint CategoryEntityInterface__sinit = 0; // jglobal
 static function longint CategoryEntityInterface__clinit();
-    if ((CategoryEntityInterface__sinit != 0)) begin
+    if (CategoryEntityInterface__sinit != 0) begin
         return 0;
     end
     CategoryEntityInterface__sinit = 1;

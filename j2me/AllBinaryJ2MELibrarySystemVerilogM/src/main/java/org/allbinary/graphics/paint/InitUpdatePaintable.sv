@@ -17,7 +17,7 @@
 // jclass InitUpdatePaintable extends Paintable implements InitUpdatePaintableInterface
 static longint InitUpdatePaintable__sinit = 0; // jglobal
 static function longint InitUpdatePaintable__clinit();
-    if ((InitUpdatePaintable__sinit != 0)) begin
+    if (InitUpdatePaintable__sinit != 0) begin
         return 0;
     end
     InitUpdatePaintable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint InitUpdatePaintable__initFields(longint this_);
 endfunction
 static function longint InitUpdatePaintable__init_0(longint this_);
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InitUpdatePaintable__initFields(this_));
@@ -40,7 +40,7 @@ static function longint InitUpdatePaintable__new_0();
     begin
         longint this_ = jnew(jcid_InitUpdatePaintable, jsize_InitUpdatePaintable);
         void'(InitUpdatePaintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

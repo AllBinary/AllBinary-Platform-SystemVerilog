@@ -22,7 +22,7 @@
 // jabstract AdvertisementCampaignInterface search_1
 static longint AdvertisementCampaignInterface__sinit = 0; // jglobal
 static function longint AdvertisementCampaignInterface__clinit();
-    if ((AdvertisementCampaignInterface__sinit != 0)) begin
+    if (AdvertisementCampaignInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementCampaignInterface__sinit = 1;

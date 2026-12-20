@@ -17,7 +17,7 @@
 // jinterface GameKeyEventListenerInterface extends DownGameKeyEventListenerInterface UpGameKeyEventListenerInterface PressGameKeyEventListenerInterface
 static longint GameKeyEventListenerInterface__sinit = 0; // jglobal
 static function longint GameKeyEventListenerInterface__clinit();
-    if ((GameKeyEventListenerInterface__sinit != 0)) begin
+    if (GameKeyEventListenerInterface__sinit != 0) begin
         return 0;
     end
     GameKeyEventListenerInterface__sinit = 1;

@@ -22,7 +22,7 @@
 // jabstract TextInterface getWidth_0
 static longint TextInterface__sinit = 0; // jglobal
 static function longint TextInterface__clinit();
-    if ((TextInterface__sinit != 0)) begin
+    if (TextInterface__sinit != 0) begin
         return 0;
     end
     TextInterface__sinit = 1;

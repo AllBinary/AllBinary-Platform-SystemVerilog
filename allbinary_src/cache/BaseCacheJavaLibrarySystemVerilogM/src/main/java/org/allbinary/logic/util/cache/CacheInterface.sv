@@ -20,7 +20,7 @@
 // jabstract CacheInterface clear_0
 static longint CacheInterface__sinit = 0; // jglobal
 static function longint CacheInterface__clinit();
-    if ((CacheInterface__sinit != 0)) begin
+    if (CacheInterface__sinit != 0) begin
         return 0;
     end
     CacheInterface__sinit = 1;

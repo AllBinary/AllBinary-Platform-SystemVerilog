@@ -17,7 +17,7 @@
 // jclass CollidableInterfaceLayerManager extends LayerManager
 static longint CollidableInterfaceLayerManager__sinit = 0; // jglobal
 static function longint CollidableInterfaceLayerManager__clinit();
-    if ((CollidableInterfaceLayerManager__sinit != 0)) begin
+    if (CollidableInterfaceLayerManager__sinit != 0) begin
         return 0;
     end
     CollidableInterfaceLayerManager__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CollidableInterfaceLayerManager__initFields(longint this
 endfunction
 static function longint CollidableInterfaceLayerManager__init_0(longint this_);
     void'(LayerManager__init_1(this_, LayerManagerNoDebug__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CollidableInterfaceLayerManager__initFields(this_));
@@ -40,7 +40,7 @@ static function longint CollidableInterfaceLayerManager__new_0();
     begin
         longint this_ = jnew(jcid_CollidableInterfaceLayerManager, jsize_CollidableInterfaceLayerManager);
         void'(CollidableInterfaceLayerManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

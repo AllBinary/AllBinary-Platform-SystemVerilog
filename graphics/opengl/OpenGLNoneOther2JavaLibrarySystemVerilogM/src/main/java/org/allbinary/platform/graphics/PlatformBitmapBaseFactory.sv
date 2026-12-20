@@ -27,7 +27,7 @@ static function longint PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BAS
     return v;
 endfunction
 static function longint PlatformBitmapBaseFactory__clinit();
-    if ((PlatformBitmapBaseFactory__sinit != 0)) begin
+    if (PlatformBitmapBaseFactory__sinit != 0) begin
         return 0;
     end
     PlatformBitmapBaseFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PlatformBitmapBaseFactory__initFields(longint this_);
 endfunction
 static function longint PlatformBitmapBaseFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformBitmapBaseFactory__initFields(this_);
@@ -50,13 +50,13 @@ static function longint PlatformBitmapBaseFactory__new_0();
     begin
         longint this_ = jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory);
         void'(PlatformBitmapBaseFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PlatformBitmapBaseFactory__m_createBitmap_1__pO(longint this_, longint p_image);
+static function longint PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(longint this_, longint p_image);
     longint l_image = p_image;
     return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE();
     return 0;

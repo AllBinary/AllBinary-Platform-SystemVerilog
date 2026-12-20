@@ -17,7 +17,7 @@
 // jclass OverrideStoreTransformInfoObjectConfig extends GenericStoreTransformInfoObjectConfig
 static longint OverrideStoreTransformInfoObjectConfig__sinit = 0; // jglobal
 static function longint OverrideStoreTransformInfoObjectConfig__clinit();
-    if ((OverrideStoreTransformInfoObjectConfig__sinit != 0)) begin
+    if (OverrideStoreTransformInfoObjectConfig__sinit != 0) begin
         return 0;
     end
     OverrideStoreTransformInfoObjectConfig__sinit = 1;
@@ -31,7 +31,7 @@ static function longint OverrideStoreTransformInfoObjectConfig__init_2(longint t
     longint l_abeClientInformation = p_abeClientInformation;
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(GenericStoreTransformInfoObjectConfig__init_2(this_, l_abeClientInformation, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OverrideStoreTransformInfoObjectConfig__initFields(this_));
@@ -42,7 +42,7 @@ static function longint OverrideStoreTransformInfoObjectConfig__new_2(longint p_
     begin
         longint this_ = jnew(jcid_OverrideStoreTransformInfoObjectConfig, jsize_OverrideStoreTransformInfoObjectConfig);
         void'(OverrideStoreTransformInfoObjectConfig__init_2(this_, p_abeClientInformation, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,12 +53,12 @@ static function longint OverrideStoreTransformInfoObjectConfig__init_3(longint t
     longint l_transformInfoInterface = p_transformInfoInterface;
     longint l_document = p_document;
     void'(GenericStoreTransformInfoObjectConfig__init_3(this_, l_abeClientInformation, l_transformInfoInterface, l_document));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OverrideStoreTransformInfoObjectConfig__initFields(this_));
     void'(jm_setDocument_1__hO(this_, jm_generate_1__hU(this_, jm_toXmlDoc_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -68,7 +68,7 @@ static function longint OverrideStoreTransformInfoObjectConfig__new_3(longint p_
     begin
         longint this_ = jnew(jcid_OverrideStoreTransformInfoObjectConfig, jsize_OverrideStoreTransformInfoObjectConfig);
         void'(OverrideStoreTransformInfoObjectConfig__init_3(this_, p_abeClientInformation, p_transformInfoInterface, p_document));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -80,12 +80,12 @@ static function longint OverrideStoreTransformInfoObjectConfig__init_4(longint t
     longint l_name = p_name;
     longint l_type = p_type;
     void'(GenericStoreTransformInfoObjectConfig__init_4(this_, l_abeClientInformation, l_transformInfoInterface, l_name, l_type));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OverrideStoreTransformInfoObjectConfig__initFields(this_));
     void'(jm_setDocument_1__hO(this_, jm_generate_1__hU(this_, jm_toXmlDoc_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -95,16 +95,16 @@ static function longint OverrideStoreTransformInfoObjectConfig__new_4(longint p_
     begin
         longint this_ = jnew(jcid_OverrideStoreTransformInfoObjectConfig, jsize_OverrideStoreTransformInfoObjectConfig);
         void'(OverrideStoreTransformInfoObjectConfig__init_4(this_, p_abeClientInformation, p_transformInfoInterface, p_name, p_type));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint OverrideStoreTransformInfoObjectConfig__m_generate_1__pO(longint this_, longint p_objectConfigDocument);
+static function longint OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(longint this_, longint p_objectConfigDocument);
     longint l_objectConfigDocument = p_objectConfigDocument;
-    longint l_newObjectConfigDocument = GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this_, l_objectConfigDocument);
-    if ((jexc != 0)) begin
+    longint l_newObjectConfigDocument = GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this_, l_objectConfigDocument);
+    if (jexc != 0) begin
         return 0;
     end
     return l_newObjectConfigDocument;

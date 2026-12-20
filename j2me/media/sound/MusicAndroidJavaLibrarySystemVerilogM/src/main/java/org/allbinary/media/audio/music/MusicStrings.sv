@@ -28,7 +28,7 @@ static function longint MusicStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint MusicStrings__clinit();
-    if ((MusicStrings__sinit != 0)) begin
+    if (MusicStrings__sinit != 0) begin
         return 0;
     end
     MusicStrings__sinit = 1;
@@ -38,22 +38,22 @@ static function longint MusicStrings__clinit();
 endfunction
 static function longint MusicStrings__initFields(longint this_);
     void'(MusicStrings__uset_SONG_EXTRA(this_, jr_str("SONG")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MusicStrings__uset_LEFT_VOLUME(this_, jr_str("LEFT_VOLUME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MusicStrings__uset_RIGHT_VOLUME(this_, jr_str("RIGHT_VOLUME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MusicStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MusicStrings__initFields(this_);
@@ -63,7 +63,7 @@ static function longint MusicStrings__new_0();
     begin
         longint this_ = jnew(jcid_MusicStrings, jsize_MusicStrings);
         void'(MusicStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

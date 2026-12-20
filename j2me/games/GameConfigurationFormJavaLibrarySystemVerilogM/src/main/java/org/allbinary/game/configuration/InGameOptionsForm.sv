@@ -47,7 +47,7 @@ static function longint InGameOptionsForm__sset_DEFAULT(longint v);
     return v;
 endfunction
 static function longint InGameOptionsForm__clinit();
-    if ((InGameOptionsForm__sinit != 0)) begin
+    if (InGameOptionsForm__sinit != 0) begin
         return 0;
     end
     InGameOptionsForm__sinit = 1;
@@ -66,29 +66,29 @@ static function longint InGameOptionsForm__init_4(longint this_, longint p_comma
     longint l_backgrounBasicColor = p_backgrounBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(CommandForm__init_4(this_, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InGameOptionsForm__initFields(this_));
     void'(jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this_), jgetf_START(InGameOptionsForm__uget_commonStrings(this_)), this_, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_gameFeatureFormUtil = GameFeatureFormUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this_, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this_, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_initCommands_1__hO(this_, l_commandListener));
-        if ((jexc != 0)) begin
+        void'(jm_initCommands_1__hO__xCommandListener(this_, l_commandListener));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -99,28 +99,28 @@ static function longint InGameOptionsForm__new_4(longint p_commandListener, long
     begin
         longint this_ = jnew(jcid_InGameOptionsForm, jsize_InGameOptionsForm);
         void'(InGameOptionsForm__init_4(this_, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint InGameOptionsForm__m_initCommands_1__pO(longint this_, longint p_cmdListener);
+static function longint InGameOptionsForm__m_initCommands_1__pO__xCommandListener(longint this_, longint p_cmdListener);
     longint l_cmdListener = p_cmdListener;
     void'(jm_removeAllCommands_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_addCommand_1__hU(this_, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_addCommand_1__hO(this_, InGameOptionsForm__sget_DEFAULT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setCommandListener_1__hO(this_, l_cmdListener));
-    if ((jexc != 0)) begin
+    void'(jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

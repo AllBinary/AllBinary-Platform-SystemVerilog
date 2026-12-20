@@ -27,7 +27,7 @@ static function longint RTSLayer2LogHelper__sset_instance(longint v);
     return v;
 endfunction
 static function longint RTSLayer2LogHelper__clinit();
-    if ((RTSLayer2LogHelper__sinit != 0)) begin
+    if (RTSLayer2LogHelper__sinit != 0) begin
         return 0;
     end
     RTSLayer2LogHelper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RTSLayer2LogHelper__initFields(longint this_);
 endfunction
 static function longint RTSLayer2LogHelper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RTSLayer2LogHelper__initFields(this_);
@@ -50,7 +50,7 @@ static function longint RTSLayer2LogHelper__new_0();
     begin
         longint this_ = jnew(jcid_RTSLayer2LogHelper, jsize_RTSLayer2LogHelper);
         void'(RTSLayer2LogHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,38 +61,38 @@ static function longint RTSLayer2LogHelper__s_getInstance_0();
     return RTSLayer2LogHelper__sget_instance();
     return 0;
 endfunction
-static function longint RTSLayer2LogHelper__m_steeringUp_1__pO(longint this_, longint p_pathFindingLayerInterface);
+static function longint RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(longint this_, longint p_pathFindingLayerInterface);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     return 0;
 endfunction
-static function longint RTSLayer2LogHelper__m_steeringFireOrStop_1__pO(longint this_, longint p_pathFindingLayerInterface);
+static function longint RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(longint this_, longint p_pathFindingLayerInterface);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     return 0;
 endfunction
-static function longint RTSLayer2LogHelper__m_buildingAbove_1__pO(longint this_, longint p_pathFindingLayerInterface);
+static function longint RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(longint this_, longint p_pathFindingLayerInterface);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     return 0;
 endfunction
-static function longint RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
-    longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
-    longint l_angle = p_angle;
-    return 0;
-endfunction
-static function longint RTSLayer2LogHelper__m_buildingChaseRight_2__pOI(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
+static function longint RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     longint l_angle = p_angle;
     return 0;
 endfunction
-static function longint RTSLayer2LogHelper__m_buildingDown_1__pO(longint this_, longint p_pathFindingLayerInterface);
-    longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
-    return 0;
-endfunction
-static function longint RTSLayer2LogHelper__m_buildingChaseDown_2__pOI(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
+static function longint RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     longint l_angle = p_angle;
     return 0;
 endfunction
-static function longint RTSLayer2LogHelper__m_buildingChaseUp_2__pOI(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
+static function longint RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(longint this_, longint p_pathFindingLayerInterface);
+    longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
+    return 0;
+endfunction
+static function longint RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
+    longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
+    longint l_angle = p_angle;
+    return 0;
+endfunction
+static function longint RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(longint this_, longint p_pathFindingLayerInterface, longint p_angle);
     longint l_pathFindingLayerInterface = p_pathFindingLayerInterface;
     longint l_angle = p_angle;
     return 0;

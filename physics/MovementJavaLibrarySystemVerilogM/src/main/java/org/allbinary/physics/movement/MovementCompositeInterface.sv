@@ -18,7 +18,7 @@
 // jabstract MovementCompositeInterface getMovement_0
 static longint MovementCompositeInterface__sinit = 0; // jglobal
 static function longint MovementCompositeInterface__clinit();
-    if ((MovementCompositeInterface__sinit != 0)) begin
+    if (MovementCompositeInterface__sinit != 0) begin
         return 0;
     end
     MovementCompositeInterface__sinit = 1;

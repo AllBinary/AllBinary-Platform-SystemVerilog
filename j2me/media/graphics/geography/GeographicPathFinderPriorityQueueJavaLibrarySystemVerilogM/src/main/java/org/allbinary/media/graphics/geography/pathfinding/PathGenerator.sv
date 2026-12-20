@@ -27,7 +27,7 @@ static function longint PathGenerator__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint PathGenerator__clinit();
-    if ((PathGenerator__sinit != 0)) begin
+    if (PathGenerator__sinit != 0) begin
         return 0;
     end
     PathGenerator__sinit = 1;
@@ -45,7 +45,7 @@ static function longint PathGenerator__s_getInstance_0();
 endfunction
 static function longint PathGenerator__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PathGenerator__initFields(this_));
@@ -56,60 +56,60 @@ static function longint PathGenerator__new_0();
     begin
         longint this_ = jnew(jcid_PathGenerator, jsize_PathGenerator);
         void'(PathGenerator__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PathGenerator__m_init_2__pOI(longint this_, longint p_geographicMapInterface, longint p_totalPaths);
+static function longint PathGenerator__m_init_2__pOI__xAny_int(longint this_, longint p_geographicMapInterface, longint p_totalPaths);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_totalPaths = p_totalPaths;
     return 0;
 endfunction
-static function longint PathGenerator__m_getInstanceNoCache_3__pOOI(longint this_, longint p_geographicMapInterface, longint p_pathFindingInfo, longint p_totalPaths);
+static function longint PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(longint this_, longint p_geographicMapInterface, longint p_pathFindingInfo, longint p_totalPaths);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_pathFindingInfo = p_pathFindingInfo;
     longint l_totalPaths = p_totalPaths;
-    longint l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this_, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
-    if ((jexc != 0)) begin
+    longint l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this_, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+    if (jexc != 0) begin
         return 0;
     end
     return l_geographicMapCellPositionBasicArrayList;
     return 0;
 endfunction
-static function longint PathGenerator__m_createList_4__pOOOI(longint this_, longint p_geographicMapInterface, longint p_geographicMapCellHistory, longint p_pathFindingInfo, longint p_totalPaths);
+static function longint PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(longint this_, longint p_geographicMapInterface, longint p_geographicMapCellHistory, longint p_pathFindingInfo, longint p_totalPaths);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_geographicMapCellHistory = p_geographicMapCellHistory;
     longint l_pathFindingInfo = p_pathFindingInfo;
     longint l_totalPaths = p_totalPaths;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint PathGenerator__m_create_3__pOOI(longint this_, longint p_geographicMapInterface, longint p_pathFindingInfo, longint p_totalPaths);
+static function longint PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(longint this_, longint p_geographicMapInterface, longint p_pathFindingInfo, longint p_totalPaths);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_pathFindingInfo = p_pathFindingInfo;
     longint l_totalPaths = p_totalPaths;
     longint l_startPathFindingNodeList = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_endPathFindingNodeList = jm_getEndPathFindingNodeList_0(l_pathFindingInfo);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_geographicPathFinderInterface = jm_getPathFinder_0(l_pathFindingInfo);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
-                longint l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
-                if ((jexc != 0)) begin
+                longint l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_geographicMapCellPositionBasicArrayList;
@@ -118,28 +118,28 @@ static function longint PathGenerator__m_create_3__pOOI(longint this_, longint p
         end
     end
 endfunction
-static function longint PathGenerator__m_createN_4__pOOIO(longint this_, longint p_geographicMapInterface, longint p_pathFindingInfo, longint p_totalPaths, longint p_multipassState);
+static function longint PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(longint this_, longint p_geographicMapInterface, longint p_pathFindingInfo, longint p_totalPaths, longint p_multipassState);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_pathFindingInfo = p_pathFindingInfo;
     longint l_totalPaths = p_totalPaths;
     longint l_multipassState = p_multipassState;
     longint l_startPathFindingNodeList = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_endPathFindingNodeList = jm_getEndPathFindingNodeList_0(l_pathFindingInfo);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_geographicPathFinderInterface = jm_getPathFinder_0(l_pathFindingInfo);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
-                longint l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
-                if ((jexc != 0)) begin
+                longint l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_geographicMapCellPositionBasicArrayList;
@@ -148,11 +148,11 @@ static function longint PathGenerator__m_createN_4__pOOIO(longint this_, longint
         end
     end
 endfunction
-static function longint PathGenerator__m_isValid_2__pOO(longint this_, longint p_pathList, longint p_geographicMapCellHistory);
+static function longint PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory(longint this_, longint p_pathList, longint p_geographicMapCellHistory);
     longint l_pathList = p_pathList;
     longint l_geographicMapCellHistory = p_geographicMapCellHistory;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

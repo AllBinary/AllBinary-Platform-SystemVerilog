@@ -17,7 +17,7 @@
 // jclass PlatformShaderComposite extends ShaderComposite
 static longint PlatformShaderComposite__sinit = 0; // jglobal
 static function longint PlatformShaderComposite__clinit();
-    if ((PlatformShaderComposite__sinit != 0)) begin
+    if (PlatformShaderComposite__sinit != 0) begin
         return 0;
     end
     PlatformShaderComposite__sinit = 1;
@@ -36,7 +36,7 @@ static function longint PlatformShaderComposite__init_7(longint this_, longint p
     longint l_colorOpenGLProcessor = p_colorOpenGLProcessor;
     longint l_vertexOpenGLProcessor = p_vertexOpenGLProcessor;
     void'(ShaderComposite__init_8(this_, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlatformShaderComposite__initFields(this_));
@@ -47,7 +47,7 @@ static function longint PlatformShaderComposite__new_7(longint p_requiresOpenGLV
     begin
         longint this_ = jnew(jcid_PlatformShaderComposite, jsize_PlatformShaderComposite);
         void'(PlatformShaderComposite__init_7(this_, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

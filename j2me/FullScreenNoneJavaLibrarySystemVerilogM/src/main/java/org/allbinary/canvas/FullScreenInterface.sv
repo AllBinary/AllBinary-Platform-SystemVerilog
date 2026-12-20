@@ -17,7 +17,7 @@
 // jinterface FullScreenInterface
 static longint FullScreenInterface__sinit = 0; // jglobal
 static function longint FullScreenInterface__clinit();
-    if ((FullScreenInterface__sinit != 0)) begin
+    if (FullScreenInterface__sinit != 0) begin
         return 0;
     end
     FullScreenInterface__sinit = 1;

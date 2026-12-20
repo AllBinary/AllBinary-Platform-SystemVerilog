@@ -28,7 +28,7 @@ static function longint SensorActionFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint SensorActionFactory__clinit();
-    if ((SensorActionFactory__sinit != 0)) begin
+    if (SensorActionFactory__sinit != 0) begin
         return 0;
     end
     SensorActionFactory__sinit = 1;
@@ -38,11 +38,11 @@ static function longint SensorActionFactory__clinit();
 endfunction
 static function longint SensorActionFactory__initFields(longint this_);
     void'(SensorActionFactory__uset_ATTACK(this_, SensorAction__new_1(jr_str("Attack"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorActionFactory__uset_EVADE(this_, SensorAction__new_1(jr_str("Evade"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint SensorActionFactory__s_getInstance_0();
 endfunction
 static function longint SensorActionFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorActionFactory__initFields(this_));
@@ -65,7 +65,7 @@ static function longint SensorActionFactory__new_0();
     begin
         longint this_ = jnew(jcid_SensorActionFactory, jsize_SensorActionFactory);
         void'(SensorActionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

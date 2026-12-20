@@ -17,7 +17,7 @@
 // jclass AbFileInputStream extends FileInputStream
 static longint AbFileInputStream__sinit = 0; // jglobal
 static function longint AbFileInputStream__clinit();
-    if ((AbFileInputStream__sinit != 0)) begin
+    if (AbFileInputStream__sinit != 0) begin
         return 0;
     end
     AbFileInputStream__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint AbFileInputStream__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(FileInputStream__init_1(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileInputStream__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AbFileInputStream__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_AbFileInputStream, jsize_AbFileInputStream);
         void'(AbFileInputStream__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint AbFileInputStream__s_createFromAbFile_1__pO(longint p_fi
     void'(AbFileInputStream__clinit());
     begin
         longint l_file = p_file;
-        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
         return 0;
     end
 endfunction

@@ -22,7 +22,7 @@
 // jabstract OrderItemsEntityInterface insert_1
 static longint OrderItemsEntityInterface__sinit = 0; // jglobal
 static function longint OrderItemsEntityInterface__clinit();
-    if ((OrderItemsEntityInterface__sinit != 0)) begin
+    if (OrderItemsEntityInterface__sinit != 0) begin
         return 0;
     end
     OrderItemsEntityInterface__sinit = 1;

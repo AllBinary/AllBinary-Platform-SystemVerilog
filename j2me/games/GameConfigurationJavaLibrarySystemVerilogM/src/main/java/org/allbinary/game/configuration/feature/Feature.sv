@@ -28,7 +28,7 @@ static function longint Feature__sset_hashtable(longint v);
     return v;
 endfunction
 static function longint Feature__clinit();
-    if ((Feature__sinit != 0)) begin
+    if (Feature__sinit != 0) begin
         return 0;
     end
     Feature__sinit = 1;
@@ -42,17 +42,17 @@ endfunction
 static function longint Feature__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Feature__initFields(this_));
     void'(Feature__uset_name(this_, l_name));
     void'(Feature__s_add_2__hSO(l_name, this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint Feature__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_Feature, jsize_Feature);
         void'(Feature__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -81,8 +81,8 @@ static function longint Feature__s_add_2__pSO(longint p_name, longint p_gameFeat
     begin
         longint l_name = p_name;
         longint l_gameFeature = p_gameFeature;
-        void'(jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature));
-        if ((jexc != 0)) begin
+        void'(jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

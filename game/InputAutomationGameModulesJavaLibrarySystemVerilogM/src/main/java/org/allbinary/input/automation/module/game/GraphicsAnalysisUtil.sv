@@ -27,7 +27,7 @@ static function longint GraphicsAnalysisUtil__sset_MAX(longint v);
     return v;
 endfunction
 static function longint GraphicsAnalysisUtil__clinit();
-    if ((GraphicsAnalysisUtil__sinit != 0)) begin
+    if (GraphicsAnalysisUtil__sinit != 0) begin
         return 0;
     end
     GraphicsAnalysisUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GraphicsAnalysisUtil__initFields(longint this_);
 endfunction
 static function longint GraphicsAnalysisUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsAnalysisUtil__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GraphicsAnalysisUtil__new_0();
     begin
         longint this_ = jnew(jcid_GraphicsAnalysisUtil, jsize_GraphicsAnalysisUtil);
         void'(GraphicsAnalysisUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,36 +68,36 @@ static function longint GraphicsAnalysisUtil__s_getNominator_4__pOOOO(longint p_
             longint l_index = jm_intValue_0(l_max_x);
             bit jfirst_N67176 = 1'b1;
             while (1) begin
-                if ((!jfirst_N67176)) begin
-                    l_index = ji((l_index - 1));
+                if (!jfirst_N67176) begin
+                    l_index = ji(l_index - 1);
                 end
                 jfirst_N67176 = 1'b0;
-                if ((!jt(jb((l_index > jm_intValue_0(l_min_x)))))) begin
+                if (!jt(jb(l_index > jm_intValue_0(l_min_x)))) begin
                     break;
                 end
                 begin
                     longint l_colorInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     begin
                         longint l_automaticCacheInterface = ColorCacheFactory__s_getInstance_0();
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         begin
-                            longint l_colorCacheable = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
-                            if ((jexc != 0)) begin
+                            longint l_colorCacheable = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger);
+                            if (jexc != 0) begin
                                 break;
                             end
                             begin
                                 longint l_color = jm_getColor_0(l_colorCacheable);
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
-                                if (jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))) && jt(jb((jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))))) && jt(jb((jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))))))) begin
+                                if (jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX())) && jt(jb(jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))) && jt(jb(jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))))) begin
                                 end else begin
-                                    return jl2d(ji((l_index - jm_intValue_0(l_min_x))));
+                                    return jl2d(ji(l_index - jm_intValue_0(l_min_x)));
                                 end
                             end
                         end
@@ -105,7 +105,7 @@ static function longint GraphicsAnalysisUtil__s_getNominator_4__pOOOO(longint p_
                 end
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jd(0.0);

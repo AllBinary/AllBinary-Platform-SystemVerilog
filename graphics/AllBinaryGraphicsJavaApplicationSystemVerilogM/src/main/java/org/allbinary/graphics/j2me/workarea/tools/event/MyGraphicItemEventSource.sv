@@ -18,7 +18,7 @@
 // jfield MyGraphicItemEventSource command treeNode angle
 static longint MyGraphicItemEventSource__sinit = 0; // jglobal
 static function longint MyGraphicItemEventSource__clinit();
-    if ((MyGraphicItemEventSource__sinit != 0)) begin
+    if (MyGraphicItemEventSource__sinit != 0) begin
         return 0;
     end
     MyGraphicItemEventSource__sinit = 1;
@@ -27,7 +27,7 @@ static function longint MyGraphicItemEventSource__clinit();
 endfunction
 static function longint MyGraphicItemEventSource__initFields(longint this_);
     void'(MyGraphicItemEventSource__uset_angle(this_, jd(0.0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,7 +36,7 @@ static function longint MyGraphicItemEventSource__init_2(longint this_, longint 
     longint l_command = p_command;
     longint l_treeNode = p_treeNode;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MyGraphicItemEventSource__initFields(this_));
@@ -49,7 +49,7 @@ static function longint MyGraphicItemEventSource__new_2(longint p_command, longi
     begin
         longint this_ = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource);
         void'(MyGraphicItemEventSource__init_2(this_, p_command, p_treeNode));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,14 +60,14 @@ static function longint MyGraphicItemEventSource__init_3(longint this_, longint 
     longint l_angle = p_angle;
     longint l_treeNode = p_treeNode;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MyGraphicItemEventSource__initFields(this_));
     void'(MyGraphicItemEventSource__uset_command(this_, l_command));
     void'(MyGraphicItemEventSource__uset_treeNode(this_, l_treeNode));
     void'(jm_setAngle_1__hD(this_, l_angle));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -77,7 +77,7 @@ static function longint MyGraphicItemEventSource__new_3(longint p_command, longi
     begin
         longint this_ = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource);
         void'(MyGraphicItemEventSource__init_3(this_, p_command, p_angle, p_treeNode));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

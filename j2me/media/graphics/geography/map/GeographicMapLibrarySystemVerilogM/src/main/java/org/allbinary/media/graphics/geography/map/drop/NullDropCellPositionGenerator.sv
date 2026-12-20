@@ -27,7 +27,7 @@ static function longint NullDropCellPositionGenerator__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullDropCellPositionGenerator__clinit();
-    if ((NullDropCellPositionGenerator__sinit != 0)) begin
+    if (NullDropCellPositionGenerator__sinit != 0) begin
         return 0;
     end
     NullDropCellPositionGenerator__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullDropCellPositionGenerator__initFields(longint this_)
 endfunction
 static function longint NullDropCellPositionGenerator__init_0(longint this_);
     void'(BaseDropCellPositionGenerator__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullDropCellPositionGenerator__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullDropCellPositionGenerator__new_0();
     begin
         longint this_ = jnew(jcid_NullDropCellPositionGenerator, jsize_NullDropCellPositionGenerator);
         void'(NullDropCellPositionGenerator__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

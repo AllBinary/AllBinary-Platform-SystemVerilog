@@ -17,7 +17,7 @@
 // jclass NormalJ2MEGameInputMapping extends J2MEGameInputMapping
 static longint NormalJ2MEGameInputMapping__sinit = 0; // jglobal
 static function longint NormalJ2MEGameInputMapping__clinit();
-    if ((NormalJ2MEGameInputMapping__sinit != 0)) begin
+    if (NormalJ2MEGameInputMapping__sinit != 0) begin
         return 0;
     end
     NormalJ2MEGameInputMapping__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NormalJ2MEGameInputMapping__initFields(longint this_);
 endfunction
 static function longint NormalJ2MEGameInputMapping__init_0(longint this_);
     void'(J2MEGameInputMapping__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NormalJ2MEGameInputMapping__initFields(this_);
@@ -39,7 +39,7 @@ static function longint NormalJ2MEGameInputMapping__new_0();
     begin
         longint this_ = jnew(jcid_NormalJ2MEGameInputMapping, jsize_NormalJ2MEGameInputMapping);
         void'(NormalJ2MEGameInputMapping__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

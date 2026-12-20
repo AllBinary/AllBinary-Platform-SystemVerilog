@@ -26,7 +26,7 @@ static function longint UpgradeSound__sset_soundInterface(longint v);
     return v;
 endfunction
 static function longint UpgradeSound__clinit();
-    if ((UpgradeSound__sinit != 0)) begin
+    if (UpgradeSound__sinit != 0) begin
         return 0;
     end
     UpgradeSound__sinit = 1;
@@ -39,7 +39,7 @@ static function longint UpgradeSound__initFields(longint this_);
 endfunction
 static function longint UpgradeSound__init_0(longint this_);
     void'(CompositeSound__init_1(this_, jr_str("resource:/wav/upgrade.wav")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UpgradeSound__initFields(this_));
@@ -50,7 +50,7 @@ static function longint UpgradeSound__new_0();
     begin
         longint this_ = jnew(jcid_UpgradeSound, jsize_UpgradeSound);
         void'(UpgradeSound__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

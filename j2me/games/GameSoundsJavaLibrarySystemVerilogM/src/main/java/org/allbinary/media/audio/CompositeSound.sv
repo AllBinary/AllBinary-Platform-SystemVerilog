@@ -17,7 +17,7 @@
 // jclass CompositeSound extends Sound
 static longint CompositeSound__sinit = 0; // jglobal
 static function longint CompositeSound__clinit();
-    if ((CompositeSound__sinit != 0)) begin
+    if (CompositeSound__sinit != 0) begin
         return 0;
     end
     CompositeSound__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint CompositeSound__init_1(longint this_, longint p_resource);
     longint l_resource = p_resource;
     void'(Sound__init_1(this_, l_resource));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeSound__initFields(this_));
@@ -41,15 +41,15 @@ static function longint CompositeSound__new_1(longint p_resource);
     begin
         longint this_ = jnew(jcid_CompositeSound, jsize_CompositeSound);
         void'(CompositeSound__init_1(this_, p_resource));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint CompositeSound__m_init_0(longint this_);
-    void'(jm_setPlayerP_1__hO(this_, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this_)), 570)));
-    if ((jexc != 0)) begin
+    void'(jm_setPlayerP_1__hO__xPlayerComposite(this_, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this_)), 570)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

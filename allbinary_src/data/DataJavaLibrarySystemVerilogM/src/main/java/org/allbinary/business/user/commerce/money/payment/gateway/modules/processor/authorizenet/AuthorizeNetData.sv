@@ -547,7 +547,7 @@ static function longint AuthorizeNetData__sset_X_DUTY(longint v);
     return v;
 endfunction
 static function longint AuthorizeNetData__clinit();
-    if ((AuthorizeNetData__sinit != 0)) begin
+    if (AuthorizeNetData__sinit != 0) begin
         return 0;
     end
     AuthorizeNetData__sinit = 1;
@@ -612,7 +612,7 @@ static function longint AuthorizeNetData__initFields(longint this_);
 endfunction
 static function longint AuthorizeNetData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AuthorizeNetData__initFields(this_));
@@ -623,7 +623,7 @@ static function longint AuthorizeNetData__new_0();
     begin
         longint this_ = jnew(jcid_AuthorizeNetData, jsize_AuthorizeNetData);
         void'(AuthorizeNetData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

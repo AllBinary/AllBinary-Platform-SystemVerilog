@@ -28,7 +28,7 @@ static function longint Scoreable__sset_ID(longint v);
     return v;
 endfunction
 static function longint Scoreable__clinit();
-    if ((Scoreable__sinit != 0)) begin
+    if (Scoreable__sinit != 0) begin
         return 0;
     end
     Scoreable__sinit = 1;
@@ -42,7 +42,7 @@ endfunction
 static function longint Scoreable__init_1(longint this_, longint p_points);
     longint l_points = p_points;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Scoreable__initFields(this_));
@@ -54,7 +54,7 @@ static function longint Scoreable__new_1(longint p_points);
     begin
         longint this_ = jnew(jcid_Scoreable, jsize_Scoreable);
         void'(Scoreable__init_1(this_, p_points));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,12 +62,12 @@ static function longint Scoreable__new_1(longint p_points);
 endfunction
 static function longint Scoreable__m_addPoints_1__pI(longint this_, longint p_points);
     longint l_points = p_points;
-    void'(Scoreable__uset_points(this_, ji((Scoreable__uget_points(this_) + l_points))));
+    void'(Scoreable__uset_points(this_, ji(Scoreable__uget_points(this_) + l_points)));
     return 0;
 endfunction
 static function longint Scoreable__m_removePoints_1__pI(longint this_, longint p_points);
     longint l_points = p_points;
-    void'(Scoreable__uset_points(this_, ji((Scoreable__uget_points(this_) - l_points))));
+    void'(Scoreable__uset_points(this_, ji(Scoreable__uget_points(this_) - l_points)));
     return 0;
 endfunction
 static function longint Scoreable__m_setPoints_1__pI(longint this_, longint p_points);

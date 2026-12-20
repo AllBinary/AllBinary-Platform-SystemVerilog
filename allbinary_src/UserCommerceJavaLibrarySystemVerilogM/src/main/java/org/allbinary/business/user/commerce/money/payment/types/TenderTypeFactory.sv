@@ -28,7 +28,7 @@ static function longint TenderTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TenderTypeFactory__clinit();
-    if ((TenderTypeFactory__sinit != 0)) begin
+    if (TenderTypeFactory__sinit != 0) begin
         return 0;
     end
     TenderTypeFactory__sinit = 1;
@@ -38,22 +38,22 @@ static function longint TenderTypeFactory__clinit();
 endfunction
 static function longint TenderTypeFactory__initFields(longint this_);
     void'(TenderTypeFactory__uset_CREDITCARD(this_, TenderType__new_1(jr_str("Credit Card"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TenderTypeFactory__uset_CHECK(this_, TenderType__new_1(jr_str("Check"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TenderTypeFactory__uset_ACH(this_, TenderType__new_1(jr_str("Ach"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TenderTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TenderTypeFactory__initFields(this_);
@@ -63,7 +63,7 @@ static function longint TenderTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_TenderTypeFactory, jsize_TenderTypeFactory);
         void'(TenderTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

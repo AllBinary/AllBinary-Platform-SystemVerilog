@@ -17,7 +17,7 @@
 // jclass BasicColorUtilFactory extends Object
 static longint BasicColorUtilFactory__sinit = 0; // jglobal
 static function longint BasicColorUtilFactory__clinit();
-    if ((BasicColorUtilFactory__sinit != 0)) begin
+    if (BasicColorUtilFactory__sinit != 0) begin
         return 0;
     end
     BasicColorUtilFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BasicColorUtilFactory__initFields(longint this_);
 endfunction
 static function longint BasicColorUtilFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicColorUtilFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint BasicColorUtilFactory__new_0();
     begin
         longint this_ = jnew(jcid_BasicColorUtilFactory, jsize_BasicColorUtilFactory);
         void'(BasicColorUtilFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

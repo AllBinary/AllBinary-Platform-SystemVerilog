@@ -14,7 +14,7 @@ static function longint SqlTypeStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint SqlTypeStrings__clinit();
-    if ((SqlTypeStrings__sinit != 0)) begin
+    if (SqlTypeStrings__sinit != 0) begin
         return 0;
     end
     SqlTypeStrings__sinit = 1;
@@ -24,134 +24,134 @@ static function longint SqlTypeStrings__clinit();
 endfunction
 static function longint SqlTypeStrings__initFields(longint this_);
     void'(SqlTypeStrings__uset_CHAR_COLUMN(this_, jr_str("VARCHAR")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_INT_COLUMN(this_, jr_str("VARCHAR")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_SIZE(this_, jr_str("(255)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_SIXTY_SIZE(this_, jr_str("(60)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_NOT_NULL(this_, jr_str("NOT NULL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_ONE_SIZE(this_, jr_str("(1)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_TWO_SIZE(this_, jr_str("(2)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_THREE_SIZE(this_, jr_str("(3)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_SIX_SIZE(this_, jr_str("(6)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_ELEVEN_SIZE(this_, jr_str("(11)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_TWELVE_SIZE(this_, jr_str("(12)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_ONE_KB_CHAR_COLUMN(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), jr_str("(1024)")), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_CHAR_COLUMN(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), SqlTypeStrings__uget_MAX_SIZE(this_)), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_CHAR_COLUMN_NOT_NULL(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), SqlTypeStrings__uget_MAX_SIZE(this_)), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_NOT_NULL(this_)), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_SIXTY_CHAR_COLUMN_NOT_NULL(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), SqlTypeStrings__uget_SIXTY_SIZE(this_)), SqlTypeStrings__uget_NOT_NULL(this_)), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_ONE_CHAR_COLUMN_NOT_NULL(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), SqlTypeStrings__uget_ONE_SIZE(this_)), SqlTypeStrings__uget_NOT_NULL(this_)), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_SIX_CHAR_COLUMN_NOT_NULL(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), SqlTypeStrings__uget_SIX_SIZE(this_)), SqlTypeStrings__uget_NOT_NULL(this_)), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_TWELVE_CHAR_COLUMN_NOT_NULL(this_, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), SqlTypeStrings__uget_CHAR_COLUMN(this_)), SqlTypeStrings__uget_TWELVE_SIZE(this_)), SqlTypeStrings__uget_NOT_NULL(this_)), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_TWO_INT_NOT_NULL(this_, jr_str(" INT(2) NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_THREE_INT_NOT_NULL(this_, jr_str(" INT(3) NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_FOUR_INT_NOT_NULL(this_, jr_str(" INT(4) NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_INT_NOT_NULL(this_, jr_str(" INT(11) NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_INT_UNSIGNED(this_, jr_str(" INT(11) UNSIGNED, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_INT_UNSIGNED_NOT_NULL(this_, jr_str(" INT(11) UNSIGNED NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_BIG_INT_NOT_NULL(this_, jr_str(" BIGINT(19) NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_BIG_INT_UNSIGNED(this_, jr_str(" BIGINT(19) UNSIGNED, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_BIG_INT_UNSIGNED_NOT_NULL(this_, jr_str(" BIGINT(19) UNSIGNED NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL(this_, jr_str(" BIGINT(19) UNSIGNED AUTO_INCREMENT NOT NULL,")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_LONG_BLOB(this_, jr_str(" LONGBLOB, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_BLOB(this_, jr_str(" BLOB, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SqlTypeStrings__uset_BLOB_NOT_NULL(this_, jr_str(" BLOB NOT NULL, ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SqlTypeStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SqlTypeStrings__initFields(this_);
@@ -161,7 +161,7 @@ static function longint SqlTypeStrings__new_0();
     begin
         longint this_ = jnew(jcid_SqlTypeStrings, jsize_SqlTypeStrings);
         void'(SqlTypeStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

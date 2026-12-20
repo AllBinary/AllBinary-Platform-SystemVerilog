@@ -22,7 +22,7 @@
 // jabstract StoreFrontsEntityInterface update_1
 static longint StoreFrontsEntityInterface__sinit = 0; // jglobal
 static function longint StoreFrontsEntityInterface__clinit();
-    if ((StoreFrontsEntityInterface__sinit != 0)) begin
+    if (StoreFrontsEntityInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontsEntityInterface__sinit = 1;

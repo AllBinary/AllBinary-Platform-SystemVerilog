@@ -28,7 +28,7 @@ static function longint TagStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint TagStrings__clinit();
-    if ((TagStrings__sinit != 0)) begin
+    if (TagStrings__sinit != 0) begin
         return 0;
     end
     TagStrings__sinit = 1;
@@ -38,14 +38,14 @@ static function longint TagStrings__clinit();
 endfunction
 static function longint TagStrings__initFields(longint this_);
     void'(TagStrings__uset_DO_START_TAG(this_, jr_str("doStartTag")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TagStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TagStrings__initFields(this_);
@@ -55,7 +55,7 @@ static function longint TagStrings__new_0();
     begin
         longint this_ = jnew(jcid_TagStrings, jsize_TagStrings);
         void'(TagStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

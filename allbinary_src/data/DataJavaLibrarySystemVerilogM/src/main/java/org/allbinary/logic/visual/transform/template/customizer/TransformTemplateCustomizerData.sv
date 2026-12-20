@@ -27,7 +27,7 @@ static function longint TransformTemplateCustomizerData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint TransformTemplateCustomizerData__clinit();
-    if ((TransformTemplateCustomizerData__sinit != 0)) begin
+    if (TransformTemplateCustomizerData__sinit != 0) begin
         return 0;
     end
     TransformTemplateCustomizerData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint TransformTemplateCustomizerData__initFields(longint this
 endfunction
 static function longint TransformTemplateCustomizerData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformTemplateCustomizerData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint TransformTemplateCustomizerData__new_0();
     begin
         longint this_ = jnew(jcid_TransformTemplateCustomizerData, jsize_TransformTemplateCustomizerData);
         void'(TransformTemplateCustomizerData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

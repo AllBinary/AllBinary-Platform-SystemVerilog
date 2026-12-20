@@ -17,7 +17,7 @@
 // jinterface ValidationComponentInterface extends TransformInterface ValidationInterface
 static longint ValidationComponentInterface__sinit = 0; // jglobal
 static function longint ValidationComponentInterface__clinit();
-    if ((ValidationComponentInterface__sinit != 0)) begin
+    if (ValidationComponentInterface__sinit != 0) begin
         return 0;
     end
     ValidationComponentInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint FilePathData__sset_instance(longint v);
     return v;
 endfunction
 static function longint FilePathData__clinit();
-    if ((FilePathData__sinit != 0)) begin
+    if (FilePathData__sinit != 0) begin
         return 0;
     end
     FilePathData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint FilePathData__clinit();
 endfunction
 static function longint FilePathData__initFields(longint this_);
     void'(FilePathData__uset_SEPARATORCHAR(this_, File__sget_separatorChar()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FilePathData__uset_PATH_START(this_, File__sget_separator()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,11 +54,11 @@ static function longint FilePathData__s_getInstance_0();
 endfunction
 static function longint FilePathData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FilePathData__initFields(this_));
-    if (jt(jb((File__sget_separatorChar() == 92)))) begin
+    if (jt(jb(File__sget_separatorChar() == 92))) begin
         void'(FilePathData__uset_PATH_START(this_, jr_concat(File__sget_separator(), File__sget_separator())));
     end
     return 0;
@@ -68,7 +68,7 @@ static function longint FilePathData__new_0();
     begin
         longint this_ = jnew(jcid_FilePathData, jsize_FilePathData);
         void'(FilePathData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint DemoLimitedCommandTextItemArrayFactory__sset_instance(lo
     return v;
 endfunction
 static function longint DemoLimitedCommandTextItemArrayFactory__clinit();
-    if ((DemoLimitedCommandTextItemArrayFactory__sinit != 0)) begin
+    if (DemoLimitedCommandTextItemArrayFactory__sinit != 0) begin
         return 0;
     end
     DemoLimitedCommandTextItemArrayFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint DemoLimitedCommandTextItemArrayFactory__clinit();
 endfunction
 static function longint DemoLimitedCommandTextItemArrayFactory__initFields(longint this_);
     void'(DemoLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory(this_, CommandTextItemArrayFactory__new_1(LimitCommandsVisitor__new_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint DemoLimitedCommandTextItemArrayFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DemoLimitedCommandTextItemArrayFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint DemoLimitedCommandTextItemArrayFactory__new_0();
     begin
         longint this_ = jnew(jcid_DemoLimitedCommandTextItemArrayFactory, jsize_DemoLimitedCommandTextItemArrayFactory);
         void'(DemoLimitedCommandTextItemArrayFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -27,7 +27,7 @@ static function longint Processor__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint Processor__clinit();
-    if ((Processor__sinit != 0)) begin
+    if (Processor__sinit != 0) begin
         return 0;
     end
     Processor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint Processor__initFields(longint this_);
 endfunction
 static function longint Processor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return Processor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint Processor__new_0();
     begin
         longint this_ = jnew(jcid_Processor, jsize_Processor);
         void'(Processor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

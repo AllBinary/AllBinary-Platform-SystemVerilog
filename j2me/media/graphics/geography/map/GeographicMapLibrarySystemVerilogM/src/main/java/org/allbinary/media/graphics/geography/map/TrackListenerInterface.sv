@@ -18,7 +18,7 @@
 // jabstract TrackListenerInterface finished_1
 static longint TrackListenerInterface__sinit = 0; // jglobal
 static function longint TrackListenerInterface__clinit();
-    if ((TrackListenerInterface__sinit != 0)) begin
+    if (TrackListenerInterface__sinit != 0) begin
         return 0;
     end
     TrackListenerInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass AddValidationView extends BillingAddressView implements ValidationComponentInterface
 static longint AddValidationView__sinit = 0; // jglobal
 static function longint AddValidationView__clinit();
-    if ((AddValidationView__sinit != 0)) begin
+    if (AddValidationView__sinit != 0) begin
         return 0;
     end
     AddValidationView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint AddValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(BillingAddressView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AddValidationView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AddValidationView__new_1(longint p_transformInfoInterfac
     begin
         longint this_ = jnew(jcid_AddValidationView, jsize_AddValidationView);
         void'(AddValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,10 +49,10 @@ static function longint AddValidationView__new_1(longint p_transformInfoInterfac
 endfunction
 static function longint AddValidationView__m_isValid_0(longint this_);
     void'(AddValidationView__uset_streetAddress(this_, StreetAddress__new_1(jm_getRequest_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((jm_isValid_0(AddValidationView__uget_streetAddress(this_)) == 0)))) begin
+    if (jt(jb(jm_isValid_0(AddValidationView__uget_streetAddress(this_)) == 0))) begin
         return 0;
     end
     return 1;
@@ -66,7 +66,7 @@ static function longint AddValidationView__m_toValidationInfoDoc_0(longint this_
     return 0;
     return 0;
 endfunction
-static function longint AddValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint AddValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

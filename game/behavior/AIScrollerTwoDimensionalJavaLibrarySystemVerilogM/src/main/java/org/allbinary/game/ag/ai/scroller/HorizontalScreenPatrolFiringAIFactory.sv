@@ -17,7 +17,7 @@
 // jclass HorizontalScreenPatrolFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 static longint HorizontalScreenPatrolFiringAIFactory__sinit = 0; // jglobal
 static function longint HorizontalScreenPatrolFiringAIFactory__clinit();
-    if ((HorizontalScreenPatrolFiringAIFactory__sinit != 0)) begin
+    if (HorizontalScreenPatrolFiringAIFactory__sinit != 0) begin
         return 0;
     end
     HorizontalScreenPatrolFiringAIFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint HorizontalScreenPatrolFiringAIFactory__initFields(longin
 endfunction
 static function longint HorizontalScreenPatrolFiringAIFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return HorizontalScreenPatrolFiringAIFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint HorizontalScreenPatrolFiringAIFactory__new_0();
     begin
         longint this_ = jnew(jcid_HorizontalScreenPatrolFiringAIFactory, jsize_HorizontalScreenPatrolFiringAIFactory);
         void'(HorizontalScreenPatrolFiringAIFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint HorizontalScreenPatrolFiringAIFactory__m_getInstance_3__pOOO(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
+static function longint HorizontalScreenPatrolFiringAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
     longint l_hashtable = p_hashtable;
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;

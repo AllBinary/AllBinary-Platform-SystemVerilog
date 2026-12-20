@@ -18,7 +18,7 @@
 // jfield BaseImageAnimationFactory animationFactoryImageScaleUtil image animationBehaviorFactory sequenceArray animationFactoryInitializationVisitor scaleProperties
 static longint BaseImageAnimationFactory__sinit = 0; // jglobal
 static function longint BaseImageAnimationFactory__clinit();
-    if ((BaseImageAnimationFactory__sinit != 0)) begin
+    if (BaseImageAnimationFactory__sinit != 0) begin
         return 0;
     end
     BaseImageAnimationFactory__sinit = 1;
@@ -27,11 +27,11 @@ static function longint BaseImageAnimationFactory__clinit();
 endfunction
 static function longint BaseImageAnimationFactory__initFields(longint this_);
     void'(BaseImageAnimationFactory__uset_animationFactoryImageScaleUtil(this_, AnimationFactoryImageScaleUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BaseImageAnimationFactory__uset_scaleProperties(this_, ScaleProperties__sget_instance()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -57,12 +57,12 @@ static function longint BaseImageAnimationFactory__init_7(longint this_, longint
     longint l_dy = p_dy;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BaseImageAnimationFactory__initFields(this_));
     void'(BaseImageAnimationFactory__uset_animationFactoryInitializationVisitor(this_, AnimationFactoryInitializationVisitor__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BaseImageAnimationFactory__uset_image(this_, l_image));
@@ -79,7 +79,7 @@ static function longint BaseImageAnimationFactory__new_7(longint p_image, longin
     begin
         longint this_ = jnew(jcid_BaseImageAnimationFactory, jsize_BaseImageAnimationFactory);
         void'(BaseImageAnimationFactory__init_7(this_, p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -98,12 +98,12 @@ static function longint BaseImageAnimationFactory__m_getSequenceArray_0(longint 
     return BaseImageAnimationFactory__uget_sequenceArray(this_);
     return 0;
 endfunction
-static function longint BaseImageAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     void'(BaseImageAnimationFactory__uset_scaleProperties(this_, l_scaleProperties));
     if (jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this_)))) begin
-        void'(jsetf_scaleWidth(BaseImageAnimationFactory__uget_scaleProperties(this_), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_))))) * jf(jgetf_scaleX(BaseImageAnimationFactory__uget_scaleProperties(this_))))))))));
-        void'(jsetf_scaleHeight(BaseImageAnimationFactory__uget_scaleProperties(this_), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_))))) * jf(jgetf_scaleY(BaseImageAnimationFactory__uget_scaleProperties(this_))))))))));
+        void'(jsetf_scaleWidth(BaseImageAnimationFactory__uget_scaleProperties(this_), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_))))) * jf(jgetf_scaleX(BaseImageAnimationFactory__uget_scaleProperties(this_)))))))));
+        void'(jsetf_scaleHeight(BaseImageAnimationFactory__uget_scaleProperties(this_), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_))))) * jf(jgetf_scaleY(BaseImageAnimationFactory__uget_scaleProperties(this_)))))))));
     end else begin
     end
     return 0;
@@ -118,37 +118,37 @@ static function longint BaseImageAnimationFactory__m_getScalePropertiesP_0(longi
 endfunction
 static function longint BaseImageAnimationFactory__m_toString_0(longint this_);
     longint l_commonSeps = CommonSeps__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_commonLabels = CommonLabels__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_stringBuffer = StringMaker__new_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, Object__m_toString_0(this_)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(BaseImageAnimationFactory__uget_image(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return jm_toString_0(l_stringBuffer);

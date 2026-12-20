@@ -19,7 +19,7 @@
 // jabstract AnimationInterfaceFactoryInterface setInitialScale_1
 static longint AnimationInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint AnimationInterfaceFactoryInterface__clinit();
-    if ((AnimationInterfaceFactoryInterface__sinit != 0)) begin
+    if (AnimationInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     AnimationInterfaceFactoryInterface__sinit = 1;

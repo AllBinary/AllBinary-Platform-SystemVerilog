@@ -18,7 +18,7 @@
 // jfield ScreenRepaintProcessor displayable
 static longint ScreenRepaintProcessor__sinit = 0; // jglobal
 static function longint ScreenRepaintProcessor__clinit();
-    if ((ScreenRepaintProcessor__sinit != 0)) begin
+    if (ScreenRepaintProcessor__sinit != 0) begin
         return 0;
     end
     ScreenRepaintProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ScreenRepaintProcessor__init_1(longint this_, longint p_displayable);
     longint l_displayable = p_displayable;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScreenRepaintProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint ScreenRepaintProcessor__new_1(longint p_displayable);
     begin
         longint this_ = jnew(jcid_ScreenRepaintProcessor, jsize_ScreenRepaintProcessor);
         void'(ScreenRepaintProcessor__init_1(this_, p_displayable));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint ScreenRepaintProcessor__new_1(longint p_displayable);
 endfunction
 static function longint ScreenRepaintProcessor__m_process_0(longint this_);
     void'(ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

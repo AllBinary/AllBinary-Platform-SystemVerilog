@@ -28,7 +28,7 @@ static function longint GraphicsStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint GraphicsStrings__clinit();
-    if ((GraphicsStrings__sinit != 0)) begin
+    if (GraphicsStrings__sinit != 0) begin
         return 0;
     end
     GraphicsStrings__sinit = 1;
@@ -38,42 +38,42 @@ static function longint GraphicsStrings__clinit();
 endfunction
 static function longint GraphicsStrings__initFields(longint this_);
     void'(GraphicsStrings__uset_ANIMATION(this_, jr_str("animation")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_ANGLE(this_, jr_str("angle")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_MOVEMENT_ANGLE(this_, jr_str("movement_angle")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_ROTATION(this_, jr_str("rotation")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_OPACITY(this_, jr_str("opacity")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_HTML(this_, jr_str("HTML")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_WIDTH(this_, jr_str("width")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsStrings__uset_HEIGHT(this_, jr_str("height")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GraphicsStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GraphicsStrings__initFields(this_);
@@ -83,7 +83,7 @@ static function longint GraphicsStrings__new_0();
     begin
         longint this_ = jnew(jcid_GraphicsStrings, jsize_GraphicsStrings);
         void'(GraphicsStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jabstract ArtificialIntelligenceCompositeInterface getArtificialIntelligenceInterface_0
 static longint ArtificialIntelligenceCompositeInterface__sinit = 0; // jglobal
 static function longint ArtificialIntelligenceCompositeInterface__clinit();
-    if ((ArtificialIntelligenceCompositeInterface__sinit != 0)) begin
+    if (ArtificialIntelligenceCompositeInterface__sinit != 0) begin
         return 0;
     end
     ArtificialIntelligenceCompositeInterface__sinit = 1;

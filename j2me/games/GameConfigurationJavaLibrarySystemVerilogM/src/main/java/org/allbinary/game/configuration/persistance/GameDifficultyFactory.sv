@@ -28,7 +28,7 @@ static function longint GameDifficultyFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameDifficultyFactory__clinit();
-    if ((GameDifficultyFactory__sinit != 0)) begin
+    if (GameDifficultyFactory__sinit != 0) begin
         return 0;
     end
     GameDifficultyFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint GameDifficultyFactory__clinit();
 endfunction
 static function longint GameDifficultyFactory__initFields(longint this_);
     void'(GameDifficultyFactory__uset_level(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameDifficultyFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameDifficultyFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint GameDifficultyFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameDifficultyFactory, jsize_GameDifficultyFactory);
         void'(GameDifficultyFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield TransformInfoBasic storeFrontInterface
 static longint TransformInfoBasic__sinit = 0; // jglobal
 static function longint TransformInfoBasic__clinit();
-    if ((TransformInfoBasic__sinit != 0)) begin
+    if (TransformInfoBasic__sinit != 0) begin
         return 0;
     end
     TransformInfoBasic__sinit = 1;
@@ -33,7 +33,7 @@ static function longint TransformInfoBasic__init_3(longint this_, longint p_stor
     longint l_propertiesHashMap = p_propertiesHashMap;
     longint l_pageContext = p_pageContext;
     void'(AbContext__init_2(this_, l_propertiesHashMap, l_pageContext));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoBasic__initFields(this_));
@@ -45,7 +45,7 @@ static function longint TransformInfoBasic__new_3(longint p_storeFrontInterface,
     begin
         longint this_ = jnew(jcid_TransformInfoBasic, jsize_TransformInfoBasic);
         void'(TransformInfoBasic__init_3(this_, p_storeFrontInterface, p_propertiesHashMap, p_pageContext));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,7 +59,7 @@ static function longint TransformInfoBasic__m_log_0(longint this_);
     return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this_));
     return 0;
 endfunction
-static function longint TransformInfoBasic__m_override_1__pO(longint this_, longint p_hashMap);
+static function longint TransformInfoBasic__m_override_1__pO__xHashMap(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     return 0;
 endfunction
@@ -79,7 +79,7 @@ static function longint TransformInfoBasic__m_getObjectConfigInterface_0(longint
     return 0;
     return 0;
 endfunction
-static function longint TransformInfoBasic__m_setObjectConfigInterface_1__pO(longint this_, longint p_transformInfoObjectConfigInterface);
+static function longint TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(longint this_, longint p_transformInfoObjectConfigInterface);
     longint l_transformInfoObjectConfigInterface = p_transformInfoObjectConfigInterface;
     return 0;
 endfunction
@@ -105,7 +105,7 @@ static function longint TransformInfoBasic__m_getDataFile_0(longint this_);
 endfunction
 static function longint TransformInfoBasic__m_getDataDocument_0(longint this_);
     void'(jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -122,7 +122,7 @@ static function longint TransformInfoBasic__m_setObjectFile_1__pS(longint this_,
     longint l_value = p_value;
     return 0;
 endfunction
-static function longint TransformInfoBasic__m_setObject_1__pO(longint this_, longint p_anyType);
+static function longint TransformInfoBasic__m_setObject_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     return 0;
 endfunction

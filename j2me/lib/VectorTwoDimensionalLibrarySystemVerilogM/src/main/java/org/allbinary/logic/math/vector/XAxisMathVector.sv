@@ -17,7 +17,7 @@
 // jclass XAxisMathVector extends MathVector
 static longint XAxisMathVector__sinit = 0; // jglobal
 static function longint XAxisMathVector__clinit();
-    if ((XAxisMathVector__sinit != 0)) begin
+    if (XAxisMathVector__sinit != 0) begin
         return 0;
     end
     XAxisMathVector__sinit = 1;
@@ -31,12 +31,12 @@ static function longint XAxisMathVector__init_2(longint this_, longint p_magnitu
     longint l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
     longint l_direction = p_direction;
     void'(MathVector__init_2(this_, l_magnitudeBasicDecimal, l_direction));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(XAxisMathVector__initFields(this_));
     void'(jm_calculate_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint XAxisMathVector__new_2(longint p_magnitudeBasicDecimal, 
     begin
         longint this_ = jnew(jcid_XAxisMathVector, jsize_XAxisMathVector);
         void'(XAxisMathVector__init_2(this_, p_magnitudeBasicDecimal, p_direction));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,11 +54,11 @@ static function longint XAxisMathVector__new_2(longint p_magnitudeBasicDecimal, 
 endfunction
 static function longint XAxisMathVector__m_calculate_0(longint this_);
     longint l_result = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this_)), jm_getDirection_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(XAxisMathVector__uset_resultBasicDecimal(this_, BasicDecimal__new_1(l_result)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

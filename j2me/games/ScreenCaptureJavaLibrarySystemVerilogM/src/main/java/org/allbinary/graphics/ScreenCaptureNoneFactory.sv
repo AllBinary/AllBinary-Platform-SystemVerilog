@@ -27,7 +27,7 @@ static function longint ScreenCaptureNoneFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ScreenCaptureNoneFactory__clinit();
-    if ((ScreenCaptureNoneFactory__sinit != 0)) begin
+    if (ScreenCaptureNoneFactory__sinit != 0) begin
         return 0;
     end
     ScreenCaptureNoneFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ScreenCaptureNoneFactory__initFields(longint this_);
 endfunction
 static function longint ScreenCaptureNoneFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ScreenCaptureNoneFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ScreenCaptureNoneFactory__new_0();
     begin
         longint this_ = jnew(jcid_ScreenCaptureNoneFactory, jsize_ScreenCaptureNoneFactory);
         void'(ScreenCaptureNoneFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

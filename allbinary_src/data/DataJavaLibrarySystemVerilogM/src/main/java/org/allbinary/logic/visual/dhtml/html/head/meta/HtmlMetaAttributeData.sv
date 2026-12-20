@@ -18,7 +18,7 @@
 // jfield HtmlMetaAttributeData id name
 static longint HtmlMetaAttributeData__sinit = 0; // jglobal
 static function longint HtmlMetaAttributeData__clinit();
-    if ((HtmlMetaAttributeData__sinit != 0)) begin
+    if (HtmlMetaAttributeData__sinit != 0) begin
         return 0;
     end
     HtmlMetaAttributeData__sinit = 1;
@@ -32,7 +32,7 @@ static function longint HtmlMetaAttributeData__init_2(longint this_, longint p_i
     longint l_id = p_id;
     longint l_value = p_value;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetaAttributeData__initFields(this_));
@@ -45,15 +45,15 @@ static function longint HtmlMetaAttributeData__new_2(longint p_id, longint p_val
     begin
         longint this_ = jnew(jcid_HtmlMetaAttributeData, jsize_HtmlMetaAttributeData);
         void'(HtmlMetaAttributeData__init_2(this_, p_id, p_value));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint HtmlMetaAttributeData__m_equals_1__pO(longint this_, longint p_htmlMetaAttributeData);
+static function longint HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData(longint this_, longint p_htmlMetaAttributeData);
     longint l_htmlMetaAttributeData = p_htmlMetaAttributeData;
-    if (jt(jb((jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this_))))) begin
+    if (jt(jb(jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this_)))) begin
         return 1;
     end else begin
         return 0;

@@ -67,7 +67,7 @@ static function longint MouseActionScriptInputData__sset_MOVE_Y(longint v);
     return v;
 endfunction
 static function longint MouseActionScriptInputData__clinit();
-    if ((MouseActionScriptInputData__sinit != 0)) begin
+    if (MouseActionScriptInputData__sinit != 0) begin
         return 0;
     end
     MouseActionScriptInputData__sinit = 1;
@@ -84,7 +84,7 @@ static function longint MouseActionScriptInputData__initFields(longint this_);
 endfunction
 static function longint MouseActionScriptInputData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseActionScriptInputData__initFields(this_));
@@ -95,7 +95,7 @@ static function longint MouseActionScriptInputData__new_0();
     begin
         longint this_ = jnew(jcid_MouseActionScriptInputData, jsize_MouseActionScriptInputData);
         void'(MouseActionScriptInputData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

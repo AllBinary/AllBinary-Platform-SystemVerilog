@@ -27,7 +27,7 @@ static function longint FireworksSound__sset_soundInterface(longint v);
     return v;
 endfunction
 static function longint FireworksSound__clinit();
-    if ((FireworksSound__sinit != 0)) begin
+    if (FireworksSound__sinit != 0) begin
         return 0;
     end
     FireworksSound__sinit = 1;
@@ -40,7 +40,7 @@ static function longint FireworksSound__initFields(longint this_);
 endfunction
 static function longint FireworksSound__init_0(longint this_);
     void'(CompositeSound__init_1(this_, jr_str("resource:/wav/fireworks.wav")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FireworksSound__initFields(this_));
@@ -51,7 +51,7 @@ static function longint FireworksSound__new_0();
     begin
         longint this_ = jnew(jcid_FireworksSound, jsize_FireworksSound);
         void'(FireworksSound__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

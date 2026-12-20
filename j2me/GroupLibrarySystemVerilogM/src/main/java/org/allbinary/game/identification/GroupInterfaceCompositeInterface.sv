@@ -18,7 +18,7 @@
 // jabstract GroupInterfaceCompositeInterface getGroupInterface_0
 static longint GroupInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint GroupInterfaceCompositeInterface__clinit();
-    if ((GroupInterfaceCompositeInterface__sinit != 0)) begin
+    if (GroupInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     GroupInterfaceCompositeInterface__sinit = 1;

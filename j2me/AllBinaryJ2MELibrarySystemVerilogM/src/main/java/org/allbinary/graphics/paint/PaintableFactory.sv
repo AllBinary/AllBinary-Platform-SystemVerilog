@@ -17,7 +17,7 @@
 // jclass PaintableFactory extends Object
 static longint PaintableFactory__sinit = 0; // jglobal
 static function longint PaintableFactory__clinit();
-    if ((PaintableFactory__sinit != 0)) begin
+    if (PaintableFactory__sinit != 0) begin
         return 0;
     end
     PaintableFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint PaintableFactory__initFields(longint this_);
 endfunction
 static function longint PaintableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PaintableFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint PaintableFactory__new_0();
     begin
         longint this_ = jnew(jcid_PaintableFactory, jsize_PaintableFactory);
         void'(PaintableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

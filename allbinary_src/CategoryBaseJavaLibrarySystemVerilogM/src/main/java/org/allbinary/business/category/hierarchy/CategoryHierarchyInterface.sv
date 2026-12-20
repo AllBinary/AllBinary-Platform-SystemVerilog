@@ -24,7 +24,7 @@
 // jabstract CategoryHierarchyInterface setParent_1
 static longint CategoryHierarchyInterface__sinit = 0; // jglobal
 static function longint CategoryHierarchyInterface__clinit();
-    if ((CategoryHierarchyInterface__sinit != 0)) begin
+    if (CategoryHierarchyInterface__sinit != 0) begin
         return 0;
     end
     CategoryHierarchyInterface__sinit = 1;

@@ -19,7 +19,7 @@
 // jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface getOnDemandResources_0
 static longint LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit = 0; // jglobal
 static function longint LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit();
-    if ((LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit != 0)) begin
+    if (LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit != 0) begin
         return 0;
     end
     LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit = 1;

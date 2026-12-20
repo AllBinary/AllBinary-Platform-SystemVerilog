@@ -28,7 +28,7 @@ static function longint EventStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint EventStrings__clinit();
-    if ((EventStrings__sinit != 0)) begin
+    if (EventStrings__sinit != 0) begin
         return 0;
     end
     EventStrings__sinit = 1;
@@ -38,26 +38,26 @@ static function longint EventStrings__clinit();
 endfunction
 static function longint EventStrings__initFields(longint this_);
     void'(EventStrings__uset_PERFORMANCE_MESSAGE(this_, jr_str("Use Custom onEvent Methods for needed optimization")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EventStrings__uset_TOTAL_LISTENERS(this_, jr_str("Total Listeners: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EventStrings__uset_LISTENER_LABEL(this_, jr_str(" Listener: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EventStrings__uset_FIRE_EVENT(this_, jr_str("fireEvent")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint EventStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return EventStrings__initFields(this_);
@@ -67,7 +67,7 @@ static function longint EventStrings__new_0();
     begin
         longint this_ = jnew(jcid_EventStrings, jsize_EventStrings);
         void'(EventStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

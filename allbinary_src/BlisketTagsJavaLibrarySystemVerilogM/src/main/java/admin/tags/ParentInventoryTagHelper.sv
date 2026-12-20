@@ -27,7 +27,7 @@ static function longint ParentInventoryTagHelper__sset_instance(longint v);
     return v;
 endfunction
 static function longint ParentInventoryTagHelper__clinit();
-    if ((ParentInventoryTagHelper__sinit != 0)) begin
+    if (ParentInventoryTagHelper__sinit != 0) begin
         return 0;
     end
     ParentInventoryTagHelper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ParentInventoryTagHelper__initFields(longint this_);
 endfunction
 static function longint ParentInventoryTagHelper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ParentInventoryTagHelper__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ParentInventoryTagHelper__new_0();
     begin
         longint this_ = jnew(jcid_ParentInventoryTagHelper, jsize_ParentInventoryTagHelper);
         void'(ParentInventoryTagHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,41 +61,41 @@ static function longint ParentInventoryTagHelper__s_getInstance_0();
     return ParentInventoryTagHelper__sget_instance();
     return 0;
 endfunction
-static function longint ParentInventoryTagHelper__m_isValid_2__pOO(longint this_, longint p_tagClass, longint p_parentTag);
+static function longint ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag(longint this_, longint p_tagClass, longint p_parentTag);
     longint l_tagClass = p_tagClass;
     longint l_parentTag = p_parentTag;
-    if (jt(jb((l_parentTag == 0)))) begin
+    if (jt(jb(l_parentTag == 0))) begin
         void'(jthrow(Exception__new_1(jr_str("Must have parent tag."))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end else if (jt(jnot((jb(jisa(jclass(l_parentTag), jcid_HelperTag)))))) begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Must have at least a ")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("tags.HelperTag")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str(" as parent")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("and not: ")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_parentTag)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jthrow(Exception__new_1(jm_toString_0(l_stringBuffer))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

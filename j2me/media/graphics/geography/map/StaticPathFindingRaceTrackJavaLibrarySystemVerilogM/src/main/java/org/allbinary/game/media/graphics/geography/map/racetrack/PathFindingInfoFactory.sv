@@ -27,7 +27,7 @@ static function longint PathFindingInfoFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PathFindingInfoFactory__clinit();
-    if ((PathFindingInfoFactory__sinit != 0)) begin
+    if (PathFindingInfoFactory__sinit != 0) begin
         return 0;
     end
     PathFindingInfoFactory__sinit = 1;
@@ -45,7 +45,7 @@ static function longint PathFindingInfoFactory__s_getInstance_0();
 endfunction
 static function longint PathFindingInfoFactory__init_0(longint this_);
     void'(BasePathFindingInfoFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PathFindingInfoFactory__initFields(this_));
@@ -56,34 +56,34 @@ static function longint PathFindingInfoFactory__new_0();
     begin
         longint this_ = jnew(jcid_PathFindingInfoFactory, jsize_PathFindingInfoFactory);
         void'(PathFindingInfoFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(longint this_, longint p_geographicMapInterface, longint p_graphArray);
+static function longint PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(longint this_, longint p_geographicMapInterface, longint p_graphArray);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_graphArray = p_graphArray;
     longint l_commonStrings = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), this_, jgetf_GET_INSTANCE(l_commonStrings)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_pathFindingInfo = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__new_0(), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_init_3__hOOA(this_, l_geographicMapInterface, l_pathFindingInfo, l_graphArray));
-        if ((jexc != 0)) begin
+        void'(jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this_, l_geographicMapInterface, l_pathFindingInfo, l_graphArray));
+        if (jexc != 0) begin
             return 0;
         end
         return l_pathFindingInfo;

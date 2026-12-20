@@ -27,7 +27,7 @@ static function longint LastKeyAIVisitorFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint LastKeyAIVisitorFactory__clinit();
-    if ((LastKeyAIVisitorFactory__sinit != 0)) begin
+    if (LastKeyAIVisitorFactory__sinit != 0) begin
         return 0;
     end
     LastKeyAIVisitorFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint LastKeyAIVisitorFactory__initFields(longint this_);
 endfunction
 static function longint LastKeyAIVisitorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LastKeyAIVisitorFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint LastKeyAIVisitorFactory__new_0();
     begin
         longint this_ = jnew(jcid_LastKeyAIVisitorFactory, jsize_LastKeyAIVisitorFactory);
         void'(LastKeyAIVisitorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield Video data
 static longint Video__sinit = 0; // jglobal
 static function longint Video__clinit();
-    if ((Video__sinit != 0)) begin
+    if (Video__sinit != 0) begin
         return 0;
     end
     Video__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint Video__init_1(longint this_, longint p_data);
     longint l_data = p_data;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Video__initFields(this_));
@@ -43,13 +43,13 @@ static function longint Video__new_1(longint p_data);
     begin
         longint this_ = jnew(jcid_Video, jsize_Video);
         void'(Video__init_1(this_, p_data));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint Video__m_compareTo_1__pO(longint this_, longint p_componentInterface);
+static function longint Video__m_compareTo_1__pO__xHardwareComponentInterface(longint this_, longint p_componentInterface);
     longint l_componentInterface = p_componentInterface;
     return 1;
     return 0;

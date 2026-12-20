@@ -18,7 +18,7 @@
 // jabstract StoreWorkFlowInterface getStoreName_0
 static longint StoreWorkFlowInterface__sinit = 0; // jglobal
 static function longint StoreWorkFlowInterface__clinit();
-    if ((StoreWorkFlowInterface__sinit != 0)) begin
+    if (StoreWorkFlowInterface__sinit != 0) begin
         return 0;
     end
     StoreWorkFlowInterface__sinit = 1;

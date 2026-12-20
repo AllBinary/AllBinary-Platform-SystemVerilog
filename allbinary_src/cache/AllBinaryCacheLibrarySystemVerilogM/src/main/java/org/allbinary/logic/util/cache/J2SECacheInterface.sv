@@ -18,7 +18,7 @@
 // jabstract J2SECacheInterface keySet_0
 static longint J2SECacheInterface__sinit = 0; // jglobal
 static function longint J2SECacheInterface__clinit();
-    if ((J2SECacheInterface__sinit != 0)) begin
+    if (J2SECacheInterface__sinit != 0) begin
         return 0;
     end
     J2SECacheInterface__sinit = 1;

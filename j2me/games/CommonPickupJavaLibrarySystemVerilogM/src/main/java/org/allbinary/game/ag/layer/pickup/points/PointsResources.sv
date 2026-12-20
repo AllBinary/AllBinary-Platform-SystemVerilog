@@ -28,7 +28,7 @@ static function longint PointsResources__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint PointsResources__clinit();
-    if ((PointsResources__sinit != 0)) begin
+    if (PointsResources__sinit != 0) begin
         return 0;
     end
     PointsResources__sinit = 1;
@@ -38,26 +38,26 @@ static function longint PointsResources__clinit();
 endfunction
 static function longint PointsResources__initFields(longint this_);
     void'(PointsResources__uset_RESOURCE(this_, jr_str("points_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointsResources__uset_RESOURCE_2(this_, jr_str("points_2_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointsResources__uset_RESOURCE_3(this_, jr_str("points_3_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointsResources__uset_RESOURCE_4(this_, jr_str("points_4_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PointsResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointsResources__initFields(this_));
@@ -68,7 +68,7 @@ static function longint PointsResources__new_0();
     begin
         longint this_ = jnew(jcid_PointsResources, jsize_PointsResources);
         void'(PointsResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

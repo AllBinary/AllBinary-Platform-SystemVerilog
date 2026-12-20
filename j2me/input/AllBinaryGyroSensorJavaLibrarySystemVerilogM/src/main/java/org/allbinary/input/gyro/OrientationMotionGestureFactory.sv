@@ -28,7 +28,7 @@ static function longint OrientationMotionGestureFactory__sset_instance(longint v
     return v;
 endfunction
 static function longint OrientationMotionGestureFactory__clinit();
-    if ((OrientationMotionGestureFactory__sinit != 0)) begin
+    if (OrientationMotionGestureFactory__sinit != 0) begin
         return 0;
     end
     OrientationMotionGestureFactory__sinit = 1;
@@ -41,9 +41,9 @@ static function longint OrientationMotionGestureFactory__initFields(longint this
 endfunction
 static function longint OrientationMotionGestureFactory__s_getInstance_0();
     void'(OrientationMotionGestureFactory__clinit());
-    if (jt(jb((OrientationMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(OrientationMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(OrientationMotionGestureFactory__sset_instance(OrientationMotionGestureFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -52,37 +52,37 @@ static function longint OrientationMotionGestureFactory__s_getInstance_0();
 endfunction
 static function longint OrientationMotionGestureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OrientationMotionGestureFactory__initFields(this_));
     begin
         longint l_MAX = jgetf_MAX(InputFactory__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(OrientationMotionGestureFactory__uset_LEFT(this_, MotionGestureInput__new_2(ji((l_MAX - 20)), jr_str("Left Orient"))));
-        if ((jexc != 0)) begin
+        void'(OrientationMotionGestureFactory__uset_LEFT(this_, MotionGestureInput__new_2(ji(l_MAX - 20), jr_str("Left Orient"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(OrientationMotionGestureFactory__uset_RIGHT(this_, MotionGestureInput__new_2(ji((l_MAX - 21)), jr_str("Right Orient"))));
-        if ((jexc != 0)) begin
+        void'(OrientationMotionGestureFactory__uset_RIGHT(this_, MotionGestureInput__new_2(ji(l_MAX - 21), jr_str("Right Orient"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(OrientationMotionGestureFactory__uset_UP(this_, MotionGestureInput__new_2(ji((l_MAX - 22)), jr_str("Up Orient"))));
-        if ((jexc != 0)) begin
+        void'(OrientationMotionGestureFactory__uset_UP(this_, MotionGestureInput__new_2(ji(l_MAX - 22), jr_str("Up Orient"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(OrientationMotionGestureFactory__uset_DOWN(this_, MotionGestureInput__new_2(ji((l_MAX - 23)), jr_str("Down Orient"))));
-        if ((jexc != 0)) begin
+        void'(OrientationMotionGestureFactory__uset_DOWN(this_, MotionGestureInput__new_2(ji(l_MAX - 23), jr_str("Down Orient"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(OrientationMotionGestureFactory__uset_ROLL_LEFT(this_, MotionGestureInput__new_2(ji((l_MAX - 24)), jr_str("Roll Left"))));
-        if ((jexc != 0)) begin
+        void'(OrientationMotionGestureFactory__uset_ROLL_LEFT(this_, MotionGestureInput__new_2(ji(l_MAX - 24), jr_str("Roll Left"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(OrientationMotionGestureFactory__uset_ROLL_RIGHT(this_, MotionGestureInput__new_2(ji((l_MAX - 25)), jr_str("Roll Right"))));
-        if ((jexc != 0)) begin
+        void'(OrientationMotionGestureFactory__uset_ROLL_RIGHT(this_, MotionGestureInput__new_2(ji(l_MAX - 25), jr_str("Roll Right"))));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -93,7 +93,7 @@ static function longint OrientationMotionGestureFactory__new_0();
     begin
         longint this_ = jnew(jcid_OrientationMotionGestureFactory, jsize_OrientationMotionGestureFactory);
         void'(OrientationMotionGestureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

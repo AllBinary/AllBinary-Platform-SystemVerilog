@@ -17,7 +17,7 @@
 // jclass GameFeatureCanvas extends Canvas
 static longint GameFeatureCanvas__sinit = 0; // jglobal
 static function longint GameFeatureCanvas__clinit();
-    if ((GameFeatureCanvas__sinit != 0)) begin
+    if (GameFeatureCanvas__sinit != 0) begin
         return 0;
     end
     GameFeatureCanvas__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GameFeatureCanvas__initFields(longint this_);
 endfunction
 static function longint GameFeatureCanvas__init_0(longint this_);
     void'(Canvas__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameFeatureCanvas__initFields(this_));
@@ -40,13 +40,13 @@ static function longint GameFeatureCanvas__new_0();
     begin
         longint this_ = jnew(jcid_GameFeatureCanvas, jsize_GameFeatureCanvas);
         void'(GameFeatureCanvas__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint GameFeatureCanvas__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint GameFeatureCanvas__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

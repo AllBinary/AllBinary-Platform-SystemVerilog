@@ -18,7 +18,7 @@
 // jfield TransformInfoProperties name label description objectFileName objectConfigFileName templateFileName
 static longint TransformInfoProperties__sinit = 0; // jglobal
 static function longint TransformInfoProperties__clinit();
-    if ((TransformInfoProperties__sinit != 0)) begin
+    if (TransformInfoProperties__sinit != 0) begin
         return 0;
     end
     TransformInfoProperties__sinit = 1;
@@ -36,7 +36,7 @@ static function longint TransformInfoProperties__init_6(longint this_, longint p
     longint l_objectConfigFileName = p_objectConfigFileName;
     longint l_templateFileName = p_templateFileName;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoProperties__initFields(this_));
@@ -53,7 +53,7 @@ static function longint TransformInfoProperties__new_6(longint p_name, longint p
     begin
         longint this_ = jnew(jcid_TransformInfoProperties, jsize_TransformInfoProperties);
         void'(TransformInfoProperties__init_6(this_, p_name, p_label, p_description, p_objectFileName, p_objectConfigFileName, p_templateFileName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -14,7 +14,7 @@ static function longint OpenGLStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLStrings__clinit();
-    if ((OpenGLStrings__sinit != 0)) begin
+    if (OpenGLStrings__sinit != 0) begin
         return 0;
     end
     OpenGLStrings__sinit = 1;
@@ -24,18 +24,18 @@ static function longint OpenGLStrings__clinit();
 endfunction
 static function longint OpenGLStrings__initFields(longint this_);
     void'(OpenGLStrings__uset_GL_ERROR_LABEL(this_, jr_str("GLError: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLStrings__uset_SET(this_, jr_str("set(GL10)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OpenGLStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLStrings__initFields(this_);
@@ -45,7 +45,7 @@ static function longint OpenGLStrings__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLStrings, jsize_OpenGLStrings);
         void'(OpenGLStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

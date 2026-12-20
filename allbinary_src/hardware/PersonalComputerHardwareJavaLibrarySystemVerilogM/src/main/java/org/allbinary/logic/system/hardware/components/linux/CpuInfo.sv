@@ -198,7 +198,7 @@ static function longint CpuInfo__sset_BOGOMIPS(longint v);
     return v;
 endfunction
 static function longint CpuInfo__clinit();
-    if ((CpuInfo__sinit != 0)) begin
+    if (CpuInfo__sinit != 0) begin
         return 0;
     end
     CpuInfo__sinit = 1;
@@ -229,7 +229,7 @@ endfunction
 static function longint CpuInfo__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CpuInfo__initFields(this_));
@@ -241,7 +241,7 @@ static function longint CpuInfo__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_CpuInfo, jsize_CpuInfo);
         void'(CpuInfo__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

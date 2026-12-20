@@ -27,7 +27,7 @@ static function longint BaseViewWrapper__sset_NULL_VIEW_WRAPPER(longint v);
     return v;
 endfunction
 static function longint BaseViewWrapper__clinit();
-    if ((BaseViewWrapper__sinit != 0)) begin
+    if (BaseViewWrapper__sinit != 0) begin
         return 0;
     end
     BaseViewWrapper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint BaseViewWrapper__initFields(longint this_);
 endfunction
 static function longint BaseViewWrapper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BaseViewWrapper__initFields(this_);
@@ -50,7 +50,7 @@ static function longint BaseViewWrapper__new_0();
     begin
         longint this_ = jnew(jcid_BaseViewWrapper, jsize_BaseViewWrapper);
         void'(BaseViewWrapper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

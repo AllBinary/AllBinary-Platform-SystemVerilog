@@ -17,7 +17,7 @@
 // jclass ComboSequenceAI extends SequenceAI
 static longint ComboSequenceAI__sinit = 0; // jglobal
 static function longint ComboSequenceAI__clinit();
-    if ((ComboSequenceAI__sinit != 0)) begin
+    if (ComboSequenceAI__sinit != 0) begin
         return 0;
     end
     ComboSequenceAI__sinit = 1;
@@ -32,7 +32,7 @@ static function longint ComboSequenceAI__init_3(longint this_, longint p_artific
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;
     void'(SequenceAI__init_3(this_, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComboSequenceAI__initFields(this_));
@@ -43,42 +43,42 @@ static function longint ComboSequenceAI__new_3(longint p_artificialIntelligenceI
     begin
         longint this_ = jnew(jcid_ComboSequenceAI, jsize_ComboSequenceAI);
         void'(ComboSequenceAI__init_3(this_, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ComboSequenceAI__m_processAI_1__pO(longint this_, longint p_allBinaryLayerManager);
+static function longint ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(longint this_, longint p_allBinaryLayerManager);
     longint l_allBinaryLayerManager = p_allBinaryLayerManager;
     longint l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_size = jr_alen(l_artificialIntelligenceInterfaceArray);
         begin
             longint l_index = 0;
-            bit jfirst_N70244 = 1'b1;
+            bit jfirst_N70259 = 1'b1;
             while (1) begin
-                if ((!jfirst_N70244)) begin
-                    l_index = ji((l_index + 1));
+                if (!jfirst_N70259) begin
+                    l_index = ji(l_index + 1);
                 end
-                jfirst_N70244 = 1'b0;
-                if ((!jt(jb((l_index < l_size))))) begin
+                jfirst_N70259 = 1'b0;
+                if (!jt(jb(l_index < l_size))) begin
                     break;
                 end
                 void'(jm_setIndex_1__hI(this_, l_index));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                void'(SequenceAI__m_processAI_1__hO(this_, l_allBinaryLayerManager));
-                if ((jexc != 0)) begin
+                void'(SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager));
+                if (jexc != 0) begin
                     break;
                 end
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

@@ -17,7 +17,7 @@
 // jclass MotionGestureReceiveInterfaceFactory extends Object
 static longint MotionGestureReceiveInterfaceFactory__sinit = 0; // jglobal
 static function longint MotionGestureReceiveInterfaceFactory__clinit();
-    if ((MotionGestureReceiveInterfaceFactory__sinit != 0)) begin
+    if (MotionGestureReceiveInterfaceFactory__sinit != 0) begin
         return 0;
     end
     MotionGestureReceiveInterfaceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MotionGestureReceiveInterfaceFactory__initFields(longint
 endfunction
 static function longint MotionGestureReceiveInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MotionGestureReceiveInterfaceFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint MotionGestureReceiveInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_MotionGestureReceiveInterfaceFactory, jsize_MotionGestureReceiveInterfaceFactory);
         void'(MotionGestureReceiveInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ static function longint MotionGestureReceiveInterfaceFactory__s_getInstance_0();
     void'(MotionGestureReceiveInterfaceFactory__clinit());
     begin
         longint l_configuration = MotionGestureConfigurationFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration)))) begin

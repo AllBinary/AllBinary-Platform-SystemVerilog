@@ -18,7 +18,7 @@
 // jabstract UserFactoryInterface getInstance_1
 static longint UserFactoryInterface__sinit = 0; // jglobal
 static function longint UserFactoryInterface__clinit();
-    if ((UserFactoryInterface__sinit != 0)) begin
+    if (UserFactoryInterface__sinit != 0) begin
         return 0;
     end
     UserFactoryInterface__sinit = 1;

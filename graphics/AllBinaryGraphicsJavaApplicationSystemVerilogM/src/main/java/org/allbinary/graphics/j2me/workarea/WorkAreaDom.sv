@@ -48,7 +48,7 @@ static function longint WorkAreaDom__sset_FRAMES(longint v);
     return v;
 endfunction
 static function longint WorkAreaDom__clinit();
-    if ((WorkAreaDom__sinit != 0)) begin
+    if (WorkAreaDom__sinit != 0) begin
         return 0;
     end
     WorkAreaDom__sinit = 1;
@@ -64,54 +64,54 @@ endfunction
 static function longint WorkAreaDom__init_1(longint this_, longint p_document);
     longint l_document = p_document;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WorkAreaDom__initFields(this_));
     begin
         longint l_workAreaNodeList = jm_getElementsByTagName_1__hS(l_document, WorkAreaDom__uget_WORKAREA(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_workAreaNodeList != 0)))) begin
+        if (jt(jb(l_workAreaNodeList != 0))) begin
             longint l_numberOfworkAreas = jm_getLength_0(l_workAreaNodeList);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((l_numberOfworkAreas == 1)))) begin
+            if (jt(jb(l_numberOfworkAreas == 1))) begin
                 longint l_numberOfNodes = jm_getLength_0(l_workAreaNodeList);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_nameNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), WorkAreaDom__uget_NAME(this_), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
                         longint l_nameTextNode = jm_getFirstChild_0(l_nameNode);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
                         void'(WorkAreaDom__uset_name(this_, jm_getNodeValue_0(l_nameTextNode)));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
                     end
                 end
             end else begin
                 void'(jthrow(Exception__new_1(jr_concat(jr_str("Wrong Number of WorkAreas: "), jr_strOfLong(l_numberOfworkAreas)))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
             void'(WorkAreaDom__uset_canvasNodeList(this_, jm_getChildrenWithoutTextNodes_2__hSU(DomHelper__s_getInstance_0(), WorkAreaDom__sget_FRAMES(), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             void'(jthrow(Exception__new_1(jr_str("workArea Node Not Found"))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -123,7 +123,7 @@ static function longint WorkAreaDom__new_1(longint p_document);
     begin
         longint this_ = jnew(jcid_WorkAreaDom, jsize_WorkAreaDom);
         void'(WorkAreaDom__init_1(this_, p_document));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

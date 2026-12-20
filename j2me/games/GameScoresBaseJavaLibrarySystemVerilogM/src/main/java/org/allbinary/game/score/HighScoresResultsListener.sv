@@ -18,7 +18,7 @@
 // jabstract HighScoresResultsListener setHighScoresArray_1
 static longint HighScoresResultsListener__sinit = 0; // jglobal
 static function longint HighScoresResultsListener__clinit();
-    if ((HighScoresResultsListener__sinit != 0)) begin
+    if (HighScoresResultsListener__sinit != 0) begin
         return 0;
     end
     HighScoresResultsListener__sinit = 1;

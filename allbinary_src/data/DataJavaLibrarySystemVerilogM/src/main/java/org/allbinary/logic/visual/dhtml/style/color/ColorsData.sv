@@ -28,7 +28,7 @@ static function longint ColorsData__sset_instance(longint v);
     return v;
 endfunction
 static function longint ColorsData__clinit();
-    if ((ColorsData__sinit != 0)) begin
+    if (ColorsData__sinit != 0) begin
         return 0;
     end
     ColorsData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint ColorsData__clinit();
 endfunction
 static function longint ColorsData__initFields(longint this_);
     void'(ColorsData__uset_NAME(this_, jr_str("COLORS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint ColorsData__s_getInstance_0();
 endfunction
 static function longint ColorsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorsData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint ColorsData__new_0();
     begin
         longint this_ = jnew(jcid_ColorsData, jsize_ColorsData);
         void'(ColorsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

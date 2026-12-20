@@ -28,7 +28,7 @@ static function longint DistanceUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint DistanceUtil__clinit();
-    if ((DistanceUtil__sinit != 0)) begin
+    if (DistanceUtil__sinit != 0) begin
         return 0;
     end
     DistanceUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint DistanceUtil__clinit();
 endfunction
 static function longint DistanceUtil__initFields(longint this_);
     void'(DistanceUtil__uset_mathUtil(this_, MathUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint DistanceUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DistanceUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint DistanceUtil__new_0();
     begin
         longint this_ = jnew(jcid_DistanceUtil, jsize_DistanceUtil);
         void'(DistanceUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,9 +71,9 @@ static function longint DistanceUtil__m_getDistance_4__pIIII(longint this_, long
     longint l_y1 = p_y1;
     longint l_x2 = p_x2;
     longint l_y2 = p_y2;
-    longint l_dx = ji((l_x1 - l_x2));
-    longint l_dy = ji((l_y1 - l_y2));
-    return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this_), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))));
+    longint l_dx = ji(l_x1 - l_x2);
+    longint l_dy = ji(l_y1 - l_y2);
+    return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this_), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
     return 0;
 endfunction
 

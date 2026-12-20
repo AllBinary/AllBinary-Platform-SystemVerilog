@@ -77,7 +77,7 @@ static function longint AbSqlData__sset_MAXBLOB(longint v);
     return v;
 endfunction
 static function longint AbSqlData__clinit();
-    if ((AbSqlData__sinit != 0)) begin
+    if (AbSqlData__sinit != 0) begin
         return 0;
     end
     AbSqlData__sinit = 1;
@@ -95,7 +95,7 @@ static function longint AbSqlData__initFields(longint this_);
 endfunction
 static function longint AbSqlData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbSqlData__initFields(this_));
@@ -106,7 +106,7 @@ static function longint AbSqlData__new_0();
     begin
         longint this_ = jnew(jcid_AbSqlData, jsize_AbSqlData);
         void'(AbSqlData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

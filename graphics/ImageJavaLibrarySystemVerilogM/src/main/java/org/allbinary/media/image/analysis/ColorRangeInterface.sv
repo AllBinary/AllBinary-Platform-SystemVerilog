@@ -30,7 +30,7 @@
 // jabstract ColorRangeInterface isInRange_1
 static longint ColorRangeInterface__sinit = 0; // jglobal
 static function longint ColorRangeInterface__clinit();
-    if ((ColorRangeInterface__sinit != 0)) begin
+    if (ColorRangeInterface__sinit != 0) begin
         return 0;
     end
     ColorRangeInterface__sinit = 1;

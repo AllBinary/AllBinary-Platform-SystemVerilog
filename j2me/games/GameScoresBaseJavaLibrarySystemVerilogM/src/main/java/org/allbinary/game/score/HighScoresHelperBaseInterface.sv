@@ -20,7 +20,7 @@
 // jabstract HighScoresHelperBaseInterface getSelectedHighScores_0
 static longint HighScoresHelperBaseInterface__sinit = 0; // jglobal
 static function longint HighScoresHelperBaseInterface__clinit();
-    if ((HighScoresHelperBaseInterface__sinit != 0)) begin
+    if (HighScoresHelperBaseInterface__sinit != 0) begin
         return 0;
     end
     HighScoresHelperBaseInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint InputFeatureFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint InputFeatureFactory__clinit();
-    if ((InputFeatureFactory__sinit != 0)) begin
+    if (InputFeatureFactory__sinit != 0) begin
         return 0;
     end
     InputFeatureFactory__sinit = 1;
@@ -38,23 +38,23 @@ static function longint InputFeatureFactory__clinit();
 endfunction
 static function longint InputFeatureFactory__initFields(longint this_);
     void'(InputFeatureFactory__uset_REMOVE_DUPLICATE_KEY_PRESSES(this_, InputFeature__new_1(jr_str("Remove Duplicate Key Presses"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFeatureFactory__uset_INPUT_MAPPING(this_, InputFeature__new_1(jr_str("Input Mapping"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFeatureFactory__uset_MULTI_KEY_PRESS(this_, InputFeature__new_1(jr_str("Multi Key Press"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFeatureFactory__uset_SINGLE_KEY_REPEAT_PRESS(this_, InputFeature__new_1(jr_str("Single Key Repeat Press"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFeatureFactory__uset_SINGLE_KEY_PRESS(this_, InputFeature__new_1(jr_str("Single Key Press"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -66,7 +66,7 @@ static function longint InputFeatureFactory__s_getInstance_0();
 endfunction
 static function longint InputFeatureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFeatureFactory__initFields(this_));
@@ -77,7 +77,7 @@ static function longint InputFeatureFactory__new_0();
     begin
         longint this_ = jnew(jcid_InputFeatureFactory, jsize_InputFeatureFactory);
         void'(InputFeatureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -85,10 +85,10 @@ static function longint InputFeatureFactory__new_0();
 endfunction
 static function longint InputFeatureFactory__m_isSingleKeyProcessing_0(longint this_);
     longint l_features = Features__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this_))) || jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this_))))))) begin
+    if (jt(jb(jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this_))) || jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this_)))))) begin
         return 1;
     end else begin
         return 0;

@@ -28,7 +28,7 @@ static function longint OpenGLESGraphicsCompositeFactory__sset_instance(longint 
     return v;
 endfunction
 static function longint OpenGLESGraphicsCompositeFactory__clinit();
-    if ((OpenGLESGraphicsCompositeFactory__sinit != 0)) begin
+    if (OpenGLESGraphicsCompositeFactory__sinit != 0) begin
         return 0;
     end
     OpenGLESGraphicsCompositeFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint OpenGLESGraphicsCompositeFactory__clinit();
 endfunction
 static function longint OpenGLESGraphicsCompositeFactory__initFields(longint this_);
     void'(OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this_, OpenGLESGraphicsFactory__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OpenGLESGraphicsCompositeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLESGraphicsCompositeFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint OpenGLESGraphicsCompositeFactory__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLESGraphicsCompositeFactory, jsize_OpenGLESGraphicsCompositeFactory);
         void'(OpenGLESGraphicsCompositeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint OpenGLESGraphicsCompositeFactory__s_getInstance_0();
     return OpenGLESGraphicsCompositeFactory__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLESGraphicsCompositeFactory__m_set_1__pO(longint this_, longint p_openGLESGraphicsFactory);
+static function longint OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(longint this_, longint p_openGLESGraphicsFactory);
     longint l_openGLESGraphicsFactory = p_openGLESGraphicsFactory;
     void'(OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this_, l_openGLESGraphicsFactory));
     return 0;

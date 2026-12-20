@@ -18,7 +18,7 @@
 // jabstract DirectionalCompositeInterface getDirectionalInterface_0
 static longint DirectionalCompositeInterface__sinit = 0; // jglobal
 static function longint DirectionalCompositeInterface__clinit();
-    if ((DirectionalCompositeInterface__sinit != 0)) begin
+    if (DirectionalCompositeInterface__sinit != 0) begin
         return 0;
     end
     DirectionalCompositeInterface__sinit = 1;

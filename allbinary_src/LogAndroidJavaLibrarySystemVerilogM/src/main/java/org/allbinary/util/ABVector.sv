@@ -17,7 +17,7 @@
 // jclass ABVector extends Vector
 static longint ABVector__sinit = 0; // jglobal
 static function longint ABVector__clinit();
-    if ((ABVector__sinit != 0)) begin
+    if (ABVector__sinit != 0) begin
         return 0;
     end
     ABVector__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ABVector__initFields(longint this_);
 endfunction
 static function longint ABVector__init_0(longint this_);
     void'(Vector__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABVector__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ABVector__new_0();
     begin
         longint this_ = jnew(jcid_ABVector, jsize_ABVector);
         void'(ABVector__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

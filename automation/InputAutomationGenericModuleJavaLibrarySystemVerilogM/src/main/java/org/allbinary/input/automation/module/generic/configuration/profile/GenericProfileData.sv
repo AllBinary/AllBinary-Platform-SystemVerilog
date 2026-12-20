@@ -27,7 +27,7 @@ static function longint GenericProfileData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint GenericProfileData__clinit();
-    if ((GenericProfileData__sinit != 0)) begin
+    if (GenericProfileData__sinit != 0) begin
         return 0;
     end
     GenericProfileData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GenericProfileData__initFields(longint this_);
 endfunction
 static function longint GenericProfileData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericProfileData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GenericProfileData__new_0();
     begin
         longint this_ = jnew(jcid_GenericProfileData, jsize_GenericProfileData);
         void'(GenericProfileData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -27,7 +27,7 @@ static function longint GroupData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint GroupData__clinit();
-    if ((GroupData__sinit != 0)) begin
+    if (GroupData__sinit != 0) begin
         return 0;
     end
     GroupData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GroupData__initFields(longint this_);
 endfunction
 static function longint GroupData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GroupData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GroupData__new_0();
     begin
         longint this_ = jnew(jcid_GroupData, jsize_GroupData);
         void'(GroupData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

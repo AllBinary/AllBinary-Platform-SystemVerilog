@@ -18,7 +18,7 @@
 // jabstract PaymentGatewayInterfaceFactoryInterface getInstance_1
 static longint PaymentGatewayInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint PaymentGatewayInterfaceFactoryInterface__clinit();
-    if ((PaymentGatewayInterfaceFactoryInterface__sinit != 0)) begin
+    if (PaymentGatewayInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     PaymentGatewayInterfaceFactoryInterface__sinit = 1;

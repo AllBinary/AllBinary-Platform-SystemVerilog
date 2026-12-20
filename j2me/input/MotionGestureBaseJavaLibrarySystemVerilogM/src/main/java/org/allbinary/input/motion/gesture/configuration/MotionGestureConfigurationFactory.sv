@@ -27,7 +27,7 @@ static function longint MotionGestureConfigurationFactory__sset_config(longint v
     return v;
 endfunction
 static function longint MotionGestureConfigurationFactory__clinit();
-    if ((MotionGestureConfigurationFactory__sinit != 0)) begin
+    if (MotionGestureConfigurationFactory__sinit != 0) begin
         return 0;
     end
     MotionGestureConfigurationFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MotionGestureConfigurationFactory__initFields(longint th
 endfunction
 static function longint MotionGestureConfigurationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionGestureConfigurationFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint MotionGestureConfigurationFactory__new_0();
     begin
         longint this_ = jnew(jcid_MotionGestureConfigurationFactory, jsize_MotionGestureConfigurationFactory);
         void'(MotionGestureConfigurationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass UsernameValidator extends TextFieldItemValidator
 static longint UsernameValidator__sinit = 0; // jglobal
 static function longint UsernameValidator__clinit();
-    if ((UsernameValidator__sinit != 0)) begin
+    if (UsernameValidator__sinit != 0) begin
         return 0;
     end
     UsernameValidator__sinit = 1;
@@ -33,7 +33,7 @@ static function longint UsernameValidator__init_4(longint this_, longint p_textF
     longint l_max = p_max;
     longint l_allowOnEmpty = p_allowOnEmpty;
     void'(TextFieldItemValidator__init_4(this_, l_textFieldItem, l_min, l_max, l_allowOnEmpty));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UsernameValidator__initFields(this_));
@@ -44,7 +44,7 @@ static function longint UsernameValidator__new_4(longint p_textFieldItem, longin
     begin
         longint this_ = jnew(jcid_UsernameValidator, jsize_UsernameValidator);
         void'(UsernameValidator__init_4(this_, p_textFieldItem, p_min, p_max, p_allowOnEmpty));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -19,7 +19,7 @@
 // jabstract GameInputInterface initInputProcessors_0
 static longint GameInputInterface__sinit = 0; // jglobal
 static function longint GameInputInterface__clinit();
-    if ((GameInputInterface__sinit != 0)) begin
+    if (GameInputInterface__sinit != 0) begin
         return 0;
     end
     GameInputInterface__sinit = 1;

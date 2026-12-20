@@ -17,7 +17,7 @@
 // jclass SolarisOS extends GenericOperatingSystem
 static longint SolarisOS__sinit = 0; // jglobal
 static function longint SolarisOS__clinit();
-    if ((SolarisOS__sinit != 0)) begin
+    if (SolarisOS__sinit != 0) begin
         return 0;
     end
     SolarisOS__sinit = 1;
@@ -29,7 +29,7 @@ static function longint SolarisOS__initFields(longint this_);
 endfunction
 static function longint SolarisOS__init_0(longint this_);
     void'(GenericOperatingSystem__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SolarisOS__initFields(this_));
@@ -41,7 +41,7 @@ static function longint SolarisOS__new_0();
     begin
         longint this_ = jnew(jcid_SolarisOS, jsize_SolarisOS);
         void'(SolarisOS__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

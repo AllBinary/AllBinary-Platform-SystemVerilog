@@ -27,7 +27,7 @@ static function longint RollRightOrientationInputToGameKeyEventAction__sset_inst
     return v;
 endfunction
 static function longint RollRightOrientationInputToGameKeyEventAction__clinit();
-    if ((RollRightOrientationInputToGameKeyEventAction__sinit != 0)) begin
+    if (RollRightOrientationInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     RollRightOrientationInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint RollRightOrientationInputToGameKeyEventAction__initField
 endfunction
 static function longint RollRightOrientationInputToGameKeyEventAction__s_getInstance_0();
     void'(RollRightOrientationInputToGameKeyEventAction__clinit());
-    if (jt(jb((RollRightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(RollRightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(RollRightOrientationInputToGameKeyEventAction__sset_instance(RollRightOrientationInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint RollRightOrientationInputToGameKeyEventAction__s_getInst
 endfunction
 static function longint RollRightOrientationInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Roll Right Action"), jgetf_ROLL_RIGHT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RollRightOrientationInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint RollRightOrientationInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_RollRightOrientationInputToGameKeyEventAction, jsize_RollRightOrientationInputToGameKeyEventAction);
         void'(RollRightOrientationInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

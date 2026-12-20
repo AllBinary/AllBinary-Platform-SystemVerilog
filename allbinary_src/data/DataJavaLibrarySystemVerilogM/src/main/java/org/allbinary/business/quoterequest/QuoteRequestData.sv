@@ -28,7 +28,7 @@ static function longint QuoteRequestData__sset_instance(longint v);
     return v;
 endfunction
 static function longint QuoteRequestData__clinit();
-    if ((QuoteRequestData__sinit != 0)) begin
+    if (QuoteRequestData__sinit != 0) begin
         return 0;
     end
     QuoteRequestData__sinit = 1;
@@ -38,27 +38,27 @@ static function longint QuoteRequestData__clinit();
 endfunction
 static function longint QuoteRequestData__initFields(longint this_);
     void'(QuoteRequestData__uset_ID(this_, jr_str("QUOTEREQUEST_ID")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteRequestData__uset_PROJECT_INFO(this_, jr_str("QUOTEREQUEST_PROJECT_INFO")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteRequestData__uset_CUSTOMER_COMMENTS(this_, jr_str("QUOTEREQUEST_CUSTOMER_COMMENTS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteRequestData__uset_BUDGET(this_, jr_str("QUOTEREQUEST_BUDGET")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteRequestData__uset_TIMEFRAME(this_, jr_str("QUOTEREQUEST_TIMEFRAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteRequestData__uset_COMMENTS(this_, jr_str("QUOTEREQUEST_COMMENTS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint QuoteRequestData__s_getInstance_0();
 endfunction
 static function longint QuoteRequestData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(QuoteRequestData__initFields(this_));
@@ -81,7 +81,7 @@ static function longint QuoteRequestData__new_0();
     begin
         longint this_ = jnew(jcid_QuoteRequestData, jsize_QuoteRequestData);
         void'(QuoteRequestData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

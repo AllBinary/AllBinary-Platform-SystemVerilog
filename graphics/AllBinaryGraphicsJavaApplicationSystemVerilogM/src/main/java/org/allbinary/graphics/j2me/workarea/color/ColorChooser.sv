@@ -18,7 +18,7 @@
 // jfield ColorChooser jColorChooser1
 static longint ColorChooser__sinit = 0; // jglobal
 static function longint ColorChooser__clinit();
-    if ((ColorChooser__sinit != 0)) begin
+    if (ColorChooser__sinit != 0) begin
         return 0;
     end
     ColorChooser__sinit = 1;
@@ -30,12 +30,12 @@ static function longint ColorChooser__initFields(longint this_);
 endfunction
 static function longint ColorChooser__init_0(longint this_);
     void'(JPanel__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorChooser__initFields(this_));
     void'(jm_initComponents_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -45,7 +45,7 @@ static function longint ColorChooser__new_0();
     begin
         longint this_ = jnew(jcid_ColorChooser, jsize_ColorChooser);
         void'(ColorChooser__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,15 +53,15 @@ static function longint ColorChooser__new_0();
 endfunction
 static function longint ColorChooser__m_initComponents_0(longint this_);
     void'(ColorChooser__uset_jColorChooser1(this_, JColorChooser__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(ColorChooser__u_setLayout_1__hO(this_, BorderLayout__new_0()));
-    if ((jexc != 0)) begin
+    void'(ColorChooser__u_setLayout_1__hO__xBorderLayout(this_, BorderLayout__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorChooser__u_add_2__hOU(this_, ColorChooser__uget_jColorChooser1(this_), BorderLayout__sget_CENTER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

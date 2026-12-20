@@ -17,7 +17,7 @@
 // jclass ImageArrayRotationAnimationCacheable extends AdjustedImageArrayRotationAnimation implements CacheableInterface
 static longint ImageArrayRotationAnimationCacheable__sinit = 0; // jglobal
 static function longint ImageArrayRotationAnimationCacheable__clinit();
-    if ((ImageArrayRotationAnimationCacheable__sinit != 0)) begin
+    if (ImageArrayRotationAnimationCacheable__sinit != 0) begin
         return 0;
     end
     ImageArrayRotationAnimationCacheable__sinit = 1;
@@ -31,7 +31,7 @@ static function longint ImageArrayRotationAnimationCacheable__init_2(longint thi
     longint l_anyType = p_anyType;
     longint l_animationBehavior = p_animationBehavior;
     void'(AdjustedImageArrayRotationAnimation__init_6(this_, jm_getImageArray_0((l_anyType)), jm_getAngleInfoP_0((l_anyType)), jm_getTotalAngle_0((l_anyType)), jm_getDx_0((l_anyType)), jm_getDy_0((l_anyType)), l_animationBehavior));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageArrayRotationAnimationCacheable__initFields(this_));
@@ -42,7 +42,7 @@ static function longint ImageArrayRotationAnimationCacheable__new_2(longint p_an
     begin
         longint this_ = jnew(jcid_ImageArrayRotationAnimationCacheable, jsize_ImageArrayRotationAnimationCacheable);
         void'(ImageArrayRotationAnimationCacheable__init_2(this_, p_anyType, p_animationBehavior));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

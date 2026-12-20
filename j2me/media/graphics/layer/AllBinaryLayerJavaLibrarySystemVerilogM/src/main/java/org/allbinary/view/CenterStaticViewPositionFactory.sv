@@ -17,7 +17,7 @@
 // jclass CenterStaticViewPositionFactory extends Object
 static longint CenterStaticViewPositionFactory__sinit = 0; // jglobal
 static function longint CenterStaticViewPositionFactory__clinit();
-    if ((CenterStaticViewPositionFactory__sinit != 0)) begin
+    if (CenterStaticViewPositionFactory__sinit != 0) begin
         return 0;
     end
     CenterStaticViewPositionFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CenterStaticViewPositionFactory__initFields(longint this
 endfunction
 static function longint CenterStaticViewPositionFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CenterStaticViewPositionFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint CenterStaticViewPositionFactory__new_0();
     begin
         longint this_ = jnew(jcid_CenterStaticViewPositionFactory, jsize_CenterStaticViewPositionFactory);
         void'(CenterStaticViewPositionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ endfunction
 static function longint CenterStaticViewPositionFactory__m_getInstance_1__pI(longint this_, longint p_z);
     longint l_z = p_z;
     longint l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return StaticViewPosition__new_3((jishr(jm_getLastWidth_0(l_displayInfoSingleton), 1)), (jishr(jm_getLastHeight_0(l_displayInfoSingleton), 1)), l_z);

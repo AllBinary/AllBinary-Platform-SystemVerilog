@@ -28,7 +28,7 @@ static function longint HtmlMetasData__sset_instance(longint v);
     return v;
 endfunction
 static function longint HtmlMetasData__clinit();
-    if ((HtmlMetasData__sinit != 0)) begin
+    if (HtmlMetasData__sinit != 0) begin
         return 0;
     end
     HtmlMetasData__sinit = 1;
@@ -38,14 +38,14 @@ static function longint HtmlMetasData__clinit();
 endfunction
 static function longint HtmlMetasData__initFields(longint this_);
     void'(HtmlMetasData__uset_NAME(this_, jr_str("HTMLMETAS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint HtmlMetasData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetasData__initFields(this_));
@@ -56,7 +56,7 @@ static function longint HtmlMetasData__new_0();
     begin
         longint this_ = jnew(jcid_HtmlMetasData, jsize_HtmlMetasData);
         void'(HtmlMetasData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

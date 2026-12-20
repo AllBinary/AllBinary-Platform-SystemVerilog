@@ -27,7 +27,7 @@ static function longint PlayersSingletonFactory__sset_total(longint v);
     return v;
 endfunction
 static function longint PlayersSingletonFactory__clinit();
-    if ((PlayersSingletonFactory__sinit != 0)) begin
+    if (PlayersSingletonFactory__sinit != 0) begin
         return 0;
     end
     PlayersSingletonFactory__sinit = 1;
@@ -39,7 +39,7 @@ static function longint PlayersSingletonFactory__initFields(longint this_);
 endfunction
 static function longint PlayersSingletonFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlayersSingletonFactory__initFields(this_);
@@ -49,7 +49,7 @@ static function longint PlayersSingletonFactory__new_0();
     begin
         longint this_ = jnew(jcid_PlayersSingletonFactory, jsize_PlayersSingletonFactory);
         void'(PlayersSingletonFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

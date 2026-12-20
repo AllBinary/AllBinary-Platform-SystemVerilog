@@ -18,7 +18,7 @@
 // jabstract DropLayerInterface getDroppedLayer_0
 static longint DropLayerInterface__sinit = 0; // jglobal
 static function longint DropLayerInterface__clinit();
-    if ((DropLayerInterface__sinit != 0)) begin
+    if (DropLayerInterface__sinit != 0) begin
         return 0;
     end
     DropLayerInterface__sinit = 1;

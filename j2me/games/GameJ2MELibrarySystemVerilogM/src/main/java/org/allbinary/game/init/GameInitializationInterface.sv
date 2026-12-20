@@ -18,7 +18,7 @@
 // jabstract GameInitializationInterface init_3
 static longint GameInitializationInterface__sinit = 0; // jglobal
 static function longint GameInitializationInterface__clinit();
-    if ((GameInitializationInterface__sinit != 0)) begin
+    if (GameInitializationInterface__sinit != 0) begin
         return 0;
     end
     GameInitializationInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass TrueTypeFontUtilBase extends Object
 static longint TrueTypeFontUtilBase__sinit = 0; // jglobal
 static function longint TrueTypeFontUtilBase__clinit();
-    if ((TrueTypeFontUtilBase__sinit != 0)) begin
+    if (TrueTypeFontUtilBase__sinit != 0) begin
         return 0;
     end
     TrueTypeFontUtilBase__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint TrueTypeFontUtilBase__init_1(longint this_, longint p_scale);
     longint l_scale = p_scale;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TrueTypeFontUtilBase__initFields(this_));
@@ -41,7 +41,7 @@ static function longint TrueTypeFontUtilBase__new_1(longint p_scale);
     begin
         longint this_ = jnew(jcid_TrueTypeFontUtilBase, jsize_TrueTypeFontUtilBase);
         void'(TrueTypeFontUtilBase__init_1(this_, p_scale));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,12 +49,12 @@ static function longint TrueTypeFontUtilBase__new_1(longint p_scale);
 endfunction
 static function longint TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(longint this_, longint p_textureSize);
     longint l_textureSize = p_textureSize;
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 static function longint TrueTypeFontUtilBase__m_getCellSize_1__pI(longint this_, longint p_cellSize);
     longint l_cellSize = p_cellSize;
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 

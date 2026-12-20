@@ -28,7 +28,7 @@ static function longint CanvasStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint CanvasStrings__clinit();
-    if ((CanvasStrings__sinit != 0)) begin
+    if (CanvasStrings__sinit != 0) begin
         return 0;
     end
     CanvasStrings__sinit = 1;
@@ -38,82 +38,82 @@ static function longint CanvasStrings__clinit();
 endfunction
 static function longint CanvasStrings__initFields(longint this_);
     void'(CanvasStrings__uset_CONSTRUCTOR(this_, jr_str("MyCanvas::MyCanvas")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_PAUSE(this_, jr_str("MyCanvas::pause")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_UN_PAUSE(this_, jr_str("MyCanvas::unPause")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_SET_FULL_SCREEN_MODE(this_, jr_str("setFullScreenMode")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_SIZE_CHANGED(this_, jr_str("sizeChanged")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_SCALED_IMAGES(this_, jr_str("scaledImages")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_PAINT(this_, jr_str("paint")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_ON_DISPLAY_CHANGE_EVENT(this_, jr_str("onDisplayChangeEvent")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_UPDATE_MEASUREMENT(this_, jr_str("updateMeasurement")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_FD_WIDTH(this_, jr_str(" font/display width: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_FD_HEIGHT(this_, jr_str(" font/display height: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_EMPTY_CHILD_NAME_LIST(this_, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_ABOUT(this_, jr_str("About")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_OPTIONS(this_, jr_str("Options")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_FONT_ATLAS(this_, jr_str("/font.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_OBJ_MODEL(this_, jr_str("_obj")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset_MD2_MODEL(this_, jr_str("_md2")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CanvasStrings__uset__PNG(this_, jr_str(".png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CanvasStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CanvasStrings__initFields(this_);
@@ -123,7 +123,7 @@ static function longint CanvasStrings__new_0();
     begin
         longint this_ = jnew(jcid_CanvasStrings, jsize_CanvasStrings);
         void'(CanvasStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

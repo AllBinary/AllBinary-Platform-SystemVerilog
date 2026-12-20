@@ -18,7 +18,7 @@
 // jabstract UserEmailEventListenerInterface onEmailSendRequest_1
 static longint UserEmailEventListenerInterface__sinit = 0; // jglobal
 static function longint UserEmailEventListenerInterface__clinit();
-    if ((UserEmailEventListenerInterface__sinit != 0)) begin
+    if (UserEmailEventListenerInterface__sinit != 0) begin
         return 0;
     end
     UserEmailEventListenerInterface__sinit = 1;

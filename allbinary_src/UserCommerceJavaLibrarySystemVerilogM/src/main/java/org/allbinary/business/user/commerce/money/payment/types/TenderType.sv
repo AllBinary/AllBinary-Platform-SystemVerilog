@@ -18,7 +18,7 @@
 // jfield TenderType name
 static longint TenderType__sinit = 0; // jglobal
 static function longint TenderType__clinit();
-    if ((TenderType__sinit != 0)) begin
+    if (TenderType__sinit != 0) begin
         return 0;
     end
     TenderType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint TenderType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TenderType__initFields(this_));
@@ -43,15 +43,15 @@ static function longint TenderType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_TenderType, jsize_TenderType);
         void'(TenderType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TenderType__m_isEqual_1__pO(longint this_, longint p_tenderType);
+static function longint TenderType__m_isEqual_1__pO__xTenderType(longint this_, longint p_tenderType);
     longint l_tenderType = p_tenderType;
-    if (jt(jb((jm_compareTo_1__hS(jm_toString_0(this_), jm_toString_0(l_tenderType)) == 0)))) begin
+    if (jt(jb(jm_compareTo_1__hS(jm_toString_0(this_), jm_toString_0(l_tenderType)) == 0))) begin
         return 1;
     end else begin
         return 0;

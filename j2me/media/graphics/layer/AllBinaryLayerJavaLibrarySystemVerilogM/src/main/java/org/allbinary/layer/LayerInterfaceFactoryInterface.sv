@@ -18,7 +18,7 @@
 // jabstract LayerInterfaceFactoryInterface getNextInstance_4
 static longint LayerInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint LayerInterfaceFactoryInterface__clinit();
-    if ((LayerInterfaceFactoryInterface__sinit != 0)) begin
+    if (LayerInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     LayerInterfaceFactoryInterface__sinit = 1;

@@ -80,7 +80,7 @@
 // jabstract StoreFrontInterface install_2
 static longint StoreFrontInterface__sinit = 0; // jglobal
 static function longint StoreFrontInterface__clinit();
-    if ((StoreFrontInterface__sinit != 0)) begin
+    if (StoreFrontInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontInterface__sinit = 1;

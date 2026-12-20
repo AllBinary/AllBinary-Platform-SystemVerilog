@@ -27,12 +27,12 @@ static function longint GameKey__sset_NULL_GAME_KEY(longint v);
     return v;
 endfunction
 static function longint GameKey__clinit();
-    if ((GameKey__sinit != 0)) begin
+    if (GameKey__sinit != 0) begin
         return 0;
     end
     GameKey__sinit = 1;
     void'(Input__clinit());
-    GameKey__sv_NULL_GAME_KEY = GameKey__new_2(((-1)), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    GameKey__sv_NULL_GAME_KEY = GameKey__new_2((-1), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
     return 0;
 endfunction
 static function longint GameKey__initFields(longint this_);
@@ -42,7 +42,7 @@ static function longint GameKey__init_2(longint this_, longint p_key, longint p_
     longint l_key = p_key;
     longint l_name = p_name;
     void'(Input__init_2(this_, l_key, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameKey__initFields(this_));
@@ -53,7 +53,7 @@ static function longint GameKey__new_2(longint p_key, longint p_name);
     begin
         longint this_ = jnew(jcid_GameKey, jsize_GameKey);
         void'(GameKey__init_2(this_, p_key, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

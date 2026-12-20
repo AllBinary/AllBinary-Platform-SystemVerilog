@@ -28,7 +28,7 @@ static function longint LockedResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint LockedResources__clinit();
-    if ((LockedResources__sinit != 0)) begin
+    if (LockedResources__sinit != 0) begin
         return 0;
     end
     LockedResources__sinit = 1;
@@ -38,14 +38,14 @@ static function longint LockedResources__clinit();
 endfunction
 static function longint LockedResources__initFields(longint this_);
     void'(LockedResources__uset_LOCKED_DEMO_GAME_FEATURE_RESOURCE(this_, jr_str("/locked_demo_game_feature_64_by_64.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LockedResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LockedResources__initFields(this_);
@@ -55,7 +55,7 @@ static function longint LockedResources__new_0();
     begin
         longint this_ = jnew(jcid_LockedResources, jsize_LockedResources);
         void'(LockedResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

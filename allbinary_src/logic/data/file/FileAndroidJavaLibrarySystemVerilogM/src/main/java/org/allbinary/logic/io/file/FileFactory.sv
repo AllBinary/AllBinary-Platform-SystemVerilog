@@ -28,7 +28,7 @@ static function longint FileFactory__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint FileFactory__clinit();
-    if ((FileFactory__sinit != 0)) begin
+    if (FileFactory__sinit != 0) begin
         return 0;
     end
     FileFactory__sinit = 1;
@@ -42,7 +42,7 @@ endfunction
 static function longint FileFactory__init_1(longint this_, longint p_context);
     longint l_context = p_context;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileFactory__initFields(this_));
@@ -54,7 +54,7 @@ static function longint FileFactory__new_1(longint p_context);
     begin
         longint this_ = jnew(jcid_FileFactory, jsize_FileFactory);
         void'(FileFactory__init_1(this_, p_context));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -69,18 +69,18 @@ static function longint FileFactory__m_isFile_1__pS(longint this_, longint p_pat
     longint l_path = p_path;
     while (1) begin
         void'(jm_openFileInput_1__hS(FileFactory__uget_context(this_), l_path));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_FileNotFoundException)))) begin
+    if (jexc != 0 && (jr_catch(jcid_FileNotFoundException))) begin
         longint l_e = jexc;
         jexc = 0;
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -94,10 +94,10 @@ static function longint FileFactory__m_getFile_1__pS(longint this_, longint p_fi
     return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
     return 0;
 endfunction
-static function longint FileFactory__m_getInstance_2__pOS(longint this_, longint p_file, longint p_childFilePath);
+static function longint FileFactory__m_getInstance_2__pOS__xAbFile_String(longint this_, longint p_file, longint p_childFilePath);
     longint l_file = p_file;
     longint l_childFilePath = p_childFilePath;
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
     return 0;
 endfunction
 

@@ -27,7 +27,7 @@ static function longint OpenGLESImageDraw__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLESImageDraw__clinit();
-    if ((OpenGLESImageDraw__sinit != 0)) begin
+    if (OpenGLESImageDraw__sinit != 0) begin
         return 0;
     end
     OpenGLESImageDraw__sinit = 1;
@@ -40,7 +40,7 @@ static function longint OpenGLESImageDraw__initFields(longint this_);
 endfunction
 static function longint OpenGLESImageDraw__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLESImageDraw__initFields(this_);
@@ -50,7 +50,7 @@ static function longint OpenGLESImageDraw__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLESImageDraw, jsize_OpenGLESImageDraw);
         void'(OpenGLESImageDraw__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint OpenGLESImageDraw__s_getInstance_0();
     return OpenGLESImageDraw__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(longint this_, longint p_gl, longint p_viewHeight, longint p_x_src, longint p_y_src, longint p_width, longint p_height, longint p_x, longint p_y, longint p_z);
+static function longint OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(longint this_, longint p_gl, longint p_viewHeight, longint p_x_src, longint p_y_src, longint p_width, longint p_height, longint p_x, longint p_y, longint p_z);
     longint l_gl = p_gl;
     longint l_viewHeight = p_viewHeight;
     longint l_x_src = p_x_src;
@@ -73,7 +73,7 @@ static function longint OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(longint th
     longint l_z = p_z;
     return 0;
 endfunction
-static function longint OpenGLESImageDraw__m_draw_4__pOIII(longint this_, longint p_gl, longint p_x, longint p_y, longint p_z);
+static function longint OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int(longint this_, longint p_gl, longint p_x, longint p_y, longint p_z);
     longint l_gl = p_gl;
     longint l_x = p_x;
     longint l_y = p_y;

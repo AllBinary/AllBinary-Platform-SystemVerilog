@@ -27,12 +27,12 @@ static function longint SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRA
     return v;
 endfunction
 static function longint SimpleGeographicMapCellPositionFactory__clinit();
-    if ((SimpleGeographicMapCellPositionFactory__sinit != 0)) begin
+    if (SimpleGeographicMapCellPositionFactory__sinit != 0) begin
         return 0;
     end
     SimpleGeographicMapCellPositionFactory__sinit = 1;
     void'(Object__clinit());
-    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1)));
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6((-1), (-1), (-1), (-1), (-1), (-1));
     return 0;
 endfunction
 static function longint SimpleGeographicMapCellPositionFactory__initFields(longint this_);
@@ -40,7 +40,7 @@ static function longint SimpleGeographicMapCellPositionFactory__initFields(longi
 endfunction
 static function longint SimpleGeographicMapCellPositionFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SimpleGeographicMapCellPositionFactory__initFields(this_);
@@ -50,13 +50,13 @@ static function longint SimpleGeographicMapCellPositionFactory__new_0();
     begin
         longint this_ = jnew(jcid_SimpleGeographicMapCellPositionFactory, jsize_SimpleGeographicMapCellPositionFactory);
         void'(SimpleGeographicMapCellPositionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(longint this_, longint p_geographicMapInterface, longint p_i_column, longint p_i_row, longint p_columns, longint p_rows, longint p_width, longint p_height);
+static function longint SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(longint this_, longint p_geographicMapInterface, longint p_i_column, longint p_i_row, longint p_columns, longint p_rows, longint p_width, longint p_height);
     longint l_geographicMapInterface = p_geographicMapInterface;
     longint l_i_column = p_i_column;
     longint l_i_row = p_i_row;

@@ -20,7 +20,7 @@
 // jabstract TransformInfoObjectConfigAndManipulatorFactoryInterface getInstance_3
 static longint TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit = 0; // jglobal
 static function longint TransformInfoObjectConfigAndManipulatorFactoryInterface__clinit();
-    if ((TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit != 0)) begin
+    if (TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit = 1;

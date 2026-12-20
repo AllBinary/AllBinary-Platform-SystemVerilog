@@ -29,7 +29,7 @@
 // jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
 static longint VehicleLayerInterface__sinit = 0; // jglobal
 static function longint VehicleLayerInterface__clinit();
-    if ((VehicleLayerInterface__sinit != 0)) begin
+    if (VehicleLayerInterface__sinit != 0) begin
         return 0;
     end
     VehicleLayerInterface__sinit = 1;

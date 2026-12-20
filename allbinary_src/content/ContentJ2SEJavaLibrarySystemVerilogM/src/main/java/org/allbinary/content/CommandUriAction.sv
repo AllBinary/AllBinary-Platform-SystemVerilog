@@ -28,7 +28,7 @@ static function longint CommandUriAction__sset_instance(longint v);
     return v;
 endfunction
 static function longint CommandUriAction__clinit();
-    if ((CommandUriAction__sinit != 0)) begin
+    if (CommandUriAction__sinit != 0) begin
         return 0;
     end
     CommandUriAction__sinit = 1;
@@ -38,22 +38,22 @@ static function longint CommandUriAction__clinit();
 endfunction
 static function longint CommandUriAction__initFields(longint this_);
     void'(CommandUriAction__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CommandUriAction__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CommandUriAction__uset_hashtable(this_, jm_createHashtable_0(StdUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CommandUriAction__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CommandUriAction__initFields(this_);
@@ -63,7 +63,7 @@ static function longint CommandUriAction__new_0();
     begin
         longint this_ = jnew(jcid_CommandUriAction, jsize_CommandUriAction);
         void'(CommandUriAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -74,37 +74,37 @@ static function longint CommandUriAction__s_getInstance_0();
     return CommandUriAction__sget_instance();
     return 0;
 endfunction
-static function longint CommandUriAction__m_add_2__pOS(longint this_, longint p_command, longint p_url);
+static function longint CommandUriAction__m_add_2__pOS__xCommand_String(longint this_, longint p_command, longint p_url);
     longint l_command = p_command;
     longint l_url = p_url;
-    void'(jm_put_2__hOS(CommandUriAction__uget_hashtable(this_), l_command, l_url));
-    if ((jexc != 0)) begin
+    void'(jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this_), l_command, l_url));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint CommandUriAction__m_process_1__pO(longint this_, longint p_command);
+static function longint CommandUriAction__m_process_1__pO__xCommand(longint this_, longint p_command);
     longint l_command = p_command;
     while (1) begin
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(CommandUriAction__uget_logUtil(this_), jgetf_EXCEPTION(CommandUriAction__uget_commonStrings(this_)), this_, jgetf_PROCESS(CommandUriAction__uget_commonStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint CommandUriAction__m_getIntent_1__pO(longint this_, longint p_command);
+static function longint CommandUriAction__m_getIntent_1__pO__xCommand(longint this_, longint p_command);
     longint l_command = p_command;
-    longint l_url = jm_get_1__hO(CommandUriAction__uget_hashtable(this_), l_command);
-    if ((jexc != 0)) begin
+    longint l_url = jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this_), l_command);
+    if (jexc != 0) begin
         return 0;
     end
     return CommandUriAction__uget_intent(this_);

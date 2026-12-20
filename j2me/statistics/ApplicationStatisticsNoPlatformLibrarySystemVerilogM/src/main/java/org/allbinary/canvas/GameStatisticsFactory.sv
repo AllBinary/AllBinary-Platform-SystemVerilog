@@ -27,7 +27,7 @@ static function longint GameStatisticsFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameStatisticsFactory__clinit();
-    if ((GameStatisticsFactory__sinit != 0)) begin
+    if (GameStatisticsFactory__sinit != 0) begin
         return 0;
     end
     GameStatisticsFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GameStatisticsFactory__initFields(longint this_);
 endfunction
 static function longint GameStatisticsFactory__init_0(longint this_);
     void'(BaseGameStatistics__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameStatisticsFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint GameStatisticsFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory);
         void'(GameStatisticsFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,7 +67,7 @@ static function longint GameStatisticsFactory__m_add_1__pS(longint this_, longin
 endfunction
 static function longint GameStatisticsFactory__m_toString_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

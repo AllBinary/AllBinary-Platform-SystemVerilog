@@ -137,7 +137,7 @@ static function longint FileLog__sset_backupIndex(longint v);
     return v;
 endfunction
 static function longint FileLog__clinit();
-    if ((FileLog__sinit != 0)) begin
+    if (FileLog__sinit != 0) begin
         return 0;
     end
     FileLog__sinit = 1;
@@ -158,7 +158,7 @@ static function longint FileLog__initFields(longint this_);
 endfunction
 static function longint FileLog__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileLog__initFields(this_));
@@ -169,7 +169,7 @@ static function longint FileLog__new_0();
     begin
         longint this_ = jnew(jcid_FileLog, jsize_FileLog);
         void'(FileLog__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -179,50 +179,50 @@ static function longint FileLog__s_createLogFile_0();
     void'(FileLog__clinit());
     while (1) begin
         void'(FileLog__sset_logFile(File__new_2(FileLog__uget_logPath(0), FileLog__uget_fileName(0))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         if (jt(jnot(FileLog__sget_firstTime()))) begin
             void'(FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFile(0)))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end else begin
             void'(FileLog__sset_firstTime(0));
             begin
                 longint l_raFile = RandomAccessFile__new_2(FileLog__uget_logFile(0), jr_str("rw"));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_seek_1__hI(l_raFile, jm_length_0(l_raFile)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(jm_getFD_0(l_raFile)))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
         end
         begin
             longint l_canWrite = jm_canWrite_0(FileLog__sget_logFile());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             return l_canWrite;
             break;
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jr_println(jr_concat(jr_str("Error Creating Log: "), jr_strOf(l_e))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -231,73 +231,73 @@ static function longint FileLog__s_createLogFileBackup_0();
     void'(FileLog__clinit());
     while (1) begin
         longint l_stringMaker = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0))))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         while (jt(jm_isFile_0(FileLog__sget_logFileBak()))) begin
-            void'(FileLog__sset_backupIndex(ji((FileLog__sget_backupIndex() + 1))));
+            void'(FileLog__sset_backupIndex(ji(FileLog__sget_backupIndex() + 1)));
             void'(jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             void'(FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0))))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_line = jr_str("");
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFileBak(0)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 begin
                     longint l_tmpIn = BufferedReader__new_1(FileReader__new_1(FileLog__uget_logFile(0)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     while (jt(jm_ready_0(l_tmpIn))) begin
                         l_line = jm_readLine_0(l_tmpIn);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line)));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_newLine_0(l_tmpOut));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                     end
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_flush_0(l_tmpOut));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_close_0(l_tmpOut));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_close_0(l_tmpIn));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_delete_0(FileLog__sget_logFile()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     return 1;
@@ -306,16 +306,16 @@ static function longint FileLog__s_createLogFileBackup_0();
             end
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jr_println(jr_concat(jr_str("Error Creating Backup: "), jr_strOf(l_e))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -338,63 +338,63 @@ static function longint FileLog__s_put_4__pSOSO(longint p_specialMessage, longin
         longint l_functionName = p_functionName;
         longint l_exception = p_exception;
         while (1) begin
-            if (jt(jb((FileLog__sget_firstTime() == 1)))) begin
+            if (jt(jb(FileLog__sget_firstTime() == 1))) begin
                 void'(FileLog__s_createLogFileBackup_0());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                if (jt(jb((FileLog__s_createLogFile_0() == 0)))) begin
+                if (jt(jb(FileLog__s_createLogFile_0() == 0))) begin
                     return jr_newString1(jr_str("Log File Creation Error"));
                 end
             end
             begin
                 longint l_length = jm_length_0(FileLog__sget_logFile());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                if (jt(jb((l_length > FileLog__sget_logLength())))) begin
-                    if (jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0))))))) begin
+                if (jt(jb(l_length > FileLog__sget_logLength()))) begin
+                    if (jt(jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0))))) begin
                         return jr_newString1(jr_str("Couldn't Create a Backup file"));
                     end
                 end
                 begin
                     longint l_className = jr_newString1(jgetf_NULL_STRING(FileLog__uget_stringUtil(0)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
-                    if (jt(jb((l_functionName == 0)))) begin
+                    if (jt(jb(l_functionName == 0))) begin
                         l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                     end
-                    if (jt(jb((l_specialMessage == 0)))) begin
+                    if (jt(jb(l_specialMessage == 0))) begin
                         l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                     end
-                    if (jt(jb((jr_classNameOf(l_anyType) != 0)))) begin
+                    if (jt(jb(jr_classNameOf(l_anyType) != 0))) begin
                         l_className = jr_newString1(jr_classNameOf(l_anyType));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                     end
                     begin
-                        longint l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
-                        if ((jexc != 0)) begin
+                        longint l_message = jm_get_4__hSSSO__xString_String_String_Throwable(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message)));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_newLine_0(FileLog__sget_fileOut()));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         void'(jm_flush_0(FileLog__sget_fileOut()));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
@@ -403,12 +403,12 @@ static function longint FileLog__s_put_4__pSOSO(longint p_specialMessage, longin
                 end
             end
         end
-        if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+        if (jexc != 0 && (jr_catch(jcid_Exception))) begin
             longint l_e = jexc;
             jexc = 0;
             return jr_newString1(jr_concat(jr_str("Error: "), jr_strOf(l_e)));
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -432,52 +432,52 @@ static function longint FileLog__s_put_4__pSSSO(longint p_specialMessage, longin
         longint l_functionName = p_functionName;
         longint l_exception = p_exception;
         while (1) begin
-            if (jt(jb((FileLog__sget_firstTime() == 1)))) begin
+            if (jt(jb(FileLog__sget_firstTime() == 1))) begin
                 void'(FileLog__s_createLogFileBackup_0());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                if (jt(jb((FileLog__s_createLogFile_0() == 0)))) begin
+                if (jt(jb(FileLog__s_createLogFile_0() == 0))) begin
                     return jr_newString1(jr_str("Log File Creation Error"));
                 end
             end
             begin
                 longint l_length = jm_length_0(FileLog__sget_logFile());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                if (jt(jb((l_length > FileLog__sget_logLength())))) begin
-                    if (jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0))))))) begin
+                if (jt(jb(l_length > FileLog__sget_logLength()))) begin
+                    if (jt(jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0))))) begin
                         return jr_newString1(jr_str("Couldn't Create a Backup file"));
                     end
                 end
-                if (jt(jb((l_functionName == 0)))) begin
+                if (jt(jb(l_functionName == 0))) begin
                     l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end
-                if (jt(jb((l_specialMessage == 0)))) begin
+                if (jt(jb(l_specialMessage == 0))) begin
                     l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end
                 begin
-                    longint l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
-                    if ((jexc != 0)) begin
+                    longint l_message = jm_get_4__hSSSO__xString_String_String_Exception(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_newLine_0(FileLog__sget_fileOut()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_flush_0(FileLog__sget_fileOut()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
@@ -485,12 +485,12 @@ static function longint FileLog__s_put_4__pSSSO(longint p_specialMessage, longin
                 end
             end
         end
-        if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+        if (jexc != 0 && (jr_catch(jcid_Exception))) begin
             longint l_e = jexc;
             jexc = 0;
             return jr_newString1(jr_concat(jr_str("Error: "), jr_strOf(l_e)));
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

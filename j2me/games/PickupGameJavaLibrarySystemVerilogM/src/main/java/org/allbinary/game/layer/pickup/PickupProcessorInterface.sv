@@ -18,7 +18,7 @@
 // jabstract PickupProcessorInterface process_1
 static longint PickupProcessorInterface__sinit = 0; // jglobal
 static function longint PickupProcessorInterface__clinit();
-    if ((PickupProcessorInterface__sinit != 0)) begin
+    if (PickupProcessorInterface__sinit != 0) begin
         return 0;
     end
     PickupProcessorInterface__sinit = 1;

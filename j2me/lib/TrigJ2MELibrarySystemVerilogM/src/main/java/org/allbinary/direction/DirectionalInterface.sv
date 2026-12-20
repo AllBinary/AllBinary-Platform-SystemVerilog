@@ -21,7 +21,7 @@
 // jabstract DirectionalInterface adjustFrame_1
 static longint DirectionalInterface__sinit = 0; // jglobal
 static function longint DirectionalInterface__clinit();
-    if ((DirectionalInterface__sinit != 0)) begin
+    if (DirectionalInterface__sinit != 0) begin
         return 0;
     end
     DirectionalInterface__sinit = 1;

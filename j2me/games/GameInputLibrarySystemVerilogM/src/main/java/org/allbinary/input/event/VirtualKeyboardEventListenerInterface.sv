@@ -18,7 +18,7 @@
 // jabstract VirtualKeyboardEventListenerInterface onVirtualKeyboardEvent_1
 static longint VirtualKeyboardEventListenerInterface__sinit = 0; // jglobal
 static function longint VirtualKeyboardEventListenerInterface__clinit();
-    if ((VirtualKeyboardEventListenerInterface__sinit != 0)) begin
+    if (VirtualKeyboardEventListenerInterface__sinit != 0) begin
         return 0;
     end
     VirtualKeyboardEventListenerInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass AnalogControllerVisitor extends Object
 static longint AnalogControllerVisitor__sinit = 0; // jglobal
 static function longint AnalogControllerVisitor__clinit();
-    if ((AnalogControllerVisitor__sinit != 0)) begin
+    if (AnalogControllerVisitor__sinit != 0) begin
         return 0;
     end
     AnalogControllerVisitor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AnalogControllerVisitor__initFields(longint this_);
 endfunction
 static function longint AnalogControllerVisitor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AnalogControllerVisitor__initFields(this_);
@@ -39,13 +39,13 @@ static function longint AnalogControllerVisitor__new_0();
     begin
         longint this_ = jnew(jcid_AnalogControllerVisitor, jsize_AnalogControllerVisitor);
         void'(AnalogControllerVisitor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AnalogControllerVisitor__m_process_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_analogLocationInputProcessor);
+static function longint AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(longint this_, longint p_allbinaryLayerManager, longint p_analogLocationInputProcessor);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_analogLocationInputProcessor = p_analogLocationInputProcessor;
     return 0;

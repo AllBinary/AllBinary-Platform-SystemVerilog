@@ -17,7 +17,7 @@
 // jinterface ColorChangeListener extends EventListenerInterface
 static longint ColorChangeListener__sinit = 0; // jglobal
 static function longint ColorChangeListener__clinit();
-    if ((ColorChangeListener__sinit != 0)) begin
+    if (ColorChangeListener__sinit != 0) begin
         return 0;
     end
     ColorChangeListener__sinit = 1;

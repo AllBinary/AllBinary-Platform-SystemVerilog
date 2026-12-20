@@ -28,7 +28,7 @@ static function longint TrackingEventCircularStaticPool__sset_instance(longint v
     return v;
 endfunction
 static function longint TrackingEventCircularStaticPool__clinit();
-    if ((TrackingEventCircularStaticPool__sinit != 0)) begin
+    if (TrackingEventCircularStaticPool__sinit != 0) begin
         return 0;
     end
     TrackingEventCircularStaticPool__sinit = 1;
@@ -38,14 +38,14 @@ static function longint TrackingEventCircularStaticPool__clinit();
 endfunction
 static function longint TrackingEventCircularStaticPool__initFields(longint this_);
     void'(TrackingEventCircularStaticPool__uset_EVENT_POOL(this_, AllBinaryEventCircularPool__new_1(20)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TrackingEventCircularStaticPool__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TrackingEventCircularStaticPool__initFields(this_);
@@ -55,7 +55,7 @@ static function longint TrackingEventCircularStaticPool__new_0();
     begin
         longint this_ = jnew(jcid_TrackingEventCircularStaticPool, jsize_TrackingEventCircularStaticPool);
         void'(TrackingEventCircularStaticPool__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,20 +67,20 @@ static function longint TrackingEventCircularStaticPool__s_getInstance_0();
     return 0;
 endfunction
 static function longint TrackingEventCircularStaticPool__m_init_0(longint this_);
-    void'(jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_), TrackingEventFactory__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_), TrackingEventFactory__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint TrackingEventCircularStaticPool__m_getNextInstance_1__pO(longint this_, longint p_layerInterface);
+static function longint TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(longint this_, longint p_layerInterface);
     longint l_layerInterface = p_layerInterface;
     longint l_trackingEvent = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface));
-    if ((jexc != 0)) begin
+    void'(jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return l_trackingEvent;

@@ -28,7 +28,7 @@ static function longint MathData__sset_instance(longint v);
     return v;
 endfunction
 static function longint MathData__clinit();
-    if ((MathData__sinit != 0)) begin
+    if (MathData__sinit != 0) begin
         return 0;
     end
     MathData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint MathData__clinit();
 endfunction
 static function longint MathData__initFields(longint this_);
     void'(MathData__uset_PLUS(this_, jr_str("+")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MathData__uset_GREATER_THAN(this_, jr_str(">")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,20 +54,20 @@ static function longint MathData__s_getInstance_0();
 endfunction
 static function longint MathData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MathData__initFields(this_));
     begin
         longint l_commonSeps = CommonSeps__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(MathData__uset_EQUALS(this_, jgetf_EQUALS(l_commonSeps)));
         void'(MathData__uset_MINUS(this_, jgetf_DASH(l_commonSeps)));
         void'(MathData__uset_DIVIDE(this_, jgetf_FORWARD_SLASH(l_commonSeps)));
         void'(MathData__uset_MULTIPLY(this_, jgetf_STAR(CommonPhoneStrings__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -78,7 +78,7 @@ static function longint MathData__new_0();
     begin
         longint this_ = jnew(jcid_MathData, jsize_MathData);
         void'(MathData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

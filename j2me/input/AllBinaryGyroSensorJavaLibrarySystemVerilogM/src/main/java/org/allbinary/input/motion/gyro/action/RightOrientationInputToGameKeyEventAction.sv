@@ -27,7 +27,7 @@ static function longint RightOrientationInputToGameKeyEventAction__sset_instance
     return v;
 endfunction
 static function longint RightOrientationInputToGameKeyEventAction__clinit();
-    if ((RightOrientationInputToGameKeyEventAction__sinit != 0)) begin
+    if (RightOrientationInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     RightOrientationInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint RightOrientationInputToGameKeyEventAction__initFields(lo
 endfunction
 static function longint RightOrientationInputToGameKeyEventAction__s_getInstance_0();
     void'(RightOrientationInputToGameKeyEventAction__clinit());
-    if (jt(jb((RightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(RightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(RightOrientationInputToGameKeyEventAction__sset_instance(RightOrientationInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint RightOrientationInputToGameKeyEventAction__s_getInstance
 endfunction
 static function longint RightOrientationInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Right Action"), jgetf_RIGHT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RightOrientationInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint RightOrientationInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_RightOrientationInputToGameKeyEventAction, jsize_RightOrientationInputToGameKeyEventAction);
         void'(RightOrientationInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

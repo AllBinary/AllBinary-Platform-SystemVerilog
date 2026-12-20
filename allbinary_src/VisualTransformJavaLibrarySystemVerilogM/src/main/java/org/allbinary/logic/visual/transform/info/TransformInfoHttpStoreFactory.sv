@@ -27,7 +27,7 @@ static function longint TransformInfoHttpStoreFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TransformInfoHttpStoreFactory__clinit();
-    if ((TransformInfoHttpStoreFactory__sinit != 0)) begin
+    if (TransformInfoHttpStoreFactory__sinit != 0) begin
         return 0;
     end
     TransformInfoHttpStoreFactory__sinit = 1;
@@ -45,7 +45,7 @@ static function longint TransformInfoHttpStoreFactory__s_getInstance_0();
 endfunction
 static function longint TransformInfoHttpStoreFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoHttpStoreFactory__initFields(this_));
@@ -56,13 +56,13 @@ static function longint TransformInfoHttpStoreFactory__new_0();
     begin
         longint this_ = jnew(jcid_TransformInfoHttpStoreFactory, jsize_TransformInfoHttpStoreFactory);
         void'(TransformInfoHttpStoreFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TransformInfoHttpStoreFactory__m_getInstance_3__pOOO(longint this_, longint p_databaseHashMap, longint p_propertiesHashMap, longint p_pageContext);
+static function longint TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext(longint this_, longint p_databaseHashMap, longint p_propertiesHashMap, longint p_pageContext);
     longint l_databaseHashMap = p_databaseHashMap;
     longint l_propertiesHashMap = p_propertiesHashMap;
     longint l_pageContext = p_pageContext;

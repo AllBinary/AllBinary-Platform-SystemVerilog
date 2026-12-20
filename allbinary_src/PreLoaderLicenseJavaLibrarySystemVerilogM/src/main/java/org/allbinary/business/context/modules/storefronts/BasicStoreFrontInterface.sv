@@ -49,7 +49,7 @@
 // jabstract BasicStoreFrontInterface getLastModified_0
 static longint BasicStoreFrontInterface__sinit = 0; // jglobal
 static function longint BasicStoreFrontInterface__clinit();
-    if ((BasicStoreFrontInterface__sinit != 0)) begin
+    if (BasicStoreFrontInterface__sinit != 0) begin
         return 0;
     end
     BasicStoreFrontInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint FileUploadData__sset_instance(longint v);
     return v;
 endfunction
 static function longint FileUploadData__clinit();
-    if ((FileUploadData__sinit != 0)) begin
+    if (FileUploadData__sinit != 0) begin
         return 0;
     end
     FileUploadData__sinit = 1;
@@ -38,22 +38,22 @@ static function longint FileUploadData__clinit();
 endfunction
 static function longint FileUploadData__initFields(longint this_);
     void'(FileUploadData__uset_FILE(this_, jr_str("download_file_permissions.xml")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileUploadData__uset_UPLOAD_TO_FILE_PATH(this_, jr_str("FILE_UPLOAD_UPLOAD_TO_FILE_PATH")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileUploadData__uset_FILE_DATA(this_, jr_str("FILE_UPLOAD_FILE_DATA")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint FileUploadData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FileUploadData__initFields(this_);
@@ -63,7 +63,7 @@ static function longint FileUploadData__new_0();
     begin
         longint this_ = jnew(jcid_FileUploadData, jsize_FileUploadData);
         void'(FileUploadData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

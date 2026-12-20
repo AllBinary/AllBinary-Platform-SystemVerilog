@@ -28,7 +28,7 @@ static function longint TransformInfosData__sset_instance(longint v);
     return v;
 endfunction
 static function longint TransformInfosData__clinit();
-    if ((TransformInfosData__sinit != 0)) begin
+    if (TransformInfosData__sinit != 0) begin
         return 0;
     end
     TransformInfosData__sinit = 1;
@@ -38,30 +38,30 @@ static function longint TransformInfosData__clinit();
 endfunction
 static function longint TransformInfosData__initFields(longint this_);
     void'(TransformInfosData__uset_NAME(this_, jr_str("TRANSFORM_INFOS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfosData__uset_GROUP(this_, jr_str("TRANSFORM_INFOS_GROUP")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfosData__uset_ALL(this_, jr_str("TRANSFORM_INFOS_ALL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfosData__uset_PREVIEW(this_, jr_str("TRANSFORM_INFOS_PREVIEW")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfosData__uset_SMALL_PREVIEW(this_, jr_str("TRANSFORM_INFOS_SMALL_PREVIEW")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TransformInfosData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfosData__initFields(this_));
@@ -72,7 +72,7 @@ static function longint TransformInfosData__new_0();
     begin
         longint this_ = jnew(jcid_TransformInfosData, jsize_TransformInfosData);
         void'(TransformInfosData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

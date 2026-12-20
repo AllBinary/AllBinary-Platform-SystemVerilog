@@ -27,7 +27,7 @@ static function longint AdvancedRTSGameLayerPositionFinder__sset_instance(longin
     return v;
 endfunction
 static function longint AdvancedRTSGameLayerPositionFinder__clinit();
-    if ((AdvancedRTSGameLayerPositionFinder__sinit != 0)) begin
+    if (AdvancedRTSGameLayerPositionFinder__sinit != 0) begin
         return 0;
     end
     AdvancedRTSGameLayerPositionFinder__sinit = 1;
@@ -45,7 +45,7 @@ static function longint AdvancedRTSGameLayerPositionFinder__s_getInstance_0();
 endfunction
 static function longint AdvancedRTSGameLayerPositionFinder__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvancedRTSGameLayerPositionFinder__initFields(this_));
@@ -56,21 +56,21 @@ static function longint AdvancedRTSGameLayerPositionFinder__new_0();
     begin
         longint this_ = jnew(jcid_AdvancedRTSGameLayerPositionFinder, jsize_AdvancedRTSGameLayerPositionFinder);
         void'(AdvancedRTSGameLayerPositionFinder__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(longint this_, longint p_geographicMapCellPosition);
+static function longint AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(longint this_, longint p_geographicMapCellPosition);
     longint l_geographicMapCellPosition = p_geographicMapCellPosition;
-    longint l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
-    if ((jexc != 0)) begin
+    longint l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())))) begin
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
-        if ((jexc != 0)) begin
+    if (jt(jb(l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()))) begin
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+        if (jexc != 0) begin
             return 0;
         end
     end

@@ -338,7 +338,7 @@ static function longint PaymentGatewayData__sset_SPECIAL9(longint v);
     return v;
 endfunction
 static function longint PaymentGatewayData__clinit();
-    if ((PaymentGatewayData__sinit != 0)) begin
+    if (PaymentGatewayData__sinit != 0) begin
         return 0;
     end
     PaymentGatewayData__sinit = 1;
@@ -383,7 +383,7 @@ endfunction
 static function longint PaymentGatewayData__init_1(longint this_, longint p_value);
     longint l_value = p_value;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentGatewayData__initFields(this_));
@@ -395,7 +395,7 @@ static function longint PaymentGatewayData__new_1(longint p_value);
     begin
         longint this_ = jnew(jcid_PaymentGatewayData, jsize_PaymentGatewayData);
         void'(PaymentGatewayData__init_1(this_, p_value));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

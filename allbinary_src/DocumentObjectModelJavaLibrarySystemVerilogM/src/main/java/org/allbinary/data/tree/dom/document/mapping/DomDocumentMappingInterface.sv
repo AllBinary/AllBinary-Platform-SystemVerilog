@@ -18,7 +18,7 @@
 // jabstract DomDocumentMappingInterface toXmlDoc_0
 static longint DomDocumentMappingInterface__sinit = 0; // jglobal
 static function longint DomDocumentMappingInterface__clinit();
-    if ((DomDocumentMappingInterface__sinit != 0)) begin
+    if (DomDocumentMappingInterface__sinit != 0) begin
         return 0;
     end
     DomDocumentMappingInterface__sinit = 1;

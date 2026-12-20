@@ -23,7 +23,7 @@
 // jabstract InventoryEntityInterface update_1
 static longint InventoryEntityInterface__sinit = 0; // jglobal
 static function longint InventoryEntityInterface__clinit();
-    if ((InventoryEntityInterface__sinit != 0)) begin
+    if (InventoryEntityInterface__sinit != 0) begin
         return 0;
     end
     InventoryEntityInterface__sinit = 1;

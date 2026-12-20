@@ -20,7 +20,7 @@
 // jabstract ShippingInterface getDescription_0
 static longint ShippingInterface__sinit = 0; // jglobal
 static function longint ShippingInterface__clinit();
-    if ((ShippingInterface__sinit != 0)) begin
+    if (ShippingInterface__sinit != 0) begin
         return 0;
     end
     ShippingInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint LogConfigTypes__sset_LOGGING(longint v);
     return v;
 endfunction
 static function longint LogConfigTypes__clinit();
-    if ((LogConfigTypes__sinit != 0)) begin
+    if (LogConfigTypes__sinit != 0) begin
         return 0;
     end
     LogConfigTypes__sinit = 1;
@@ -40,7 +40,7 @@ static function longint LogConfigTypes__initFields(longint this_);
 endfunction
 static function longint LogConfigTypes__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypes__initFields(this_));
@@ -51,7 +51,7 @@ static function longint LogConfigTypes__new_0();
     begin
         longint this_ = jnew(jcid_LogConfigTypes, jsize_LogConfigTypes);
         void'(LogConfigTypes__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

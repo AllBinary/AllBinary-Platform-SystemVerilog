@@ -63,7 +63,7 @@
         <module>../../../../worksystemverilog/j2me/media/graphics/FormJSEJavaLibrarySystemVerilogM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySystemVerilogM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySystemVerilogM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibrarySystemVerilogM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibrarySystemVerilogM</module>-->
 

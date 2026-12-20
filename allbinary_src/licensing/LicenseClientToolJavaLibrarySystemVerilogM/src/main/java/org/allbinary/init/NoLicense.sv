@@ -17,7 +17,7 @@
 // jclass NoLicense extends Object
 static longint NoLicense__sinit = 0; // jglobal
 static function longint NoLicense__clinit();
-    if ((NoLicense__sinit != 0)) begin
+    if (NoLicense__sinit != 0) begin
         return 0;
     end
     NoLicense__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoLicense__initFields(longint this_);
 endfunction
 static function longint NoLicense__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoLicense__initFields(this_));
@@ -40,7 +40,7 @@ static function longint NoLicense__new_0();
     begin
         longint this_ = jnew(jcid_NoLicense, jsize_NoLicense);
         void'(NoLicense__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,8 +51,8 @@ static function longint NoLicense__s_init_2__pOS(longint p_classLoader, longint 
     begin
         longint l_classLoader = p_classLoader;
         longint l_pathString = p_pathString;
-        void'(Globals__s_init_2__hOS(l_classLoader, l_pathString));
-        if ((jexc != 0)) begin
+        void'(Globals__s_init_2__hOS__xClassLoader_String(l_classLoader, l_pathString));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

@@ -28,7 +28,7 @@ static function longint StoreFrontOrdersStatisticsData__sset_instance(longint v)
     return v;
 endfunction
 static function longint StoreFrontOrdersStatisticsData__clinit();
-    if ((StoreFrontOrdersStatisticsData__sinit != 0)) begin
+    if (StoreFrontOrdersStatisticsData__sinit != 0) begin
         return 0;
     end
     StoreFrontOrdersStatisticsData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint StoreFrontOrdersStatisticsData__clinit();
 endfunction
 static function longint StoreFrontOrdersStatisticsData__initFields(longint this_);
     void'(StoreFrontOrdersStatisticsData__uset_NAME(this_, jr_str("STOREFRONT_ORDERS_STATISTICS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint StoreFrontOrdersStatisticsData__s_getInstance_0();
 endfunction
 static function longint StoreFrontOrdersStatisticsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersStatisticsData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint StoreFrontOrdersStatisticsData__new_0();
     begin
         longint this_ = jnew(jcid_StoreFrontOrdersStatisticsData, jsize_StoreFrontOrdersStatisticsData);
         void'(StoreFrontOrdersStatisticsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

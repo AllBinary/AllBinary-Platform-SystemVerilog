@@ -17,7 +17,7 @@
 // jinterface MagicGameObjectInterface extends MeteredGameObjectInterface
 static longint MagicGameObjectInterface__sinit = 0; // jglobal
 static function longint MagicGameObjectInterface__clinit();
-    if ((MagicGameObjectInterface__sinit != 0)) begin
+    if (MagicGameObjectInterface__sinit != 0) begin
         return 0;
     end
     MagicGameObjectInterface__sinit = 1;

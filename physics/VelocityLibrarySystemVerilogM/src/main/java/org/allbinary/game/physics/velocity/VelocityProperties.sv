@@ -28,7 +28,7 @@ static function longint VelocityProperties__sset_NULL_VELOCITY_PROPERTIES(longin
     return v;
 endfunction
 static function longint VelocityProperties__clinit();
-    if ((VelocityProperties__sinit != 0)) begin
+    if (VelocityProperties__sinit != 0) begin
         return 0;
     end
     VelocityProperties__sinit = 1;
@@ -43,16 +43,16 @@ static function longint VelocityProperties__init_2(longint this_, longint p_maxF
     longint l_maxForwardVelocity = p_maxForwardVelocity;
     longint l_maxReverseVelocity = p_maxReverseVelocity;
     void'(BasicVelocityProperties__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VelocityProperties__initFields(this_));
     void'(jm_setMaxForwardVelocity_1__hI(this_, l_maxForwardVelocity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setMaxReverseVelocity_1__hI(this_, l_maxReverseVelocity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint VelocityProperties__new_2(longint p_maxForwardVelocity, 
     begin
         longint this_ = jnew(jcid_VelocityProperties, jsize_VelocityProperties);
         void'(VelocityProperties__init_2(this_, p_maxForwardVelocity, p_maxReverseVelocity));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -88,42 +88,42 @@ static function longint VelocityProperties__m_setMaxReverseVelocity_1__pI(longin
 endfunction
 static function longint VelocityProperties__m_limitMaxXYForwardVelocity_0(longint this_);
     void'(jm_limitMaxXYVelocity_1__hI(this_, jm_getMaxForwardVelocity_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxXYReverseVelocity_0(longint this_);
     void'(jm_limitMaxXYVelocity_1__hI(this_, jm_getMaxReverseVelocity_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxYForwardVelocity_0(longint this_);
     void'(jm_limitMaxYVelocity_1__hI(this_, jm_getMaxForwardVelocity_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxYReverseVelocity_0(longint this_);
     void'(jm_limitMaxYVelocity_1__hI(this_, jm_getMaxReverseVelocity_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxXForwardVelocity_0(longint this_);
     void'(jm_limitMaxXVelocity_1__hI(this_, jm_getMaxForwardVelocity_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxXReverseVelocity_0(longint this_);
     void'(jm_limitMaxXVelocity_1__hI(this_, jm_getMaxReverseVelocity_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -138,11 +138,11 @@ static function longint VelocityProperties__m_isOverXYMaxReverseVelocity_0(longi
 endfunction
 static function longint VelocityProperties__m_limitXYToForwardAndReverseMaxVelocity_0(longint this_);
     void'(jm_limitMaxXYForwardVelocity_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_limitMaxXYReverseVelocity_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -150,20 +150,20 @@ endfunction
 static function longint VelocityProperties__m_limitMaxXYVelocity_1__pI(longint this_, longint p_maxVelocity);
     longint l_maxVelocity = p_maxVelocity;
     void'(jm_limitMaxXVelocity_1__hI(this_, l_maxVelocity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_limitMaxYVelocity_1__hI(this_, l_maxVelocity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxPositiveYVelocity_1__pI(longint this_, longint p_maxVelocity);
     longint l_maxVelocity = p_maxVelocity;
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) > l_maxVelocity)))) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) > l_maxVelocity))) begin
         void'(jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this_), l_maxVelocity));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -171,9 +171,9 @@ static function longint VelocityProperties__m_limitMaxPositiveYVelocity_1__pI(lo
 endfunction
 static function longint VelocityProperties__m_limitMaxNegativeYVelocity_1__pI(longint this_, longint p_maxVelocity);
     longint l_maxVelocity = p_maxVelocity;
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) < ji((0 - l_maxVelocity)))))) begin
-        void'(jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this_), ji((0 - l_maxVelocity))));
-        if ((jexc != 0)) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) < ji(0 - l_maxVelocity)))) begin
+        void'(jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this_), ji(0 - l_maxVelocity)));
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -182,26 +182,26 @@ endfunction
 static function longint VelocityProperties__m_limitMaxYVelocity_1__pI(longint this_, longint p_maxVelocity);
     longint l_maxVelocity = p_maxVelocity;
     void'(jm_limitMaxPositiveYVelocity_1__hI(this_, l_maxVelocity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_limitMaxNegativeYVelocity_1__hI(this_, l_maxVelocity));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint VelocityProperties__m_limitMaxXVelocity_1__pI(longint this_, longint p_maxVelocity);
     longint l_maxVelocity = p_maxVelocity;
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) > l_maxVelocity)))) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) > l_maxVelocity))) begin
         void'(jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this_), l_maxVelocity));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) < ji((0 - l_maxVelocity)))))) begin
-        void'(jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this_), ji((0 - l_maxVelocity))));
-        if ((jexc != 0)) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) < ji(0 - l_maxVelocity)))) begin
+        void'(jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this_), ji(0 - l_maxVelocity)));
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -209,16 +209,16 @@ static function longint VelocityProperties__m_limitMaxXVelocity_1__pI(longint th
 endfunction
 static function longint VelocityProperties__m_isOverXYMaxVelocity_1__pI(longint this_, longint p_maxVelocity);
     longint l_maxVelocity = p_maxVelocity;
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) > l_maxVelocity)))) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) > l_maxVelocity))) begin
         return 1;
     end
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) < ji((0 - l_maxVelocity)))))) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this_)) < ji(0 - l_maxVelocity)))) begin
         return 1;
     end
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) > l_maxVelocity)))) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) > l_maxVelocity))) begin
         return 1;
     end
-    if (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) < ji((0 - l_maxVelocity)))))) begin
+    if (jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this_)) < ji(0 - l_maxVelocity)))) begin
         return 1;
     end
     return 0;
@@ -229,11 +229,11 @@ static function longint VelocityProperties__m_setVelocityi_3__pLII(longint this_
     longint l_angle = p_angle;
     longint l_otherAngle = p_otherAngle;
     void'(BasicVelocityProperties__m_setVelocityi_3__hLII(this_, l_magnitude, l_angle, l_otherAngle));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_limitXYToForwardAndReverseMaxVelocity_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -243,11 +243,11 @@ static function longint VelocityProperties__m_addVelocityi_3__pLII(longint this_
     longint l_angle = p_angle;
     longint l_otherAngle = p_otherAngle;
     void'(BasicVelocityProperties__m_addVelocityi_3__hLII(this_, l_magnitude, l_angle, l_otherAngle));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_limitXYToForwardAndReverseMaxVelocity_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

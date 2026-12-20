@@ -17,7 +17,7 @@
 // jclass PrimitiveIntUtil extends Object
 static longint PrimitiveIntUtil__sinit = 0; // jglobal
 static function longint PrimitiveIntUtil__clinit();
-    if ((PrimitiveIntUtil__sinit != 0)) begin
+    if (PrimitiveIntUtil__sinit != 0) begin
         return 0;
     end
     PrimitiveIntUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint PrimitiveIntUtil__initFields(longint this_);
 endfunction
 static function longint PrimitiveIntUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PrimitiveIntUtil__initFields(this_));
@@ -40,7 +40,7 @@ static function longint PrimitiveIntUtil__new_0();
     begin
         longint this_ = jnew(jcid_PrimitiveIntUtil, jsize_PrimitiveIntUtil);
         void'(PrimitiveIntUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

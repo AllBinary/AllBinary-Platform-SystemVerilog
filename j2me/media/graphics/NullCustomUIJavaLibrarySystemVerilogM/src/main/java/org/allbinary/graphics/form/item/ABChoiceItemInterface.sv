@@ -3,7 +3,7 @@
 // jinterface ABChoiceItemInterface
 static longint ABChoiceItemInterface__sinit = 0; // jglobal
 static function longint ABChoiceItemInterface__clinit();
-    if ((ABChoiceItemInterface__sinit != 0)) begin
+    if (ABChoiceItemInterface__sinit != 0) begin
         return 0;
     end
     ABChoiceItemInterface__sinit = 1;

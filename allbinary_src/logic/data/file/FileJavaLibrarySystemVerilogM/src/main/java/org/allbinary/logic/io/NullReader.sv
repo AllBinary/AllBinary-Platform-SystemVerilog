@@ -27,7 +27,7 @@ static function longint NullReader__sset_NULL_READER(longint v);
     return v;
 endfunction
 static function longint NullReader__clinit();
-    if ((NullReader__sinit != 0)) begin
+    if (NullReader__sinit != 0) begin
         return 0;
     end
     NullReader__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullReader__initFields(longint this_);
 endfunction
 static function longint NullReader__init_0(longint this_);
     void'(Reader__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullReader__initFields(this_);
@@ -50,21 +50,21 @@ static function longint NullReader__new_0();
     begin
         longint this_ = jnew(jcid_NullReader, jsize_NullReader);
         void'(NullReader__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint NullReader__m_read_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
-static function longint NullReader__m_read_3__pAII(longint this_, longint p_cbuf, longint p_off, longint p_len);
+static function longint NullReader__m_read_3__pAII__xcharA_int_int(longint this_, longint p_cbuf, longint p_off, longint p_len);
     longint l_cbuf = p_cbuf;
     longint l_off = p_off;
     longint l_len = p_len;
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 static function longint NullReader__m_ready_0(longint this_);

@@ -18,7 +18,7 @@
 // jabstract LayerInterfaceVisitor visit_1
 static longint LayerInterfaceVisitor__sinit = 0; // jglobal
 static function longint LayerInterfaceVisitor__clinit();
-    if ((LayerInterfaceVisitor__sinit != 0)) begin
+    if (LayerInterfaceVisitor__sinit != 0) begin
         return 0;
     end
     LayerInterfaceVisitor__sinit = 1;

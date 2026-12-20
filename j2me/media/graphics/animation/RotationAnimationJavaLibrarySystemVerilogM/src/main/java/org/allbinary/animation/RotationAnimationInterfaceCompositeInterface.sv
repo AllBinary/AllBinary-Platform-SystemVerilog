@@ -19,7 +19,7 @@
 // jabstract RotationAnimationInterfaceCompositeInterface setFrame_1
 static longint RotationAnimationInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint RotationAnimationInterfaceCompositeInterface__clinit();
-    if ((RotationAnimationInterfaceCompositeInterface__sinit != 0)) begin
+    if (RotationAnimationInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     RotationAnimationInterfaceCompositeInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jinterface AdvertisementThumbnailInterface extends AdvertisementImageInterface
 static longint AdvertisementThumbnailInterface__sinit = 0; // jglobal
 static function longint AdvertisementThumbnailInterface__clinit();
-    if ((AdvertisementThumbnailInterface__sinit != 0)) begin
+    if (AdvertisementThumbnailInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementThumbnailInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jinterface StoreFrontAdvertisementsStatisticsInterface extends TableMappingInterface
 static longint StoreFrontAdvertisementsStatisticsInterface__sinit = 0; // jglobal
 static function longint StoreFrontAdvertisementsStatisticsInterface__clinit();
-    if ((StoreFrontAdvertisementsStatisticsInterface__sinit != 0)) begin
+    if (StoreFrontAdvertisementsStatisticsInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontAdvertisementsStatisticsInterface__sinit = 1;

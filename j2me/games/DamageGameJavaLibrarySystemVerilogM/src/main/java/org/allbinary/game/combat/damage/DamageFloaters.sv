@@ -27,7 +27,7 @@ static function longint DamageFloaters__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint DamageFloaters__clinit();
-    if ((DamageFloaters__sinit != 0)) begin
+    if (DamageFloaters__sinit != 0) begin
         return 0;
     end
     DamageFloaters__sinit = 1;
@@ -40,7 +40,7 @@ static function longint DamageFloaters__initFields(longint this_);
 endfunction
 static function longint DamageFloaters__init_0(longint this_);
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DamageFloaters__initFields(this_);
@@ -50,7 +50,7 @@ static function longint DamageFloaters__new_0();
     begin
         longint this_ = jnew(jcid_DamageFloaters, jsize_DamageFloaters);
         void'(DamageFloaters__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

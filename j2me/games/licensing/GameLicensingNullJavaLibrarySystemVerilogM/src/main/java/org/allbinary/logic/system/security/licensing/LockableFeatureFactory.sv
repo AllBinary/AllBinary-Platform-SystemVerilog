@@ -28,7 +28,7 @@ static function longint LockableFeatureFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint LockableFeatureFactory__clinit();
-    if ((LockableFeatureFactory__sinit != 0)) begin
+    if (LockableFeatureFactory__sinit != 0) begin
         return 0;
     end
     LockableFeatureFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint LockableFeatureFactory__clinit();
 endfunction
 static function longint LockableFeatureFactory__initFields(longint this_);
     void'(LockableFeatureFactory__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LockableFeatureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LockableFeatureFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint LockableFeatureFactory__new_0();
     begin
         longint this_ = jnew(jcid_LockableFeatureFactory, jsize_LockableFeatureFactory);
         void'(LockableFeatureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

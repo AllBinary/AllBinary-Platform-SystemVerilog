@@ -48,7 +48,7 @@ static function longint FrameLog__sset_actions(longint v);
     return v;
 endfunction
 static function longint FrameLog__clinit();
-    if ((FrameLog__sinit != 0)) begin
+    if (FrameLog__sinit != 0) begin
         return 0;
     end
     FrameLog__sinit = 1;
@@ -60,11 +60,11 @@ static function longint FrameLog__clinit();
 endfunction
 static function longint FrameLog__initFields(longint this_);
     void'(FrameLog__uset_infoStringBuffer(this_, StringMaker__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FrameLog__uset_actionsStringBuffer(this_, StringMaker__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -72,7 +72,7 @@ endfunction
 static function longint FrameLog__init_1(longint this_, longint p_frame);
     longint l_frame = p_frame;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FrameLog__initFields(this_));
@@ -84,7 +84,7 @@ static function longint FrameLog__new_1(longint p_frame);
     begin
         longint this_ = jnew(jcid_FrameLog, jsize_FrameLog);
         void'(FrameLog__init_1(this_, p_frame));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -93,35 +93,35 @@ endfunction
 static function longint FrameLog__m_addInfo_1__pS(longint this_, longint p_infoString);
     longint l_infoString = p_infoString;
     void'(jm_append_1__hS(FrameLog__uget_infoStringBuffer(this_), l_infoString));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint FrameLog__m_addActions_1__pO(longint this_, longint p_vectorOfStrings);
+static function longint FrameLog__m_addActions_1__pO__xBasicArrayList(longint this_, longint p_vectorOfStrings);
     longint l_vectorOfStrings = p_vectorOfStrings;
     longint l_size = jm_size_0(l_vectorOfStrings);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_index = 0;
         bit jfirst_N67990 = 1'b1;
         while (1) begin
-            if ((!jfirst_N67990)) begin
-                l_index = ji((l_index + 1));
+            if (!jfirst_N67990) begin
+                l_index = ji(l_index + 1);
             end
             jfirst_N67990 = 1'b0;
-            if ((!jt(jb((l_index < l_size))))) begin
+            if (!jt(jb(l_index < l_size))) begin
                 break;
             end
-            void'(jm_addAction_1__hO(this_, jm_get_1__hI(l_vectorOfStrings, l_index)));
-            if ((jexc != 0)) begin
+            void'(jm_addAction_1__hO__xString(this_, jm_get_1__hI(l_vectorOfStrings, l_index)));
+            if (jexc != 0) begin
                 break;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -129,76 +129,76 @@ endfunction
 static function longint FrameLog__m_addAction_1__pS(longint this_, longint p_action);
     longint l_action = p_action;
     void'(jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this_), l_action));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this_), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint FrameLog__m_write_0(longint this_);
     longint l_filePathStringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(FrameLog__uget_frame(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_filePathStringBuffer, jr_str(".txt")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_filePath = jm_toString_0(l_filePathStringBuffer);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_fileOutputStream = FileOutputStream__new_1(File__new_1(l_filePath));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hA(l_fileOutputStream, FrameLog__sget_frameBytes()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this_)))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hC(l_fileOutputStream, 10));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hA(l_fileOutputStream, FrameLog__sget_info()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this_)))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hC(l_fileOutputStream, 10));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hA(l_fileOutputStream, FrameLog__sget_actions()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this_)))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_close_0(l_fileOutputStream));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;

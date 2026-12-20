@@ -28,7 +28,7 @@ static function longint GameLevelDisplayChangeEventListenersFactory__sset_instan
     return v;
 endfunction
 static function longint GameLevelDisplayChangeEventListenersFactory__clinit();
-    if ((GameLevelDisplayChangeEventListenersFactory__sinit != 0)) begin
+    if (GameLevelDisplayChangeEventListenersFactory__sinit != 0) begin
         return 0;
     end
     GameLevelDisplayChangeEventListenersFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint GameLevelDisplayChangeEventListenersFactory__clinit();
 endfunction
 static function longint GameLevelDisplayChangeEventListenersFactory__initFields(longint this_);
     void'(GameLevelDisplayChangeEventListenersFactory__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameLevelDisplayChangeEventListenersFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameLevelDisplayChangeEventListenersFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint GameLevelDisplayChangeEventListenersFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameLevelDisplayChangeEventListenersFactory, jsize_GameLevelDisplayChangeEventListenersFactory);
         void'(GameLevelDisplayChangeEventListenersFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,21 +66,21 @@ static function longint GameLevelDisplayChangeEventListenersFactory__s_getInstan
     return GameLevelDisplayChangeEventListenersFactory__sget_instance();
     return 0;
 endfunction
-static function longint GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(longint this_, longint p_displayChangeEventListener);
+static function longint GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(longint this_, longint p_displayChangeEventListener);
     longint l_displayChangeEventListener = p_displayChangeEventListener;
-    void'(jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this_), l_displayChangeEventListener));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this_), l_displayChangeEventListener));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener));
-    if ((jexc != 0)) begin
+    void'(jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameLevelDisplayChangeEventListenersFactory__m_clear_0(longint this_);
     longint l_displayChangeEventHandler = DisplayChangeEventHandler__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
@@ -90,24 +90,24 @@ static function longint GameLevelDisplayChangeEventListenersFactory__m_clear_0(l
             bit jfirst_N67390 = 1'b1;
             while (1) begin
                 jfirst_N67390 = 1'b0;
-                if ((!jt(jb((jr_predec(l_index) >= 0))))) begin
+                if (!jt(jb(jr_predec(l_index) >= 0))) begin
                     break;
                 end
                 l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this_)), l_index);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                void'(jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener));
-                if ((jexc != 0)) begin
+                void'(jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener));
+                if (jexc != 0) begin
                     break;
                 end
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_clear_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

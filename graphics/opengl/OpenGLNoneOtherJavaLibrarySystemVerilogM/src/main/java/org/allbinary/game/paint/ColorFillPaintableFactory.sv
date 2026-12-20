@@ -27,7 +27,7 @@ static function longint ColorFillPaintableFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ColorFillPaintableFactory__clinit();
-    if ((ColorFillPaintableFactory__sinit != 0)) begin
+    if (ColorFillPaintableFactory__sinit != 0) begin
         return 0;
     end
     ColorFillPaintableFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ColorFillPaintableFactory__initFields(longint this_);
 endfunction
 static function longint ColorFillPaintableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ColorFillPaintableFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ColorFillPaintableFactory__new_0();
     begin
         longint this_ = jnew(jcid_ColorFillPaintableFactory, jsize_ColorFillPaintableFactory);
         void'(ColorFillPaintableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,11 +61,11 @@ static function longint ColorFillPaintableFactory__s_getInstance_0();
     return ColorFillPaintableFactory__sget_instance();
     return 0;
 endfunction
-static function longint ColorFillPaintableFactory__m_getInstance_2__pOZ(longint this_, longint p_basicColor, longint p_forThreedCanvas);
+static function longint ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(longint this_, longint p_basicColor, longint p_forThreedCanvas);
     longint l_basicColor = p_basicColor;
     longint l_forThreedCanvas = p_forThreedCanvas;
     longint l_operatingSystem = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isOverScan_0(l_operatingSystem))) begin

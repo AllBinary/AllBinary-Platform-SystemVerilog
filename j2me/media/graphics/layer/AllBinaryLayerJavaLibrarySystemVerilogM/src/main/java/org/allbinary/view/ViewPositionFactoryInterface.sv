@@ -18,7 +18,7 @@
 // jabstract ViewPositionFactoryInterface getInstance_0
 static longint ViewPositionFactoryInterface__sinit = 0; // jglobal
 static function longint ViewPositionFactoryInterface__clinit();
-    if ((ViewPositionFactoryInterface__sinit != 0)) begin
+    if (ViewPositionFactoryInterface__sinit != 0) begin
         return 0;
     end
     ViewPositionFactoryInterface__sinit = 1;

@@ -14,14 +14,14 @@
 // 
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
-// jclass NullJ2SEControl extends Control
+// jclass NullJ2SEControl extends SoundControl
 static longint NullJ2SEControl__sinit = 0; // jglobal
 static function longint NullJ2SEControl__clinit();
-    if ((NullJ2SEControl__sinit != 0)) begin
+    if (NullJ2SEControl__sinit != 0) begin
         return 0;
     end
     NullJ2SEControl__sinit = 1;
-    void'(Control__clinit());
+    void'(SoundControl__clinit());
     return 0;
 endfunction
 static function longint NullJ2SEControl__initFields(longint this_);
@@ -29,8 +29,8 @@ static function longint NullJ2SEControl__initFields(longint this_);
 endfunction
 static function longint NullJ2SEControl__init_1(longint this_, longint p_type);
     longint l_type = p_type;
-    void'(Control__init_1(this_, l_type));
-    if ((jexc != 0)) begin
+    void'(SoundControl__init_1(this_, l_type));
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullJ2SEControl__initFields(this_));
@@ -41,7 +41,7 @@ static function longint NullJ2SEControl__new_1(longint p_type);
     begin
         longint this_ = jnew(jcid_NullJ2SEControl, jsize_NullJ2SEControl);
         void'(NullJ2SEControl__init_1(this_, p_type));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -19,7 +19,7 @@
 // jabstract PointsInterface addPoints_1
 static longint PointsInterface__sinit = 0; // jglobal
 static function longint PointsInterface__clinit();
-    if ((PointsInterface__sinit != 0)) begin
+    if (PointsInterface__sinit != 0) begin
         return 0;
     end
     PointsInterface__sinit = 1;

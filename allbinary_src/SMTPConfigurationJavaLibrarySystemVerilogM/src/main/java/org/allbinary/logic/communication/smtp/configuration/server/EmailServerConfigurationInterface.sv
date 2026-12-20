@@ -25,7 +25,7 @@
 // jabstract EmailServerConfigurationInterface toString_0
 static longint EmailServerConfigurationInterface__sinit = 0; // jglobal
 static function longint EmailServerConfigurationInterface__clinit();
-    if ((EmailServerConfigurationInterface__sinit != 0)) begin
+    if (EmailServerConfigurationInterface__sinit != 0) begin
         return 0;
     end
     EmailServerConfigurationInterface__sinit = 1;

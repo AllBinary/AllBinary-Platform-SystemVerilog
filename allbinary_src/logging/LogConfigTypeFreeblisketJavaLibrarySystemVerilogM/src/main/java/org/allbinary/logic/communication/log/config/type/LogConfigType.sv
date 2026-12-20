@@ -28,7 +28,7 @@ static function longint LogConfigType__sset_availableLogConfigTypes(longint v);
     return v;
 endfunction
 static function longint LogConfigType__clinit();
-    if ((LogConfigType__sinit != 0)) begin
+    if (LogConfigType__sinit != 0) begin
         return 0;
     end
     LogConfigType__sinit = 1;
@@ -38,7 +38,7 @@ static function longint LogConfigType__clinit();
 endfunction
 static function longint LogConfigType__initFields(longint this_);
     void'(LogConfigType__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,14 +47,14 @@ static function longint LogConfigType__init_2(longint this_, longint p_name, lon
     longint l_name = p_name;
     longint l_description = p_description;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigType__initFields(this_));
     void'(LogConfigType__uset_name(this_, l_name));
     void'(LogConfigType__uset_description(this_, l_description));
     void'(jm_add_1__hO(LogConfigType__sget_availableLogConfigTypes(), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -64,7 +64,7 @@ static function longint LogConfigType__new_2(longint p_name, longint p_descripti
     begin
         longint this_ = jnew(jcid_LogConfigType, jsize_LogConfigType);
         void'(LogConfigType__init_2(this_, p_name, p_description));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

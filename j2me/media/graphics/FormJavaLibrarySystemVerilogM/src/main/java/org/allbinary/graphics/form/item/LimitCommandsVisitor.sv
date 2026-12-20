@@ -18,7 +18,7 @@
 // jfield LimitCommandsVisitor isNotSmallDisplay
 static longint LimitCommandsVisitor__sinit = 0; // jglobal
 static function longint LimitCommandsVisitor__clinit();
-    if ((LimitCommandsVisitor__sinit != 0)) begin
+    if (LimitCommandsVisitor__sinit != 0) begin
         return 0;
     end
     LimitCommandsVisitor__sinit = 1;
@@ -30,17 +30,17 @@ static function longint LimitCommandsVisitor__initFields(longint this_);
 endfunction
 static function longint LimitCommandsVisitor__init_0(longint this_);
     void'(Visitor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LimitCommandsVisitor__initFields(this_));
     begin
         longint l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(LimitCommandsVisitor__uset_isNotSmallDisplay(this_, jb((jt((jb((jt(jm_isPortrait_0(l_displayInfo)) && jt(jb((jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_WIDTH(ScreenInfo__s_getInstance_0())))))))) || jt((jb((jt(jnot(jm_isPortrait_0(l_displayInfo))) && jt(jb((jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_HEIGHT(ScreenInfo__s_getInstance_0()))))))))))));
-        if ((jexc != 0)) begin
+        void'(LimitCommandsVisitor__uset_isNotSmallDisplay(this_, jb(jt((jb(jt(jm_isPortrait_0(l_displayInfo)) && jt(jb(jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_WIDTH(ScreenInfo__s_getInstance_0())))))) || jt((jb(jt(jnot(jm_isPortrait_0(l_displayInfo))) && jt(jb(jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_HEIGHT(ScreenInfo__s_getInstance_0())))))))));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -51,20 +51,20 @@ static function longint LimitCommandsVisitor__new_0();
     begin
         longint this_ = jnew(jcid_LimitCommandsVisitor, jsize_LimitCommandsVisitor);
         void'(LimitCommandsVisitor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LimitCommandsVisitor__m_visit_1__pO(longint this_, longint p_anyType);
+static function longint LimitCommandsVisitor__m_visit_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     longint l_command = l_anyType;
     longint l_booleanFactory = BooleanFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((jt(jb((jt(jb((jt(LimitCommandsVisitor__uget_isNotSmallDisplay(this_)) || jt(jb((jm_getPriority_0(l_command) == 1)))))) || jt(jb((l_command == jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))))) || jt(jb((l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(GameCommandsFactory__s_getInstance_0())))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jt(LimitCommandsVisitor__uget_isNotSmallDisplay(this_)) || jt(jb(jm_getPriority_0(l_command) == 1)))) || jt(jb(l_command == jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))) || jt(jb(l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(GameCommandsFactory__s_getInstance_0())))))) begin
         return jgetf_TRUE(l_booleanFactory);
     end else begin
         return jgetf_FALSE(l_booleanFactory);

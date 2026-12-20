@@ -18,7 +18,7 @@
 // jfield CommandTextItem command
 static longint CommandTextItem__sinit = 0; // jglobal
 static function longint CommandTextItem__clinit();
-    if ((CommandTextItem__sinit != 0)) begin
+    if (CommandTextItem__sinit != 0) begin
         return 0;
     end
     CommandTextItem__sinit = 1;
@@ -35,7 +35,7 @@ static function longint CommandTextItem__init_5(longint this_, longint p_command
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(ABTextItem__init_5(this_, jm_getLabel_0(l_command), l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CommandTextItem__initFields(this_));
@@ -47,7 +47,7 @@ static function longint CommandTextItem__new_5(longint p_command, longint p_layo
     begin
         longint this_ = jnew(jcid_CommandTextItem, jsize_CommandTextItem);
         void'(CommandTextItem__init_5(this_, p_command, p_layout, p_altText, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

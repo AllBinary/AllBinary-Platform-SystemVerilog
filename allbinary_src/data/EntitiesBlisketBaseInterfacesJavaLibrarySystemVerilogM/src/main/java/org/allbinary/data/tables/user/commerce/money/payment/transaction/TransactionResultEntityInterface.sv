@@ -20,7 +20,7 @@
 // jabstract TransactionResultEntityInterface add_3
 static longint TransactionResultEntityInterface__sinit = 0; // jglobal
 static function longint TransactionResultEntityInterface__clinit();
-    if ((TransactionResultEntityInterface__sinit != 0)) begin
+    if (TransactionResultEntityInterface__sinit != 0) begin
         return 0;
     end
     TransactionResultEntityInterface__sinit = 1;

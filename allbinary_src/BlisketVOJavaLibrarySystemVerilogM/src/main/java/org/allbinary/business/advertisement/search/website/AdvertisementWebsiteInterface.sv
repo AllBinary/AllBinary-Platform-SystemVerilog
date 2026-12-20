@@ -18,7 +18,7 @@
 // jabstract AdvertisementWebsiteInterface toString_0
 static longint AdvertisementWebsiteInterface__sinit = 0; // jglobal
 static function longint AdvertisementWebsiteInterface__clinit();
-    if ((AdvertisementWebsiteInterface__sinit != 0)) begin
+    if (AdvertisementWebsiteInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementWebsiteInterface__sinit = 1;

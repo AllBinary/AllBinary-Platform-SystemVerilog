@@ -20,7 +20,7 @@
 // jabstract BasicOptionItemsEntityInterface update_1
 static longint BasicOptionItemsEntityInterface__sinit = 0; // jglobal
 static function longint BasicOptionItemsEntityInterface__clinit();
-    if ((BasicOptionItemsEntityInterface__sinit != 0)) begin
+    if (BasicOptionItemsEntityInterface__sinit != 0) begin
         return 0;
     end
     BasicOptionItemsEntityInterface__sinit = 1;

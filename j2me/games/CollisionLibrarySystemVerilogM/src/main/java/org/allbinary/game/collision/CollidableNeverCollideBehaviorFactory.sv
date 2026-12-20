@@ -28,7 +28,7 @@ static function longint CollidableNeverCollideBehaviorFactory__sset_instanceC(lo
     return v;
 endfunction
 static function longint CollidableNeverCollideBehaviorFactory__clinit();
-    if ((CollidableNeverCollideBehaviorFactory__sinit != 0)) begin
+    if (CollidableNeverCollideBehaviorFactory__sinit != 0) begin
         return 0;
     end
     CollidableNeverCollideBehaviorFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint CollidableNeverCollideBehaviorFactory__clinit();
 endfunction
 static function longint CollidableNeverCollideBehaviorFactory__initFields(longint this_);
     void'(CollidableNeverCollideBehaviorFactory__uset_instance(this_, CollidableNeverCollideBehavior__new_1(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CollidableNeverCollideBehaviorFactory__init_0(longint this_);
     void'(CollidableBaseBehaviorFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CollidableNeverCollideBehaviorFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint CollidableNeverCollideBehaviorFactory__new_0();
     begin
         longint this_ = jnew(jcid_CollidableNeverCollideBehaviorFactory, jsize_CollidableNeverCollideBehaviorFactory);
         void'(CollidableNeverCollideBehaviorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass LogFactory extends Object
 static longint LogFactory__sinit = 0; // jglobal
 static function longint LogFactory__clinit();
-    if ((LogFactory__sinit != 0)) begin
+    if (LogFactory__sinit != 0) begin
         return 0;
     end
     LogFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LogFactory__initFields(longint this_);
 endfunction
 static function longint LogFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LogFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint LogFactory__new_0();
     begin
         longint this_ = jnew(jcid_LogFactory, jsize_LogFactory);
         void'(LogFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

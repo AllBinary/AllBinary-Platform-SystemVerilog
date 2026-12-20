@@ -18,7 +18,7 @@
 // jfield UserRole basicUserRole userFactoryInterface
 static longint UserRole__sinit = 0; // jglobal
 static function longint UserRole__clinit();
-    if ((UserRole__sinit != 0)) begin
+    if (UserRole__sinit != 0) begin
         return 0;
     end
     UserRole__sinit = 1;
@@ -32,7 +32,7 @@ static function longint UserRole__init_2(longint this_, longint p_aBasicUserRole
     longint l_aBasicUserRole = p_aBasicUserRole;
     longint l_aUserFactoryInterface = p_aUserFactoryInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserRole__initFields(this_));
@@ -45,7 +45,7 @@ static function longint UserRole__new_2(longint p_aBasicUserRole, longint p_aUse
     begin
         longint this_ = jnew(jcid_UserRole, jsize_UserRole);
         void'(UserRole__init_2(this_, p_aBasicUserRole, p_aUserFactoryInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

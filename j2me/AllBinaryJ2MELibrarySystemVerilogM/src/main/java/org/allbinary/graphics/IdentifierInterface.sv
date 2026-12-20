@@ -18,7 +18,7 @@
 // jabstract IdentifierInterface getId_0
 static longint IdentifierInterface__sinit = 0; // jglobal
 static function longint IdentifierInterface__clinit();
-    if ((IdentifierInterface__sinit != 0)) begin
+    if (IdentifierInterface__sinit != 0) begin
         return 0;
     end
     IdentifierInterface__sinit = 1;

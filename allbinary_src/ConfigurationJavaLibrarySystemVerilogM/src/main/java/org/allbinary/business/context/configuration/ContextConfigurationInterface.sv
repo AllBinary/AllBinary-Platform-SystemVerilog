@@ -19,7 +19,7 @@
 // jabstract ContextConfigurationInterface setEmailServerConfigurationInterface_1
 static longint ContextConfigurationInterface__sinit = 0; // jglobal
 static function longint ContextConfigurationInterface__clinit();
-    if ((ContextConfigurationInterface__sinit != 0)) begin
+    if (ContextConfigurationInterface__sinit != 0) begin
         return 0;
     end
     ContextConfigurationInterface__sinit = 1;

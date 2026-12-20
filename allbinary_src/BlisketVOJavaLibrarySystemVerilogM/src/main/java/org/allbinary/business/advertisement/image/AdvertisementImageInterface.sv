@@ -20,7 +20,7 @@
 // jabstract AdvertisementImageInterface getTwoDimensionalConstraint_0
 static longint AdvertisementImageInterface__sinit = 0; // jglobal
 static function longint AdvertisementImageInterface__clinit();
-    if ((AdvertisementImageInterface__sinit != 0)) begin
+    if (AdvertisementImageInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementImageInterface__sinit = 1;

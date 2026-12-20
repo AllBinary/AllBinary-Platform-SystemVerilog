@@ -18,7 +18,7 @@
 // jabstract AnimationListener onEnd_0
 static longint AnimationListener__sinit = 0; // jglobal
 static function longint AnimationListener__clinit();
-    if ((AnimationListener__sinit != 0)) begin
+    if (AnimationListener__sinit != 0) begin
         return 0;
     end
     AnimationListener__sinit = 1;

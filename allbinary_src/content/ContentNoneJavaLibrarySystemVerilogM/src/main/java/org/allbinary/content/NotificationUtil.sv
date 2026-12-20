@@ -27,7 +27,7 @@ static function longint NotificationUtil__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint NotificationUtil__clinit();
-    if ((NotificationUtil__sinit != 0)) begin
+    if (NotificationUtil__sinit != 0) begin
         return 0;
     end
     NotificationUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NotificationUtil__initFields(longint this_);
 endfunction
 static function longint NotificationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NotificationUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NotificationUtil__new_0();
     begin
         longint this_ = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
         void'(NotificationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint NotificationUtil__s_getInstance_0();
     return NotificationUtil__sget_SINGLETON();
     return 0;
 endfunction
-static function longint NotificationUtil__m_notify_3__pOSS(longint this_, longint p_command, longint p_resource, longint p_message);
+static function longint NotificationUtil__m_notify_3__pOSS__xCommand_String_String(longint this_, longint p_command, longint p_resource, longint p_message);
     longint l_command = p_command;
     longint l_resource = p_resource;
     longint l_message = p_message;

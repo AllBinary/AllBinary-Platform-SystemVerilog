@@ -17,7 +17,7 @@
 // jclass TransformHttpRequestDocumentFactory extends Object
 static longint TransformHttpRequestDocumentFactory__sinit = 0; // jglobal
 static function longint TransformHttpRequestDocumentFactory__clinit();
-    if ((TransformHttpRequestDocumentFactory__sinit != 0)) begin
+    if (TransformHttpRequestDocumentFactory__sinit != 0) begin
         return 0;
     end
     TransformHttpRequestDocumentFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TransformHttpRequestDocumentFactory__initFields(longint 
 endfunction
 static function longint TransformHttpRequestDocumentFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformHttpRequestDocumentFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint TransformHttpRequestDocumentFactory__new_0();
     begin
         longint this_ = jnew(jcid_TransformHttpRequestDocumentFactory, jsize_TransformHttpRequestDocumentFactory);
         void'(TransformHttpRequestDocumentFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

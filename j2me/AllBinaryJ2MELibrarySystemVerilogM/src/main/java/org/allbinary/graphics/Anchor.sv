@@ -27,12 +27,12 @@ static function longint Anchor__sset_TOP_LEFT(longint v);
     return v;
 endfunction
 static function longint Anchor__clinit();
-    if ((Anchor__sinit != 0)) begin
+    if (Anchor__sinit != 0) begin
         return 0;
     end
     Anchor__sinit = 1;
     void'(Object__clinit());
-    Anchor__sv_TOP_LEFT = ((Graphics__sget_TOP() & Graphics__sget_LEFT()));
+    Anchor__sv_TOP_LEFT = (Graphics__sget_TOP() & Graphics__sget_LEFT());
     return 0;
 endfunction
 static function longint Anchor__initFields(longint this_);
@@ -40,7 +40,7 @@ static function longint Anchor__initFields(longint this_);
 endfunction
 static function longint Anchor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return Anchor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint Anchor__new_0();
     begin
         longint this_ = jnew(jcid_Anchor, jsize_Anchor);
         void'(Anchor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

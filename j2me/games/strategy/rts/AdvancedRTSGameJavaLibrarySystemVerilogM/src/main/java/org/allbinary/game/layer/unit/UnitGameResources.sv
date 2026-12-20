@@ -58,7 +58,7 @@ static function longint UnitGameResources__sset_ICON_BUILD(longint v);
     return v;
 endfunction
 static function longint UnitGameResources__clinit();
-    if ((UnitGameResources__sinit != 0)) begin
+    if (UnitGameResources__sinit != 0) begin
         return 0;
     end
     UnitGameResources__sinit = 1;
@@ -71,30 +71,30 @@ static function longint UnitGameResources__clinit();
 endfunction
 static function longint UnitGameResources__initFields(longint this_);
     void'(UnitGameResources__uset_NAME(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitGameResources__uset_RESOURCE_ICON_ANIMATION(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitGameResources__uset_RESOURCE_ICON_BUILD(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitGameResources__uset_RESOURCE_ICON(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitGameResources__uset_ICON_SIZE(this_, jr_str("_64_by_64.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint UnitGameResources__init_0(longint this_);
     void'(BasicGameResources__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitGameResources__initFields(this_));
@@ -105,7 +105,7 @@ static function longint UnitGameResources__new_0();
     begin
         longint this_ = jnew(jcid_UnitGameResources, jsize_UnitGameResources);
         void'(UnitGameResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -115,100 +115,100 @@ static function longint UnitGameResources__m_append_2__pSS(longint this_, longin
     longint l_ROOT = p_ROOT;
     longint l_sizeString = p_sizeString;
     void'(BasicGameResources__m_append_2__hSS(this_, l_ROOT, l_sizeString));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_string = jm_getName_0(GameGraphicsResourceUtil__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_DESTROY()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(UnitGameResources__uset_RESOURCE_DESTROY(this_, jm_toString_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(UnitGameResources__uset_RESOURCE_ICON_ANIMATION(this_, jm_toString_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__uget_ICON_SIZE(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(UnitGameResources__uset_RESOURCE_ICON(this_, jm_toString_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON_BUILD()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__uget_ICON_SIZE(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(UnitGameResources__uset_RESOURCE_ICON_BUILD(this_, jm_toString_0(BasicGameResources__sget_stringBuffer())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

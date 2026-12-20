@@ -27,7 +27,7 @@ static function longint OpenGLESImageTranslate__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLESImageTranslate__clinit();
-    if ((OpenGLESImageTranslate__sinit != 0)) begin
+    if (OpenGLESImageTranslate__sinit != 0) begin
         return 0;
     end
     OpenGLESImageTranslate__sinit = 1;
@@ -40,7 +40,7 @@ static function longint OpenGLESImageTranslate__initFields(longint this_);
 endfunction
 static function longint OpenGLESImageTranslate__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLESImageTranslate__initFields(this_);
@@ -50,7 +50,7 @@ static function longint OpenGLESImageTranslate__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate);
         void'(OpenGLESImageTranslate__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,14 +61,14 @@ static function longint OpenGLESImageTranslate__s_getInstance_0();
     return OpenGLESImageTranslate__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLESImageTranslate__m_translate_4__pOODD(longint this_, longint p_gl, longint p_openGLESImage, longint p_x, longint p_y);
+static function longint OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(longint this_, longint p_gl, longint p_openGLESImage, longint p_x, longint p_y);
     longint l_gl = p_gl;
     longint l_openGLESImage = p_openGLESImage;
     longint l_x = p_x;
     longint l_y = p_y;
     return 0;
 endfunction
-static function longint OpenGLESImageTranslate__m_translate2_2__pOO(longint this_, longint p_gl, longint p_openGLESImage);
+static function longint OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(longint this_, longint p_gl, longint p_openGLESImage);
     longint l_gl = p_gl;
     longint l_openGLESImage = p_openGLESImage;
     return 0;

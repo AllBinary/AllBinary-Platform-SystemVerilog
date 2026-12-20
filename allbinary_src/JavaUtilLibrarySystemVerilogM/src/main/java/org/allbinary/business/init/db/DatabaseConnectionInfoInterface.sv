@@ -35,7 +35,7 @@
 // jabstract DatabaseConnectionInfoInterface getPasswordKey_0
 static longint DatabaseConnectionInfoInterface__sinit = 0; // jglobal
 static function longint DatabaseConnectionInfoInterface__clinit();
-    if ((DatabaseConnectionInfoInterface__sinit != 0)) begin
+    if (DatabaseConnectionInfoInterface__sinit != 0) begin
         return 0;
     end
     DatabaseConnectionInfoInterface__sinit = 1;

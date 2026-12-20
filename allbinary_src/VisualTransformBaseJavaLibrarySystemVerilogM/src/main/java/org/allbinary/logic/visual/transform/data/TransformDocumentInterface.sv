@@ -19,7 +19,7 @@
 // jabstract TransformDocumentInterface getDoc_0
 static longint TransformDocumentInterface__sinit = 0; // jglobal
 static function longint TransformDocumentInterface__clinit();
-    if ((TransformDocumentInterface__sinit != 0)) begin
+    if (TransformDocumentInterface__sinit != 0) begin
         return 0;
     end
     TransformDocumentInterface__sinit = 1;

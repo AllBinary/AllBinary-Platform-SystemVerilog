@@ -67,7 +67,7 @@ static function longint DomData__sset_INDEX(longint v);
     return v;
 endfunction
 static function longint DomData__clinit();
-    if ((DomData__sinit != 0)) begin
+    if (DomData__sinit != 0) begin
         return 0;
     end
     DomData__sinit = 1;
@@ -84,7 +84,7 @@ static function longint DomData__initFields(longint this_);
 endfunction
 static function longint DomData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DomData__initFields(this_));
@@ -95,7 +95,7 @@ static function longint DomData__new_0();
     begin
         longint this_ = jnew(jcid_DomData, jsize_DomData);
         void'(DomData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

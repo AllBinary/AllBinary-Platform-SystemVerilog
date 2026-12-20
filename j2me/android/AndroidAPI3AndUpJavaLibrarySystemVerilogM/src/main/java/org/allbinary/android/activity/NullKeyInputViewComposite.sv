@@ -27,7 +27,7 @@ static function longint NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMP
     return v;
 endfunction
 static function longint NullKeyInputViewComposite__clinit();
-    if ((NullKeyInputViewComposite__sinit != 0)) begin
+    if (NullKeyInputViewComposite__sinit != 0) begin
         return 0;
     end
     NullKeyInputViewComposite__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullKeyInputViewComposite__initFields(longint this_);
 endfunction
 static function longint NullKeyInputViewComposite__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullKeyInputViewComposite__initFields(this_);
@@ -50,31 +50,31 @@ static function longint NullKeyInputViewComposite__new_0();
     begin
         longint this_ = jnew(jcid_NullKeyInputViewComposite, jsize_NullKeyInputViewComposite);
         void'(NullKeyInputViewComposite__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NullKeyInputViewComposite__m_setKeyInputView_1__pO(longint this_, longint p_keyInputView);
+static function longint NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView(longint this_, longint p_keyInputView);
     longint l_keyInputView = p_keyInputView;
     return 0;
 endfunction
 static function longint NullKeyInputViewComposite__m_getRootView_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullKeyInputViewComposite__m_getView_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullKeyInputViewComposite__m_runOnUiThread_1__pO(longint this_, longint p_action);
+static function longint NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable(longint this_, longint p_action);
     longint l_action = p_action;
     return 0;
 endfunction

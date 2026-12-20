@@ -18,7 +18,7 @@
 // jabstract ColorCompositeInterface getBasicColorP_0
 static longint ColorCompositeInterface__sinit = 0; // jglobal
 static function longint ColorCompositeInterface__clinit();
-    if ((ColorCompositeInterface__sinit != 0)) begin
+    if (ColorCompositeInterface__sinit != 0) begin
         return 0;
     end
     ColorCompositeInterface__sinit = 1;

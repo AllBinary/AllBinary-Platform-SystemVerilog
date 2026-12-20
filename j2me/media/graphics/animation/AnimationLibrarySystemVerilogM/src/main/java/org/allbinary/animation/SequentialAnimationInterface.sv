@@ -19,7 +19,7 @@
 // jabstract SequentialAnimationInterface previousFrame_0
 static longint SequentialAnimationInterface__sinit = 0; // jglobal
 static function longint SequentialAnimationInterface__clinit();
-    if ((SequentialAnimationInterface__sinit != 0)) begin
+    if (SequentialAnimationInterface__sinit != 0) begin
         return 0;
     end
     SequentialAnimationInterface__sinit = 1;

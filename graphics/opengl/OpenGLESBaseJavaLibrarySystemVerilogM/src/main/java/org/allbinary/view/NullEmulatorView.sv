@@ -27,7 +27,7 @@ static function longint NullEmulatorView__sset_NULL_EMULATOR_VIEW(longint v);
     return v;
 endfunction
 static function longint NullEmulatorView__clinit();
-    if ((NullEmulatorView__sinit != 0)) begin
+    if (NullEmulatorView__sinit != 0) begin
         return 0;
     end
     NullEmulatorView__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullEmulatorView__initFields(longint this_);
 endfunction
 static function longint NullEmulatorView__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullEmulatorView__initFields(this_);
@@ -50,21 +50,21 @@ static function longint NullEmulatorView__new_0();
     begin
         longint this_ = jnew(jcid_NullEmulatorView, jsize_NullEmulatorView);
         void'(NullEmulatorView__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NullEmulatorView__m_setMidlet_1__pO(longint this_, longint p_midlet);
+static function longint NullEmulatorView__m_setMidlet_1__pO__xMIDlet(longint this_, longint p_midlet);
     longint l_midlet = p_midlet;
     return 0;
 endfunction
-static function longint NullEmulatorView__m_onEmulatorInitComplete_1__pO(longint this_, longint p_midletActivity);
+static function longint NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(longint this_, longint p_midletActivity);
     longint l_midletActivity = p_midletActivity;
     return 0;
 endfunction
-static function longint NullEmulatorView__m_onSetDisplayable_1__pO(longint this_, longint p_displayable);
+static function longint NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(longint this_, longint p_displayable);
     longint l_displayable = p_displayable;
     return 0;
 endfunction

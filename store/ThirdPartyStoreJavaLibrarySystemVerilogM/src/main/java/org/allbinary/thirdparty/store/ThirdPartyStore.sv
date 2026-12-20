@@ -18,7 +18,7 @@
 // jfield ThirdPartyStore authorized name
 static longint ThirdPartyStore__sinit = 0; // jglobal
 static function longint ThirdPartyStore__clinit();
-    if ((ThirdPartyStore__sinit != 0)) begin
+    if (ThirdPartyStore__sinit != 0) begin
         return 0;
     end
     ThirdPartyStore__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ThirdPartyStore__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThirdPartyStore__initFields(this_));
@@ -43,13 +43,13 @@ static function longint ThirdPartyStore__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_ThirdPartyStore, jsize_ThirdPartyStore);
         void'(ThirdPartyStore__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ThirdPartyStore__m_authorize_1__pO(longint this_, longint p_clientInformationInterface);
+static function longint ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(longint this_, longint p_clientInformationInterface);
     longint l_clientInformationInterface = p_clientInformationInterface;
     return 0;
 endfunction

@@ -18,7 +18,7 @@
 // jfield BasicMenuInputProcessor motionGestureEventList canvas
 static longint BasicMenuInputProcessor__sinit = 0; // jglobal
 static function longint BasicMenuInputProcessor__clinit();
-    if ((BasicMenuInputProcessor__sinit != 0)) begin
+    if (BasicMenuInputProcessor__sinit != 0) begin
         return 0;
     end
     BasicMenuInputProcessor__sinit = 1;
@@ -27,11 +27,11 @@ static function longint BasicMenuInputProcessor__clinit();
 endfunction
 static function longint BasicMenuInputProcessor__initFields(longint this_);
     void'(BasicMenuInputProcessor__uset_motionGestureEventList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicMenuInputProcessor__uset_canvas(this_, NullCanvas__sget_NULL_CANVAS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -41,7 +41,7 @@ static function longint BasicMenuInputProcessor__init_3(longint this_, longint p
     longint l_playerInputId = p_playerInputId;
     longint l_gameCanvas = p_gameCanvas;
     void'(PlayerGameInput__init_3(this_, l_gameKeyEventList, BasicArrayListD__new_0(), l_playerInputId));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicMenuInputProcessor__initFields(this_));
@@ -53,25 +53,25 @@ static function longint BasicMenuInputProcessor__new_3(longint p_gameKeyEventLis
     begin
         longint this_ = jnew(jcid_BasicMenuInputProcessor, jsize_BasicMenuInputProcessor);
         void'(BasicMenuInputProcessor__init_3(this_, p_gameKeyEventList, p_playerInputId, p_gameCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(longint this_, longint p_motionGestureEvent);
+static function longint BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(longint this_, longint p_motionGestureEvent);
     longint l_motionGestureEvent = p_motionGestureEvent;
-    void'(jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this_), l_motionGestureEvent));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this_), l_motionGestureEvent));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(longint this_, longint p_motionGestureEvent);
+static function longint BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(longint this_, longint p_motionGestureEvent);
     longint l_motionGestureEvent = p_motionGestureEvent;
     return 0;
 endfunction
-static function longint BasicMenuInputProcessor__m_setCanvas_1__pO(longint this_, longint p_canvas);
+static function longint BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(longint this_, longint p_canvas);
     longint l_canvas = p_canvas;
     void'(BasicMenuInputProcessor__uset_canvas(this_, l_canvas));
     return 0;
@@ -81,7 +81,7 @@ static function longint BasicMenuInputProcessor__m_getCanvas_0(longint this_);
     return 0;
 endfunction
 static function longint BasicMenuInputProcessor__m_processInputList_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 

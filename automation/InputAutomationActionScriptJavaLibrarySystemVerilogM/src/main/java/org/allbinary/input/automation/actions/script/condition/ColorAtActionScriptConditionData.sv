@@ -107,7 +107,7 @@ static function longint ColorAtActionScriptConditionData__sset_MAX_BLUE(longint 
     return v;
 endfunction
 static function longint ColorAtActionScriptConditionData__clinit();
-    if ((ColorAtActionScriptConditionData__sinit != 0)) begin
+    if (ColorAtActionScriptConditionData__sinit != 0) begin
         return 0;
     end
     ColorAtActionScriptConditionData__sinit = 1;
@@ -128,7 +128,7 @@ static function longint ColorAtActionScriptConditionData__initFields(longint thi
 endfunction
 static function longint ColorAtActionScriptConditionData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorAtActionScriptConditionData__initFields(this_));
@@ -139,7 +139,7 @@ static function longint ColorAtActionScriptConditionData__new_0();
     begin
         longint this_ = jnew(jcid_ColorAtActionScriptConditionData, jsize_ColorAtActionScriptConditionData);
         void'(ColorAtActionScriptConditionData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

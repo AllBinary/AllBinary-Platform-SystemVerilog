@@ -27,7 +27,7 @@ static function longint MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR(long
     return v;
 endfunction
 static function longint MultiplayerBehavior__clinit();
-    if ((MultiplayerBehavior__sinit != 0)) begin
+    if (MultiplayerBehavior__sinit != 0) begin
         return 0;
     end
     MultiplayerBehavior__sinit = 1;
@@ -41,7 +41,7 @@ endfunction
 static function longint MultiplayerBehavior__init_1(longint this_, longint p_username);
     longint l_username = p_username;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MultiplayerBehavior__initFields(this_));
@@ -52,7 +52,7 @@ static function longint MultiplayerBehavior__new_1(longint p_username);
     begin
         longint this_ = jnew(jcid_MultiplayerBehavior, jsize_MultiplayerBehavior);
         void'(MultiplayerBehavior__init_1(this_, p_username));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

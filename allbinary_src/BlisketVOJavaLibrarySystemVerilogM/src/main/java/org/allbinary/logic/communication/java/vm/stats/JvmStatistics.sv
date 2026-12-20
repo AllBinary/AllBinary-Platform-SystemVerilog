@@ -18,7 +18,7 @@
 // jfield JvmStatistics runtime
 static longint JvmStatistics__sinit = 0; // jglobal
 static function longint JvmStatistics__clinit();
-    if ((JvmStatistics__sinit != 0)) begin
+    if (JvmStatistics__sinit != 0) begin
         return 0;
     end
     JvmStatistics__sinit = 1;
@@ -30,12 +30,12 @@ static function longint JvmStatistics__initFields(longint this_);
 endfunction
 static function longint JvmStatistics__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(JvmStatistics__initFields(this_));
     void'(JvmStatistics__uset_runtime(this_, Runtime__s_getRuntime_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -45,7 +45,7 @@ static function longint JvmStatistics__new_0();
     begin
         longint this_ = jnew(jcid_JvmStatistics, jsize_JvmStatistics);
         void'(JvmStatistics__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -173,7 +173,7 @@ static function longint JvmStatistics__m_getNumberOfThreadsString_0(longint this
 endfunction
 static function longint JvmStatistics__m_collectGarbage_0(longint this_);
     void'(jm_gc_0(JvmStatistics__uget_runtime(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

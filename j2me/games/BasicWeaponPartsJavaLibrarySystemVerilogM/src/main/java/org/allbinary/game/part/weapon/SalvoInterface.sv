@@ -19,7 +19,7 @@
 // jabstract SalvoInterface processScore_5
 static longint SalvoInterface__sinit = 0; // jglobal
 static function longint SalvoInterface__clinit();
-    if ((SalvoInterface__sinit != 0)) begin
+    if (SalvoInterface__sinit != 0) begin
         return 0;
     end
     SalvoInterface__sinit = 1;

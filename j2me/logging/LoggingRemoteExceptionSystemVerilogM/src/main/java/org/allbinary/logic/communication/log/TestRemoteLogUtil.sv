@@ -27,7 +27,7 @@ static function longint TestRemoteLogUtil__sset_PATH(longint v);
     return v;
 endfunction
 static function longint TestRemoteLogUtil__clinit();
-    if ((TestRemoteLogUtil__sinit != 0)) begin
+    if (TestRemoteLogUtil__sinit != 0) begin
         return 0;
     end
     TestRemoteLogUtil__sinit = 1;
@@ -40,26 +40,26 @@ static function longint TestRemoteLogUtil__initFields(longint this_);
 endfunction
 static function longint TestRemoteLogUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TestRemoteLogUtil__initFields(this_));
     void'(jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this_)), TestRemoteLogUtil__sget_PATH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_logUtil = LogUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("Test"), jr_str("TestClass"), Exception__new_1(jr_str("Pretend Exception"))));
-            if ((jexc != 0)) begin
+            void'(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("Test"), jr_str("TestClass"), Exception__new_1(jr_str("Pretend Exception"))));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -71,7 +71,7 @@ static function longint TestRemoteLogUtil__new_0();
     begin
         longint this_ = jnew(jcid_TestRemoteLogUtil, jsize_TestRemoteLogUtil);
         void'(TestRemoteLogUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -82,7 +82,7 @@ static function longint TestRemoteLogUtil__s_main_1__pA(longint p_args);
     begin
         longint l_args = p_args;
         void'(TestRemoteLogUtil__new_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

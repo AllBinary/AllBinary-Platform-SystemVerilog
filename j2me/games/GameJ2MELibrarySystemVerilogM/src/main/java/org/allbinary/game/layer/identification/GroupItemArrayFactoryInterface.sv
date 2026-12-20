@@ -18,7 +18,7 @@
 // jabstract GroupItemArrayFactoryInterface getInstance_1
 static longint GroupItemArrayFactoryInterface__sinit = 0; // jglobal
 static function longint GroupItemArrayFactoryInterface__clinit();
-    if ((GroupItemArrayFactoryInterface__sinit != 0)) begin
+    if (GroupItemArrayFactoryInterface__sinit != 0) begin
         return 0;
     end
     GroupItemArrayFactoryInterface__sinit = 1;

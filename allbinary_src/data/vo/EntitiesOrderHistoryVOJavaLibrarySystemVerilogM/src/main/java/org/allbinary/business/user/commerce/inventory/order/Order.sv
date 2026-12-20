@@ -18,7 +18,7 @@
 // jfield Order basket paymentMethod shippingType storeName special id userComment userCancelComment storeComment storeCancelComment
 static longint Order__sinit = 0; // jglobal
 static function longint Order__clinit();
-    if ((Order__sinit != 0)) begin
+    if (Order__sinit != 0) begin
         return 0;
     end
     Order__sinit = 1;
@@ -31,14 +31,14 @@ endfunction
 static function longint Order__init_1(longint this_, longint p_basket);
     longint l_basket = p_basket;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Order__initFields(this_));
     void'(Order__uset_basket(this_, l_basket));
     void'(Order__uset_id(this_, 0));
     void'(Order__uset_shippingType(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -48,7 +48,7 @@ static function longint Order__new_1(longint p_basket);
     begin
         longint this_ = jnew(jcid_Order, jsize_Order);
         void'(Order__init_1(this_, p_basket));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,7 +62,7 @@ static function longint Order__init_6(longint this_, longint p_storeName, longin
     longint l_special = p_special;
     longint l_paymentMethod = p_paymentMethod;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Order__initFields(this_));
@@ -79,14 +79,14 @@ static function longint Order__new_6(longint p_storeName, longint p_basket, long
     begin
         longint this_ = jnew(jcid_Order, jsize_Order);
         void'(Order__init_6(this_, p_storeName, p_basket, p_id, p_shippingType, p_special, p_paymentMethod));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint Order__m_isIdValid_0(longint this_);
-    if (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this_) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this_), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this_)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this_)))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jt(jb(jm_getId_0(this_) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this_), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))) || jt(jb(jm_length_0(jm_getId_0(this_)) > OrderHistoryData__sget_MAXIDLEN())))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this_))))))) begin
         return 0;
     end
     return 1;
@@ -98,10 +98,10 @@ static function longint Order__m_isValid_0(longint this_);
 endfunction
 static function longint Order__m_getIdValidationInfo_0(longint this_);
     longint l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this_) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this_), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this_)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this_)))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jt(jb(jm_getId_0(this_) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this_), l_EMPTY_STRING) == 0)))) || jt(jb(jm_length_0(jm_getId_0(this_)) > OrderHistoryData__sget_MAXIDLEN())))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this_))))))) begin
         return jr_concat(jr_concat(jr_str("Please enter a valid order Id < "), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(" digits in length.<br>"));
     end
     return l_EMPTY_STRING;
@@ -202,7 +202,7 @@ static function longint Order__m_viewOrder_1__pS(longint this_, longint p_paymen
     return jr_str("Create your own Order.viewOrder");
     return 0;
 endfunction
-static function longint Order__m_emailOrder_3__pSSO(longint this_, longint p_userName, longint p_paymentMethod, longint p_storeFrontInterface);
+static function longint Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface(longint this_, longint p_userName, longint p_paymentMethod, longint p_storeFrontInterface);
     longint l_userName = p_userName;
     longint l_paymentMethod = p_paymentMethod;
     longint l_storeFrontInterface = p_storeFrontInterface;
@@ -211,104 +211,104 @@ static function longint Order__m_emailOrder_3__pSSO(longint this_, longint p_use
 endfunction
 static function longint Order__m_toHashMapOrder_0(longint this_);
     longint l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, PaymentData__sget_METHOD(), Order__uget_paymentMethod(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, ShippingMethodData__sget_NAME(), Order__uget_shippingType(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()), Order__uget_storeName(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, jgetf_SPECIAL(EntryData__s_getInstance_0()), Order__uget_special(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, OrderData__sget_ID(), Order__uget_id(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, OrderData__sget_CUSTOMERCOMMENT(), Order__uget_userComment(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, OrderData__sget_CUSTOMERCANCELCOMMENT(), Order__uget_userCancelComment(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, OrderData__sget_STORECOMMENT(), Order__uget_storeComment(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSS(l_hashMap, OrderData__sget_STORECANCELCOMMENT(), Order__uget_storeCancelComment(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_hashMap;
     return 0;
 endfunction
-static function longint Order__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint Order__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     longint l_hashMap = jm_toHashMapOrder_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_keySet = jm_keySet_0(l_hashMap);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_keyArray = jm_toArray_0(l_keySet);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_size = jr_alen(l_keyArray);
                 longint l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDER());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_i = 0;
-                    bit jfirst_N73811 = 1'b1;
+                    bit jfirst_N75109 = 1'b1;
                     while (1) begin
-                        if ((!jfirst_N73811)) begin
-                            l_i = ji((l_i + 1));
+                        if (!jfirst_N75109) begin
+                            l_i = ji(l_i + 1);
                         end
-                        jfirst_N73811 = 1'b0;
-                        if ((!jt(jb((l_i < l_size))))) begin
+                        jfirst_N75109 = 1'b0;
+                        if (!jt(jb(l_i < l_size))) begin
                             break;
                         end
                         begin
                             longint l_name = jr_aget(l_keyArray, l_i);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             begin
                                 longint l_value = jm_get_1__hS(l_hashMap, l_name);
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
                                 l_value = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value);
-                                if ((jexc != 0)) begin
+                                if (jexc != 0) begin
                                     break;
                                 end
-                                void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)));
-                                if ((jexc != 0)) begin
+                                void'(jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)));
+                                if (jexc != 0) begin
                                     break;
                                 end
                             end
                         end
                     end
                 end
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_node;

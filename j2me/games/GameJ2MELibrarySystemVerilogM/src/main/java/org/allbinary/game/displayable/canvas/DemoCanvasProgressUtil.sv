@@ -17,7 +17,7 @@
 // jclass DemoCanvasProgressUtil extends Object
 static longint DemoCanvasProgressUtil__sinit = 0; // jglobal
 static function longint DemoCanvasProgressUtil__clinit();
-    if ((DemoCanvasProgressUtil__sinit != 0)) begin
+    if (DemoCanvasProgressUtil__sinit != 0) begin
         return 0;
     end
     DemoCanvasProgressUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint DemoCanvasProgressUtil__initFields(longint this_);
 endfunction
 static function longint DemoCanvasProgressUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DemoCanvasProgressUtil__initFields(this_);
@@ -39,7 +39,7 @@ static function longint DemoCanvasProgressUtil__new_0();
     begin
         longint this_ = jnew(jcid_DemoCanvasProgressUtil, jsize_DemoCanvasProgressUtil);
         void'(DemoCanvasProgressUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,8 +49,8 @@ static function longint DemoCanvasProgressUtil__s_showProgress_1__pO(longint p_d
     void'(DemoCanvasProgressUtil__clinit());
     begin
         longint l_demoCanvas = p_demoCanvas;
-        void'(DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0));
-        if ((jexc != 0)) begin
+        void'(DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -62,32 +62,32 @@ static function longint DemoCanvasProgressUtil__s_showProgressOptionallyInTheBac
         longint l_demoCanvas = p_demoCanvas;
         longint l_background = p_background;
         longint l_progressCanvas = ProgressCanvasFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_startBackground_1__hZ(l_progressCanvas, l_background));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_paintableArray = jr_newArray(2);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jr_aset(l_paintableArray, 0, l_progressCanvas));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray)));
-            if ((jexc != 0)) begin
+            void'(jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray)));
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;

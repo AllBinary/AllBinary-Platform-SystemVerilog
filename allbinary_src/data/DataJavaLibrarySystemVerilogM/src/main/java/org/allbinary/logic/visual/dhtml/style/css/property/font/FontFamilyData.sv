@@ -28,7 +28,7 @@ static function longint FontFamilyData__sset_instance(longint v);
     return v;
 endfunction
 static function longint FontFamilyData__clinit();
-    if ((FontFamilyData__sinit != 0)) begin
+    if (FontFamilyData__sinit != 0) begin
         return 0;
     end
     FontFamilyData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint FontFamilyData__clinit();
 endfunction
 static function longint FontFamilyData__initFields(longint this_);
     void'(FontFamilyData__uset_NAME(this_, jr_str("FONT_FAMILY_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FontFamilyData__uset_VALUE(this_, jr_str("font-family")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint FontFamilyData__s_getInstance_0();
 endfunction
 static function longint FontFamilyData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FontFamilyData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint FontFamilyData__new_0();
     begin
         longint this_ = jnew(jcid_FontFamilyData, jsize_FontFamilyData);
         void'(FontFamilyData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

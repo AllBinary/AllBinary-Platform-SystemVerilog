@@ -28,7 +28,7 @@ static function longint LicenseStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint LicenseStrings__clinit();
-    if ((LicenseStrings__sinit != 0)) begin
+    if (LicenseStrings__sinit != 0) begin
         return 0;
     end
     LicenseStrings__sinit = 1;
@@ -38,14 +38,14 @@ static function longint LicenseStrings__clinit();
 endfunction
 static function longint LicenseStrings__initFields(longint this_);
     void'(LicenseStrings__uset_LOCKED(this_, jr_str("Demo Locked Feature")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LicenseStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LicenseStrings__initFields(this_);
@@ -55,7 +55,7 @@ static function longint LicenseStrings__new_0();
     begin
         longint this_ = jnew(jcid_LicenseStrings, jsize_LicenseStrings);
         void'(LicenseStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

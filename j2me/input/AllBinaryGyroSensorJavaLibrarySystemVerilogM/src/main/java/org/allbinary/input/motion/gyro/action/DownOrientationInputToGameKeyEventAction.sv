@@ -27,7 +27,7 @@ static function longint DownOrientationInputToGameKeyEventAction__sset_instance(
     return v;
 endfunction
 static function longint DownOrientationInputToGameKeyEventAction__clinit();
-    if ((DownOrientationInputToGameKeyEventAction__sinit != 0)) begin
+    if (DownOrientationInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     DownOrientationInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint DownOrientationInputToGameKeyEventAction__initFields(lon
 endfunction
 static function longint DownOrientationInputToGameKeyEventAction__s_getInstance_0();
     void'(DownOrientationInputToGameKeyEventAction__clinit());
-    if (jt(jb((DownOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(DownOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(DownOrientationInputToGameKeyEventAction__sset_instance(DownOrientationInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint DownOrientationInputToGameKeyEventAction__s_getInstance_
 endfunction
 static function longint DownOrientationInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Down Action"), jgetf_DOWN(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DownOrientationInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint DownOrientationInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_DownOrientationInputToGameKeyEventAction, jsize_DownOrientationInputToGameKeyEventAction);
         void'(DownOrientationInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass StatisticalMatchConstraints extends Object
 static longint StatisticalMatchConstraints__sinit = 0; // jglobal
 static function longint StatisticalMatchConstraints__clinit();
-    if ((StatisticalMatchConstraints__sinit != 0)) begin
+    if (StatisticalMatchConstraints__sinit != 0) begin
         return 0;
     end
     StatisticalMatchConstraints__sinit = 1;
@@ -29,7 +29,7 @@ static function longint StatisticalMatchConstraints__initFields(longint this_);
 endfunction
 static function longint StatisticalMatchConstraints__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StatisticalMatchConstraints__initFields(this_));
@@ -40,7 +40,7 @@ static function longint StatisticalMatchConstraints__new_0();
     begin
         longint this_ = jnew(jcid_StatisticalMatchConstraints, jsize_StatisticalMatchConstraints);
         void'(StatisticalMatchConstraints__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

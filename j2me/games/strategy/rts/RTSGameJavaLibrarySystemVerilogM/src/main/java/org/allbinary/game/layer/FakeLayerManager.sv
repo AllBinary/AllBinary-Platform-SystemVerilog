@@ -17,7 +17,7 @@
 // jfield FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
 static longint FakeLayerManager__sinit = 0; // jglobal
 static function longint FakeLayerManager__clinit();
-    if ((FakeLayerManager__sinit != 0)) begin
+    if (FakeLayerManager__sinit != 0) begin
         return 0;
     end
     FakeLayerManager__sinit = 1;
@@ -26,11 +26,11 @@ static function longint FakeLayerManager__clinit();
 endfunction
 static function longint FakeLayerManager__initFields(longint this_);
     void'(FakeLayerManager__uset_geographicMapInterfaceArray(this_, BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FakeLayerManager__uset_cachedGeographicMapCellTypes(this_, GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -38,7 +38,7 @@ endfunction
 static function longint FakeLayerManager__init_1(longint this_, longint p_gameInfo);
     longint l_gameInfo = p_gameInfo;
     void'(AllBinaryGameLayerManager__init_3(this_, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FakeLayerManager__initFields(this_));
@@ -49,7 +49,7 @@ static function longint FakeLayerManager__new_1(longint p_gameInfo);
     begin
         longint this_ = jnew(jcid_FakeLayerManager, jsize_FakeLayerManager);
         void'(FakeLayerManager__init_1(this_, p_gameInfo));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,11 +59,11 @@ static function longint FakeLayerManager__m_getGeographicMapInterface_0(longint 
     return FakeLayerManager__uget_geographicMapInterfaceArray(this_);
     return 0;
 endfunction
-static function longint FakeLayerManager__m_setGeographicMapInterface_1__pA(longint this_, longint p_geographicMapInterfaceArray);
+static function longint FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA(longint this_, longint p_geographicMapInterfaceArray);
     longint l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
     void'(FakeLayerManager__uset_geographicMapInterfaceArray(this_, l_geographicMapInterfaceArray));
     void'(FakeLayerManager__uset_cachedGeographicMapCellTypes(this_, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

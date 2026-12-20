@@ -17,7 +17,7 @@
 // jinterface TableInterface extends BasicTableInterface ModifyTableInterface
 static longint TableInterface__sinit = 0; // jglobal
 static function longint TableInterface__clinit();
-    if ((TableInterface__sinit != 0)) begin
+    if (TableInterface__sinit != 0) begin
         return 0;
     end
     TableInterface__sinit = 1;

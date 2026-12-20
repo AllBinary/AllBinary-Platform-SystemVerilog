@@ -37,7 +37,7 @@ static function longint NullAndroidCanvas__sset_NULL_MEDIA_PLAYER(longint v);
     return v;
 endfunction
 static function longint NullAndroidCanvas__clinit();
-    if ((NullAndroidCanvas__sinit != 0)) begin
+    if (NullAndroidCanvas__sinit != 0) begin
         return 0;
     end
     NullAndroidCanvas__sinit = 1;
@@ -51,7 +51,7 @@ static function longint NullAndroidCanvas__initFields(longint this_);
 endfunction
 static function longint NullAndroidCanvas__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullAndroidCanvas__initFields(this_);
@@ -61,7 +61,7 @@ static function longint NullAndroidCanvas__new_0();
     begin
         longint this_ = jnew(jcid_NullAndroidCanvas, jsize_NullAndroidCanvas);
         void'(NullAndroidCanvas__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield IntegerDimension width height
 static longint IntegerDimension__sinit = 0; // jglobal
 static function longint IntegerDimension__clinit();
-    if ((IntegerDimension__sinit != 0)) begin
+    if (IntegerDimension__sinit != 0) begin
         return 0;
     end
     IntegerDimension__sinit = 1;
@@ -32,16 +32,16 @@ static function longint IntegerDimension__init_2(longint this_, longint p_width,
     longint l_width = p_width;
     longint l_height = p_height;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(IntegerDimension__initFields(this_));
     void'(jm_setWidth_1__hI(this_, l_width));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setHeight_1__hI(this_, l_height));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -51,7 +51,7 @@ static function longint IntegerDimension__new_2(longint p_width, longint p_heigh
     begin
         longint this_ = jnew(jcid_IntegerDimension, jsize_IntegerDimension);
         void'(IntegerDimension__init_2(this_, p_width, p_height));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

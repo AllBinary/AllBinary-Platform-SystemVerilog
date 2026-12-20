@@ -278,7 +278,7 @@ static function longint UserEmailEventNameData__sset_NEWPASSWORD(longint v);
     return v;
 endfunction
 static function longint UserEmailEventNameData__clinit();
-    if ((UserEmailEventNameData__sinit != 0)) begin
+    if (UserEmailEventNameData__sinit != 0) begin
         return 0;
     end
     UserEmailEventNameData__sinit = 1;
@@ -317,17 +317,17 @@ endfunction
 static function longint UserEmailEventNameData__init_1(longint this_, longint p_eventHandlerName);
     longint l_eventHandlerName = p_eventHandlerName;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserEmailEventNameData__initFields(this_));
     void'(UserEmailEventNameData__uset_eventHandlerName(this_, l_eventHandlerName));
     void'(jm_initNextId_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSO(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this_), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -337,7 +337,7 @@ static function longint UserEmailEventNameData__new_1(longint p_eventHandlerName
     begin
         longint this_ = jnew(jcid_UserEmailEventNameData, jsize_UserEmailEventNameData);
         void'(UserEmailEventNameData__init_1(this_, p_eventHandlerName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -345,7 +345,7 @@ static function longint UserEmailEventNameData__new_1(longint p_eventHandlerName
 endfunction
 static function longint UserEmailEventNameData__m_initNextId_0(longint this_);
     void'(UserEmailEventNameData__uset_eventNameId(this_, UserEmailEventNameData__sget_nextId()));
-    void'(UserEmailEventNameData__sset_nextId(ji((UserEmailEventNameData__sget_nextId() + 1))));
+    void'(UserEmailEventNameData__sset_nextId(ji(UserEmailEventNameData__sget_nextId() + 1)));
     return 0;
 endfunction
 static function longint UserEmailEventNameData__m_isEvent_1__pS(longint this_, longint p_userEmailEventNameString);
@@ -358,12 +358,12 @@ static function longint UserEmailEventNameData__s_getInstance_1__pS(longint p_us
     begin
         longint l_userEmailEventNameString = p_userEmailEventNameString;
         longint l_userEmailEventNameData = jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_userEmailEventNameData == 0)))) begin
+        if (jt(jb(l_userEmailEventNameData == 0))) begin
             void'(jthrow(Exception__new_0()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin

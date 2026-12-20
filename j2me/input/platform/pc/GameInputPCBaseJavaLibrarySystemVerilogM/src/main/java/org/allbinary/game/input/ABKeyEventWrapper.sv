@@ -28,7 +28,7 @@ static function longint ABKeyEventWrapper__sset_instance(longint v);
     return v;
 endfunction
 static function longint ABKeyEventWrapper__clinit();
-    if ((ABKeyEventWrapper__sinit != 0)) begin
+    if (ABKeyEventWrapper__sinit != 0) begin
         return 0;
     end
     ABKeyEventWrapper__sinit = 1;
@@ -38,766 +38,766 @@ static function longint ABKeyEventWrapper__clinit();
 endfunction
 static function longint ABKeyEventWrapper__initFields(longint this_);
     void'(ABKeyEventWrapper__uset_VK_ENTER(this_, AwtKeyEvent__sget_VK_ENTER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_BACK_SPACE(this_, AwtKeyEvent__sget_VK_BACK_SPACE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_TAB(this_, AwtKeyEvent__sget_VK_TAB()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CANCEL(this_, AwtKeyEvent__sget_VK_CANCEL()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CLEAR(this_, AwtKeyEvent__sget_VK_CLEAR()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SHIFT(this_, AwtKeyEvent__sget_VK_SHIFT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CONTROL(this_, AwtKeyEvent__sget_VK_CONTROL()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ALT(this_, AwtKeyEvent__sget_VK_ALT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PAUSE(this_, AwtKeyEvent__sget_VK_PAUSE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CAPS_LOCK(this_, AwtKeyEvent__sget_VK_CAPS_LOCK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ESCAPE(this_, AwtKeyEvent__sget_VK_ESCAPE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SPACE(this_, AwtKeyEvent__sget_VK_SPACE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PAGE_UP(this_, AwtKeyEvent__sget_VK_PAGE_UP()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PAGE_DOWN(this_, AwtKeyEvent__sget_VK_PAGE_DOWN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_END(this_, AwtKeyEvent__sget_VK_END()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_HOME(this_, AwtKeyEvent__sget_VK_HOME()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_LEFT(this_, AwtKeyEvent__sget_VK_LEFT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_UP(this_, AwtKeyEvent__sget_VK_UP()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_RIGHT(this_, AwtKeyEvent__sget_VK_RIGHT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DOWN(this_, AwtKeyEvent__sget_VK_DOWN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_COMMA(this_, AwtKeyEvent__sget_VK_COMMA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_MINUS(this_, AwtKeyEvent__sget_VK_MINUS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PERIOD(this_, AwtKeyEvent__sget_VK_PERIOD()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SLASH(this_, AwtKeyEvent__sget_VK_SLASH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_0(this_, AwtKeyEvent__sget_VK_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_1(this_, AwtKeyEvent__sget_VK_1()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_2(this_, AwtKeyEvent__sget_VK_2()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_3(this_, AwtKeyEvent__sget_VK_3()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_4(this_, AwtKeyEvent__sget_VK_4()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_5(this_, AwtKeyEvent__sget_VK_5()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_6(this_, AwtKeyEvent__sget_VK_6()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_7(this_, AwtKeyEvent__sget_VK_7()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_8(this_, AwtKeyEvent__sget_VK_8()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_9(this_, AwtKeyEvent__sget_VK_9()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SEMICOLON(this_, AwtKeyEvent__sget_VK_SEMICOLON()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_EQUALS(this_, AwtKeyEvent__sget_VK_EQUALS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_A(this_, AwtKeyEvent__sget_VK_A()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_B(this_, AwtKeyEvent__sget_VK_B()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_C(this_, AwtKeyEvent__sget_VK_C()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_D(this_, AwtKeyEvent__sget_VK_D()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_E(this_, AwtKeyEvent__sget_VK_E()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F(this_, AwtKeyEvent__sget_VK_F()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_G(this_, AwtKeyEvent__sget_VK_G()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_H(this_, AwtKeyEvent__sget_VK_H()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_I(this_, AwtKeyEvent__sget_VK_I()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_J(this_, AwtKeyEvent__sget_VK_J()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_K(this_, AwtKeyEvent__sget_VK_K()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_L(this_, AwtKeyEvent__sget_VK_L()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_M(this_, AwtKeyEvent__sget_VK_M()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_N(this_, AwtKeyEvent__sget_VK_N()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_O(this_, AwtKeyEvent__sget_VK_O()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_P(this_, AwtKeyEvent__sget_VK_P()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_Q(this_, AwtKeyEvent__sget_VK_Q()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_R(this_, AwtKeyEvent__sget_VK_R()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_S(this_, AwtKeyEvent__sget_VK_S()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_T(this_, AwtKeyEvent__sget_VK_T()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_U(this_, AwtKeyEvent__sget_VK_U()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_V(this_, AwtKeyEvent__sget_VK_V()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_W(this_, AwtKeyEvent__sget_VK_W()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_X(this_, AwtKeyEvent__sget_VK_X()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_Y(this_, AwtKeyEvent__sget_VK_Y()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_Z(this_, AwtKeyEvent__sget_VK_Z()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_OPEN_BRACKET(this_, AwtKeyEvent__sget_VK_OPEN_BRACKET()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_BACK_SLASH(this_, AwtKeyEvent__sget_VK_BACK_SLASH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CLOSE_BRACKET(this_, AwtKeyEvent__sget_VK_CLOSE_BRACKET()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD0(this_, AwtKeyEvent__sget_VK_NUMPAD0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD1(this_, AwtKeyEvent__sget_VK_NUMPAD1()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD2(this_, AwtKeyEvent__sget_VK_NUMPAD2()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD3(this_, AwtKeyEvent__sget_VK_NUMPAD3()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD4(this_, AwtKeyEvent__sget_VK_NUMPAD4()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD5(this_, AwtKeyEvent__sget_VK_NUMPAD5()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD6(this_, AwtKeyEvent__sget_VK_NUMPAD6()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD7(this_, AwtKeyEvent__sget_VK_NUMPAD7()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD8(this_, AwtKeyEvent__sget_VK_NUMPAD8()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMPAD9(this_, AwtKeyEvent__sget_VK_NUMPAD9()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_MULTIPLY(this_, AwtKeyEvent__sget_VK_MULTIPLY()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ADD(this_, AwtKeyEvent__sget_VK_ADD()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SEPARATER(this_, AwtKeyEvent__sget_VK_SEPARATER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SEPARATOR(this_, AwtKeyEvent__sget_VK_SEPARATOR()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SUBTRACT(this_, AwtKeyEvent__sget_VK_SUBTRACT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DECIMAL(this_, AwtKeyEvent__sget_VK_DECIMAL()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DIVIDE(this_, AwtKeyEvent__sget_VK_DIVIDE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DELETE(this_, AwtKeyEvent__sget_VK_DELETE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUM_LOCK(this_, AwtKeyEvent__sget_VK_NUM_LOCK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_SCROLL_LOCK(this_, AwtKeyEvent__sget_VK_SCROLL_LOCK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F1(this_, AwtKeyEvent__sget_VK_F1()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F2(this_, AwtKeyEvent__sget_VK_F2()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F3(this_, AwtKeyEvent__sget_VK_F3()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F4(this_, AwtKeyEvent__sget_VK_F4()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F5(this_, AwtKeyEvent__sget_VK_F5()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F6(this_, AwtKeyEvent__sget_VK_F6()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F7(this_, AwtKeyEvent__sget_VK_F7()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F8(this_, AwtKeyEvent__sget_VK_F8()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F9(this_, AwtKeyEvent__sget_VK_F9()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F10(this_, AwtKeyEvent__sget_VK_F10()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F11(this_, AwtKeyEvent__sget_VK_F11()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F12(this_, AwtKeyEvent__sget_VK_F12()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F13(this_, AwtKeyEvent__sget_VK_F13()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F14(this_, AwtKeyEvent__sget_VK_F14()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F15(this_, AwtKeyEvent__sget_VK_F15()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F16(this_, AwtKeyEvent__sget_VK_F16()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F17(this_, AwtKeyEvent__sget_VK_F17()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F18(this_, AwtKeyEvent__sget_VK_F18()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F19(this_, AwtKeyEvent__sget_VK_F19()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F20(this_, AwtKeyEvent__sget_VK_F20()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F21(this_, AwtKeyEvent__sget_VK_F21()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F22(this_, AwtKeyEvent__sget_VK_F22()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F23(this_, AwtKeyEvent__sget_VK_F23()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_F24(this_, AwtKeyEvent__sget_VK_F24()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PRINTSCREEN(this_, AwtKeyEvent__sget_VK_PRINTSCREEN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_INSERT(this_, AwtKeyEvent__sget_VK_INSERT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_HELP(this_, AwtKeyEvent__sget_VK_HELP()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_META(this_, AwtKeyEvent__sget_VK_META()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_BACK_QUOTE(this_, AwtKeyEvent__sget_VK_BACK_QUOTE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_QUOTE(this_, AwtKeyEvent__sget_VK_QUOTE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KP_UP(this_, AwtKeyEvent__sget_VK_KP_UP()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KP_DOWN(this_, AwtKeyEvent__sget_VK_KP_DOWN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KP_LEFT(this_, AwtKeyEvent__sget_VK_KP_LEFT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KP_RIGHT(this_, AwtKeyEvent__sget_VK_KP_RIGHT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_GRAVE(this_, AwtKeyEvent__sget_VK_DEAD_GRAVE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_ACUTE(this_, AwtKeyEvent__sget_VK_DEAD_ACUTE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_CIRCUMFLEX(this_, AwtKeyEvent__sget_VK_DEAD_CIRCUMFLEX()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_TILDE(this_, AwtKeyEvent__sget_VK_DEAD_TILDE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_MACRON(this_, AwtKeyEvent__sget_VK_DEAD_MACRON()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_BREVE(this_, AwtKeyEvent__sget_VK_DEAD_BREVE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_ABOVEDOT(this_, AwtKeyEvent__sget_VK_DEAD_ABOVEDOT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_DIAERESIS(this_, AwtKeyEvent__sget_VK_DEAD_DIAERESIS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_ABOVERING(this_, AwtKeyEvent__sget_VK_DEAD_ABOVERING()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_DOUBLEACUTE(this_, AwtKeyEvent__sget_VK_DEAD_DOUBLEACUTE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_CARON(this_, AwtKeyEvent__sget_VK_DEAD_CARON()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_CEDILLA(this_, AwtKeyEvent__sget_VK_DEAD_CEDILLA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_OGONEK(this_, AwtKeyEvent__sget_VK_DEAD_OGONEK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_IOTA(this_, AwtKeyEvent__sget_VK_DEAD_IOTA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_VOICED_SOUND(this_, AwtKeyEvent__sget_VK_DEAD_VOICED_SOUND()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DEAD_SEMIVOICED_SOUND(this_, AwtKeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_AMPERSAND(this_, AwtKeyEvent__sget_VK_AMPERSAND()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ASTERISK(this_, AwtKeyEvent__sget_VK_ASTERISK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_QUOTEDBL(this_, AwtKeyEvent__sget_VK_QUOTEDBL()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_LESS(this_, AwtKeyEvent__sget_VK_LESS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_GREATER(this_, AwtKeyEvent__sget_VK_GREATER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_BRACELEFT(this_, AwtKeyEvent__sget_VK_BRACELEFT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_BRACERIGHT(this_, AwtKeyEvent__sget_VK_BRACERIGHT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_AT(this_, AwtKeyEvent__sget_VK_AT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_COLON(this_, AwtKeyEvent__sget_VK_COLON()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CIRCUMFLEX(this_, AwtKeyEvent__sget_VK_CIRCUMFLEX()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_DOLLAR(this_, AwtKeyEvent__sget_VK_DOLLAR()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_EURO_SIGN(this_, AwtKeyEvent__sget_VK_EURO_SIGN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_EXCLAMATION_MARK(this_, AwtKeyEvent__sget_VK_EXCLAMATION_MARK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_INVERTED_EXCLAMATION_MARK(this_, AwtKeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_LEFT_PARENTHESIS(this_, AwtKeyEvent__sget_VK_LEFT_PARENTHESIS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NUMBER_SIGN(this_, AwtKeyEvent__sget_VK_NUMBER_SIGN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PLUS(this_, AwtKeyEvent__sget_VK_PLUS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_RIGHT_PARENTHESIS(this_, AwtKeyEvent__sget_VK_RIGHT_PARENTHESIS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_UNDERSCORE(this_, AwtKeyEvent__sget_VK_UNDERSCORE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_WINDOWS(this_, AwtKeyEvent__sget_VK_WINDOWS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CONTEXT_MENU(this_, AwtKeyEvent__sget_VK_CONTEXT_MENU()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_FINAL(this_, AwtKeyEvent__sget_VK_FINAL()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CONVERT(this_, AwtKeyEvent__sget_VK_CONVERT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_NONCONVERT(this_, AwtKeyEvent__sget_VK_NONCONVERT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ACCEPT(this_, AwtKeyEvent__sget_VK_ACCEPT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_MODECHANGE(this_, AwtKeyEvent__sget_VK_MODECHANGE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KANA(this_, AwtKeyEvent__sget_VK_KANA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KANJI(this_, AwtKeyEvent__sget_VK_KANJI()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ALPHANUMERIC(this_, AwtKeyEvent__sget_VK_ALPHANUMERIC()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KATAKANA(this_, AwtKeyEvent__sget_VK_KATAKANA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_HIRAGANA(this_, AwtKeyEvent__sget_VK_HIRAGANA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_FULL_WIDTH(this_, AwtKeyEvent__sget_VK_FULL_WIDTH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_HALF_WIDTH(this_, AwtKeyEvent__sget_VK_HALF_WIDTH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ROMAN_CHARACTERS(this_, AwtKeyEvent__sget_VK_ROMAN_CHARACTERS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ALL_CANDIDATES(this_, AwtKeyEvent__sget_VK_ALL_CANDIDATES()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PREVIOUS_CANDIDATE(this_, AwtKeyEvent__sget_VK_PREVIOUS_CANDIDATE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CODE_INPUT(this_, AwtKeyEvent__sget_VK_CODE_INPUT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_JAPANESE_KATAKANA(this_, AwtKeyEvent__sget_VK_JAPANESE_KATAKANA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_JAPANESE_HIRAGANA(this_, AwtKeyEvent__sget_VK_JAPANESE_HIRAGANA()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_JAPANESE_ROMAN(this_, AwtKeyEvent__sget_VK_JAPANESE_ROMAN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_KANA_LOCK(this_, AwtKeyEvent__sget_VK_KANA_LOCK()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_INPUT_METHOD_ON_OFF(this_, AwtKeyEvent__sget_VK_INPUT_METHOD_ON_OFF()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_CUT(this_, AwtKeyEvent__sget_VK_CUT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_COPY(this_, AwtKeyEvent__sget_VK_COPY()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PASTE(this_, AwtKeyEvent__sget_VK_PASTE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_UNDO(this_, AwtKeyEvent__sget_VK_UNDO()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_AGAIN(this_, AwtKeyEvent__sget_VK_AGAIN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_FIND(this_, AwtKeyEvent__sget_VK_FIND()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_PROPS(this_, AwtKeyEvent__sget_VK_PROPS()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_STOP(this_, AwtKeyEvent__sget_VK_STOP()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_COMPOSE(this_, AwtKeyEvent__sget_VK_COMPOSE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_ALT_GRAPH(this_, AwtKeyEvent__sget_VK_ALT_GRAPH()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_BEGIN(this_, AwtKeyEvent__sget_VK_BEGIN()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABKeyEventWrapper__uset_VK_UNDEFINED(this_, AwtKeyEvent__sget_VK_UNDEFINED()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ABKeyEventWrapper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABKeyEventWrapper__initFields(this_);
@@ -807,7 +807,7 @@ static function longint ABKeyEventWrapper__new_0();
     begin
         longint this_ = jnew(jcid_ABKeyEventWrapper, jsize_ABKeyEventWrapper);
         void'(ABKeyEventWrapper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -19,7 +19,7 @@
 // jabstract TaxModuleInterface isValid_2
 static longint TaxModuleInterface__sinit = 0; // jglobal
 static function longint TaxModuleInterface__clinit();
-    if ((TaxModuleInterface__sinit != 0)) begin
+    if (TaxModuleInterface__sinit != 0) begin
         return 0;
     end
     TaxModuleInterface__sinit = 1;

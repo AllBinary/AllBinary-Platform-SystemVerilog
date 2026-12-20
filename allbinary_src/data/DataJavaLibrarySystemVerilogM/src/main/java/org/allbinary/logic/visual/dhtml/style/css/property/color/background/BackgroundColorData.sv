@@ -28,7 +28,7 @@ static function longint BackgroundColorData__sset_instance(longint v);
     return v;
 endfunction
 static function longint BackgroundColorData__clinit();
-    if ((BackgroundColorData__sinit != 0)) begin
+    if (BackgroundColorData__sinit != 0) begin
         return 0;
     end
     BackgroundColorData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint BackgroundColorData__clinit();
 endfunction
 static function longint BackgroundColorData__initFields(longint this_);
     void'(BackgroundColorData__uset_VALUE(this_, jr_str("background-color")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint BackgroundColorData__s_getInstance_0();
 endfunction
 static function longint BackgroundColorData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BackgroundColorData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint BackgroundColorData__new_0();
     begin
         longint this_ = jnew(jcid_BackgroundColorData, jsize_BackgroundColorData);
         void'(BackgroundColorData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jabstract CapitalEventListenerInterface onCapitalChangeEvent_1
 static longint CapitalEventListenerInterface__sinit = 0; // jglobal
 static function longint CapitalEventListenerInterface__clinit();
-    if ((CapitalEventListenerInterface__sinit != 0)) begin
+    if (CapitalEventListenerInterface__sinit != 0) begin
         return 0;
     end
     CapitalEventListenerInterface__sinit = 1;

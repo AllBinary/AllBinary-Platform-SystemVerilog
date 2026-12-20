@@ -17,7 +17,7 @@
 // jclass CustomTransformInfo extends TransformInfo implements TransformInfoInterface
 static longint CustomTransformInfo__sinit = 0; // jglobal
 static function longint CustomTransformInfo__clinit();
-    if ((CustomTransformInfo__sinit != 0)) begin
+    if (CustomTransformInfo__sinit != 0) begin
         return 0;
     end
     CustomTransformInfo__sinit = 1;
@@ -37,7 +37,7 @@ static function longint CustomTransformInfo__init_8(longint this_, longint p_out
     longint l_templateFileName = p_templateFileName;
     longint l_dataFileName = p_dataFileName;
     void'(TransformInfo__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomTransformInfo__initFields(this_));
@@ -48,7 +48,7 @@ static function longint CustomTransformInfo__new_8(longint p_outputTypeName, lon
     begin
         longint this_ = jnew(jcid_CustomTransformInfo, jsize_CustomTransformInfo);
         void'(CustomTransformInfo__init_8(this_, p_outputTypeName, p_inputOutputTypeName, p_inputOutputTypeFile, p_name, p_objectFileName, p_objectConfigFileName, p_templateFileName, p_dataFileName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

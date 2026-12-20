@@ -27,7 +27,7 @@ static function longint SystemProperties__sset_instance(longint v);
     return v;
 endfunction
 static function longint SystemProperties__clinit();
-    if ((SystemProperties__sinit != 0)) begin
+    if (SystemProperties__sinit != 0) begin
         return 0;
     end
     SystemProperties__sinit = 1;
@@ -45,7 +45,7 @@ static function longint SystemProperties__s_getInstance_0();
 endfunction
 static function longint SystemProperties__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SystemProperties__initFields(this_));
@@ -56,7 +56,7 @@ static function longint SystemProperties__new_0();
     begin
         longint this_ = jnew(jcid_SystemProperties, jsize_SystemProperties);
         void'(SystemProperties__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -64,28 +64,28 @@ static function longint SystemProperties__new_0();
 endfunction
 static function longint SystemProperties__m_getName_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SystemProperties__m_getArch_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SystemProperties__m_getVersion_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint SystemProperties__m_getUserHomePath_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

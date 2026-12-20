@@ -28,7 +28,7 @@ static function longint AbFile__sset_NULL_FILE(longint v);
     return v;
 endfunction
 static function longint AbFile__clinit();
-    if ((AbFile__sinit != 0)) begin
+    if (AbFile__sinit != 0) begin
         return 0;
     end
     AbFile__sinit = 1;
@@ -84,7 +84,7 @@ endfunction
 static function longint AbFile__init_1(longint this_, longint p_file);
     longint l_file = p_file;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFile__initFields(this_));
@@ -96,7 +96,7 @@ static function longint AbFile__new_1(longint p_file);
     begin
         longint this_ = jnew(jcid_AbFile, jsize_AbFile);
         void'(AbFile__init_1(this_, p_file));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -188,7 +188,7 @@ static function longint AbFile__m_delete_0(longint this_);
 endfunction
 static function longint AbFile__m_deleteOnExit_0(longint this_);
     void'(jm_deleteOnExit_0(AbFile__uget_file(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -197,23 +197,23 @@ static function longint AbFile__m_list_0(longint this_);
     return jm_list_0(AbFile__uget_file(this_));
     return 0;
 endfunction
-static function longint AbFile__m_listWithFilter_1__pO(longint this_, longint p_filter);
+static function longint AbFile__m_listWithFilter_1__pO__xFilenameFilter(longint this_, longint p_filter);
     longint l_filter = p_filter;
-    return jm_list_1__hO(AbFile__uget_file(this_), l_filter);
+    return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this_), l_filter);
     return 0;
 endfunction
 static function longint AbFile__m_listFiles_0(longint this_);
     return jm_listFiles_0(AbFile__uget_file(this_));
     return 0;
 endfunction
-static function longint AbFile__m_listFilesFileNameFilter_1__pO(longint this_, longint p_filter);
+static function longint AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(longint this_, longint p_filter);
     longint l_filter = p_filter;
-    return jm_listFiles_1__hO(AbFile__uget_file(this_), l_filter);
+    return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this_), l_filter);
     return 0;
 endfunction
-static function longint AbFile__m_listFilesFileFilter_1__pO(longint this_, longint p_filter);
+static function longint AbFile__m_listFilesFileFilter_1__pO__xFileFilter(longint this_, longint p_filter);
     longint l_filter = p_filter;
-    return jm_listFiles_1__hO(AbFile__uget_file(this_), l_filter);
+    return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this_), l_filter);
     return 0;
 endfunction
 static function longint AbFile__m_mkdir_0(longint this_);
@@ -224,7 +224,7 @@ static function longint AbFile__m_mkdirs_0(longint this_);
     return jm_mkdirs_0(AbFile__uget_file(this_));
     return 0;
 endfunction
-static function longint AbFile__m_renameTo_1__pO(longint this_, longint p_dest);
+static function longint AbFile__m_renameTo_1__pO__xAbFile(longint this_, longint p_dest);
     longint l_dest = p_dest;
     return jm_renameTo_1__hO(AbFile__uget_file(this_), jm_getFile_0(l_dest));
     return 0;
@@ -287,12 +287,12 @@ static function longint AbFile__m_getUsableSpace_0(longint this_);
     return jm_getUsableSpace_0(AbFile__uget_file(this_));
     return 0;
 endfunction
-static function longint AbFile__m_compareTo_1__pO(longint this_, longint p_pathname);
+static function longint AbFile__m_compareTo_1__pO__xFile(longint this_, longint p_pathname);
     longint l_pathname = p_pathname;
-    return jm_compareTo_1__hO(AbFile__uget_file(this_), l_pathname);
+    return jm_compareTo_1__hO__xFile(AbFile__uget_file(this_), l_pathname);
     return 0;
 endfunction
-static function longint AbFile__m_equals_1__pO(longint this_, longint p_obj);
+static function longint AbFile__m_equals_1__pO__xAny(longint this_, longint p_obj);
     longint l_obj = p_obj;
     return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this_), l_obj);
     return 0;

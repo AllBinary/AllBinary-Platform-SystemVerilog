@@ -18,7 +18,7 @@
 // jfield UserConfigurationDomDocumentMapping userConfigurationInterface
 static longint UserConfigurationDomDocumentMapping__sinit = 0; // jglobal
 static function longint UserConfigurationDomDocumentMapping__clinit();
-    if ((UserConfigurationDomDocumentMapping__sinit != 0)) begin
+    if (UserConfigurationDomDocumentMapping__sinit != 0) begin
         return 0;
     end
     UserConfigurationDomDocumentMapping__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint UserConfigurationDomDocumentMapping__init_1(longint this_, longint p_userConfigurationInterface);
     longint l_userConfigurationInterface = p_userConfigurationInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserConfigurationDomDocumentMapping__initFields(this_));
@@ -43,7 +43,7 @@ static function longint UserConfigurationDomDocumentMapping__new_1(longint p_use
     begin
         longint this_ = jnew(jcid_UserConfigurationDomDocumentMapping, jsize_UserConfigurationDomDocumentMapping);
         void'(UserConfigurationDomDocumentMapping__init_1(this_, p_userConfigurationInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,16 +51,16 @@ static function longint UserConfigurationDomDocumentMapping__new_1(longint p_use
 endfunction
 static function longint UserConfigurationDomDocumentMapping__m_toXmlDoc_0(longint this_);
     longint l_document = DomDocumentHelper__s_create_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_node = jm_toXmlNode_1__hO(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this_)), l_document);
-        if ((jexc != 0)) begin
+        longint l_node = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this_)), l_document);
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_appendChild_1__hO(l_document, l_node));
-        if ((jexc != 0)) begin
+        void'(jm_appendChild_1__hO__xNode(l_document, l_node));
+        if (jexc != 0) begin
             return 0;
         end
         return l_document;

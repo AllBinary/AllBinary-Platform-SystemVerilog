@@ -3,7 +3,7 @@
 // jinterface ServiceFactory
 static longint ServiceFactory__sinit = 0; // jglobal
 static function longint ServiceFactory__clinit();
-    if ((ServiceFactory__sinit != 0)) begin
+    if (ServiceFactory__sinit != 0) begin
         return 0;
     end
     ServiceFactory__sinit = 1;

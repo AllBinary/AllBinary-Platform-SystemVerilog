@@ -18,7 +18,7 @@
 // jfield RaceTrackFrictionProperties ROAD_FRICTION_NOMINATOR GROUND_FRICTION_NOMINATOR
 static longint RaceTrackFrictionProperties__sinit = 0; // jglobal
 static function longint RaceTrackFrictionProperties__clinit();
-    if ((RaceTrackFrictionProperties__sinit != 0)) begin
+    if (RaceTrackFrictionProperties__sinit != 0) begin
         return 0;
     end
     RaceTrackFrictionProperties__sinit = 1;
@@ -32,16 +32,16 @@ static function longint RaceTrackFrictionProperties__init_2(longint this_, longi
     longint l_roadFriction = p_roadFriction;
     longint l_groundFriction = p_groundFriction;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackFrictionProperties__initFields(this_));
-    void'(RaceTrackFrictionProperties__uset_ROAD_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_roadFriction))));
-    if ((jexc != 0)) begin
+    void'(RaceTrackFrictionProperties__uset_ROAD_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_roadFriction)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(RaceTrackFrictionProperties__uset_GROUND_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_groundFriction))));
-    if ((jexc != 0)) begin
+    void'(RaceTrackFrictionProperties__uset_GROUND_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_groundFriction)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -51,7 +51,7 @@ static function longint RaceTrackFrictionProperties__new_2(longint p_roadFrictio
     begin
         longint this_ = jnew(jcid_RaceTrackFrictionProperties, jsize_RaceTrackFrictionProperties);
         void'(RaceTrackFrictionProperties__init_2(this_, p_roadFriction, p_groundFriction));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

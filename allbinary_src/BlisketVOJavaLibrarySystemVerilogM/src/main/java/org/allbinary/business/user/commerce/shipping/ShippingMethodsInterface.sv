@@ -20,7 +20,7 @@
 // jabstract ShippingMethodsInterface getDefault_0
 static longint ShippingMethodsInterface__sinit = 0; // jglobal
 static function longint ShippingMethodsInterface__clinit();
-    if ((ShippingMethodsInterface__sinit != 0)) begin
+    if (ShippingMethodsInterface__sinit != 0) begin
         return 0;
     end
     ShippingMethodsInterface__sinit = 1;

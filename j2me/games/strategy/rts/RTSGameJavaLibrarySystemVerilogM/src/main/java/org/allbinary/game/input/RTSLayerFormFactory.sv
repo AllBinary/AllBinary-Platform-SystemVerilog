@@ -17,7 +17,7 @@
 // jclass RTSLayerFormFactory extends Object implements RTSLayerFormFactoryInterface
 static longint RTSLayerFormFactory__sinit = 0; // jglobal
 static function longint RTSLayerFormFactory__clinit();
-    if ((RTSLayerFormFactory__sinit != 0)) begin
+    if (RTSLayerFormFactory__sinit != 0) begin
         return 0;
     end
     RTSLayerFormFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint RTSLayerFormFactory__initFields(longint this_);
 endfunction
 static function longint RTSLayerFormFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RTSLayerFormFactory__initFields(this_);
@@ -39,16 +39,16 @@ static function longint RTSLayerFormFactory__new_0();
     begin
         longint this_ = jnew(jcid_RTSLayerFormFactory, jsize_RTSLayerFormFactory);
         void'(RTSLayerFormFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint RTSLayerFormFactory__m_getInstance_1__pO(longint this_, longint p_rtsLayer);
+static function longint RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(longint this_, longint p_rtsLayer);
     longint l_rtsLayer = p_rtsLayer;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

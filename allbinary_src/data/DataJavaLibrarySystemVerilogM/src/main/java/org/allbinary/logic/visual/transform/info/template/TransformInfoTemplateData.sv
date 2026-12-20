@@ -28,7 +28,7 @@ static function longint TransformInfoTemplateData__sset_instance(longint v);
     return v;
 endfunction
 static function longint TransformInfoTemplateData__clinit();
-    if ((TransformInfoTemplateData__sinit != 0)) begin
+    if (TransformInfoTemplateData__sinit != 0) begin
         return 0;
     end
     TransformInfoTemplateData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint TransformInfoTemplateData__clinit();
 endfunction
 static function longint TransformInfoTemplateData__initFields(longint this_);
     void'(TransformInfoTemplateData__uset_UNCRYPTED_EXTENSION(this_, jr_str("xsl")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoTemplateData__uset_ENCRYPTED_EXTENSION(this_, jr_str("abv")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint TransformInfoTemplateData__s_getInstance_0();
 endfunction
 static function longint TransformInfoTemplateData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoTemplateData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint TransformInfoTemplateData__new_0();
     begin
         longint this_ = jnew(jcid_TransformInfoTemplateData, jsize_TransformInfoTemplateData);
         void'(TransformInfoTemplateData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

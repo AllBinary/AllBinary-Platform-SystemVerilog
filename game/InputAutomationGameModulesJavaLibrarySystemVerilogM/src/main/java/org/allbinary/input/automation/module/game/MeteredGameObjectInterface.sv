@@ -20,7 +20,7 @@
 // jabstract MeteredGameObjectInterface isDropping_0
 static longint MeteredGameObjectInterface__sinit = 0; // jglobal
 static function longint MeteredGameObjectInterface__clinit();
-    if ((MeteredGameObjectInterface__sinit != 0)) begin
+    if (MeteredGameObjectInterface__sinit != 0) begin
         return 0;
     end
     MeteredGameObjectInterface__sinit = 1;

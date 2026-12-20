@@ -27,7 +27,7 @@ static function longint ScrolledMotionGesturesHandler__sset_SINGLETON(longint v)
     return v;
 endfunction
 static function longint ScrolledMotionGesturesHandler__clinit();
-    if ((ScrolledMotionGesturesHandler__sinit != 0)) begin
+    if (ScrolledMotionGesturesHandler__sinit != 0) begin
         return 0;
     end
     ScrolledMotionGesturesHandler__sinit = 1;
@@ -45,7 +45,7 @@ static function longint ScrolledMotionGesturesHandler__s_getInstance_0();
 endfunction
 static function longint ScrolledMotionGesturesHandler__init_0(longint this_);
     void'(BasicEventHandler__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScrolledMotionGesturesHandler__initFields(this_));
@@ -56,18 +56,18 @@ static function longint ScrolledMotionGesturesHandler__new_0();
     begin
         longint this_ = jnew(jcid_ScrolledMotionGesturesHandler, jsize_ScrolledMotionGesturesHandler);
         void'(ScrolledMotionGesturesHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ScrolledMotionGesturesHandler__m_process_2__pOO(longint this_, longint p_eventObject, longint p_eventListenerInterface);
+static function longint ScrolledMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(longint this_, longint p_eventObject, longint p_eventListenerInterface);
     longint l_eventObject = p_eventObject;
     longint l_eventListenerInterface = p_eventListenerInterface;
     longint l_baseMotionGestureEventListener = l_eventListenerInterface;
-    void'(jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject));
-    if ((jexc != 0)) begin
+    void'(jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

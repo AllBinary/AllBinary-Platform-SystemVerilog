@@ -17,7 +17,7 @@
 // jclass Paintable extends Object implements PaintableInterface
 static longint Paintable__sinit = 0; // jglobal
 static function longint Paintable__clinit();
-    if ((Paintable__sinit != 0)) begin
+    if (Paintable__sinit != 0) begin
         return 0;
     end
     Paintable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint Paintable__initFields(longint this_);
 endfunction
 static function longint Paintable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return Paintable__initFields(this_);
@@ -39,21 +39,21 @@ static function longint Paintable__new_0();
     begin
         longint this_ = jnew(jcid_Paintable, jsize_Paintable);
         void'(Paintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint Paintable__m_setBasicColorP_1__pO(longint this_, longint p_basicColor);
+static function longint Paintable__m_setBasicColorP_1__pO__xBasicColor(longint this_, longint p_basicColor);
     longint l_basicColor = p_basicColor;
     return 0;
 endfunction
-static function longint Paintable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint Paintable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction
-static function longint Paintable__m_paintThreed_1__pO(longint this_, longint p_graphics);
+static function longint Paintable__m_paintThreed_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

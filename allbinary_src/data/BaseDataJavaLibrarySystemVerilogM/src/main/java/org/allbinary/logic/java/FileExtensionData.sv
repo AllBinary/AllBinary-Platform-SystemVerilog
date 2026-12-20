@@ -28,7 +28,7 @@ static function longint FileExtensionData__sset_instance(longint v);
     return v;
 endfunction
 static function longint FileExtensionData__clinit();
-    if ((FileExtensionData__sinit != 0)) begin
+    if (FileExtensionData__sinit != 0) begin
         return 0;
     end
     FileExtensionData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint FileExtensionData__clinit();
 endfunction
 static function longint FileExtensionData__initFields(longint this_);
     void'(FileExtensionData__uset_DOT_JAVA_SOURCE(this_, jr_str(".java")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileExtensionData__uset_JAVA_SOURCE(this_, jr_str("java")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint FileExtensionData__s_getInstance_0();
 endfunction
 static function longint FileExtensionData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileExtensionData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint FileExtensionData__new_0();
     begin
         longint this_ = jnew(jcid_FileExtensionData, jsize_FileExtensionData);
         void'(FileExtensionData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -19,7 +19,7 @@
 // jabstract HardwareComponentInterface toString_0
 static longint HardwareComponentInterface__sinit = 0; // jglobal
 static function longint HardwareComponentInterface__clinit();
-    if ((HardwareComponentInterface__sinit != 0)) begin
+    if (HardwareComponentInterface__sinit != 0) begin
         return 0;
     end
     HardwareComponentInterface__sinit = 1;

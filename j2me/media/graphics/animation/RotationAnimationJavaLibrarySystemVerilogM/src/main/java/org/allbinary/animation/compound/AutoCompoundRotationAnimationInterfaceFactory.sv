@@ -17,7 +17,7 @@
 // jclass AutoCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 static longint AutoCompoundRotationAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint AutoCompoundRotationAnimationInterfaceFactory__clinit();
-    if ((AutoCompoundRotationAnimationInterfaceFactory__sinit != 0)) begin
+    if (AutoCompoundRotationAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     AutoCompoundRotationAnimationInterfaceFactory__sinit = 1;
@@ -31,7 +31,7 @@ static function longint AutoCompoundRotationAnimationInterfaceFactory__init_2(lo
     longint l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(CompoundAnimationInterfaceFactory__init_2(this_, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AutoCompoundRotationAnimationInterfaceFactory__initFields(this_));
@@ -42,7 +42,7 @@ static function longint AutoCompoundRotationAnimationInterfaceFactory__new_2(lon
     begin
         longint this_ = jnew(jcid_AutoCompoundRotationAnimationInterfaceFactory, jsize_AutoCompoundRotationAnimationInterfaceFactory);
         void'(AutoCompoundRotationAnimationInterfaceFactory__init_2(this_, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ static function longint AutoCompoundRotationAnimationInterfaceFactory__m_createA
     return jr_newArray(l_size);
     return 0;
 endfunction
-static function longint AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(longint this_, longint p_animationInterfaceArray);
+static function longint AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(longint this_, longint p_animationInterfaceArray);
     longint l_animationInterfaceArray = p_animationInterfaceArray;
     return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)));
     return 0;

@@ -27,7 +27,7 @@ static function longint OpenGLFeatureUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLFeatureUtil__clinit();
-    if ((OpenGLFeatureUtil__sinit != 0)) begin
+    if (OpenGLFeatureUtil__sinit != 0) begin
         return 0;
     end
     OpenGLFeatureUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint OpenGLFeatureUtil__s_getInstance_0();
 endfunction
 static function longint OpenGLFeatureUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLFeatureUtil__initFields(this_));
@@ -56,7 +56,7 @@ static function longint OpenGLFeatureUtil__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLFeatureUtil, jsize_OpenGLFeatureUtil);
         void'(OpenGLFeatureUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield PaymentProcessHelper paymentProcessorComponent
 static longint PaymentProcessHelper__sinit = 0; // jglobal
 static function longint PaymentProcessHelper__clinit();
-    if ((PaymentProcessHelper__sinit != 0)) begin
+    if (PaymentProcessHelper__sinit != 0) begin
         return 0;
     end
     PaymentProcessHelper__sinit = 1;
@@ -32,17 +32,17 @@ static function longint PaymentProcessHelper__init_2(longint this_, longint p_pr
     longint l_propertiesHashMap = p_propertiesHashMap;
     longint l_pageContext = p_pageContext;
     void'(TagHelper__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentProcessHelper__initFields(this_));
     begin
-        longint l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext);
-        if ((jexc != 0)) begin
+        longint l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext);
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentProcessHelper__uset_paymentProcessorComponent(this_, PaymentProcessorComponent__new_1(l_transformInfoInterface)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -53,7 +53,7 @@ static function longint PaymentProcessHelper__new_2(longint p_propertiesHashMap,
     begin
         longint this_ = jnew(jcid_PaymentProcessHelper, jsize_PaymentProcessHelper);
         void'(PaymentProcessHelper__init_2(this_, p_propertiesHashMap, p_pageContext));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

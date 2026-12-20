@@ -17,7 +17,7 @@
 // jclass DebugFactory extends Object
 static longint DebugFactory__sinit = 0; // jglobal
 static function longint DebugFactory__clinit();
-    if ((DebugFactory__sinit != 0)) begin
+    if (DebugFactory__sinit != 0) begin
         return 0;
     end
     DebugFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint DebugFactory__initFields(longint this_);
 endfunction
 static function longint DebugFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DebugFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint DebugFactory__new_0();
     begin
         longint this_ = jnew(jcid_DebugFactory, jsize_DebugFactory);
         void'(DebugFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

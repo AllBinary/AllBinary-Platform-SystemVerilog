@@ -28,7 +28,7 @@ static function longint RendererStateFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint RendererStateFactory__clinit();
-    if ((RendererStateFactory__sinit != 0)) begin
+    if (RendererStateFactory__sinit != 0) begin
         return 0;
     end
     RendererStateFactory__sinit = 1;
@@ -38,18 +38,18 @@ static function longint RendererStateFactory__clinit();
 endfunction
 static function longint RendererStateFactory__initFields(longint this_);
     void'(RendererStateFactory__uset_loaded(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RendererStateFactory__uset_surfaceChanged(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RendererStateFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RendererStateFactory__initFields(this_);
@@ -59,7 +59,7 @@ static function longint RendererStateFactory__new_0();
     begin
         longint this_ = jnew(jcid_RendererStateFactory, jsize_RendererStateFactory);
         void'(RendererStateFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

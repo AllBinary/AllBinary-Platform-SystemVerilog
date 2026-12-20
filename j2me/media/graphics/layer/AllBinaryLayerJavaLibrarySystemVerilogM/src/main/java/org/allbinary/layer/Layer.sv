@@ -28,7 +28,7 @@ static function longint Layer__sset_ID(longint v);
     return v;
 endfunction
 static function longint Layer__clinit();
-    if ((Layer__sinit != 0)) begin
+    if (Layer__sinit != 0) begin
         return 0;
     end
     Layer__sinit = 1;
@@ -38,15 +38,15 @@ static function longint Layer__clinit();
 endfunction
 static function longint Layer__initFields(longint this_);
     void'(Layer__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Layer__uset_z(this_, 3));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Layer__uset_visible(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -55,16 +55,16 @@ static function longint Layer__init_2(longint this_, longint p_width, longint p_
     longint l_width = p_width;
     longint l_height = p_height;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Layer__initFields(this_));
     void'(jm_setLayerWidth_1__hI(this_, l_width));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setLayerHeight_1__hI(this_, l_height));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -74,7 +74,7 @@ static function longint Layer__new_2(longint p_width, longint p_height);
     begin
         longint this_ = jnew(jcid_Layer, jsize_Layer);
         void'(Layer__init_2(this_, p_width, p_height));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -92,17 +92,17 @@ endfunction
 static function longint Layer__m_moveDXY_2__pII(longint this_, longint p_dx, longint p_dy);
     longint l_dx = p_dx;
     longint l_dy = p_dy;
-    void'(Layer__uset_x(this_, ji((Layer__uget_x(this_) + l_dx))));
-    void'(Layer__uset_y(this_, ji((Layer__uget_y(this_) + l_dy))));
+    void'(Layer__uset_x(this_, ji(Layer__uget_x(this_) + l_dx)));
+    void'(Layer__uset_y(this_, ji(Layer__uget_y(this_) + l_dy)));
     return 0;
 endfunction
 static function longint Layer__m_moveDXYZ_3__pIII(longint this_, longint p_dx, longint p_dy, longint p_dz);
     longint l_dx = p_dx;
     longint l_dy = p_dy;
     longint l_dz = p_dz;
-    void'(Layer__uset_x(this_, ji((Layer__uget_x(this_) + l_dx))));
-    void'(Layer__uset_y(this_, ji((Layer__uget_y(this_) + l_dy))));
-    void'(Layer__uset_z(this_, ji((Layer__uget_z(this_) + l_dz))));
+    void'(Layer__uset_x(this_, ji(Layer__uget_x(this_) + l_dx)));
+    void'(Layer__uset_y(this_, ji(Layer__uget_y(this_) + l_dy)));
+    void'(Layer__uset_z(this_, ji(Layer__uget_z(this_) + l_dz)));
     return 0;
 endfunction
 static function longint Layer__m_getXP_0(longint this_);
@@ -138,19 +138,19 @@ static function longint Layer__m_isVisible_0(longint this_);
     return Layer__uget_visible(this_);
     return 0;
 endfunction
-static function longint Layer__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint Layer__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     longint l_commonStrings = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_canvasStrings = CanvasStrings__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_putF_3__hSOS(Layer__uget_logUtil(this_), jgetf_NOT_IMPLEMENTED(l_commonStrings), this_, jgetf_PAINT(l_canvasStrings)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -158,9 +158,9 @@ static function longint Layer__m_paint_1__pO(longint this_, longint p_graphics);
 endfunction
 static function longint Layer__m_setLayerWidth_1__pI(longint this_, longint p_width);
     longint l_width = p_width;
-    if (jt(jb((l_width < 0)))) begin
+    if (jt(jb(l_width < 0))) begin
         void'(jthrow(IllegalArgumentException__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -169,16 +169,16 @@ static function longint Layer__m_setLayerWidth_1__pI(longint this_, longint p_wi
 endfunction
 static function longint Layer__m_setLayerHeight_1__pI(longint this_, longint p_height);
     longint l_height = p_height;
-    if (jt(jb((l_height < 0)))) begin
+    if (jt(jb(l_height < 0))) begin
         void'(jthrow(IllegalArgumentException__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(Layer__uset_height(this_, l_height));
     return 0;
 endfunction
-static function longint Layer__m_toStringAppend_1__pO(longint this_, longint p_stringBuffer);
+static function longint Layer__m_toStringAppend_1__pO__xStringMaker(longint this_, longint p_stringBuffer);
     longint l_stringBuffer = p_stringBuffer;
     return 0;
 endfunction

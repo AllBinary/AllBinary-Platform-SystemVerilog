@@ -20,7 +20,7 @@
 // jabstract ModifyTableInterface update_0
 static longint ModifyTableInterface__sinit = 0; // jglobal
 static function longint ModifyTableInterface__clinit();
-    if ((ModifyTableInterface__sinit != 0)) begin
+    if (ModifyTableInterface__sinit != 0) begin
         return 0;
     end
     ModifyTableInterface__sinit = 1;

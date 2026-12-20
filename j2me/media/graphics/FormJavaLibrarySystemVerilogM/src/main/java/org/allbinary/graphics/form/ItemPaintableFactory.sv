@@ -27,7 +27,7 @@ static function longint ItemPaintableFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ItemPaintableFactory__clinit();
-    if ((ItemPaintableFactory__sinit != 0)) begin
+    if (ItemPaintableFactory__sinit != 0) begin
         return 0;
     end
     ItemPaintableFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ItemPaintableFactory__initFields(longint this_);
 endfunction
 static function longint ItemPaintableFactory__init_0(longint this_);
     void'(ItemPaintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ItemPaintableFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ItemPaintableFactory__new_0();
     begin
         longint this_ = jnew(jcid_ItemPaintableFactory, jsize_ItemPaintableFactory);
         void'(ItemPaintableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint ItemPaintableFactory__s_getInstance_0();
     return ItemPaintableFactory__sget_instance();
     return 0;
 endfunction
-static function longint ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(longint this_, longint p_paintableForm);
+static function longint ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(longint this_, longint p_paintableForm);
     longint l_paintableForm = p_paintableForm;
     return ItemPaintableFactory__sget_instance();
     return 0;

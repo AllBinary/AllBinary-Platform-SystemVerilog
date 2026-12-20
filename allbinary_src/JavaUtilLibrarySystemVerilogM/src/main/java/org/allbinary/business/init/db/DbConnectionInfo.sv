@@ -18,7 +18,7 @@
 // jfield DbConnectionInfo jdbcDriver name userName password schema server port url host SCHEMA_SEP USER_NAME_KEY PASSWORD_KEY
 static longint DbConnectionInfo__sinit = 0; // jglobal
 static function longint DbConnectionInfo__clinit();
-    if ((DbConnectionInfo__sinit != 0)) begin
+    if (DbConnectionInfo__sinit != 0) begin
         return 0;
     end
     DbConnectionInfo__sinit = 1;
@@ -27,22 +27,22 @@ static function longint DbConnectionInfo__clinit();
 endfunction
 static function longint DbConnectionInfo__initFields(longint this_);
     void'(DbConnectionInfo__uset_SCHEMA_SEP(this_, jr_str("://")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DbConnectionInfo__uset_USER_NAME_KEY(this_, jr_str("?user=")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DbConnectionInfo__uset_PASSWORD_KEY(this_, jr_str("&password=")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint DbConnectionInfo__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DbConnectionInfo__initFields(this_));
@@ -53,7 +53,7 @@ static function longint DbConnectionInfo__new_0();
     begin
         longint this_ = jnew(jcid_DbConnectionInfo, jsize_DbConnectionInfo);
         void'(DbConnectionInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,40 +61,40 @@ static function longint DbConnectionInfo__new_0();
 endfunction
 static function longint DbConnectionInfo__m_updateUrl_0(longint this_);
     void'(jm_updateHost_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getHost_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jm_getName_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getUserNameKey_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getUserName_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getPasswordKey_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getPassword_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(DbConnectionInfo__uset_url(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -122,37 +122,37 @@ static function longint DbConnectionInfo__m_getPassword_0(longint this_);
 endfunction
 static function longint DbConnectionInfo__m_updateHost_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getSchema_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getServer_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((jt(jb((jm_getPort_0(this_) != 0))) && jt(jb((jm_length_0(jm_getPort_0(this_)) > 1))))))) begin
+    if (jt(jb(jt(jb(jm_getPort_0(this_) != 0)) && jt(jb(jm_length_0(jm_getPort_0(this_)) > 1))))) begin
         void'(jm_append_1__hS(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getPort_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DbConnectionInfo__uset_host(this_, jm_toString_0(l_stringBuffer)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -182,7 +182,7 @@ static function longint DbConnectionInfo__m_setName_1__pS(longint this_, longint
     longint l_value = p_value;
     void'(DbConnectionInfo__uset_name(this_, l_value));
     void'(jm_updateUrl_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -191,7 +191,7 @@ static function longint DbConnectionInfo__m_setUserName_1__pS(longint this_, lon
     longint l_value = p_value;
     void'(DbConnectionInfo__uset_userName(this_, l_value));
     void'(jm_updateUrl_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -200,7 +200,7 @@ static function longint DbConnectionInfo__m_setPassword_1__pS(longint this_, lon
     longint l_value = p_value;
     void'(DbConnectionInfo__uset_password(this_, l_value));
     void'(jm_updateUrl_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -209,7 +209,7 @@ static function longint DbConnectionInfo__m_setSchema_1__pS(longint this_, longi
     longint l_value = p_value;
     void'(DbConnectionInfo__uset_schema(this_, l_value));
     void'(jm_updateUrl_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -218,7 +218,7 @@ static function longint DbConnectionInfo__m_setServer_1__pS(longint this_, longi
     longint l_value = p_value;
     void'(DbConnectionInfo__uset_server(this_, l_value));
     void'(jm_updateUrl_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -227,7 +227,7 @@ static function longint DbConnectionInfo__m_setPort_1__pS(longint this_, longint
     longint l_value = p_value;
     void'(DbConnectionInfo__uset_port(this_, l_value));
     void'(jm_updateUrl_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

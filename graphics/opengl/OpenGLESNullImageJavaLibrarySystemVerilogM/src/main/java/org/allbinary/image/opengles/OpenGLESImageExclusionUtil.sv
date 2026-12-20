@@ -28,7 +28,7 @@ static function longint OpenGLESImageExclusionUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLESImageExclusionUtil__clinit();
-    if ((OpenGLESImageExclusionUtil__sinit != 0)) begin
+    if (OpenGLESImageExclusionUtil__sinit != 0) begin
         return 0;
     end
     OpenGLESImageExclusionUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint OpenGLESImageExclusionUtil__clinit();
 endfunction
 static function longint OpenGLESImageExclusionUtil__initFields(longint this_);
     void'(OpenGLESImageExclusionUtil__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OpenGLESImageExclusionUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLESImageExclusionUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint OpenGLESImageExclusionUtil__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLESImageExclusionUtil, jsize_OpenGLESImageExclusionUtil);
         void'(OpenGLESImageExclusionUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint OpenGLESImageExclusionUtil__s_getInstance_0();
     return OpenGLESImageExclusionUtil__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(longint this_, longint p_image);
+static function longint OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(longint this_, longint p_image);
     longint l_image = p_image;
     return 0;
     return 0;

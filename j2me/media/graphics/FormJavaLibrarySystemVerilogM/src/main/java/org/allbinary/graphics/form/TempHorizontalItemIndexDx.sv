@@ -18,7 +18,7 @@
 // jfield TempHorizontalItemIndexDx scrollCurrentSelectionForm
 static longint TempHorizontalItemIndexDx__sinit = 0; // jglobal
 static function longint TempHorizontalItemIndexDx__clinit();
-    if ((TempHorizontalItemIndexDx__sinit != 0)) begin
+    if (TempHorizontalItemIndexDx__sinit != 0) begin
         return 0;
     end
     TempHorizontalItemIndexDx__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint TempHorizontalItemIndexDx__init_1(longint this_, longint p_scrollCurrentSelectionForm);
     longint l_scrollCurrentSelectionForm = p_scrollCurrentSelectionForm;
     void'(ItemIndexDx__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TempHorizontalItemIndexDx__initFields(this_));
@@ -43,18 +43,18 @@ static function longint TempHorizontalItemIndexDx__new_1(longint p_scrollCurrent
     begin
         longint this_ = jnew(jcid_TempHorizontalItemIndexDx, jsize_TempHorizontalItemIndexDx);
         void'(TempHorizontalItemIndexDx__init_1(this_, p_scrollCurrentSelectionForm));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TempHorizontalItemIndexDx__m_getDx_4__pIOII(longint this_, longint p_index, longint p_item, longint p_dx, longint p_dy);
+static function longint TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(longint this_, longint p_index, longint p_item, longint p_dx, longint p_dy);
     longint l_index = p_index;
     longint l_item = p_item;
     longint l_dx = p_dx;
     longint l_dy = p_dy;
-    return jm_getXTempHorizontalForm_4__hIOII(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this_), l_index, l_item, l_dx, l_dy);
+    return jm_getXTempHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this_), l_index, l_item, l_dx, l_dy);
     return 0;
 endfunction
 

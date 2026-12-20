@@ -20,7 +20,7 @@
 // jabstract UserEmailEventsConfigurationInterface getEventListener_3
 static longint UserEmailEventsConfigurationInterface__sinit = 0; // jglobal
 static function longint UserEmailEventsConfigurationInterface__clinit();
-    if ((UserEmailEventsConfigurationInterface__sinit != 0)) begin
+    if (UserEmailEventsConfigurationInterface__sinit != 0) begin
         return 0;
     end
     UserEmailEventsConfigurationInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint RaceTrackAdjacentDropLayerFactory__sset_DROP_LAYER_FACTO
     return v;
 endfunction
 static function longint RaceTrackAdjacentDropLayerFactory__clinit();
-    if ((RaceTrackAdjacentDropLayerFactory__sinit != 0)) begin
+    if (RaceTrackAdjacentDropLayerFactory__sinit != 0) begin
         return 0;
     end
     RaceTrackAdjacentDropLayerFactory__sinit = 1;
@@ -38,18 +38,18 @@ static function longint RaceTrackAdjacentDropLayerFactory__clinit();
 endfunction
 static function longint RaceTrackAdjacentDropLayerFactory__initFields(longint this_);
     void'(RaceTrackAdjacentDropLayerFactory__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackAdjacentDropLayerFactory__uset_basicArrayListUtil(this_, BasicArrayListUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RaceTrackAdjacentDropLayerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackAdjacentDropLayerFactory__initFields(this_));
@@ -60,7 +60,7 @@ static function longint RaceTrackAdjacentDropLayerFactory__new_0();
     begin
         longint this_ = jnew(jcid_RaceTrackAdjacentDropLayerFactory, jsize_RaceTrackAdjacentDropLayerFactory);
         void'(RaceTrackAdjacentDropLayerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,7 +68,7 @@ static function longint RaceTrackAdjacentDropLayerFactory__new_0();
 endfunction
 static function longint RaceTrackAdjacentDropLayerFactory__m_clear_0(longint this_);
     void'(jm_clear_0(RaceTrackAdjacentDropLayerFactory__uget_list(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -86,10 +86,10 @@ static function longint RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0
     return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this_), RaceTrackAdjacentDropLayerFactory__uget_list(this_));
     return 0;
 endfunction
-static function longint RaceTrackAdjacentDropLayerFactory__m_add_1__pO(longint this_, longint p_layerInterfaceFactoryInterface);
+static function longint RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(longint this_, longint p_layerInterfaceFactoryInterface);
     longint l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
-    void'(jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this_), l_layerInterfaceFactoryInterface));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this_), l_layerInterfaceFactoryInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

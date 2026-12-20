@@ -21,7 +21,7 @@
 // jabstract MinMaxIntConstraintInterface setMin_1
 static longint MinMaxIntConstraintInterface__sinit = 0; // jglobal
 static function longint MinMaxIntConstraintInterface__clinit();
-    if ((MinMaxIntConstraintInterface__sinit != 0)) begin
+    if (MinMaxIntConstraintInterface__sinit != 0) begin
         return 0;
     end
     MinMaxIntConstraintInterface__sinit = 1;

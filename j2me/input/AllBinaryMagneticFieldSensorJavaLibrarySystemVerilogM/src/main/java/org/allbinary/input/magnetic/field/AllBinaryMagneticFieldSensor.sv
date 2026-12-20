@@ -17,7 +17,7 @@
 // jclass AllBinaryMagneticFieldSensor extends AllBinarySensor
 static longint AllBinaryMagneticFieldSensor__sinit = 0; // jglobal
 static function longint AllBinaryMagneticFieldSensor__clinit();
-    if ((AllBinaryMagneticFieldSensor__sinit != 0)) begin
+    if (AllBinaryMagneticFieldSensor__sinit != 0) begin
         return 0;
     end
     AllBinaryMagneticFieldSensor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AllBinaryMagneticFieldSensor__initFields(longint this_);
 endfunction
 static function longint AllBinaryMagneticFieldSensor__init_0(longint this_);
     void'(AllBinarySensor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryMagneticFieldSensor__initFields(this_));
@@ -40,7 +40,7 @@ static function longint AllBinaryMagneticFieldSensor__new_0();
     begin
         longint this_ = jnew(jcid_AllBinaryMagneticFieldSensor, jsize_AllBinaryMagneticFieldSensor);
         void'(AllBinaryMagneticFieldSensor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

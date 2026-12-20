@@ -18,7 +18,7 @@
 // jabstract RawKeyEventListener onEventRaw_3
 static longint RawKeyEventListener__sinit = 0; // jglobal
 static function longint RawKeyEventListener__clinit();
-    if ((RawKeyEventListener__sinit != 0)) begin
+    if (RawKeyEventListener__sinit != 0) begin
         return 0;
     end
     RawKeyEventListener__sinit = 1;

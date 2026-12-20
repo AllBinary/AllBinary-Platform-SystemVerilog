@@ -27,7 +27,7 @@ static function longint ImageFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageFactory__clinit();
-    if ((ImageFactory__sinit != 0)) begin
+    if (ImageFactory__sinit != 0) begin
         return 0;
     end
     ImageFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ImageFactory__initFields(longint this_);
 endfunction
 static function longint ImageFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ImageFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ImageFactory__new_0();
     begin
         longint this_ = jnew(jcid_ImageFactory, jsize_ImageFactory);
         void'(ImageFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -73,19 +73,19 @@ static function longint ImageFactory__m_createImage_3__pSII(longint this_, longi
     return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height);
     return 0;
 endfunction
-static function longint ImageFactory__m_createImageFromInputStream_2__pOO(longint this_, longint p_key, longint p_inputStream);
+static function longint ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(longint this_, longint p_key, longint p_inputStream);
     longint l_key = p_key;
     longint l_inputStream = p_inputStream;
-    longint l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
-    if ((jexc != 0)) begin
+    longint l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
+    if (jexc != 0) begin
         return 0;
     end
     return l_image;
     return 0;
 endfunction
-static function longint ImageFactory__m_createImageFromInputStream_1__pO(longint this_, longint p_inputStream);
+static function longint ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(longint this_, longint p_inputStream);
     longint l_inputStream = p_inputStream;
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     return 0;
 endfunction
 

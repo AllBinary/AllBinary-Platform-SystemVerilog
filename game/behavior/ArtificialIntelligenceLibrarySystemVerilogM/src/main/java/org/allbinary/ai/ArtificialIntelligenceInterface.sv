@@ -18,7 +18,7 @@
 // jabstract ArtificialIntelligenceInterface processAI_1
 static longint ArtificialIntelligenceInterface__sinit = 0; // jglobal
 static function longint ArtificialIntelligenceInterface__clinit();
-    if ((ArtificialIntelligenceInterface__sinit != 0)) begin
+    if (ArtificialIntelligenceInterface__sinit != 0) begin
         return 0;
     end
     ArtificialIntelligenceInterface__sinit = 1;

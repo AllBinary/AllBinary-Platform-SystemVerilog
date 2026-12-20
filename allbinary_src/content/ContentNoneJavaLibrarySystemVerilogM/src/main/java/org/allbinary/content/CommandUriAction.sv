@@ -28,7 +28,7 @@ static function longint CommandUriAction__sset_instance(longint v);
     return v;
 endfunction
 static function longint CommandUriAction__clinit();
-    if ((CommandUriAction__sinit != 0)) begin
+    if (CommandUriAction__sinit != 0) begin
         return 0;
     end
     CommandUriAction__sinit = 1;
@@ -38,14 +38,14 @@ static function longint CommandUriAction__clinit();
 endfunction
 static function longint CommandUriAction__initFields(longint this_);
     void'(CommandUriAction__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CommandUriAction__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CommandUriAction__initFields(this_);
@@ -55,7 +55,7 @@ static function longint CommandUriAction__new_0();
     begin
         longint this_ = jnew(jcid_CommandUriAction, jsize_CommandUriAction);
         void'(CommandUriAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,12 +66,12 @@ static function longint CommandUriAction__s_getInstance_0();
     return CommandUriAction__sget_instance();
     return 0;
 endfunction
-static function longint CommandUriAction__m_add_2__pOS(longint this_, longint p_command, longint p_url);
+static function longint CommandUriAction__m_add_2__pOS__xCommand_String(longint this_, longint p_command, longint p_url);
     longint l_command = p_command;
     longint l_url = p_url;
     return 0;
 endfunction
-static function longint CommandUriAction__m_process_1__pO(longint this_, longint p_command);
+static function longint CommandUriAction__m_process_1__pO__xCommand(longint this_, longint p_command);
     longint l_command = p_command;
     return 0;
 endfunction

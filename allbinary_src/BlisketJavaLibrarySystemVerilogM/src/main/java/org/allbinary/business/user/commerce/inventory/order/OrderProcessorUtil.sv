@@ -28,7 +28,7 @@ static function longint OrderProcessorUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint OrderProcessorUtil__clinit();
-    if ((OrderProcessorUtil__sinit != 0)) begin
+    if (OrderProcessorUtil__sinit != 0) begin
         return 0;
     end
     OrderProcessorUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint OrderProcessorUtil__clinit();
 endfunction
 static function longint OrderProcessorUtil__initFields(longint this_);
     void'(OrderProcessorUtil__uset_ORDER_PROCESSED(this_, jr_str("Order Processed")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OrderProcessorUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OrderProcessorUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint OrderProcessorUtil__new_0();
     begin
         longint this_ = jnew(jcid_OrderProcessorUtil, jsize_OrderProcessorUtil);
         void'(OrderProcessorUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,28 +66,28 @@ static function longint OrderProcessorUtil__s_getInstance_0();
     return OrderProcessorUtil__sget_instance();
     return 0;
 endfunction
-static function longint OrderProcessorUtil__m_process_2__pSO(longint this_, longint p_userName, longint p_order);
+static function longint OrderProcessorUtil__m_process_2__pSO__xString_Order(longint this_, longint p_userName, longint p_order);
     longint l_userName = p_userName;
     longint l_order = p_order;
     longint l_orderItems = OrderItemsEntity__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_orderHistory = OrderHistoryEntity__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setId_1__hS(l_order, jm_getNext_0(OrderIdGenerator__new_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_insert_2(l_orderItems, l_userName, jr_strOf(l_order)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_insert_2(l_orderHistory, l_userName, jr_strOf(l_order)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return OrderProcessorUtil__uget_ORDER_PROCESSED(this_);

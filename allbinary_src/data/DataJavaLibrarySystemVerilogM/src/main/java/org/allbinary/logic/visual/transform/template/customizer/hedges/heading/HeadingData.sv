@@ -27,7 +27,7 @@ static function longint HeadingData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint HeadingData__clinit();
-    if ((HeadingData__sinit != 0)) begin
+    if (HeadingData__sinit != 0) begin
         return 0;
     end
     HeadingData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint HeadingData__initFields(longint this_);
 endfunction
 static function longint HeadingData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HeadingData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint HeadingData__new_0();
     begin
         longint this_ = jnew(jcid_HeadingData, jsize_HeadingData);
         void'(HeadingData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

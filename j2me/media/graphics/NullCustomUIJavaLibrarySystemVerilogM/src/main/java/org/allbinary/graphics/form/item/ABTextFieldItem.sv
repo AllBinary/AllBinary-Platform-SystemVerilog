@@ -4,7 +4,7 @@
 // jfield ABTextFieldItem font
 static longint ABTextFieldItem__sinit = 0; // jglobal
 static function longint ABTextFieldItem__clinit();
-    if ((ABTextFieldItem__sinit != 0)) begin
+    if (ABTextFieldItem__sinit != 0) begin
         return 0;
     end
     ABTextFieldItem__sinit = 1;
@@ -26,7 +26,7 @@ static function longint ABTextFieldItem__init_10(longint this_, longint p_canvas
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(ABTextItem__init_5(this_, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABTextFieldItem__initFields(this_));
@@ -38,7 +38,7 @@ static function longint ABTextFieldItem__new_10(longint p_canvas, longint p_visi
     begin
         longint this_ = jnew(jcid_ABTextFieldItem, jsize_ABTextFieldItem);
         void'(ABTextFieldItem__init_10(this_, p_canvas, p_visitor, p_label, p_value, p_maxSize, p_layout, p_altText, p_font, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,11 +68,11 @@ static function longint ABTextFieldItem__m_getFontHeight_0(longint this_);
     return jm_getHeight_0(ABTextFieldItem__uget_font(this_));
     return 0;
 endfunction
-static function longint ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(longint this_, longint p_basicColor);
+static function longint ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor(longint this_, longint p_basicColor);
     longint l_basicColor = p_basicColor;
     return 0;
 endfunction
-static function longint ABTextFieldItem__m_setForegroundBasicColorP_1__pO(longint this_, longint p_basicColor);
+static function longint ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor(longint this_, longint p_basicColor);
     longint l_basicColor = p_basicColor;
     return 0;
 endfunction

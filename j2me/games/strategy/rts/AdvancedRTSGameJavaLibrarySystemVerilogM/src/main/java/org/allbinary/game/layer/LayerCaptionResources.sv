@@ -28,7 +28,7 @@ static function longint LayerCaptionResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint LayerCaptionResources__clinit();
-    if ((LayerCaptionResources__sinit != 0)) begin
+    if (LayerCaptionResources__sinit != 0) begin
         return 0;
     end
     LayerCaptionResources__sinit = 1;
@@ -38,7 +38,7 @@ static function longint LayerCaptionResources__clinit();
 endfunction
 static function longint LayerCaptionResources__initFields(longint this_);
     void'(LayerCaptionResources__uset_RESOURCE(this_, jr_str("/unit_message_bubbled_box.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint LayerCaptionResources__s_getInstance_0();
 endfunction
 static function longint LayerCaptionResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LayerCaptionResources__initFields(this_));
@@ -61,7 +61,7 @@ static function longint LayerCaptionResources__new_0();
     begin
         longint this_ = jnew(jcid_LayerCaptionResources, jsize_LayerCaptionResources);
         void'(LayerCaptionResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

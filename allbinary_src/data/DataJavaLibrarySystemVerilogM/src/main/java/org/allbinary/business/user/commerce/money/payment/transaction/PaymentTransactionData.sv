@@ -27,7 +27,7 @@ static function longint PaymentTransactionData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint PaymentTransactionData__clinit();
-    if ((PaymentTransactionData__sinit != 0)) begin
+    if (PaymentTransactionData__sinit != 0) begin
         return 0;
     end
     PaymentTransactionData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PaymentTransactionData__initFields(longint this_);
 endfunction
 static function longint PaymentTransactionData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentTransactionData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint PaymentTransactionData__new_0();
     begin
         longint this_ = jnew(jcid_PaymentTransactionData, jsize_PaymentTransactionData);
         void'(PaymentTransactionData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

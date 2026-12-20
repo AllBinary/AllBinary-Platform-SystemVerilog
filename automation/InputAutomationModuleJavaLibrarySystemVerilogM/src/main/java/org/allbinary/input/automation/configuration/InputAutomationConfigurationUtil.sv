@@ -17,7 +17,7 @@
 // jclass InputAutomationConfigurationUtil extends Object
 static longint InputAutomationConfigurationUtil__sinit = 0; // jglobal
 static function longint InputAutomationConfigurationUtil__clinit();
-    if ((InputAutomationConfigurationUtil__sinit != 0)) begin
+    if (InputAutomationConfigurationUtil__sinit != 0) begin
         return 0;
     end
     InputAutomationConfigurationUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint InputAutomationConfigurationUtil__initFields(longint thi
 endfunction
 static function longint InputAutomationConfigurationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationConfigurationUtil__initFields(this_));
@@ -40,7 +40,7 @@ static function longint InputAutomationConfigurationUtil__new_0();
     begin
         longint this_ = jnew(jcid_InputAutomationConfigurationUtil, jsize_InputAutomationConfigurationUtil);
         void'(InputAutomationConfigurationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,12 +51,12 @@ static function longint InputAutomationConfigurationUtil__s_getChangeEvent_1__pO
     begin
         longint l_inputAutomationModuleInterface = p_inputAutomationModuleInterface;
         longint l_inputAutomationModuleConfiguration = InputAutomationModuleConfiguration__new_1(l_inputAutomationModuleInterface);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_inputAutomationConfigurationModuleChangeEvent = InputAutomationConfigurationModuleChangeEvent__new_1(l_inputAutomationModuleConfiguration);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return l_inputAutomationConfigurationModuleChangeEvent;

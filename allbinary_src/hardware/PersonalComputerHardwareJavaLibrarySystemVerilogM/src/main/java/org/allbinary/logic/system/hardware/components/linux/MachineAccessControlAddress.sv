@@ -17,7 +17,7 @@
 // jclass MachineAccessControlAddress extends Object implements HardwareComponentInterface MachineAccessControlAddressInterface
 static longint MachineAccessControlAddress__sinit = 0; // jglobal
 static function longint MachineAccessControlAddress__clinit();
-    if ((MachineAccessControlAddress__sinit != 0)) begin
+    if (MachineAccessControlAddress__sinit != 0) begin
         return 0;
     end
     MachineAccessControlAddress__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MachineAccessControlAddress__initFields(longint this_);
 endfunction
 static function longint MachineAccessControlAddress__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MachineAccessControlAddress__initFields(this_));
@@ -40,13 +40,13 @@ static function longint MachineAccessControlAddress__new_0();
     begin
         longint this_ = jnew(jcid_MachineAccessControlAddress, jsize_MachineAccessControlAddress);
         void'(MachineAccessControlAddress__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint MachineAccessControlAddress__m_compareTo_1__pO(longint this_, longint p_componentInterface);
+static function longint MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface(longint this_, longint p_componentInterface);
     longint l_componentInterface = p_componentInterface;
     return 1;
     return 0;

@@ -17,7 +17,7 @@
 // jclass NoThirdPartyStore extends ThirdPartyStore
 static longint NoThirdPartyStore__sinit = 0; // jglobal
 static function longint NoThirdPartyStore__clinit();
-    if ((NoThirdPartyStore__sinit != 0)) begin
+    if (NoThirdPartyStore__sinit != 0) begin
         return 0;
     end
     NoThirdPartyStore__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoThirdPartyStore__initFields(longint this_);
 endfunction
 static function longint NoThirdPartyStore__init_0(longint this_);
     void'(ThirdPartyStore__init_1(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoThirdPartyStore__initFields(this_));
@@ -40,16 +40,16 @@ static function longint NoThirdPartyStore__new_0();
     begin
         longint this_ = jnew(jcid_NoThirdPartyStore, jsize_NoThirdPartyStore);
         void'(NoThirdPartyStore__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NoThirdPartyStore__m_authorize_1__pO(longint this_, longint p_clientInformationInterface);
+static function longint NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(longint this_, longint p_clientInformationInterface);
     longint l_clientInformationInterface = p_clientInformationInterface;
     void'(jm_setAuthorized_1__hZ(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

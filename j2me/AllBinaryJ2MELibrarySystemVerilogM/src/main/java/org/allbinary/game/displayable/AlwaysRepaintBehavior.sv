@@ -28,7 +28,7 @@ static function longint AlwaysRepaintBehavior__sset_instanceC(longint v);
     return v;
 endfunction
 static function longint AlwaysRepaintBehavior__clinit();
-    if ((AlwaysRepaintBehavior__sinit != 0)) begin
+    if (AlwaysRepaintBehavior__sinit != 0) begin
         return 0;
     end
     AlwaysRepaintBehavior__sinit = 1;
@@ -38,14 +38,14 @@ static function longint AlwaysRepaintBehavior__clinit();
 endfunction
 static function longint AlwaysRepaintBehavior__initFields(longint this_);
     void'(AlwaysRepaintBehavior__uset_NAME(this_, jr_str("AlwaysRepaintBehavior")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AlwaysRepaintBehavior__init_0(longint this_);
     void'(RepaintBehavior__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AlwaysRepaintBehavior__initFields(this_);
@@ -55,7 +55,7 @@ static function longint AlwaysRepaintBehavior__new_0();
     begin
         longint this_ = jnew(jcid_AlwaysRepaintBehavior, jsize_AlwaysRepaintBehavior);
         void'(AlwaysRepaintBehavior__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,36 +66,36 @@ static function longint AlwaysRepaintBehavior__s_getInstance_0();
     return AlwaysRepaintBehavior__sget_instanceC();
     return 0;
 endfunction
-static function longint AlwaysRepaintBehavior__m_repaint_1__pO(longint this_, longint p_canvas);
+static function longint AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas(longint this_, longint p_canvas);
     longint l_canvas = p_canvas;
     longint l_features = Features__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) begin
             void'(jm_process_0(DisplayInfoSingleton__s_getInstance_0()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             longint l_thread = Thread__new_2(RepaintRunnable__new_1(l_canvas), AlwaysRepaintBehavior__uget_NAME(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_start_0(l_thread));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
 endfunction
-static function longint AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(longint this_, longint p_canvas);
+static function longint AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(longint this_, longint p_canvas);
     longint l_canvas = p_canvas;
     return 0;
 endfunction

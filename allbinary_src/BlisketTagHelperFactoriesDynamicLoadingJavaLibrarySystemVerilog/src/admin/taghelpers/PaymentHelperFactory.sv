@@ -37,7 +37,7 @@ static function longint PaymentHelperFactory__sset_FACTORYNAME(longint v);
     return v;
 endfunction
 static function longint PaymentHelperFactory__clinit();
-    if ((PaymentHelperFactory__sinit != 0)) begin
+    if (PaymentHelperFactory__sinit != 0) begin
         return 0;
     end
     PaymentHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint PaymentHelperFactory__initFields(longint this_);
 endfunction
 static function longint PaymentHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentHelperFactory__initFields(this_));
@@ -62,16 +62,16 @@ static function longint PaymentHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_PaymentHelperFactory, jsize_PaymentHelperFactory);
         void'(PaymentHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PaymentHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_pageContext);
+static function longint PaymentHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(longint this_, longint p_hashMap, longint p_pageContext);
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
-    return HelperFactory__s_getInstance_4__hSSOO(PaymentHelperFactory__uget_FACTORYNAME(this_), PaymentHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
+    return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(PaymentHelperFactory__uget_FACTORYNAME(this_), PaymentHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
     return 0;
 endfunction
 

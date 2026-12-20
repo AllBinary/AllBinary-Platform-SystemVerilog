@@ -157,7 +157,7 @@ static function longint StreetAddressData__sset_COUNTRY(longint v);
     return v;
 endfunction
 static function longint StreetAddressData__clinit();
-    if ((StreetAddressData__sinit != 0)) begin
+    if (StreetAddressData__sinit != 0) begin
         return 0;
     end
     StreetAddressData__sinit = 1;
@@ -183,7 +183,7 @@ static function longint StreetAddressData__initFields(longint this_);
 endfunction
 static function longint StreetAddressData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StreetAddressData__initFields(this_));
@@ -194,7 +194,7 @@ static function longint StreetAddressData__new_0();
     begin
         longint this_ = jnew(jcid_StreetAddressData, jsize_StreetAddressData);
         void'(StreetAddressData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

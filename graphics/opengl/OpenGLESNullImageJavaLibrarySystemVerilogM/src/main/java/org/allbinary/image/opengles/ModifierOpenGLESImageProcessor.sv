@@ -27,7 +27,7 @@ static function longint ModifierOpenGLESImageProcessor__sset_instanceC(longint v
     return v;
 endfunction
 static function longint ModifierOpenGLESImageProcessor__clinit();
-    if ((ModifierOpenGLESImageProcessor__sinit != 0)) begin
+    if (ModifierOpenGLESImageProcessor__sinit != 0) begin
         return 0;
     end
     ModifierOpenGLESImageProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ModifierOpenGLESImageProcessor__initFields(longint this_
 endfunction
 static function longint ModifierOpenGLESImageProcessor__init_0(longint this_);
     void'(OpenGLESImageProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ModifierOpenGLESImageProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ModifierOpenGLESImageProcessor__new_0();
     begin
         longint this_ = jnew(jcid_ModifierOpenGLESImageProcessor, jsize_ModifierOpenGLESImageProcessor);
         void'(ModifierOpenGLESImageProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

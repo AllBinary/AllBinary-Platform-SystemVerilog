@@ -17,7 +17,7 @@
 // jinterface BasicEventListenerInterface extends EventListenerInterface
 static longint BasicEventListenerInterface__sinit = 0; // jglobal
 static function longint BasicEventListenerInterface__clinit();
-    if ((BasicEventListenerInterface__sinit != 0)) begin
+    if (BasicEventListenerInterface__sinit != 0) begin
         return 0;
     end
     BasicEventListenerInterface__sinit = 1;

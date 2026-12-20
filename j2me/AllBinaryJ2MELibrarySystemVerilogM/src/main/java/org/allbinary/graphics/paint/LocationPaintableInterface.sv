@@ -18,7 +18,7 @@
 // jabstract LocationPaintableInterface paintXY_3
 static longint LocationPaintableInterface__sinit = 0; // jglobal
 static function longint LocationPaintableInterface__clinit();
-    if ((LocationPaintableInterface__sinit != 0)) begin
+    if (LocationPaintableInterface__sinit != 0) begin
         return 0;
     end
     LocationPaintableInterface__sinit = 1;

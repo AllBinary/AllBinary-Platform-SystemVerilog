@@ -18,7 +18,7 @@
 // jfield FormType name
 static longint FormType__sinit = 0; // jglobal
 static function longint FormType__clinit();
-    if ((FormType__sinit != 0)) begin
+    if (FormType__sinit != 0) begin
         return 0;
     end
     FormType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint FormType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormType__initFields(this_));
@@ -43,7 +43,7 @@ static function longint FormType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_FormType, jsize_FormType);
         void'(FormType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

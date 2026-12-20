@@ -31,7 +31,7 @@
 // jabstract CategoryInterface log_0
 static longint CategoryInterface__sinit = 0; // jglobal
 static function longint CategoryInterface__clinit();
-    if ((CategoryInterface__sinit != 0)) begin
+    if (CategoryInterface__sinit != 0) begin
         return 0;
     end
     CategoryInterface__sinit = 1;

@@ -20,7 +20,7 @@
 // jabstract RunnableInterface setThread_1
 static longint RunnableInterface__sinit = 0; // jglobal
 static function longint RunnableInterface__clinit();
-    if ((RunnableInterface__sinit != 0)) begin
+    if (RunnableInterface__sinit != 0) begin
         return 0;
     end
     RunnableInterface__sinit = 1;

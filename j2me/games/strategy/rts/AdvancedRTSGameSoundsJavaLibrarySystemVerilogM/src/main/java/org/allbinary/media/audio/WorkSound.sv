@@ -26,7 +26,7 @@ static function longint WorkSound__sset_soundInterface(longint v);
     return v;
 endfunction
 static function longint WorkSound__clinit();
-    if ((WorkSound__sinit != 0)) begin
+    if (WorkSound__sinit != 0) begin
         return 0;
     end
     WorkSound__sinit = 1;
@@ -39,7 +39,7 @@ static function longint WorkSound__initFields(longint this_);
 endfunction
 static function longint WorkSound__init_0(longint this_);
     void'(CompositeSound__init_1(this_, jr_str("resource:/wav/work.wav")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WorkSound__initFields(this_));
@@ -50,7 +50,7 @@ static function longint WorkSound__new_0();
     begin
         longint this_ = jnew(jcid_WorkSound, jsize_WorkSound);
         void'(WorkSound__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

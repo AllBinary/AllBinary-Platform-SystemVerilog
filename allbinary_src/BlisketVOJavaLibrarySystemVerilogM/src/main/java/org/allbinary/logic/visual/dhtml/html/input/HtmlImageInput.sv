@@ -17,7 +17,7 @@
 // jclass HtmlImageInput extends Object
 static longint HtmlImageInput__sinit = 0; // jglobal
 static function longint HtmlImageInput__clinit();
-    if ((HtmlImageInput__sinit != 0)) begin
+    if (HtmlImageInput__sinit != 0) begin
         return 0;
     end
     HtmlImageInput__sinit = 1;
@@ -29,7 +29,7 @@ static function longint HtmlImageInput__initFields(longint this_);
 endfunction
 static function longint HtmlImageInput__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlImageInput__initFields(this_));
@@ -40,7 +40,7 @@ static function longint HtmlImageInput__new_0();
     begin
         longint this_ = jnew(jcid_HtmlImageInput, jsize_HtmlImageInput);
         void'(HtmlImageInput__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

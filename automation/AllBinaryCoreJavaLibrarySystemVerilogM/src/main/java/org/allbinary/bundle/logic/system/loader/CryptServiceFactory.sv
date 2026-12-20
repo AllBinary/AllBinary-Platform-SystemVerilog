@@ -18,7 +18,7 @@
 // jfield CryptServiceFactory logUtil commonStrings cryptService
 static longint CryptServiceFactory__sinit = 0; // jglobal
 static function longint CryptServiceFactory__clinit();
-    if ((CryptServiceFactory__sinit != 0)) begin
+    if (CryptServiceFactory__sinit != 0) begin
         return 0;
     end
     CryptServiceFactory__sinit = 1;
@@ -27,22 +27,22 @@ static function longint CryptServiceFactory__clinit();
 endfunction
 static function longint CryptServiceFactory__initFields(longint this_);
     void'(CryptServiceFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CryptServiceFactory__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CryptServiceFactory__uset_cryptService(this_, CryptService__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CryptServiceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CryptServiceFactory__initFields(this_));
@@ -53,23 +53,23 @@ static function longint CryptServiceFactory__new_0();
     begin
         longint this_ = jnew(jcid_CryptServiceFactory, jsize_CryptServiceFactory);
         void'(CryptServiceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CryptServiceFactory__m_getService_2__pOO(longint this_, longint p_bundle, longint p_registration);
+static function longint CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(longint this_, longint p_bundle, longint p_registration);
     longint l_bundle = p_bundle;
     longint l_registration = p_registration;
     void'(jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this_), jgetf_START(CryptServiceFactory__uget_commonStrings(this_)), this_, jr_str("getService")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CryptServiceFactory__uget_cryptService(this_);
     return 0;
 endfunction
-static function longint CryptServiceFactory__m_ungetService_3__pOOO(longint this_, longint p_bundle, longint p_registration, longint p_service);
+static function longint CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(longint this_, longint p_bundle, longint p_registration, longint p_service);
     longint l_bundle = p_bundle;
     longint l_registration = p_registration;
     longint l_service = p_service;

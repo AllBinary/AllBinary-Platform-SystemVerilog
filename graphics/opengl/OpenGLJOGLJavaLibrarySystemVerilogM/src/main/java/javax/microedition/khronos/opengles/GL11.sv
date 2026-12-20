@@ -1268,7 +1268,7 @@ static function longint GL11__sset_GL_WRITE_ONLY(longint v);
     return v;
 endfunction
 static function longint GL11__clinit();
-    if ((GL11__sinit != 0)) begin
+    if (GL11__sinit != 0) begin
         return 0;
     end
     GL11__sinit = 1;

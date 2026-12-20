@@ -28,7 +28,7 @@ static function longint NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE(l
     return v;
 endfunction
 static function longint NullGameCanvasRunnable__clinit();
-    if ((NullGameCanvasRunnable__sinit != 0)) begin
+    if (NullGameCanvasRunnable__sinit != 0) begin
         return 0;
     end
     NullGameCanvasRunnable__sinit = 1;
@@ -38,14 +38,14 @@ static function longint NullGameCanvasRunnable__clinit();
 endfunction
 static function longint NullGameCanvasRunnable__initFields(longint this_);
     void'(NullGameCanvasRunnable__uset_gameStateFactory(this_, GameStateFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullGameCanvasRunnable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullGameCanvasRunnable__initFields(this_);
@@ -55,7 +55,7 @@ static function longint NullGameCanvasRunnable__new_0();
     begin
         longint this_ = jnew(jcid_NullGameCanvasRunnable, jsize_NullGameCanvasRunnable);
         void'(NullGameCanvasRunnable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -94,7 +94,7 @@ static function longint NullGameCanvasRunnable__m_isGameOver_0(longint this_);
     return 0;
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_initCommands_1__pO(longint this_, longint p_cmdListener);
+static function longint NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(longint this_, longint p_cmdListener);
     longint l_cmdListener = p_cmdListener;
     return 0;
 endfunction
@@ -106,15 +106,15 @@ static function longint NullGameCanvasRunnable__m_getLoadStateHashtable_0(longin
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(longint this_, longint p_hashtable);
+static function longint NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(longint this_, longint p_hashtable);
     longint l_hashtable = p_hashtable;
     return 0;
 endfunction
 static function longint NullGameCanvasRunnable__m_getType_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_setGameState_1__pO(longint this_, longint p_gameState);
+static function longint NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(longint this_, longint p_gameState);
     longint l_gameState = p_gameState;
     return 0;
 endfunction
@@ -122,15 +122,15 @@ static function longint NullGameCanvasRunnable__m_getGameState_0(longint this_);
     return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this_));
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_itemStateChanged_1__pO(longint this_, longint p_item);
+static function longint NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(longint this_, longint p_item);
     longint l_item = p_item;
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint NullGameCanvasRunnable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_paintThreed_1__pO(longint this_, longint p_graphics);
+static function longint NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction
@@ -142,7 +142,7 @@ static function longint NullGameCanvasRunnable__m_setRunning_1__pZ(longint this_
     longint l_isRunning = p_isRunning;
     return 0;
 endfunction
-static function longint NullGameCanvasRunnable__m_setThread_1__pO(longint this_, longint p_thread);
+static function longint NullGameCanvasRunnable__m_setThread_1__pO__xThread(longint this_, longint p_thread);
     longint l_thread = p_thread;
     return 0;
 endfunction

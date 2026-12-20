@@ -17,7 +17,7 @@
 // jclass HtmlTextInput extends HtmlLengthInput
 static longint HtmlTextInput__sinit = 0; // jglobal
 static function longint HtmlTextInput__clinit();
-    if ((HtmlTextInput__sinit != 0)) begin
+    if (HtmlTextInput__sinit != 0) begin
         return 0;
     end
     HtmlTextInput__sinit = 1;
@@ -33,16 +33,16 @@ static function longint HtmlTextInput__init_4(longint this_, longint p_before, l
     longint l_value = p_value;
     longint l_after = p_after;
     void'(HtmlLengthInput__init_5(this_, l_before, jgetf_TEXT(HtmlInputData__s_getInstance_0()), l_name, l_value, l_after));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlTextInput__initFields(this_));
-    void'(HtmlTextInput__u_setSize_1__hO(this_, Integer__new_1(19)));
-    if ((jexc != 0)) begin
+    void'(HtmlTextInput__u_setSize_1__hO__xInteger(this_, Integer__new_1(19)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(HtmlTextInput__u_setMaxLength_1__hO(this_, Integer__new_1(60)));
-    if ((jexc != 0)) begin
+    void'(HtmlTextInput__u_setMaxLength_1__hO__xInteger(this_, Integer__new_1(60)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -52,7 +52,7 @@ static function longint HtmlTextInput__new_4(longint p_before, longint p_name, l
     begin
         longint this_ = jnew(jcid_HtmlTextInput, jsize_HtmlTextInput);
         void'(HtmlTextInput__init_4(this_, p_before, p_name, p_value, p_after));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

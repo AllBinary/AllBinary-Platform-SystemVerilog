@@ -18,7 +18,7 @@
 // jfield RealTimeStoreFrontStatistics storeFrontAdvertisementsStatisticsInterface storeFrontUsersStatisticsInterface storeFrontInventoryStatisticsInterface storeFrontOrderHistoryStatisticsInterface
 static longint RealTimeStoreFrontStatistics__sinit = 0; // jglobal
 static function longint RealTimeStoreFrontStatistics__clinit();
-    if ((RealTimeStoreFrontStatistics__sinit != 0)) begin
+    if (RealTimeStoreFrontStatistics__sinit != 0) begin
         return 0;
     end
     RealTimeStoreFrontStatistics__sinit = 1;
@@ -31,24 +31,24 @@ endfunction
 static function longint RealTimeStoreFrontStatistics__init_1(longint this_, longint p_storeFrontInterface);
     longint l_storeFrontInterface = p_storeFrontInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RealTimeStoreFrontStatistics__initFields(this_));
     void'(RealTimeStoreFrontStatistics__uset_storeFrontAdvertisementsStatisticsInterface(this_, StoreFrontAdvertisementsStatistics__new_1(l_storeFrontInterface)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RealTimeStoreFrontStatistics__uset_storeFrontUsersStatisticsInterface(this_, StoreFrontUsersStatistics__new_1(l_storeFrontInterface)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RealTimeStoreFrontStatistics__uset_storeFrontInventoryStatisticsInterface(this_, StoreFrontInventoryStatistics__new_1(l_storeFrontInterface)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RealTimeStoreFrontStatistics__uset_storeFrontOrderHistoryStatisticsInterface(this_, StoreFrontOrdersHistoryStatistics__new_1(l_storeFrontInterface)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint RealTimeStoreFrontStatistics__new_1(longint p_storeFront
     begin
         longint this_ = jnew(jcid_RealTimeStoreFrontStatistics, jsize_RealTimeStoreFrontStatistics);
         void'(RealTimeStoreFrontStatistics__init_1(this_, p_storeFrontInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

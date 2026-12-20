@@ -18,7 +18,7 @@
 // jfield ImageRotationAnimationFactory angleIncrement
 static longint ImageRotationAnimationFactory__sinit = 0; // jglobal
 static function longint ImageRotationAnimationFactory__clinit();
-    if ((ImageRotationAnimationFactory__sinit != 0)) begin
+    if (ImageRotationAnimationFactory__sinit != 0) begin
         return 0;
     end
     ImageRotationAnimationFactory__sinit = 1;
@@ -37,7 +37,7 @@ static function longint ImageRotationAnimationFactory__init_7(longint this_, lon
     longint l_angleIncrement = p_angleIncrement;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(BaseImageAnimationFactory__init_7(this_, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageRotationAnimationFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint ImageRotationAnimationFactory__new_7(longint p_image, lo
     begin
         longint this_ = jnew(jcid_ImageRotationAnimationFactory, jsize_ImageRotationAnimationFactory);
         void'(ImageRotationAnimationFactory__init_7(this_, p_image, p_width, p_height, p_dx, p_dy, p_angleIncrement, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,9 +59,9 @@ static function longint ImageRotationAnimationFactory__new_7(longint p_image, lo
 endfunction
 static function longint ImageRotationAnimationFactory__m_getInstance_1__pI(longint this_, longint p_instanceId);
     longint l_instanceId = p_instanceId;
-    if (jt(jb((jt(jb((jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0))) || jt(jb((jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0))))))) begin
+    if (jt(jb(jt(jb(jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0)) || jt(jb(jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0))))) begin
         void'(jm_processAdjust_1__hO(ImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return AdjustedImageBaseRotationAnimation__new_6(jm_getImage_0(this_), AngleInfo__s_getInstance_1__hI(ImageRotationAnimationFactory__uget_angleIncrement(this_)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jm_getOrCreateInstance_0(ImageRotationAnimationFactory__uget_animationBehaviorFactory(this_)));

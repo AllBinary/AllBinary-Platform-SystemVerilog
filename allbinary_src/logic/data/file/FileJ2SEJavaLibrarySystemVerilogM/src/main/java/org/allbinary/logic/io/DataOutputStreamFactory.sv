@@ -27,7 +27,7 @@ static function longint DataOutputStreamFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint DataOutputStreamFactory__clinit();
-    if ((DataOutputStreamFactory__sinit != 0)) begin
+    if (DataOutputStreamFactory__sinit != 0) begin
         return 0;
     end
     DataOutputStreamFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint DataOutputStreamFactory__initFields(longint this_);
 endfunction
 static function longint DataOutputStreamFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DataOutputStreamFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint DataOutputStreamFactory__new_0();
     begin
         longint this_ = jnew(jcid_DataOutputStreamFactory, jsize_DataOutputStreamFactory);
         void'(DataOutputStreamFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,15 +61,15 @@ static function longint DataOutputStreamFactory__s_getInstance_0();
     return DataOutputStreamFactory__sget_instance();
     return 0;
 endfunction
-static function longint DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(longint this_, longint p_file);
+static function longint DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(longint this_, longint p_file);
     longint l_file = p_file;
-    longint l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
-    if ((jexc != 0)) begin
+    longint l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_idOutData;
@@ -80,17 +80,17 @@ static function longint DataOutputStreamFactory__m_getInstance_2__pSS(longint th
     longint l_filePath = p_filePath;
     longint l_fileName = p_fileName;
     longint l_fileStreamFactory = FileStreamFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_idOutData = AbDataOutputStream__new_1(l_fileOutputStream);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return l_idOutData;

@@ -18,7 +18,7 @@
 // jabstract GeographicMapCellPositionFactoryInterface getInstance_7
 static longint GeographicMapCellPositionFactoryInterface__sinit = 0; // jglobal
 static function longint GeographicMapCellPositionFactoryInterface__clinit();
-    if ((GeographicMapCellPositionFactoryInterface__sinit != 0)) begin
+    if (GeographicMapCellPositionFactoryInterface__sinit != 0) begin
         return 0;
     end
     GeographicMapCellPositionFactoryInterface__sinit = 1;

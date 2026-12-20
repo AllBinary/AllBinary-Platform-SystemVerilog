@@ -58,7 +58,7 @@ static function longint BasePatrolAI__sset_SPEED(longint v);
     return v;
 endfunction
 static function longint BasePatrolAI__clinit();
-    if ((BasePatrolAI__sinit != 0)) begin
+    if (BasePatrolAI__sinit != 0) begin
         return 0;
     end
     BasePatrolAI__sinit = 1;
@@ -71,11 +71,11 @@ static function longint BasePatrolAI__clinit();
 endfunction
 static function longint BasePatrolAI__initFields(longint this_);
     void'(BasePatrolAI__uset_lastKeyDirection(this_, Canvas__sget_RIGHT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasePatrolAI__uset_keyDirection(this_, Canvas__sget_RIGHT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -85,16 +85,16 @@ static function longint BasePatrolAI__init_3(longint this_, longint p_hashtable,
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;
     void'(BasicAI__init_2(this_, l_ownerLayerInterface, l_gameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasePatrolAI__initFields(this_));
     void'(BasePatrolAI__uset_maxDistance(this_, jm_get_1__hO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasePatrolAI__uset_currentDistance(this_, jm_intValue_0(BasePatrolAI__uget_maxDistance(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -104,7 +104,7 @@ static function longint BasePatrolAI__new_3(longint p_hashtable, longint p_owner
     begin
         longint this_ = jnew(jcid_BasePatrolAI, jsize_BasePatrolAI);
         void'(BasePatrolAI__init_3(this_, p_hashtable, p_ownerLayerInterface, p_gameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -112,27 +112,27 @@ static function longint BasePatrolAI__new_3(longint p_hashtable, longint p_owner
 endfunction
 static function longint BasePatrolAI__m_update_0(longint this_);
     void'(jm_updateTotalDistance_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_changeDirectionIfReachedPacingAreaMax_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BasePatrolAI__m_updateTotalDistance_0(longint this_);
     longint l_velocityInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_velocityProperties = jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(BasePatrolAI__uset_xTotalDistance(this_, ji((BasePatrolAI__uget_xTotalDistance(this_) + jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties))))));
-        if ((jexc != 0)) begin
+        void'(BasePatrolAI__uset_xTotalDistance(this_, ji(BasePatrolAI__uget_xTotalDistance(this_) + jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)))));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -140,17 +140,17 @@ static function longint BasePatrolAI__m_updateTotalDistance_0(longint this_);
 endfunction
 static function longint BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0(longint this_);
     longint l_mathUtil = MathUtil__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_totalDistance = jm_abs_1__hI(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_totalDistance > BasePatrolAI__uget_currentDistance(this_))))) begin
+        if (jt(jb(l_totalDistance > BasePatrolAI__uget_currentDistance(this_)))) begin
             void'(jm_nextDirection_0(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -158,11 +158,11 @@ static function longint BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0(
     end
 endfunction
 static function longint BasePatrolAI__m_nextDirection_0(longint this_);
-    if (jt(jb((BasePatrolAI__uget_lastKeyDirection(this_) == Canvas__sget_LEFT())))) begin
+    if (jt(jb(BasePatrolAI__uget_lastKeyDirection(this_) == Canvas__sget_LEFT()))) begin
         void'(BasePatrolAI__uset_keyDirection(this_, Canvas__sget_RIGHT()));
         void'(BasePatrolAI__uset_lastKeyDirection(this_, BasePatrolAI__uget_keyDirection(this_)));
         void'(BasePatrolAI__uset_xTotalDistance(this_, 0));
-    end else if (jt(jb((BasePatrolAI__uget_lastKeyDirection(this_) == Canvas__sget_RIGHT())))) begin
+    end else if (jt(jb(BasePatrolAI__uget_lastKeyDirection(this_) == Canvas__sget_RIGHT()))) begin
         void'(BasePatrolAI__uset_keyDirection(this_, Canvas__sget_LEFT()));
         void'(BasePatrolAI__uset_lastKeyDirection(this_, BasePatrolAI__uget_keyDirection(this_)));
         void'(BasePatrolAI__uset_xTotalDistance(this_, 0));

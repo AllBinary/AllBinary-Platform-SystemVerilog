@@ -38,7 +38,7 @@ static function longint VirtualKeyboardAPI3__sset_MIN_API(longint v);
     return v;
 endfunction
 static function longint VirtualKeyboardAPI3__clinit();
-    if ((VirtualKeyboardAPI3__sinit != 0)) begin
+    if (VirtualKeyboardAPI3__sinit != 0) begin
         return 0;
     end
     VirtualKeyboardAPI3__sinit = 1;
@@ -53,30 +53,30 @@ endfunction
 static function longint VirtualKeyboardAPI3__init_1(longint this_, longint p_activity);
     longint l_activity = p_activity;
     void'(VirtualKeyboard__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VirtualKeyboardAPI3__initFields(this_));
     void'(VirtualKeyboardAPI3__uset_activity(this_, l_activity));
     void'(VirtualKeyboardAPI3__uset_showVirtualKeyboardRunnable(this_, ShowVirtualKeyboardRunnable__new_1(VirtualKeyboardAPI3__uget_activity(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VirtualKeyboardAPI3__uset_hideVirtualKeyboardRunnable(this_, HideVirtualKeyboardRunnable__new_1(VirtualKeyboardAPI3__uget_activity(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_virtualKeyboardEventHandler = VirtualKeyboardEventHandler__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_removeAllListeners_0(l_virtualKeyboardEventHandler));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_addListenerInterface_1__hO(l_virtualKeyboardEventHandler, this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -87,34 +87,34 @@ static function longint VirtualKeyboardAPI3__new_1(longint p_activity);
     begin
         longint this_ = jnew(jcid_VirtualKeyboardAPI3, jsize_VirtualKeyboardAPI3);
         void'(VirtualKeyboardAPI3__init_1(this_, p_activity));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint VirtualKeyboardAPI3__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(longint this_, longint p_virtualKeyboardEvent);
+static function longint VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(longint this_, longint p_virtualKeyboardEvent);
     longint l_virtualKeyboardEvent = p_virtualKeyboardEvent;
     longint l_isShow = jm_getSource_0(l_virtualKeyboardEvent);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_booleanValue_0(l_isShow))) begin
         void'(jm_showVirtualKeyboard_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end else begin
         void'(jm_hideVirtualKeyboard_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -122,7 +122,7 @@ static function longint VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(long
 endfunction
 static function longint VirtualKeyboardAPI3__m_forceHide_0(longint this_);
     void'(jm_hideVirtualKeyboard_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -130,7 +130,7 @@ endfunction
 static function longint VirtualKeyboardAPI3__m_hide_0(longint this_);
     if (jt(VirtualKeyboardAPI3__uget_virtualKeyboard(this_))) begin
         void'(jm_forceHide_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -138,7 +138,7 @@ static function longint VirtualKeyboardAPI3__m_hide_0(longint this_);
 endfunction
 static function longint VirtualKeyboardAPI3__m_showVirtualKeyboard_0(longint this_);
     void'(jm_runOnUiThread_1__hO(VirtualKeyboardAPI3__uget_activity(this_), VirtualKeyboardAPI3__uget_showVirtualKeyboardRunnable(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VirtualKeyboardAPI3__uset_virtualKeyboard(this_, 1));
@@ -146,7 +146,7 @@ static function longint VirtualKeyboardAPI3__m_showVirtualKeyboard_0(longint thi
 endfunction
 static function longint VirtualKeyboardAPI3__m_hideVirtualKeyboard_0(longint this_);
     void'(jm_runOnUiThread_1__hO(VirtualKeyboardAPI3__uget_activity(this_), VirtualKeyboardAPI3__uget_hideVirtualKeyboardRunnable(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VirtualKeyboardAPI3__uset_virtualKeyboard(this_, 0));

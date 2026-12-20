@@ -28,7 +28,7 @@ static function longint OpenGLFeatureUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLFeatureUtil__clinit();
-    if ((OpenGLFeatureUtil__sinit != 0)) begin
+    if (OpenGLFeatureUtil__sinit != 0) begin
         return 0;
     end
     OpenGLFeatureUtil__sinit = 1;
@@ -46,27 +46,27 @@ static function longint OpenGLFeatureUtil__s_getInstance_0();
 endfunction
 static function longint OpenGLFeatureUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLFeatureUtil__initFields(this_));
     begin
         longint l_openGLConfiguration = OpenGLConfiguration__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_features = Features__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(OpenGLFeatureUtil__uset_anyThreed(this_, jb((jt(jm_isOpenGL_0(l_openGLConfiguration)) && jt((jb((jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) || jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)))))))))));
-                if ((jexc != 0)) begin
+                void'(OpenGLFeatureUtil__uset_anyThreed(this_, jb(jt(jm_isOpenGL_0(l_openGLConfiguration)) && jt((jb(jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) || jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)))))))));
+                if (jexc != 0) begin
                     return 0;
                 end
                 return 0;
@@ -79,7 +79,7 @@ static function longint OpenGLFeatureUtil__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLFeatureUtil, jsize_OpenGLFeatureUtil);
         void'(OpenGLFeatureUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

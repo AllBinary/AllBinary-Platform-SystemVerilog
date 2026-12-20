@@ -38,7 +38,7 @@ static function longint AllBinarySensor__sset_max(longint v);
     return v;
 endfunction
 static function longint AllBinarySensor__clinit();
-    if ((AllBinarySensor__sinit != 0)) begin
+    if (AllBinarySensor__sinit != 0) begin
         return 0;
     end
     AllBinarySensor__sinit = 1;
@@ -49,18 +49,18 @@ static function longint AllBinarySensor__clinit();
 endfunction
 static function longint AllBinarySensor__initFields(longint this_);
     void'(AllBinarySensor__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinarySensor__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AllBinarySensor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinarySensor__initFields(this_));
@@ -71,7 +71,7 @@ static function longint AllBinarySensor__new_0();
     begin
         longint this_ = jnew(jcid_AllBinarySensor, jsize_AllBinarySensor);
         void'(AllBinarySensor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -102,14 +102,14 @@ static function longint AllBinarySensor__m_getId_0(longint this_);
 endfunction
 static function longint AllBinarySensor__m_shutdown_0(longint this_);
     void'(jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this_), jgetf_START(AllBinarySensor__uget_commonStrings(this_)), this_, jr_str("shutdown")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AllBinarySensor__m_onSensorChange_0(longint this_);
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this_)), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

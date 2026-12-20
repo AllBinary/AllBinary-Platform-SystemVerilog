@@ -17,7 +17,7 @@
 // jclass LaptopGameInputMapping extends PCGameInputMapping
 static longint LaptopGameInputMapping__sinit = 0; // jglobal
 static function longint LaptopGameInputMapping__clinit();
-    if ((LaptopGameInputMapping__sinit != 0)) begin
+    if (LaptopGameInputMapping__sinit != 0) begin
         return 0;
     end
     LaptopGameInputMapping__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LaptopGameInputMapping__initFields(longint this_);
 endfunction
 static function longint LaptopGameInputMapping__init_0(longint this_);
     void'(PCGameInputMapping__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LaptopGameInputMapping__initFields(this_);
@@ -39,7 +39,7 @@ static function longint LaptopGameInputMapping__new_0();
     begin
         longint this_ = jnew(jcid_LaptopGameInputMapping, jsize_LaptopGameInputMapping);
         void'(LaptopGameInputMapping__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

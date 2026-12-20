@@ -25,7 +25,7 @@
 // jabstract HealthInterface addListener_1
 static longint HealthInterface__sinit = 0; // jglobal
 static function longint HealthInterface__clinit();
-    if ((HealthInterface__sinit != 0)) begin
+    if (HealthInterface__sinit != 0) begin
         return 0;
     end
     HealthInterface__sinit = 1;

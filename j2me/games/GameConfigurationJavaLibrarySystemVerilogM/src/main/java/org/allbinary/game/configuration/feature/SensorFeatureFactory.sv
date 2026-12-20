@@ -28,7 +28,7 @@ static function longint SensorFeatureFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint SensorFeatureFactory__clinit();
-    if ((SensorFeatureFactory__sinit != 0)) begin
+    if (SensorFeatureFactory__sinit != 0) begin
         return 0;
     end
     SensorFeatureFactory__sinit = 1;
@@ -38,35 +38,35 @@ static function longint SensorFeatureFactory__clinit();
 endfunction
 static function longint SensorFeatureFactory__initFields(longint this_);
     void'(SensorFeatureFactory__uset_NO_ORIENTATION(this_, SensorFeature__new_1(jr_str("No Orientation"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_ORIENTATION_SENSORS(this_, SensorFeature__new_1(jr_str("Orientation Sensors"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_SIMULATED_ORIENTATION_SENSORS(this_, SensorFeature__new_1(jr_str("Simulated Orientation Sensors"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_YAW(this_, SensorFeature__new_1(jr_str("Yaw"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_YAW_MINUS_RIGHT_PLUS_LEFT(this_, SensorFeature__new_1(jr_str("Yaw -Right +Left"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_YAW_MINUS_LEFT_PLUS_RIGHT(this_, SensorFeature__new_1(jr_str("Yaw -Left +Right "))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_PITCH(this_, SensorFeature__new_1(jr_str("Pitch"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__uset_ROLL(this_, SensorFeature__new_1(jr_str("Roll"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -78,7 +78,7 @@ static function longint SensorFeatureFactory__s_getInstance_0();
 endfunction
 static function longint SensorFeatureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SensorFeatureFactory__initFields(this_));
@@ -89,7 +89,7 @@ static function longint SensorFeatureFactory__new_0();
     begin
         longint this_ = jnew(jcid_SensorFeatureFactory, jsize_SensorFeatureFactory);
         void'(SensorFeatureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

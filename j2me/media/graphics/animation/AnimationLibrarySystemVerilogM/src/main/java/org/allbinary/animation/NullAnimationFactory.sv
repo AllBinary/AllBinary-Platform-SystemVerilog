@@ -38,7 +38,7 @@ static function longint NullAnimationFactory__sset_NULL_ANIMATION_FACTORY(longin
     return v;
 endfunction
 static function longint NullAnimationFactory__clinit();
-    if ((NullAnimationFactory__sinit != 0)) begin
+    if (NullAnimationFactory__sinit != 0) begin
         return 0;
     end
     NullAnimationFactory__sinit = 1;
@@ -49,18 +49,18 @@ static function longint NullAnimationFactory__clinit();
 endfunction
 static function longint NullAnimationFactory__initFields(longint this_);
     void'(NullAnimationFactory__uset_NULL_ANIMATION(this_, NullAnimationFactory_1__new_1(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullAnimationFactory__uset_EMPTY_ARRAY(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullAnimationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullAnimationFactory__initFields(this_));
@@ -71,7 +71,7 @@ static function longint NullAnimationFactory__new_0();
     begin
         longint this_ = jnew(jcid_NullAnimationFactory, jsize_NullAnimationFactory);
         void'(NullAnimationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,12 +87,12 @@ static function longint NullAnimationFactory__m_getInstance_1__pI(longint this_,
     return NullAnimationFactory__uget_NULL_ANIMATION(this_);
     return 0;
 endfunction
-static function longint NullAnimationFactory__m_getInstanceAnimation_1__pO(longint this_, longint p_animationInterface);
+static function longint NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     return NullAnimationFactory__uget_NULL_ANIMATION(this_);
     return 0;
 endfunction
-static function longint NullAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction
@@ -109,16 +109,16 @@ static function longint NullAnimationFactory_1__new_1(longint p_jouter);
     longint this_ = jnew(jcid_NullAnimationFactory_1, jsize_NullAnimationFactory_1);
     void'(NullAnimationFactory_1__uset_jouter(this_, p_jouter));
     void'(Animation__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullAnimationFactory_1__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint NullAnimationFactory_1__m_paintXY_3__pOII(longint this_, longint p_graphics, longint p_x, longint p_y);
+static function longint NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(longint this_, longint p_graphics, longint p_x, longint p_y);
     longint l_graphics = p_graphics;
     longint l_x = p_x;
     longint l_y = p_y;

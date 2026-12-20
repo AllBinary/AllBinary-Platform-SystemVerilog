@@ -17,7 +17,7 @@
 // jclass TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory extends TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory
 static longint TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit = 0; // jglobal
 static function longint TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__clinit();
-    if ((TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit != 0)) begin
+    if (TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit != 0) begin
         return 0;
     end
     TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TouchButtonResourceOpenGLESAnimationInterfaceFactoryInte
 endfunction
 static function longint TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__init_0(longint this_);
     void'(TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this_, jr_str("OpenGL TouchButton Animations")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint TouchButtonResourceOpenGLESAnimationInterfaceFactoryInte
     begin
         longint this_ = jnew(jcid_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory, jsize_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory);
         void'(TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ endfunction
 static function longint TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(longint this_, longint p_level);
     longint l_level = p_level;
     void'(TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this_, OpenGLImageCacheFactory__s_getInstance_0(), l_level));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

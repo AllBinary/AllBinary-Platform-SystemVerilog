@@ -27,7 +27,7 @@ static function longint NullRunnable__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullRunnable__clinit();
-    if ((NullRunnable__sinit != 0)) begin
+    if (NullRunnable__sinit != 0) begin
         return 0;
     end
     NullRunnable__sinit = 1;
@@ -45,7 +45,7 @@ static function longint NullRunnable__s_getInstance_0();
 endfunction
 static function longint NullRunnable__init_0(longint this_);
     void'(ARunnable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullRunnable__initFields(this_));
@@ -56,7 +56,7 @@ static function longint NullRunnable__new_0();
     begin
         longint this_ = jnew(jcid_NullRunnable, jsize_NullRunnable);
         void'(NullRunnable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass SelectValidationView extends ShippingAddressView implements ValidationComponentInterface
 static longint SelectValidationView__sinit = 0; // jglobal
 static function longint SelectValidationView__clinit();
-    if ((SelectValidationView__sinit != 0)) begin
+    if (SelectValidationView__sinit != 0) begin
         return 0;
     end
     SelectValidationView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SelectValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(ShippingAddressView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SelectValidationView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint SelectValidationView__new_1(longint p_transformInfoInter
     begin
         longint this_ = jnew(jcid_SelectValidationView, jsize_SelectValidationView);
         void'(SelectValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,7 +59,7 @@ static function longint SelectValidationView__m_toValidationInfoDoc_0(longint th
     return 0;
     return 0;
 endfunction
-static function longint SelectValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint SelectValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

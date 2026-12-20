@@ -20,7 +20,7 @@ static function longint JTreeInterfaceFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint JTreeInterfaceFactory__clinit();
-    if ((JTreeInterfaceFactory__sinit != 0)) begin
+    if (JTreeInterfaceFactory__sinit != 0) begin
         return 0;
     end
     JTreeInterfaceFactory__sinit = 1;
@@ -33,7 +33,7 @@ static function longint JTreeInterfaceFactory__initFields(longint this_);
 endfunction
 static function longint JTreeInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return JTreeInterfaceFactory__initFields(this_);
@@ -43,7 +43,7 @@ static function longint JTreeInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_JTreeInterfaceFactory, jsize_JTreeInterfaceFactory);
         void'(JTreeInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,7 +54,7 @@ static function longint JTreeInterfaceFactory__s_getInstance_0();
     return JTreeInterfaceFactory__sget_instance();
     return 0;
 endfunction
-static function longint JTreeInterfaceFactory__m_set_1__pO(longint this_, longint p_jTreeInterface);
+static function longint JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface(longint this_, longint p_jTreeInterface);
     longint l_jTreeInterface = p_jTreeInterface;
     void'(JTreeInterfaceFactory__uset_jTreeInterface(this_, l_jTreeInterface));
     return 0;

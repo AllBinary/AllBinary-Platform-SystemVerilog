@@ -19,7 +19,7 @@
 // jabstract InputAutomationRobotChangeListener onRemove_1
 static longint InputAutomationRobotChangeListener__sinit = 0; // jglobal
 static function longint InputAutomationRobotChangeListener__clinit();
-    if ((InputAutomationRobotChangeListener__sinit != 0)) begin
+    if (InputAutomationRobotChangeListener__sinit != 0) begin
         return 0;
     end
     InputAutomationRobotChangeListener__sinit = 1;

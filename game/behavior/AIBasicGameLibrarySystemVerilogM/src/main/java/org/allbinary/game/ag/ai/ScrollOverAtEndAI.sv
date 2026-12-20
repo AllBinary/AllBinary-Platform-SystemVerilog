@@ -17,7 +17,7 @@
 // jclass ScrollOverAtEndAI extends BasicAI
 static longint ScrollOverAtEndAI__sinit = 0; // jglobal
 static function longint ScrollOverAtEndAI__clinit();
-    if ((ScrollOverAtEndAI__sinit != 0)) begin
+    if (ScrollOverAtEndAI__sinit != 0) begin
         return 0;
     end
     ScrollOverAtEndAI__sinit = 1;
@@ -31,7 +31,7 @@ static function longint ScrollOverAtEndAI__init_2(longint this_, longint p_owner
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;
     void'(BasicAI__init_2(this_, l_ownerLayerInterface, l_gameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScrollOverAtEndAI__initFields(this_));
@@ -42,64 +42,64 @@ static function longint ScrollOverAtEndAI__new_2(longint p_ownerLayerInterface, 
     begin
         longint this_ = jnew(jcid_ScrollOverAtEndAI, jsize_ScrollOverAtEndAI);
         void'(ScrollOverAtEndAI__init_2(this_, p_ownerLayerInterface, p_gameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ScrollOverAtEndAI__m_processAI_1__pO(longint this_, longint p_allBinaryLayerManager);
+static function longint ScrollOverAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager(longint this_, longint p_allBinaryLayerManager);
     longint l_allBinaryLayerManager = p_allBinaryLayerManager;
     longint l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_x = jm_getXP_0(l_ownerLayerInterface);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_y = jm_getYP_0(l_ownerLayerInterface);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_width = jm_getWidth_0(l_ownerLayerInterface);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_height = jm_getHeight_0(l_ownerLayerInterface);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
                         longint l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
-                        if (jt(jb((l_x > jm_getLastWidth_0(l_displayInfo))))) begin
+                        if (jt(jb(l_x > jm_getLastWidth_0(l_displayInfo)))) begin
                             void'(jm_setPosition_3__hIII(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 return 0;
                             end
                         end
-                        if (jt(jb((l_y > jm_getLastHeight_0(l_displayInfo))))) begin
+                        if (jt(jb(l_y > jm_getLastHeight_0(l_displayInfo)))) begin
                             void'(jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, 0, jm_getZP_0(l_ownerLayerInterface)));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 return 0;
                             end
                         end
-                        if (jt(jb((l_x < ji((0 - l_width)))))) begin
-                            void'(jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface)));
-                            if ((jexc != 0)) begin
+                        if (jt(jb(l_x < ji(0 - l_width)))) begin
+                            void'(jm_setPosition_3__hIII(l_ownerLayerInterface, ji(jm_getLastWidth_0(l_displayInfo) - l_width), l_y, jm_getZP_0(l_ownerLayerInterface)));
+                            if (jexc != 0) begin
                                 return 0;
                             end
                         end
-                        if (jt(jb((l_y < ji((0 - l_height)))))) begin
-                            void'(jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_height)), jm_getZP_0(l_ownerLayerInterface)));
-                            if ((jexc != 0)) begin
+                        if (jt(jb(l_y < ji(0 - l_height)))) begin
+                            void'(jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji(jm_getLastHeight_0(l_displayInfo) - l_height), jm_getZP_0(l_ownerLayerInterface)));
+                            if (jexc != 0) begin
                                 return 0;
                             end
                         end

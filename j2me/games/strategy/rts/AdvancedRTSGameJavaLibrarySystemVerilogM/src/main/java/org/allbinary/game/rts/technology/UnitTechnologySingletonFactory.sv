@@ -28,7 +28,7 @@ static function longint UnitTechnologySingletonFactory__sset_instance(longint v)
     return v;
 endfunction
 static function longint UnitTechnologySingletonFactory__clinit();
-    if ((UnitTechnologySingletonFactory__sinit != 0)) begin
+    if (UnitTechnologySingletonFactory__sinit != 0) begin
         return 0;
     end
     UnitTechnologySingletonFactory__sinit = 1;
@@ -46,7 +46,7 @@ static function longint UnitTechnologySingletonFactory__s_getInstance_0();
 endfunction
 static function longint UnitTechnologySingletonFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitTechnologySingletonFactory__initFields(this_));
@@ -57,7 +57,7 @@ static function longint UnitTechnologySingletonFactory__new_0();
     begin
         longint this_ = jnew(jcid_UnitTechnologySingletonFactory, jsize_UnitTechnologySingletonFactory);
         void'(UnitTechnologySingletonFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,23 +65,23 @@ static function longint UnitTechnologySingletonFactory__new_0();
 endfunction
 static function longint UnitTechnologySingletonFactory__m_init_0(longint this_);
     void'(jm_setDamage_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setHealth_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setReload_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setRepair_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setSpeed_1__hI(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

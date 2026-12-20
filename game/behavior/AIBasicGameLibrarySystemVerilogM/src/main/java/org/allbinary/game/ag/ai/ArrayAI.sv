@@ -18,7 +18,7 @@
 // jfield ArrayAI artificialIntelligenceInterfaceArray
 static longint ArrayAI__sinit = 0; // jglobal
 static function longint ArrayAI__clinit();
-    if ((ArrayAI__sinit != 0)) begin
+    if (ArrayAI__sinit != 0) begin
         return 0;
     end
     ArrayAI__sinit = 1;
@@ -33,7 +33,7 @@ static function longint ArrayAI__init_3(longint this_, longint p_artificialIntel
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;
     void'(BasicAI__init_2(this_, l_ownerLayerInterface, l_gameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ArrayAI__initFields(this_));
@@ -45,33 +45,33 @@ static function longint ArrayAI__new_3(longint p_artificialIntelligenceInterface
     begin
         longint this_ = jnew(jcid_ArrayAI, jsize_ArrayAI);
         void'(ArrayAI__init_3(this_, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ArrayAI__m_processAI_1__pO(longint this_, longint p_allBinaryLayerManager);
+static function longint ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(longint this_, longint p_allBinaryLayerManager);
     longint l_allBinaryLayerManager = p_allBinaryLayerManager;
     longint l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_));
     begin
         longint l_index = 0;
-        bit jfirst_N70194 = 1'b1;
+        bit jfirst_N70209 = 1'b1;
         while (1) begin
-            if ((!jfirst_N70194)) begin
-                l_index = ji((l_index + 1));
+            if (!jfirst_N70209) begin
+                l_index = ji(l_index + 1);
             end
-            jfirst_N70194 = 1'b0;
-            if ((!jt(jb((l_index < l_size))))) begin
+            jfirst_N70209 = 1'b0;
+            if (!jt(jb(l_index < l_size))) begin
                 break;
             end
-            void'(jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_), l_index), l_allBinaryLayerManager));
-            if ((jexc != 0)) begin
+            void'(jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_), l_index), l_allBinaryLayerManager));
+            if (jexc != 0) begin
                 break;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

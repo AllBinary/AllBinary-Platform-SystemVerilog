@@ -18,7 +18,7 @@
 // jfield ShippingTag logUtil command storeName propertiesHashMap
 static longint ShippingTag__sinit = 0; // jglobal
 static function longint ShippingTag__clinit();
-    if ((ShippingTag__sinit != 0)) begin
+    if (ShippingTag__sinit != 0) begin
         return 0;
     end
     ShippingTag__sinit = 1;
@@ -27,14 +27,14 @@ static function longint ShippingTag__clinit();
 endfunction
 static function longint ShippingTag__initFields(longint this_);
     void'(ShippingTag__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ShippingTag__init_0(longint this_);
     void'(CustomTagSupport__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShippingTag__initFields(this_));
@@ -45,7 +45,7 @@ static function longint ShippingTag__new_0();
     begin
         longint this_ = jnew(jcid_ShippingTag, jsize_ShippingTag);
         void'(ShippingTag__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -64,22 +64,22 @@ endfunction
 static function longint ShippingTag__m_setShippingType_0(longint this_);
     while (1) begin
         longint l_anyType = jm_getInstance_2__hOU(ShippingHelperFactory__new_0(), ShippingTag__uget_propertiesHashMap(this_), ShippingTag__uget_pageContext(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_addressHelperClass = jr_classNameOf(l_anyType);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_method = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("setShippingType"), 0);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 begin
                     longint l_result = jm_invoke_2__hON(l_method, l_anyType, 0);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     return l_result;
@@ -88,46 +88,46 @@ static function longint ShippingTag__m_setShippingType_0(longint this_);
             end
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) begin
+    if (jexc != 0 && (jr_catch(jcid_LicensingException))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jthrow(l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-    end else if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    end else if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         begin
             longint l_error = jr_str("Failed to view Shipping Type");
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
                 void'(jm_put_4__hSOSU(ShippingTag__uget_logUtil(this_), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this_)), this_, jr_str("setShippingType()"), l_e));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
             return l_error;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ShippingTag__m_doStartTag_0(longint this_);
     while (1) begin
-        if (jt(jb((ShippingTag__uget_command(this_) != 0)))) begin
+        if (jt(jb(ShippingTag__uget_command(this_) != 0))) begin
             void'(ShippingTag__uset_propertiesHashMap(this_, jm_createHashMap_0(StdUtil__s_getInstance_0())));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             void'(jm_put_2__hSS(ShippingTag__uget_propertiesHashMap(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), ShippingTag__uget_storeName(this_)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
-            if (jt(jb((jm_compareTo_1__hS(ShippingTag__uget_command(this_), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0)))) begin
+            if (jt(jb(jm_compareTo_1__hS(ShippingTag__uget_command(this_), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0))) begin
                 void'(jm_setShippingType_0(this_));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
@@ -135,24 +135,24 @@ static function longint ShippingTag__m_doStartTag_0(longint this_);
         return ShippingTag__uget_SKIP_BODY(this_);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) begin
+    if (jexc != 0 && (jr_catch(jcid_LicensingException))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ShippingTag__uget_pageContext(this_), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return ShippingTag__uget_SKIP_BODY(this_);
-    end else if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    end else if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(AbResponseHandler__s_sendJspTagRedirect_2__hUU(ShippingTag__uget_pageContext(this_), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return ShippingTag__uget_SKIP_BODY(this_);
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

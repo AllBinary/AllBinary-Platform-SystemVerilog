@@ -18,7 +18,7 @@
 // jabstract CollidableInterfaceCompositeInterface getCollidableInferface_0
 static longint CollidableInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint CollidableInterfaceCompositeInterface__clinit();
-    if ((CollidableInterfaceCompositeInterface__sinit != 0)) begin
+    if (CollidableInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     CollidableInterfaceCompositeInterface__sinit = 1;

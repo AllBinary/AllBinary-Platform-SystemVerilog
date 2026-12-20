@@ -28,7 +28,7 @@ static function longint BasicTopViewGeographicMapStrings__sset_instance(longint 
     return v;
 endfunction
 static function longint BasicTopViewGeographicMapStrings__clinit();
-    if ((BasicTopViewGeographicMapStrings__sinit != 0)) begin
+    if (BasicTopViewGeographicMapStrings__sinit != 0) begin
         return 0;
     end
     BasicTopViewGeographicMapStrings__sinit = 1;
@@ -38,42 +38,42 @@ static function longint BasicTopViewGeographicMapStrings__clinit();
 endfunction
 static function longint BasicTopViewGeographicMapStrings__initFields(longint this_);
     void'(BasicTopViewGeographicMapStrings__uset_DEFAULT(this_, jr_str("Default")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_OTHER(this_, jr_str("Other")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_WALL(this_, jr_str("Wall")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_OFF_MAP(this_, jr_str("OffMap")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_FLOOR(this_, jr_str("Floor")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_DOOR(this_, jr_str("Door")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_STAIRS_UP(this_, jr_str("StairsUp")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicTopViewGeographicMapStrings__uset_STAIRS_DOWN(this_, jr_str("StairsDown")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BasicTopViewGeographicMapStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicTopViewGeographicMapStrings__initFields(this_);
@@ -83,7 +83,7 @@ static function longint BasicTopViewGeographicMapStrings__new_0();
     begin
         longint this_ = jnew(jcid_BasicTopViewGeographicMapStrings, jsize_BasicTopViewGeographicMapStrings);
         void'(BasicTopViewGeographicMapStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

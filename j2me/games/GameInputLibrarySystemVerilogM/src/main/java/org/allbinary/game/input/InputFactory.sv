@@ -28,7 +28,7 @@ static function longint InputFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint InputFactory__clinit();
-    if ((InputFactory__sinit != 0)) begin
+    if (InputFactory__sinit != 0) begin
         return 0;
     end
     InputFactory__sinit = 1;
@@ -38,40 +38,40 @@ static function longint InputFactory__clinit();
 endfunction
 static function longint InputFactory__initFields(longint this_);
     void'(InputFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__uset_KEY_CODE_LABEL(this_, jr_str("KeyCode: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__uset_DEVICE_ID_LABEL(this_, jr_str("DeviceId: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__uset_MAX(this_, jm_getMin_0(SmallIntegerSingletonFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__uset_inputIntegerArray(this_, jr_newArray(InputFactory__uget_MAX(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__uset_NO_INPUT(this_, Input__new_2(0, jgetf_UNKNOWN(InputFactory__uget_commonStrings(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InputFactory__s_getInstance_0();
     void'(InputFactory__clinit());
-    if (jt(jb((InputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(InputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(InputFactory__sset_instance(InputFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -80,7 +80,7 @@ static function longint InputFactory__s_getInstance_0();
 endfunction
 static function longint InputFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputFactory__initFields(this_));
@@ -90,20 +90,20 @@ static function longint InputFactory__init_0(longint this_);
             longint l_index = 0;
             bit jfirst_N68488 = 1'b1;
             while (1) begin
-                if ((!jfirst_N68488)) begin
-                    l_index = ji((l_index + 1));
+                if (!jfirst_N68488) begin
+                    l_index = ji(l_index + 1);
                 end
                 jfirst_N68488 = 1'b0;
-                if ((!jt(jb((l_index < l_size))))) begin
+                if (!jt(jb(l_index < l_size))) begin
                     break;
                 end
                 void'(jr_aset(InputFactory__uget_inputIntegerArray(this_), l_index, InputFactory__uget_NO_INPUT(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -114,29 +114,29 @@ static function longint InputFactory__new_0();
     begin
         longint this_ = jnew(jcid_InputFactory, jsize_InputFactory);
         void'(InputFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint InputFactory__m_add_2__pIO(longint this_, longint p_id, longint p_input);
+static function longint InputFactory__m_add_2__pIO__xint_Input(longint this_, longint p_id, longint p_input);
     longint l_id = p_id;
     longint l_input = p_input;
     void'(jr_aset(InputFactory__uget_inputIntegerArray(this_), l_id, l_input));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InputFactory__m_getInstanceById_1__pI(longint this_, longint p_id);
     longint l_id = p_id;
-    if (jt(jb((l_id < 0)))) begin
-        l_id = ji((0 - l_id));
+    if (jt(jb(l_id < 0))) begin
+        l_id = ji(0 - l_id);
     end
-    if (jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this_)))))) begin
+    if (jt(jb(l_id > jr_alen(InputFactory__uget_inputIntegerArray(this_))))) begin
         void'(jm_putF_3__hSOS(InputFactory__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Warning id: ")), l_id)), this_, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return InputFactory__uget_NO_INPUT(this_);

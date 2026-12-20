@@ -27,7 +27,7 @@ static function longint VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD(longint v);
     return v;
 endfunction
 static function longint VirtualKeyboard__clinit();
-    if ((VirtualKeyboard__sinit != 0)) begin
+    if (VirtualKeyboard__sinit != 0) begin
         return 0;
     end
     VirtualKeyboard__sinit = 1;
@@ -40,7 +40,7 @@ static function longint VirtualKeyboard__initFields(longint this_);
 endfunction
 static function longint VirtualKeyboard__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return VirtualKeyboard__initFields(this_);
@@ -50,21 +50,21 @@ static function longint VirtualKeyboard__new_0();
     begin
         longint this_ = jnew(jcid_VirtualKeyboard, jsize_VirtualKeyboard);
         void'(VirtualKeyboard__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint VirtualKeyboard__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO(longint this_, longint p_virtualKeyboardEvent);
+static function longint VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(longint this_, longint p_virtualKeyboardEvent);
     longint l_virtualKeyboardEvent = p_virtualKeyboardEvent;
     return 0;
 endfunction

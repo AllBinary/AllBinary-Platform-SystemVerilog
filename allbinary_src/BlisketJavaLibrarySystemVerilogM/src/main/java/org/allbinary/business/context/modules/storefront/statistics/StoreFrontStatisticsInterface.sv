@@ -21,7 +21,7 @@
 // jabstract StoreFrontStatisticsInterface getOrders_0
 static longint StoreFrontStatisticsInterface__sinit = 0; // jglobal
 static function longint StoreFrontStatisticsInterface__clinit();
-    if ((StoreFrontStatisticsInterface__sinit != 0)) begin
+    if (StoreFrontStatisticsInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontStatisticsInterface__sinit = 1;

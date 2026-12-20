@@ -17,7 +17,7 @@
 // jclass MotionRecognizer extends Object
 static longint MotionRecognizer__sinit = 0; // jglobal
 static function longint MotionRecognizer__clinit();
-    if ((MotionRecognizer__sinit != 0)) begin
+    if (MotionRecognizer__sinit != 0) begin
         return 0;
     end
     MotionRecognizer__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MotionRecognizer__initFields(longint this_);
 endfunction
 static function longint MotionRecognizer__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MotionRecognizer__initFields(this_);
@@ -39,7 +39,7 @@ static function longint MotionRecognizer__new_0();
     begin
         longint this_ = jnew(jcid_MotionRecognizer, jsize_MotionRecognizer);
         void'(MotionRecognizer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

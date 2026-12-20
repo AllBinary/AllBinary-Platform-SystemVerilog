@@ -427,7 +427,7 @@ static function longint OrderHistoryData__sset_SETSTATUS(longint v);
     return v;
 endfunction
 static function longint OrderHistoryData__clinit();
-    if ((OrderHistoryData__sinit != 0)) begin
+    if (OrderHistoryData__sinit != 0) begin
         return 0;
     end
     OrderHistoryData__sinit = 1;
@@ -480,7 +480,7 @@ static function longint OrderHistoryData__initFields(longint this_);
 endfunction
 static function longint OrderHistoryData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OrderHistoryData__initFields(this_);
@@ -490,7 +490,7 @@ static function longint OrderHistoryData__new_0();
     begin
         longint this_ = jnew(jcid_OrderHistoryData, jsize_OrderHistoryData);
         void'(OrderHistoryData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

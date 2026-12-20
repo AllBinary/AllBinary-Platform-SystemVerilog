@@ -27,7 +27,7 @@ static function longint NoDragVelocityBehavior__sset_instance(longint v);
     return v;
 endfunction
 static function longint NoDragVelocityBehavior__clinit();
-    if ((NoDragVelocityBehavior__sinit != 0)) begin
+    if (NoDragVelocityBehavior__sinit != 0) begin
         return 0;
     end
     NoDragVelocityBehavior__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoDragVelocityBehavior__initFields(longint this_);
 endfunction
 static function longint NoDragVelocityBehavior__init_0(longint this_);
     void'(VelocityBehaviorBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoDragVelocityBehavior__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NoDragVelocityBehavior__new_0();
     begin
         longint this_ = jnew(jcid_NoDragVelocityBehavior, jsize_NoDragVelocityBehavior);
         void'(NoDragVelocityBehavior__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

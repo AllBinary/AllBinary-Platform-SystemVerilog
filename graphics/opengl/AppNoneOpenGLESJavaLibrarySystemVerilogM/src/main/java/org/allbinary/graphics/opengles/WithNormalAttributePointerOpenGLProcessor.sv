@@ -27,7 +27,7 @@ static function longint WithNormalAttributePointerOpenGLProcessor__sset_instance
     return v;
 endfunction
 static function longint WithNormalAttributePointerOpenGLProcessor__clinit();
-    if ((WithNormalAttributePointerOpenGLProcessor__sinit != 0)) begin
+    if (WithNormalAttributePointerOpenGLProcessor__sinit != 0) begin
         return 0;
     end
     WithNormalAttributePointerOpenGLProcessor__sinit = 1;
@@ -45,7 +45,7 @@ static function longint WithNormalAttributePointerOpenGLProcessor__s_getInstance
 endfunction
 static function longint WithNormalAttributePointerOpenGLProcessor__init_0(longint this_);
     void'(ObjectThreedOpenGLProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WithNormalAttributePointerOpenGLProcessor__initFields(this_));
@@ -56,17 +56,17 @@ static function longint WithNormalAttributePointerOpenGLProcessor__new_0();
     begin
         longint this_ = jnew(jcid_WithNormalAttributePointerOpenGLProcessor, jsize_WithNormalAttributePointerOpenGLProcessor);
         void'(WithNormalAttributePointerOpenGLProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO(longint this_, longint p_gl, longint p_aObject3d);
+static function longint WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any(longint this_, longint p_gl, longint p_aObject3d);
     longint l_gl = p_gl;
     longint l_aObject3d = p_aObject3d;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

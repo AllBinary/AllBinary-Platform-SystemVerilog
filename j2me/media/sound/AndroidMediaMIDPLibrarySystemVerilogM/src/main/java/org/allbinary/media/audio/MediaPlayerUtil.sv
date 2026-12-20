@@ -28,7 +28,7 @@ static function longint MediaPlayerUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint MediaPlayerUtil__clinit();
-    if ((MediaPlayerUtil__sinit != 0)) begin
+    if (MediaPlayerUtil__sinit != 0) begin
         return 0;
     end
     MediaPlayerUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint MediaPlayerUtil__clinit();
 endfunction
 static function longint MediaPlayerUtil__initFields(longint this_);
     void'(MediaPlayerUtil__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MediaPlayerUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MediaPlayerUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint MediaPlayerUtil__new_0();
     begin
         longint this_ = jnew(jcid_MediaPlayerUtil, jsize_MediaPlayerUtil);
         void'(MediaPlayerUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,23 +66,23 @@ static function longint MediaPlayerUtil__s_getInstance_0();
     return MediaPlayerUtil__sget_instance();
     return 0;
 endfunction
-static function longint MediaPlayerUtil__m_waitForMediaPlayer_1__pO(longint this_, longint p_mediaPlayer);
+static function longint MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer(longint this_, longint p_mediaPlayer);
     longint l_mediaPlayer = p_mediaPlayer;
     longint l_MESSAGE = jr_str("Not Stopped Waiting");
     longint l_METHOD_NAME = jr_str("wait");
     longint l_index = 0;
-    while (jt(jb((jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb((l_index < 50))))))) begin
+    while (jt(jb(jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb(l_index < 50))))) begin
         void'(jm_putF_3__hSOS(MediaPlayerUtil__uget_logUtil(this_), l_MESSAGE, this_, l_METHOD_NAME));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(Thread__s_sleep_1__hI(100));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        l_index = ji((l_index + 1));
+        l_index = ji(l_index + 1);
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

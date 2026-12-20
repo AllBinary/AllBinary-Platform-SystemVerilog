@@ -28,7 +28,7 @@ static function longint InputOutputTypeData__sset_instance(longint v);
     return v;
 endfunction
 static function longint InputOutputTypeData__clinit();
-    if ((InputOutputTypeData__sinit != 0)) begin
+    if (InputOutputTypeData__sinit != 0) begin
         return 0;
     end
     InputOutputTypeData__sinit = 1;
@@ -38,47 +38,47 @@ static function longint InputOutputTypeData__clinit();
 endfunction
 static function longint InputOutputTypeData__initFields(longint this_);
     void'(InputOutputTypeData__uset_NAME(this_, jr_str("INPUT_OUTPUT_TYPE_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_FILE(this_, jr_str("INPUT_OUTPUT_TYPE_FILE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_RESPONSE(this_, jr_str("INPUT_OUTPUT_TYPE_RESPONSE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_DB(this_, jr_str("INPUT_OUTPUT_TYPE_DB")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_JSP(this_, jr_str("jsp")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_JSP_FRAGMENT(this_, jr_str("jspf")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_PHP(this_, jr_str("php")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_ASP(this_, jr_str("asp")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_PL(this_, jr_str("pl")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_DEFAULT(this_, InputOutputTypeData__uget_JSP(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__uset_DEFAULT_FRAGMENT(this_, InputOutputTypeData__uget_JSP_FRAGMENT(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -90,7 +90,7 @@ static function longint InputOutputTypeData__s_getInstance_0();
 endfunction
 static function longint InputOutputTypeData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputOutputTypeData__initFields(this_));
@@ -101,7 +101,7 @@ static function longint InputOutputTypeData__new_0();
     begin
         longint this_ = jnew(jcid_InputOutputTypeData, jsize_InputOutputTypeData);
         void'(InputOutputTypeData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

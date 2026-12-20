@@ -13,7 +13,7 @@ static function longint MultiPlayerGameFeatureFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint MultiPlayerGameFeatureFactory__clinit();
-    if ((MultiPlayerGameFeatureFactory__sinit != 0)) begin
+    if (MultiPlayerGameFeatureFactory__sinit != 0) begin
         return 0;
     end
     MultiPlayerGameFeatureFactory__sinit = 1;
@@ -31,7 +31,7 @@ static function longint MultiPlayerGameFeatureFactory__s_getInstance_0();
 endfunction
 static function longint MultiPlayerGameFeatureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MultiPlayerGameFeatureFactory__initFields(this_));
@@ -42,22 +42,22 @@ static function longint MultiPlayerGameFeatureFactory__new_0();
     begin
         longint this_ = jnew(jcid_MultiPlayerGameFeatureFactory, jsize_MultiPlayerGameFeatureFactory);
         void'(MultiPlayerGameFeatureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint MultiPlayerGameFeatureFactory__m_addCommands_1__pO(longint this_, longint p_anyType);
+static function longint MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     longint l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_canvas = l_anyType;
         void'(jm_addCommand_1__hU(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

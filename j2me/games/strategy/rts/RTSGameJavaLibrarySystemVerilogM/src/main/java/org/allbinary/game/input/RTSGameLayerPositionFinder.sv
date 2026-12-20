@@ -27,7 +27,7 @@ static function longint RTSGameLayerPositionFinder__sset_instance(longint v);
     return v;
 endfunction
 static function longint RTSGameLayerPositionFinder__clinit();
-    if ((RTSGameLayerPositionFinder__sinit != 0)) begin
+    if (RTSGameLayerPositionFinder__sinit != 0) begin
         return 0;
     end
     RTSGameLayerPositionFinder__sinit = 1;
@@ -45,7 +45,7 @@ static function longint RTSGameLayerPositionFinder__s_getInstance_0();
 endfunction
 static function longint RTSGameLayerPositionFinder__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameLayerPositionFinder__initFields(this_));
@@ -56,15 +56,15 @@ static function longint RTSGameLayerPositionFinder__new_0();
     begin
         longint this_ = jnew(jcid_RTSGameLayerPositionFinder, jsize_RTSGameLayerPositionFinder);
         void'(RTSGameLayerPositionFinder__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(longint this_, longint p_geographicMapCellPosition);
+static function longint RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(longint this_, longint p_geographicMapCellPosition);
     longint l_geographicMapCellPosition = p_geographicMapCellPosition;
-    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     return 0;
 endfunction
 

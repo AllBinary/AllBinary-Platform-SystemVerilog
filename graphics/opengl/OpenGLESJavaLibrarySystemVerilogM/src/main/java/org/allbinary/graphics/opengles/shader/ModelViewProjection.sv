@@ -27,7 +27,7 @@ static function longint ModelViewProjection__sset_instance(longint v);
     return v;
 endfunction
 static function longint ModelViewProjection__clinit();
-    if ((ModelViewProjection__sinit != 0)) begin
+    if (ModelViewProjection__sinit != 0) begin
         return 0;
     end
     ModelViewProjection__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ModelViewProjection__initFields(longint this_);
 endfunction
 static function longint ModelViewProjection__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ModelViewProjection__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ModelViewProjection__new_0();
     begin
         longint this_ = jnew(jcid_ModelViewProjection, jsize_ModelViewProjection);
         void'(ModelViewProjection__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

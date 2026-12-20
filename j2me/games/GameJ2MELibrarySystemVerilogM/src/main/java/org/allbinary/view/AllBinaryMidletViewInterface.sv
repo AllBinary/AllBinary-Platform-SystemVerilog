@@ -6,7 +6,7 @@
 // jabstract AllBinaryMidletViewInterface onDestroy_0
 static longint AllBinaryMidletViewInterface__sinit = 0; // jglobal
 static function longint AllBinaryMidletViewInterface__clinit();
-    if ((AllBinaryMidletViewInterface__sinit != 0)) begin
+    if (AllBinaryMidletViewInterface__sinit != 0) begin
         return 0;
     end
     AllBinaryMidletViewInterface__sinit = 1;

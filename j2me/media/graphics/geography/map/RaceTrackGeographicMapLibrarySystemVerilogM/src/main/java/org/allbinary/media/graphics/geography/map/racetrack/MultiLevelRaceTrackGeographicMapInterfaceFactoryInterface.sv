@@ -20,7 +20,7 @@
 // jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getTotalLevels_0
 static longint MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__clinit();
-    if ((MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0)) begin
+    if (MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1;

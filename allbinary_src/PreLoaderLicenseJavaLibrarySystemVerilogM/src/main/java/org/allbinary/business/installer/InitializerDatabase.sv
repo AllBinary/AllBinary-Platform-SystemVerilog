@@ -58,7 +58,7 @@ static function longint InitializerDatabase__sset_MINPASSWORD(longint v);
     return v;
 endfunction
 static function longint InitializerDatabase__clinit();
-    if ((InitializerDatabase__sinit != 0)) begin
+    if (InitializerDatabase__sinit != 0) begin
         return 0;
     end
     InitializerDatabase__sinit = 1;
@@ -71,7 +71,7 @@ static function longint InitializerDatabase__clinit();
 endfunction
 static function longint InitializerDatabase__initFields(longint this_);
     void'(InitializerDatabase__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -80,28 +80,28 @@ static function longint InitializerDatabase__init_2(longint this_, longint p_abe
     longint l_abeClientInformation = p_abeClientInformation;
     longint l_map = p_map;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InitializerDatabase__initFields(this_));
     begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_keys = jm_keySet_0(l_map);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_keyArray = jm_toArray_0(l_keys);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
@@ -110,60 +110,60 @@ static function longint InitializerDatabase__init_2(longint this_, longint p_abe
                             longint l_index = 0;
                             bit jfirst_N71897 = 1'b1;
                             while (1) begin
-                                if ((!jfirst_N71897)) begin
-                                    l_index = ji((l_index + 1));
+                                if (!jfirst_N71897) begin
+                                    l_index = ji(l_index + 1);
                                 end
                                 jfirst_N71897 = 1'b0;
-                                if ((!jt(jb((l_index < l_size))))) begin
+                                if (!jt(jb(l_index < l_size))) begin
                                     break;
                                 end
                                 begin
                                     longint l_key = jr_aget(l_keyArray, l_index);
-                                    if ((jexc != 0)) begin
+                                    if (jexc != 0) begin
                                         break;
                                     end
                                     begin
                                         longint l_values = jm_get_1__hS(l_map, l_key);
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
-                                        void'(jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
-                                        if ((jexc != 0)) begin
+                                        void'(jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                         void'(jm_append_1__hS(l_stringBuffer, jr_str("key: ")));
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                         void'(jm_append_1__hS(l_stringBuffer, l_key));
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                         void'(jm_append_1__hS(l_stringBuffer, jr_str(" Value: ")));
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                         void'(jm_append_1__hS(l_stringBuffer, jr_aget(l_values, 0)));
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                         void'(jm_putF_3__hSOS(InitializerDatabase__uget_logUtil(this_), jm_toString_0(l_stringBuffer), this_, jr_str("getFormData()")));
-                                        if ((jexc != 0)) begin
+                                        if (jexc != 0) begin
                                             break;
                                         end
                                     end
                                 end
                             end
                         end
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
-                        void'(jm_getFormData_2__hOO(this_, l_abeClientInformation, l_hashMap));
-                        if ((jexc != 0)) begin
+                        void'(jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this_, l_abeClientInformation, l_hashMap));
+                        if (jexc != 0) begin
                             return 0;
                         end
                         return 0;
@@ -178,7 +178,7 @@ static function longint InitializerDatabase__new_2(longint p_abeClientInformatio
     begin
         longint this_ = jnew(jcid_InitializerDatabase, jsize_InitializerDatabase);
         void'(InitializerDatabase__init_2(this_, p_abeClientInformation, p_map));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -188,12 +188,12 @@ static function longint InitializerDatabase__init_b_2(longint this_, longint p_a
     longint l_abeClientInformation = p_abeClientInformation;
     longint l_initHashMap = p_initHashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InitializerDatabase__initFields(this_));
-    void'(jm_getFormData_2__hOO(this_, l_abeClientInformation, l_initHashMap));
-    if ((jexc != 0)) begin
+    void'(jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this_, l_abeClientInformation, l_initHashMap));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -203,99 +203,99 @@ static function longint InitializerDatabase__new_b_2(longint p_abeClientInformat
     begin
         longint this_ = jnew(jcid_InitializerDatabase, jsize_InitializerDatabase);
         void'(InitializerDatabase__init_b_2(this_, p_abeClientInformation, p_initHashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint InitializerDatabase__m_getFormData_2__pOO(longint this_, longint p_abeClientInformation, longint p_hashMap);
+static function longint InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap(longint this_, longint p_abeClientInformation, longint p_hashMap);
     longint l_abeClientInformation = p_abeClientInformation;
     longint l_hashMap = p_hashMap;
     while (1) begin
         longint l_initializerData = InitializerData__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setAdminDbUserName_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData))));
-        if ((jexc != 0)) begin
+        void'(jm_setAdminDbUserName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData))));
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setAdminDbPassword_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData))));
-        if ((jexc != 0)) begin
+        void'(jm_setAdminDbPassword_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData))));
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setAdminJdbcDriver_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData))));
-        if ((jexc != 0)) begin
+        void'(jm_setAdminJdbcDriver_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData))));
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setAdminSchema_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData))));
-        if ((jexc != 0)) begin
+        void'(jm_setAdminSchema_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData))));
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setAdminServer_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData))));
-        if ((jexc != 0)) begin
+        void'(jm_setAdminServer_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData))));
+        if (jexc != 0) begin
             break;
         end
-        void'(jm_setAdminPort_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData))));
-        if ((jexc != 0)) begin
+        void'(jm_setAdminPort_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData))));
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_dbConnectionInfo = DbConnectionInfo__new_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_adminDbName = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setJdbcDriver_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminJdbcDriver_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setName_1__hS(l_dbConnectionInfo, l_adminDbName));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setUserName_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbUserName_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setPassword_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbPassword_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setSchema_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminSchema_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setServer_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminServer_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setPort_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminPort_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(InitializerDatabase__uset_initDb(this_, DynamicInitDb__new_2(l_abeClientInformation, l_dbConnectionInfo)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 break;
             end
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(InitializerDatabase__uget_logUtil(this_), jr_str("Unable to get form data"), this_, jr_str("getFormData()"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -304,28 +304,28 @@ static function longint InitializerDatabase__m_isJdbcDriverValid_1__pS(longint t
     longint l_jdbcDriverClassPathString = p_jdbcDriverClassPathString;
     while (1) begin
         void'(jm_newInstance_0(Class__s_forName_1__hS(l_jdbcDriverClassPathString)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_put_4__hSOSU(InitializerDatabase__uget_logUtil(this_), jgetf_EXCEPTION(l_commonStrings), this_, jgetf_IS_VALID(l_commonStrings), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -337,7 +337,7 @@ static function longint InitializerDatabase__m_isValid_0(longint this_);
     end
     begin
         longint l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this_), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX())))) begin
@@ -353,19 +353,19 @@ endfunction
 static function longint InitializerDatabase__m_getJdbcDriverValidationInfo_1__pS(longint this_, longint p_jdbcDriver);
     longint l_jdbcDriver = p_jdbcDriver;
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("The JDBC driver (")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, l_jdbcDriver));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str(") you have provided is not valid.<br/>")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);
@@ -375,36 +375,36 @@ static function longint InitializerDatabase__m_getInvalidInfo_0(longint this_);
     longint l_isValid = 1;
     longint l_isJdbcDriversValid = 1;
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jnot(jm_isJdbcDriverValid_1__hS(this_, InitializerDatabase__uget_adminJdbcDriver(this_))))) begin
         l_isJdbcDriversValid = 0;
         void'(jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hO(this_, jm_getAdminJdbcDriver_0(this_)))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     begin
         longint l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this_), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX())))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Admin username should be < "), jr_strOfLong(InitializerDatabase__sget_MAX())), jr_str(" and > ")), jr_strOfLong(InitializerDatabase__sget_MIN())), jr_str(" characters in length.<br />"))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         if (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this_), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX())))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Admin password should be < "), jr_strOfLong(InitializerDatabase__sget_MAX())), jr_str(" and > ")), jr_strOfLong(InitializerDatabase__sget_MINPASSWORD())), jr_str(" characters in length.<br />"))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         if (jt(jnot(l_isJdbcDriversValid))) begin
             void'(jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverSolutionInfo_0(InitializerData__s_getInstance_0())));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -415,22 +415,22 @@ endfunction
 static function longint InitializerDatabase__m_createUsers_0(longint this_);
     while (1) begin
         void'(jm_addUsers_0(InitializerDatabase__uget_initDb(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(InitializerDatabase__uget_logUtil(this_), jr_str("Unable to Create Users"), this_, jr_str("createUsers()"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -438,22 +438,22 @@ endfunction
 static function longint InitializerDatabase__m_createDatabases_0(longint this_);
     while (1) begin
         void'(jm_addDatabases_0(InitializerDatabase__uget_initDb(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(InitializerDatabase__uget_logUtil(this_), jr_str("Unable to Create Databases"), this_, jr_str("createDatabases()"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -461,22 +461,22 @@ endfunction
 static function longint InitializerDatabase__m_createTables_0(longint this_);
     while (1) begin
         void'(jm_addTables_0(InitializerDatabase__uget_initDb(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(InitializerDatabase__uget_logUtil(this_), jr_str("Unable to Create Tables"), this_, jr_str("createTables()"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

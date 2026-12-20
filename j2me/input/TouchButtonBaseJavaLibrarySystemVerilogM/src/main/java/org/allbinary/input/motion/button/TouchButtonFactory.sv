@@ -28,7 +28,7 @@ static function longint TouchButtonFactory__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint TouchButtonFactory__clinit();
-    if ((TouchButtonFactory__sinit != 0)) begin
+    if (TouchButtonFactory__sinit != 0) begin
         return 0;
     end
     TouchButtonFactory__sinit = 1;
@@ -38,19 +38,19 @@ static function longint TouchButtonFactory__clinit();
 endfunction
 static function longint TouchButtonFactory__initFields(longint this_);
     void'(TouchButtonFactory__uset_LIST(this_, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonFactory__uset_list(this_, TouchButtonFactory__uget_LIST(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonFactory__uset_savedList(this_, TouchButtonFactory__uget_LIST(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonFactory__uset_saved(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint TouchButtonFactory__s_getInstance_0();
 endfunction
 static function longint TouchButtonFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonFactory__initFields(this_));
@@ -73,7 +73,7 @@ static function longint TouchButtonFactory__new_0();
     begin
         longint this_ = jnew(jcid_TouchButtonFactory, jsize_TouchButtonFactory);
         void'(TouchButtonFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -82,15 +82,15 @@ endfunction
 static function longint TouchButtonFactory__m_defaultList_0(longint this_);
     void'(TouchButtonFactory__uset_list(this_, TouchButtonFactory__uget_LIST(this_)));
     void'(jm_toggle_2__hZO(this_, 0, TouchButtonFactory__uget_LIST(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint TouchButtonFactory__m_toggle_2__pZO(longint this_, longint p_save, longint p_list);
+static function longint TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(longint this_, longint p_save, longint p_list);
     longint l_save = p_save;
     longint l_list = p_list;
-    if (jt(jb((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))))) begin
+    if (jt(jb(l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))) begin
         void'(TouchButtonFactory__uset_savedList(this_, l_list));
         if (jt(jnot(TouchButtonFactory__uget_saved(this_)))) begin
             void'(TouchButtonFactory__uset_list(this_, TouchButtonFactory__uget_savedList(this_)));
@@ -110,11 +110,11 @@ static function longint TouchButtonFactory__m_toggle_2__pZO(longint this_, longi
     end
     return 0;
 endfunction
-static function longint TouchButtonFactory__m_setList_1__pO(longint this_, longint p_list);
+static function longint TouchButtonFactory__m_setList_1__pO__xBasicArrayList(longint this_, longint p_list);
     longint l_list = p_list;
-    if (jt(jb((l_list == 0)))) begin
+    if (jt(jb(l_list == 0))) begin
         void'(jthrow(Exception__new_1(jr_str("Null List"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

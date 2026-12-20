@@ -22,7 +22,7 @@
 // jabstract SecuredNativeLibraryInterface getName_0
 static longint SecuredNativeLibraryInterface__sinit = 0; // jglobal
 static function longint SecuredNativeLibraryInterface__clinit();
-    if ((SecuredNativeLibraryInterface__sinit != 0)) begin
+    if (SecuredNativeLibraryInterface__sinit != 0) begin
         return 0;
     end
     SecuredNativeLibraryInterface__sinit = 1;

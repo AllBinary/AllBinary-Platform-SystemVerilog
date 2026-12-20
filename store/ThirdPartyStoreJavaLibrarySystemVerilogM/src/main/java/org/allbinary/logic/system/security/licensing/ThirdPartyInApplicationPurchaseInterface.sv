@@ -29,7 +29,7 @@
 // jabstract ThirdPartyInApplicationPurchaseInterface isEnabled_0
 static longint ThirdPartyInApplicationPurchaseInterface__sinit = 0; // jglobal
 static function longint ThirdPartyInApplicationPurchaseInterface__clinit();
-    if ((ThirdPartyInApplicationPurchaseInterface__sinit != 0)) begin
+    if (ThirdPartyInApplicationPurchaseInterface__sinit != 0) begin
         return 0;
     end
     ThirdPartyInApplicationPurchaseInterface__sinit = 1;

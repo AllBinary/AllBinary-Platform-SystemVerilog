@@ -218,7 +218,7 @@ static function longint LOGGING__sset_WINDOWEVENT(longint v);
     return v;
 endfunction
 static function longint LOGGING__clinit();
-    if ((LOGGING__sinit != 0)) begin
+    if (LOGGING__sinit != 0) begin
         return 0;
     end
     LOGGING__sinit = 1;
@@ -251,13 +251,13 @@ endfunction
 static function longint LOGGING__init_1(longint this_, longint p_value);
     longint l_value = p_value;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LOGGING__initFields(this_));
     void'(LOGGING__uset_name(this_, l_value));
     void'(jm_add_1__hS(LOGGING__sget_logging(), l_value));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -267,7 +267,7 @@ static function longint LOGGING__new_1(longint p_value);
     begin
         longint this_ = jnew(jcid_LOGGING, jsize_LOGGING);
         void'(LOGGING__init_1(this_, p_value));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

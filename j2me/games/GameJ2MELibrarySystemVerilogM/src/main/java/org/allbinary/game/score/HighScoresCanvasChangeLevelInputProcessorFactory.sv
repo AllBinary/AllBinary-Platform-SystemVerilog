@@ -17,7 +17,7 @@
 // jclass HighScoresCanvasChangeLevelInputProcessorFactory extends Object implements HighScoresCanvasInputProcessorFactoryInterface
 static longint HighScoresCanvasChangeLevelInputProcessorFactory__sinit = 0; // jglobal
 static function longint HighScoresCanvasChangeLevelInputProcessorFactory__clinit();
-    if ((HighScoresCanvasChangeLevelInputProcessorFactory__sinit != 0)) begin
+    if (HighScoresCanvasChangeLevelInputProcessorFactory__sinit != 0) begin
         return 0;
     end
     HighScoresCanvasChangeLevelInputProcessorFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint HighScoresCanvasChangeLevelInputProcessorFactory__initFi
 endfunction
 static function longint HighScoresCanvasChangeLevelInputProcessorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return HighScoresCanvasChangeLevelInputProcessorFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint HighScoresCanvasChangeLevelInputProcessorFactory__new_0(
     begin
         longint this_ = jnew(jcid_HighScoresCanvasChangeLevelInputProcessorFactory, jsize_HighScoresCanvasChangeLevelInputProcessorFactory);
         void'(HighScoresCanvasChangeLevelInputProcessorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(longint this_, longint p_highScoresCanvas);
+static function longint HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(longint this_, longint p_highScoresCanvas);
     longint l_highScoresCanvas = p_highScoresCanvas;
     return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas);
     return 0;

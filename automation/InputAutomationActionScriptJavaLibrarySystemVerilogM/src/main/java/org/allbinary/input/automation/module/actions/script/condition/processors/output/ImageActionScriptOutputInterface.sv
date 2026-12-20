@@ -24,7 +24,7 @@
 // jabstract ImageActionScriptOutputInterface log_0
 static longint ImageActionScriptOutputInterface__sinit = 0; // jglobal
 static function longint ImageActionScriptOutputInterface__clinit();
-    if ((ImageActionScriptOutputInterface__sinit != 0)) begin
+    if (ImageActionScriptOutputInterface__sinit != 0) begin
         return 0;
     end
     ImageActionScriptOutputInterface__sinit = 1;

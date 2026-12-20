@@ -27,7 +27,7 @@ static function longint FileStreamFactory__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint FileStreamFactory__clinit();
-    if ((FileStreamFactory__sinit != 0)) begin
+    if (FileStreamFactory__sinit != 0) begin
         return 0;
     end
     FileStreamFactory__sinit = 1;
@@ -40,9 +40,9 @@ static function longint FileStreamFactory__initFields(longint this_);
 endfunction
 static function longint FileStreamFactory__s_getInstance_0();
     void'(FileStreamFactory__clinit());
-    if (jt(jb((FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint FileStreamFactory__s_getInstance_0();
 endfunction
 static function longint FileStreamFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FileStreamFactory__initFields(this_));
@@ -62,7 +62,7 @@ static function longint FileStreamFactory__new_0();
     begin
         longint this_ = jnew(jcid_FileStreamFactory, jsize_FileStreamFactory);
         void'(FileStreamFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,15 +72,15 @@ static function longint FileStreamFactory__m_getFileInputStreamInstance_2__pSS(l
     longint l_path = p_path;
     longint l_fileName = p_fileName;
     longint l_FILEABPATH = AbPath__new_2(l_path, l_fileName);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
-        if ((jexc != 0)) begin
+        longint l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
+        if (jexc != 0) begin
             return 0;
         end
-        return AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+        return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
         return 0;
     end
 endfunction
@@ -88,25 +88,25 @@ static function longint FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(
     longint l_path = p_path;
     longint l_fileName = p_fileName;
     longint l_FILEABPATH = AbPath__new_2(l_path, l_fileName);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
-        if ((jexc != 0)) begin
+        longint l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jm_exists_0(l_file))) begin
             void'(jm_delete_0(l_file));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_createNewFile_0(l_file));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
-        return AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+        return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
         return 0;
     end
 endfunction
@@ -114,16 +114,16 @@ static function longint FileStreamFactory__m_delete_2__pSS(longint this_, longin
     longint l_path = p_path;
     longint l_fileName = p_fileName;
     longint l_FILEABPATH = AbPath__new_2(l_path, l_fileName);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
-        if ((jexc != 0)) begin
+        longint l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_0(l_file));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

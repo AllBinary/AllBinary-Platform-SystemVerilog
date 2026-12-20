@@ -27,7 +27,7 @@ static function longint TestRemoteHighScoresNotFinished__sset_PATH(longint v);
     return v;
 endfunction
 static function longint TestRemoteHighScoresNotFinished__clinit();
-    if ((TestRemoteHighScoresNotFinished__sinit != 0)) begin
+    if (TestRemoteHighScoresNotFinished__sinit != 0) begin
         return 0;
     end
     TestRemoteHighScoresNotFinished__sinit = 1;
@@ -40,7 +40,7 @@ static function longint TestRemoteHighScoresNotFinished__initFields(longint this
 endfunction
 static function longint TestRemoteHighScoresNotFinished__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TestRemoteHighScoresNotFinished__initFields(this_));
@@ -51,7 +51,7 @@ static function longint TestRemoteHighScoresNotFinished__new_0();
     begin
         longint this_ = jnew(jcid_TestRemoteHighScoresNotFinished, jsize_TestRemoteHighScoresNotFinished);
         void'(TestRemoteHighScoresNotFinished__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,7 +62,7 @@ static function longint TestRemoteHighScoresNotFinished__s_main_1__pA(longint p_
     begin
         longint l_args = p_args;
         void'(TestRemoteHighScoresNotFinished__new_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

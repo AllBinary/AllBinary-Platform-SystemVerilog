@@ -18,7 +18,7 @@
 // jfield FedExShippingModule name description
 static longint FedExShippingModule__sinit = 0; // jglobal
 static function longint FedExShippingModule__clinit();
-    if ((FedExShippingModule__sinit != 0)) begin
+    if (FedExShippingModule__sinit != 0) begin
         return 0;
     end
     FedExShippingModule__sinit = 1;
@@ -27,18 +27,18 @@ static function longint FedExShippingModule__clinit();
 endfunction
 static function longint FedExShippingModule__initFields(longint this_);
     void'(FedExShippingModule__uset_name(this_, jr_str("FedEx")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FedExShippingModule__uset_description(this_, jr_str("Fast Mail")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint FedExShippingModule__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FedExShippingModule__initFields(this_));
@@ -49,13 +49,13 @@ static function longint FedExShippingModule__new_0();
     begin
         longint this_ = jnew(jcid_FedExShippingModule, jsize_FedExShippingModule);
         void'(FedExShippingModule__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint FedExShippingModule__m_getCost_1__pO(longint this_, longint p_order);
+static function longint FedExShippingModule__m_getCost_1__pO__xOrderInterface(longint this_, longint p_order);
     longint l_order = p_order;
     return Money__new_0();
     return 0;

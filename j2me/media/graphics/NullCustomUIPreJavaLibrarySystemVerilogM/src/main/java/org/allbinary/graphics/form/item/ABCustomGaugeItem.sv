@@ -13,7 +13,7 @@ static function longint ABCustomGaugeItem__sset_NULL_GAUGE_ITEM(longint v);
     return v;
 endfunction
 static function longint ABCustomGaugeItem__clinit();
-    if ((ABCustomGaugeItem__sinit != 0)) begin
+    if (ABCustomGaugeItem__sinit != 0) begin
         return 0;
     end
     ABCustomGaugeItem__sinit = 1;
@@ -31,7 +31,7 @@ static function longint ABCustomGaugeItem__init_5(longint this_, longint p_label
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(ABCustomItem__init_3(this_, l_label, l_backgroundBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABCustomGaugeItem__initFields(this_));
@@ -42,7 +42,7 @@ static function longint ABCustomGaugeItem__new_5(longint p_label, longint p_maxV
     begin
         longint this_ = jnew(jcid_ABCustomGaugeItem, jsize_ABCustomGaugeItem);
         void'(ABCustomGaugeItem__init_5(this_, p_label, p_maxValue, p_initialValue, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

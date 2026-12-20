@@ -18,7 +18,7 @@
 // jabstract UpGameKeyEventListenerInterface onUpGameKeyEvent_1
 static longint UpGameKeyEventListenerInterface__sinit = 0; // jglobal
 static function longint UpGameKeyEventListenerInterface__clinit();
-    if ((UpGameKeyEventListenerInterface__sinit != 0)) begin
+    if (UpGameKeyEventListenerInterface__sinit != 0) begin
         return 0;
     end
     UpGameKeyEventListenerInterface__sinit = 1;

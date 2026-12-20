@@ -17,7 +17,7 @@
 // jclass ViewTag extends StoreValidationTransformTag
 static longint ViewTag__sinit = 0; // jglobal
 static function longint ViewTag__clinit();
-    if ((ViewTag__sinit != 0)) begin
+    if (ViewTag__sinit != 0) begin
         return 0;
     end
     ViewTag__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ViewTag__initFields(longint this_);
 endfunction
 static function longint ViewTag__init_0(longint this_);
     void'(StoreValidationTransformTag__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ViewTag__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ViewTag__new_0();
     begin
         longint this_ = jnew(jcid_ViewTag, jsize_ViewTag);
         void'(ViewTag__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -48,40 +48,40 @@ static function longint ViewTag__new_0();
 endfunction
 static function longint ViewTag__m_doStartTag_0(longint this_);
     while (1) begin
-        if (jt(jb((jm_getCommand_0(this_) != 0)))) begin
-            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this_), GLOBALS2__sget_VIEW()) == 0)))) begin
+        if (jt(jb(jm_getCommand_0(this_) != 0))) begin
+            if (jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this_), GLOBALS2__sget_VIEW()) == 0))) begin
                 void'(jm_setName_1__hS(this_, jr_str("Validation Gateway View")));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_setObjectFile_1__hS(this_, jr_str("views.admin.payment.gateway.GatewayValidationView")));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end else begin
                 void'(jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jr_strOf(jm_getCommand_0(this_))))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             return StoreValidationTransformTag__m_doStartTag_0(this_);
         end
         void'(jthrow(Exception__new_1(jr_str("Command Null"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(AbResponseHandler__s_sendJspTagRedirect_2__hUU(ViewTag__uget_pageContext(this_), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return ViewTag__uget_SKIP_BODY(this_);
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

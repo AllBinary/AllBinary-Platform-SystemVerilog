@@ -17,7 +17,7 @@
 // jclass MotionJ2MEGameInputMapping extends J2MEGameInputMapping
 static longint MotionJ2MEGameInputMapping__sinit = 0; // jglobal
 static function longint MotionJ2MEGameInputMapping__clinit();
-    if ((MotionJ2MEGameInputMapping__sinit != 0)) begin
+    if (MotionJ2MEGameInputMapping__sinit != 0) begin
         return 0;
     end
     MotionJ2MEGameInputMapping__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MotionJ2MEGameInputMapping__initFields(longint this_);
 endfunction
 static function longint MotionJ2MEGameInputMapping__init_0(longint this_);
     void'(J2MEGameInputMapping__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MotionJ2MEGameInputMapping__initFields(this_);
@@ -39,7 +39,7 @@ static function longint MotionJ2MEGameInputMapping__new_0();
     begin
         longint this_ = jnew(jcid_MotionJ2MEGameInputMapping, jsize_MotionJ2MEGameInputMapping);
         void'(MotionJ2MEGameInputMapping__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass BasicArrayListD extends BasicArrayListS
 static longint BasicArrayListD__sinit = 0; // jglobal
 static function longint BasicArrayListD__clinit();
-    if ((BasicArrayListD__sinit != 0)) begin
+    if (BasicArrayListD__sinit != 0) begin
         return 0;
     end
     BasicArrayListD__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BasicArrayListD__initFields(longint this_);
 endfunction
 static function longint BasicArrayListD__init_0(longint this_);
     void'(BasicArrayListS__init_1(this_, 7));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicArrayListD__initFields(this_));
@@ -40,7 +40,7 @@ static function longint BasicArrayListD__new_0();
     begin
         longint this_ = jnew(jcid_BasicArrayListD, jsize_BasicArrayListD);
         void'(BasicArrayListD__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

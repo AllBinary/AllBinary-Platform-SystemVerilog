@@ -28,7 +28,7 @@ static function longint BodyData__sset_instance(longint v);
     return v;
 endfunction
 static function longint BodyData__clinit();
-    if ((BodyData__sinit != 0)) begin
+    if (BodyData__sinit != 0) begin
         return 0;
     end
     BodyData__sinit = 1;
@@ -38,22 +38,22 @@ static function longint BodyData__clinit();
 endfunction
 static function longint BodyData__initFields(longint this_);
     void'(BodyData__uset_NAME(this_, jr_str("BODY_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BodyData__uset_VIEWNAMEKEY(this_, jr_str("Body")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BodyData__uset_MIN(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BodyData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BodyData__initFields(this_));
@@ -64,7 +64,7 @@ static function longint BodyData__new_0();
     begin
         longint this_ = jnew(jcid_BodyData, jsize_BodyData);
         void'(BodyData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

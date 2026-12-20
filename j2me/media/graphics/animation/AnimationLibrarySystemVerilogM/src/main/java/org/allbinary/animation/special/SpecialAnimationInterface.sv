@@ -19,7 +19,7 @@
 // jabstract SpecialAnimationInterface isComplete_0
 static longint SpecialAnimationInterface__sinit = 0; // jglobal
 static function longint SpecialAnimationInterface__clinit();
-    if ((SpecialAnimationInterface__sinit != 0)) begin
+    if (SpecialAnimationInterface__sinit != 0) begin
         return 0;
     end
     SpecialAnimationInterface__sinit = 1;

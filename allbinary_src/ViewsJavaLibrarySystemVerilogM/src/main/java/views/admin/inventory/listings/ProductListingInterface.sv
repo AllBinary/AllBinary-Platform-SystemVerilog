@@ -19,7 +19,7 @@
 // jabstract ProductListingInterface generateAll_1
 static longint ProductListingInterface__sinit = 0; // jglobal
 static function longint ProductListingInterface__clinit();
-    if ((ProductListingInterface__sinit != 0)) begin
+    if (ProductListingInterface__sinit != 0) begin
         return 0;
     end
     ProductListingInterface__sinit = 1;

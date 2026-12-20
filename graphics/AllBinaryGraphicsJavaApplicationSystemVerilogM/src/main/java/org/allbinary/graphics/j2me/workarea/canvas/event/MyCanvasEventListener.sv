@@ -24,7 +24,7 @@
 // jabstract MyCanvasEventListener center_1
 static longint MyCanvasEventListener__sinit = 0; // jglobal
 static function longint MyCanvasEventListener__clinit();
-    if ((MyCanvasEventListener__sinit != 0)) begin
+    if (MyCanvasEventListener__sinit != 0) begin
         return 0;
     end
     MyCanvasEventListener__sinit = 1;

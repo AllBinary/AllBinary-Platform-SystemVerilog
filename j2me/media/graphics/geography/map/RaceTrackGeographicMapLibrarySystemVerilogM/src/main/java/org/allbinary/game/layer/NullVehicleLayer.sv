@@ -27,7 +27,7 @@ static function longint NullVehicleLayer__sset_NULL_VEHICLE_LAYER(longint v);
     return v;
 endfunction
 static function longint NullVehicleLayer__clinit();
-    if ((NullVehicleLayer__sinit != 0)) begin
+    if (NullVehicleLayer__sinit != 0) begin
         return 0;
     end
     NullVehicleLayer__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullVehicleLayer__initFields(longint this_);
 endfunction
 static function longint NullVehicleLayer__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullVehicleLayer__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullVehicleLayer__new_0();
     begin
         longint this_ = jnew(jcid_NullVehicleLayer, jsize_NullVehicleLayer);
         void'(NullVehicleLayer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,14 +58,14 @@ static function longint NullVehicleLayer__new_0();
 endfunction
 static function longint NullVehicleLayer__m_getName_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getGroupInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -75,84 +75,84 @@ static function longint NullVehicleLayer__m_setPosition_3__pIII(longint this_, l
     longint l_y = p_y;
     longint l_z = p_z;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getHeight_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getWidth_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getHalfHeight_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getHalfWidth_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getXP_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getYP_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getZP_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getX2_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getY2_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getZ2_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_isVisible_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -162,7 +162,7 @@ static function longint NullVehicleLayer__m_moveDXYZ_3__pIII(longint this_, long
     longint l_dy = p_dy;
     longint l_dz = p_dz;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -170,144 +170,144 @@ endfunction
 static function longint NullVehicleLayer__m_setVisible_1__pZ(longint this_, longint p_visible);
     longint l_visible = p_visible;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_implmentsTickableInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_implmentsCollidableInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_implmentsGameInputInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_implmentsArtificialIntelligenceCompositeInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getType_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getVehicleProperties_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getGameKeyEventList_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getSpeedBasicDecimal_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_isReadyForExplosion_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getRotationAnimationInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullVehicleLayer__m_setRotationAnimationInterface_1__pO(longint this_, longint p_animationInterface);
+static function longint NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_isDestroyed_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_isFinish_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getFinalPosition_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_handleFinish_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getGeographicMapCellPositionTracking_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullVehicleLayer__m_getGeographicMapCellHistoryArray_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(longint this_, longint p_geographicMapCellHistory);
+static function longint NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA(longint this_, longint p_geographicMapCellHistory);
     longint l_geographicMapCellHistory = p_geographicMapCellHistory;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullVehicleLayer__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint NullVehicleLayer__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction
-static function longint NullVehicleLayer__m_paintThreed_1__pO(longint this_, longint p_graphics);
+static function longint NullVehicleLayer__m_paintThreed_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

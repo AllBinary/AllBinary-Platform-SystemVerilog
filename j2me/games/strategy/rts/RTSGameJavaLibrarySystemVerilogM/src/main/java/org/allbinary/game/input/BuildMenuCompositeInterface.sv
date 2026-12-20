@@ -20,7 +20,7 @@
 // jabstract BuildMenuCompositeInterface getBuildingScrollSelectionForm_0
 static longint BuildMenuCompositeInterface__sinit = 0; // jglobal
 static function longint BuildMenuCompositeInterface__clinit();
-    if ((BuildMenuCompositeInterface__sinit != 0)) begin
+    if (BuildMenuCompositeInterface__sinit != 0) begin
         return 0;
     end
     BuildMenuCompositeInterface__sinit = 1;

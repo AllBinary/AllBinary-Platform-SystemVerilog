@@ -18,7 +18,7 @@
 // jfield CustomTextBoxIndexedAnimationFactory logUtil scaleProperties maxLength
 static longint CustomTextBoxIndexedAnimationFactory__sinit = 0; // jglobal
 static function longint CustomTextBoxIndexedAnimationFactory__clinit();
-    if ((CustomTextBoxIndexedAnimationFactory__sinit != 0)) begin
+    if (CustomTextBoxIndexedAnimationFactory__sinit != 0) begin
         return 0;
     end
     CustomTextBoxIndexedAnimationFactory__sinit = 1;
@@ -27,7 +27,7 @@ static function longint CustomTextBoxIndexedAnimationFactory__clinit();
 endfunction
 static function longint CustomTextBoxIndexedAnimationFactory__initFields(longint this_);
     void'(CustomTextBoxIndexedAnimationFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,12 +36,12 @@ static function longint CustomTextBoxIndexedAnimationFactory__init_2(longint thi
     longint l_fontSize = p_fontSize;
     longint l_maxLength = p_maxLength;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomTextBoxIndexedAnimationFactory__initFields(this_));
     void'(CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_, ScaleProperties__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_), l_fontSize));
@@ -53,7 +53,7 @@ static function longint CustomTextBoxIndexedAnimationFactory__new_2(longint p_fo
     begin
         longint this_ = jnew(jcid_CustomTextBoxIndexedAnimationFactory, jsize_CustomTextBoxIndexedAnimationFactory);
         void'(CustomTextBoxIndexedAnimationFactory__init_2(this_, p_fontSize, p_maxLength));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,18 +62,18 @@ endfunction
 static function longint CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(longint this_, longint p_instanceId);
     longint l_instanceId = p_instanceId;
     longint l_abToGBUtil = ABToGBUtil__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_abCanvas = jgetf_abCanvas(l_abToGBUtil);
         longint l_font = Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_customTextBox = CustomTextBox2__new_8(jm_getCustomCommandListener_0(l_abCanvas), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), CustomTextBoxIndexedAnimationFactory__uget_maxLength(this_), TextField__sget_ANY(), l_font, jm_getBackgroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)), jm_getForegroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return CustomTextBoxIndexedAnimation__new_1(l_customTextBox);
@@ -81,11 +81,11 @@ static function longint CustomTextBoxIndexedAnimationFactory__m_getInstance_1__p
         end
     end
 endfunction
-static function longint CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     longint l_fontSize = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_));
     void'(CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_, l_scaleProperties));
-    if (jt(jb((jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_)) < 6)))) begin
+    if (jt(jb(jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_)) < 6))) begin
         void'(jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_), l_fontSize));
     end
     return 0;

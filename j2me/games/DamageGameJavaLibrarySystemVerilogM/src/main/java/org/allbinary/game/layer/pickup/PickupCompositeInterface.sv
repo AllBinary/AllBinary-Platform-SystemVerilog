@@ -19,7 +19,7 @@
 // jabstract PickupCompositeInterface setPickupBehavior_1
 static longint PickupCompositeInterface__sinit = 0; // jglobal
 static function longint PickupCompositeInterface__clinit();
-    if ((PickupCompositeInterface__sinit != 0)) begin
+    if (PickupCompositeInterface__sinit != 0) begin
         return 0;
     end
     PickupCompositeInterface__sinit = 1;

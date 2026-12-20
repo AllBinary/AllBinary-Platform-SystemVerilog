@@ -24,7 +24,7 @@
 // jabstract TopViewCharacterInterface reset_0
 static longint TopViewCharacterInterface__sinit = 0; // jglobal
 static function longint TopViewCharacterInterface__clinit();
-    if ((TopViewCharacterInterface__sinit != 0)) begin
+    if (TopViewCharacterInterface__sinit != 0) begin
         return 0;
     end
     TopViewCharacterInterface__sinit = 1;

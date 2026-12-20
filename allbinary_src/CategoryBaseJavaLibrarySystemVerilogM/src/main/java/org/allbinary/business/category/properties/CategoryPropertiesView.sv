@@ -18,7 +18,7 @@
 // jfield CategoryPropertiesView categoryPropertiesInterface
 static longint CategoryPropertiesView__sinit = 0; // jglobal
 static function longint CategoryPropertiesView__clinit();
-    if ((CategoryPropertiesView__sinit != 0)) begin
+    if (CategoryPropertiesView__sinit != 0) begin
         return 0;
     end
     CategoryPropertiesView__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint CategoryPropertiesView__init_1(longint this_, longint p_categoryPropertiesInterface);
     longint l_categoryPropertiesInterface = p_categoryPropertiesInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryPropertiesView__initFields(this_));
@@ -43,22 +43,22 @@ static function longint CategoryPropertiesView__new_1(longint p_categoryProperti
     begin
         longint this_ = jnew(jcid_CategoryPropertiesView, jsize_CategoryPropertiesView);
         void'(CategoryPropertiesView__init_1(this_, p_categoryPropertiesInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CategoryPropertiesView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint CategoryPropertiesView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     longint l_categoryNode = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_newCategoryNode = l_categoryNode;
         void'(jm_setAttribute_2__hSS(l_newCategoryNode, jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getValue_0(CategoryPropertiesView__uget_categoryPropertiesInterface(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_categoryNode;

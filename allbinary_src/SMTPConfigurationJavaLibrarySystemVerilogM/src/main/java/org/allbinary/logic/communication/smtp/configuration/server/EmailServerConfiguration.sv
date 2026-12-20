@@ -18,7 +18,7 @@
 // jfield EmailServerConfiguration logUtil accountName password smtpServer
 static longint EmailServerConfiguration__sinit = 0; // jglobal
 static function longint EmailServerConfiguration__clinit();
-    if ((EmailServerConfiguration__sinit != 0)) begin
+    if (EmailServerConfiguration__sinit != 0) begin
         return 0;
     end
     EmailServerConfiguration__sinit = 1;
@@ -27,29 +27,29 @@ static function longint EmailServerConfiguration__clinit();
 endfunction
 static function longint EmailServerConfiguration__initFields(longint this_);
     void'(EmailServerConfiguration__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint EmailServerConfiguration__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EmailServerConfiguration__initFields(this_));
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         longint l_commonStrings = CommonStrings__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this_), jgetf_START(l_commonStrings), this_, jgetf_CONSTRUCTOR(l_commonStrings)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(jm_setSmtpServer_1__hS(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -59,7 +59,7 @@ static function longint EmailServerConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_EmailServerConfiguration, jsize_EmailServerConfiguration);
         void'(EmailServerConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,34 +68,34 @@ endfunction
 static function longint EmailServerConfiguration__init_1(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EmailServerConfiguration__initFields(this_));
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         longint l_commonStrings = CommonStrings__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this_), jgetf_START(l_commonStrings), this_, jr_str("EmailServerConfiguration(HashMap)")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    void'(jm_setAccountName_1__hO(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT())));
-    if ((jexc != 0)) begin
+    void'(jm_setAccountName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT())));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setPassword_1__hO(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD())));
-    if ((jexc != 0)) begin
+    void'(jm_setPassword_1__hO__xString(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD())));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setSmtpServer_1__hO(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER())));
-    if ((jexc != 0)) begin
+    void'(jm_setSmtpServer_1__hO__xString(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER())));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_log_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -105,7 +105,7 @@ static function longint EmailServerConfiguration__new_1(longint p_hashMap);
     begin
         longint this_ = jnew(jcid_EmailServerConfiguration, jsize_EmailServerConfiguration);
         void'(EmailServerConfiguration__init_1(this_, p_hashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -116,34 +116,34 @@ static function longint EmailServerConfiguration__init_3(longint this_, longint 
     longint l_password = p_password;
     longint l_server = p_server;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EmailServerConfiguration__initFields(this_));
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         longint l_commonStrings = CommonStrings__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this_), jgetf_START(l_commonStrings), this_, jr_str("EmailServerConfiguration(HashMap)")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(jm_setAccountName_1__hS(this_, l_account));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setPassword_1__hS(this_, l_password));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setSmtpServer_1__hS(this_, l_server));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_log_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -153,7 +153,7 @@ static function longint EmailServerConfiguration__new_3(longint p_account, longi
     begin
         longint this_ = jnew(jcid_EmailServerConfiguration, jsize_EmailServerConfiguration);
         void'(EmailServerConfiguration__init_3(this_, p_account, p_password, p_server));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -189,7 +189,7 @@ endfunction
 static function longint EmailServerConfiguration__m_log_0(longint this_);
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         void'(jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this_), jm_toString_0(this_), this_, jr_str("EmailServerConfiguration")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

@@ -17,7 +17,7 @@
 // jclass CenterViewPositionFactory extends CenterStaticViewPositionFactory
 static longint CenterViewPositionFactory__sinit = 0; // jglobal
 static function longint CenterViewPositionFactory__clinit();
-    if ((CenterViewPositionFactory__sinit != 0)) begin
+    if (CenterViewPositionFactory__sinit != 0) begin
         return 0;
     end
     CenterViewPositionFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CenterViewPositionFactory__initFields(longint this_);
 endfunction
 static function longint CenterViewPositionFactory__init_0(longint this_);
     void'(CenterStaticViewPositionFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CenterViewPositionFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint CenterViewPositionFactory__new_0();
     begin
         longint this_ = jnew(jcid_CenterViewPositionFactory, jsize_CenterViewPositionFactory);
         void'(CenterViewPositionFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

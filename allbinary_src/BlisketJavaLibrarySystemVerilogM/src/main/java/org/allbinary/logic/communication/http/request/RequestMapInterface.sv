@@ -18,7 +18,7 @@
 // jabstract RequestMapInterface getRequestHashMap_0
 static longint RequestMapInterface__sinit = 0; // jglobal
 static function longint RequestMapInterface__clinit();
-    if ((RequestMapInterface__sinit != 0)) begin
+    if (RequestMapInterface__sinit != 0) begin
         return 0;
     end
     RequestMapInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass OnDemandResourcesFactory extends Object
 static longint OnDemandResourcesFactory__sinit = 0; // jglobal
 static function longint OnDemandResourcesFactory__clinit();
-    if ((OnDemandResourcesFactory__sinit != 0)) begin
+    if (OnDemandResourcesFactory__sinit != 0) begin
         return 0;
     end
     OnDemandResourcesFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint OnDemandResourcesFactory__initFields(longint this_);
 endfunction
 static function longint OnDemandResourcesFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OnDemandResourcesFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint OnDemandResourcesFactory__new_0();
     begin
         longint this_ = jnew(jcid_OnDemandResourcesFactory, jsize_OnDemandResourcesFactory);
         void'(OnDemandResourcesFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

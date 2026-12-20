@@ -29,7 +29,7 @@
 // jabstract PaymentInterface isDefault_0
 static longint PaymentInterface__sinit = 0; // jglobal
 static function longint PaymentInterface__clinit();
-    if ((PaymentInterface__sinit != 0)) begin
+    if (PaymentInterface__sinit != 0) begin
         return 0;
     end
     PaymentInterface__sinit = 1;

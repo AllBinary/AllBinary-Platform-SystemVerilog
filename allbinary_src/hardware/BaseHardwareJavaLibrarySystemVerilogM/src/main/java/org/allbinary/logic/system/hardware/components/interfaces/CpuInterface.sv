@@ -26,7 +26,7 @@
 // jabstract CpuInterface compareTo_1
 static longint CpuInterface__sinit = 0; // jglobal
 static function longint CpuInterface__clinit();
-    if ((CpuInterface__sinit != 0)) begin
+    if (CpuInterface__sinit != 0) begin
         return 0;
     end
     CpuInterface__sinit = 1;

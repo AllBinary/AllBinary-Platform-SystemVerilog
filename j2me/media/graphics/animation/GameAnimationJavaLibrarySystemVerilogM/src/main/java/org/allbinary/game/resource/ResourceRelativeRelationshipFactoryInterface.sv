@@ -19,7 +19,7 @@
 // jabstract ResourceRelativeRelationshipFactoryInterface addResourceRelativeRelationship_2
 static longint ResourceRelativeRelationshipFactoryInterface__sinit = 0; // jglobal
 static function longint ResourceRelativeRelationshipFactoryInterface__clinit();
-    if ((ResourceRelativeRelationshipFactoryInterface__sinit != 0)) begin
+    if (ResourceRelativeRelationshipFactoryInterface__sinit != 0) begin
         return 0;
     end
     ResourceRelativeRelationshipFactoryInterface__sinit = 1;

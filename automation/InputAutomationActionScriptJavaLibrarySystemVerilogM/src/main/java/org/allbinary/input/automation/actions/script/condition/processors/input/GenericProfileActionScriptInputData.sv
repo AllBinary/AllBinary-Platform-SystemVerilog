@@ -47,7 +47,7 @@ static function longint GenericProfileActionScriptInputData__sset_DELAY(longint 
     return v;
 endfunction
 static function longint GenericProfileActionScriptInputData__clinit();
-    if ((GenericProfileActionScriptInputData__sinit != 0)) begin
+    if (GenericProfileActionScriptInputData__sinit != 0) begin
         return 0;
     end
     GenericProfileActionScriptInputData__sinit = 1;
@@ -62,7 +62,7 @@ static function longint GenericProfileActionScriptInputData__initFields(longint 
 endfunction
 static function longint GenericProfileActionScriptInputData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericProfileActionScriptInputData__initFields(this_));
@@ -73,7 +73,7 @@ static function longint GenericProfileActionScriptInputData__new_0();
     begin
         longint this_ = jnew(jcid_GenericProfileActionScriptInputData, jsize_GenericProfileActionScriptInputData);
         void'(GenericProfileActionScriptInputData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

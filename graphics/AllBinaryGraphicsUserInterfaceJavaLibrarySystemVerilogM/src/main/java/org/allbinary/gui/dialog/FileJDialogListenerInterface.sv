@@ -18,7 +18,7 @@
 // jabstract FileJDialogListenerInterface onFiles_1
 static longint FileJDialogListenerInterface__sinit = 0; // jglobal
 static function longint FileJDialogListenerInterface__clinit();
-    if ((FileJDialogListenerInterface__sinit != 0)) begin
+    if (FileJDialogListenerInterface__sinit != 0) begin
         return 0;
     end
     FileJDialogListenerInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint InputAutomationConfiguration__sset_FILENAME(longint v);
     return v;
 endfunction
 static function longint InputAutomationConfiguration__clinit();
-    if ((InputAutomationConfiguration__sinit != 0)) begin
+    if (InputAutomationConfiguration__sinit != 0) begin
         return 0;
     end
     InputAutomationConfiguration__sinit = 1;
@@ -38,14 +38,14 @@ static function longint InputAutomationConfiguration__clinit();
 endfunction
 static function longint InputAutomationConfiguration__initFields(longint this_);
     void'(InputAutomationConfiguration__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InputAutomationConfiguration__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationConfiguration__initFields(this_));
@@ -56,7 +56,7 @@ static function longint InputAutomationConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_InputAutomationConfiguration, jsize_InputAutomationConfiguration);
         void'(InputAutomationConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -75,7 +75,7 @@ static function longint InputAutomationConfiguration__m_setInstalled_1__pZ(longi
     longint l_installed = p_installed;
     void'(InputAutomationConfiguration__uset_installed(this_, l_installed));
     void'(jm_putF_3__hSOS(InputAutomationConfiguration__uget_logUtil(this_), jr_concat(jr_str("Installed: "), jr_strOfBool(l_installed)), this_, jr_str("setIntalled")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -86,38 +86,38 @@ static function longint InputAutomationConfiguration__m_getInputAutomationModule
 endfunction
 static function longint InputAutomationConfiguration__m_save_0(longint this_);
     longint l_document = DomDocumentHelper__s_create_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_file = File__new_1(InputAutomationConfiguration__uget_FILENAME(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_copy_2__hOO(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
-        if ((jexc != 0)) begin
+        void'(jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_jaxbContext = JAXBContext__s_newInstance_1__hU(jr_str("InputAutomationConfiguration"));
-            if ((jexc != 0)) begin
+            longint l_jaxbContext = JAXBContext__s_newInstance_1__hU__xClass(jr_str("InputAutomationConfiguration"));
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_marshaller = jm_createMarshaller_0(l_jaxbContext);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_setProperty_2__hUZ(l_marshaller, Marshaller__sget_JAXB_FORMATTED_OUTPUT(), 1));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_marshal_2__hOO(l_marshaller, this_, l_document));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(DomDocumentFileHelper__s_save_2__hUO(FileWrapperUtil__s_wrapFile_1__hO(l_file), l_document));
-                if ((jexc != 0)) begin
+                void'(DomDocumentFileHelper__s_save_2__hUO(FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file), l_document));
+                if (jexc != 0) begin
                     return 0;
                 end
                 return 0;

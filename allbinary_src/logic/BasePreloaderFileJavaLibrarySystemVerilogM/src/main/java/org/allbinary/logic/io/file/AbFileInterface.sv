@@ -41,7 +41,7 @@
 // jabstract AbFileInterface toURI_0
 static longint AbFileInterface__sinit = 0; // jglobal
 static function longint AbFileInterface__clinit();
-    if ((AbFileInterface__sinit != 0)) begin
+    if (AbFileInterface__sinit != 0) begin
         return 0;
     end
     AbFileInterface__sinit = 1;

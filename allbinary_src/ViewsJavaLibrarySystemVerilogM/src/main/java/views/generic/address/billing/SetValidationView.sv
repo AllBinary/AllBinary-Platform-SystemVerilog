@@ -17,7 +17,7 @@
 // jclass SetValidationView extends BillingAddressView implements ValidationComponentInterface
 static longint SetValidationView__sinit = 0; // jglobal
 static function longint SetValidationView__clinit();
-    if ((SetValidationView__sinit != 0)) begin
+    if (SetValidationView__sinit != 0) begin
         return 0;
     end
     SetValidationView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SetValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(BillingAddressView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SetValidationView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint SetValidationView__new_1(longint p_transformInfoInterfac
     begin
         longint this_ = jnew(jcid_SetValidationView, jsize_SetValidationView);
         void'(SetValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,7 +59,7 @@ static function longint SetValidationView__m_toValidationInfoDoc_0(longint this_
     return 0;
     return 0;
 endfunction
-static function longint SetValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint SetValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

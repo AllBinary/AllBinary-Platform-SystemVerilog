@@ -18,7 +18,7 @@
 // jfield HighScoresBase commonStrings
 static longint HighScoresBase__sinit = 0; // jglobal
 static function longint HighScoresBase__clinit();
-    if ((HighScoresBase__sinit != 0)) begin
+    if (HighScoresBase__sinit != 0) begin
         return 0;
     end
     HighScoresBase__sinit = 1;
@@ -27,14 +27,14 @@ static function longint HighScoresBase__clinit();
 endfunction
 static function longint HighScoresBase__initFields(longint this_);
     void'(HighScoresBase__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint HighScoresBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScoresBase__initFields(this_));
@@ -45,34 +45,34 @@ static function longint HighScoresBase__new_0();
     begin
         longint this_ = jnew(jcid_HighScoresBase, jsize_HighScoresBase);
         void'(HighScoresBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint HighScoresBase__m_fetchHighScores_2__pOO(longint this_, longint p_gameInfo, longint p_highScoresResultsListener);
+static function longint HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(longint this_, longint p_gameInfo, longint p_highScoresResultsListener);
     longint l_gameInfo = p_gameInfo;
     longint l_highScoresResultsListener = p_highScoresResultsListener;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(longint this_, longint p_gameInfo, longint p_highScoresResultsListener, longint p_preload);
+static function longint HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(longint this_, longint p_gameInfo, longint p_highScoresResultsListener, longint p_preload);
     longint l_gameInfo = p_gameInfo;
     longint l_highScoresResultsListener = p_highScoresResultsListener;
     longint l_preload = p_preload;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint HighScoresBase__m_createHighScoresHelper_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

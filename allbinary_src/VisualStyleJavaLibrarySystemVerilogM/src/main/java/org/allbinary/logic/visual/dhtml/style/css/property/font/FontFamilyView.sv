@@ -17,7 +17,7 @@
 // jclass FontFamilyView extends CssPropertyView
 static longint FontFamilyView__sinit = 0; // jglobal
 static function longint FontFamilyView__clinit();
-    if ((FontFamilyView__sinit != 0)) begin
+    if (FontFamilyView__sinit != 0) begin
         return 0;
     end
     FontFamilyView__sinit = 1;
@@ -29,7 +29,7 @@ static function longint FontFamilyView__initFields(longint this_);
 endfunction
 static function longint FontFamilyView__init_0(longint this_);
     void'(CssPropertyView__init_1(this_, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FontFamilyView__initFields(this_));
@@ -40,7 +40,7 @@ static function longint FontFamilyView__new_0();
     begin
         longint this_ = jnew(jcid_FontFamilyView, jsize_FontFamilyView);
         void'(FontFamilyView__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ endfunction
 static function longint FontFamilyView__init_1(longint this_, longint p_node);
     longint l_node = p_node;
     void'(CssPropertyView__init_1(this_, CssProperty__new_1(l_node)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FontFamilyView__initFields(this_));
@@ -60,7 +60,7 @@ static function longint FontFamilyView__new_1(longint p_node);
     begin
         longint this_ = jnew(jcid_FontFamilyView, jsize_FontFamilyView);
         void'(FontFamilyView__init_1(this_, p_node));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield WorkflowsValidationView logUtil
 static longint WorkflowsValidationView__sinit = 0; // jglobal
 static function longint WorkflowsValidationView__clinit();
-    if ((WorkflowsValidationView__sinit != 0)) begin
+    if (WorkflowsValidationView__sinit != 0) begin
         return 0;
     end
     WorkflowsValidationView__sinit = 1;
@@ -27,7 +27,7 @@ static function longint WorkflowsValidationView__clinit();
 endfunction
 static function longint WorkflowsValidationView__initFields(longint this_);
     void'(WorkflowsValidationView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,7 +35,7 @@ endfunction
 static function longint WorkflowsValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(WorkFlowsView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WorkflowsValidationView__initFields(this_));
@@ -46,7 +46,7 @@ static function longint WorkflowsValidationView__new_1(longint p_transformInfoIn
     begin
         longint this_ = jnew(jcid_WorkflowsValidationView, jsize_WorkflowsValidationView);
         void'(WorkflowsValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -57,18 +57,18 @@ static function longint WorkflowsValidationView__m_isValid_0(longint this_);
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(WorkflowsValidationView__uget_logUtil(this_), jr_str("Failed to validate"), this_, jgetf_IS_VALID(WorkflowsValidationView__uget_commonStrings(this_)), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -76,28 +76,28 @@ endfunction
 static function longint WorkflowsValidationView__m_validationInfo_0(longint this_);
     while (1) begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Please Contact Administrator")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return jm_toString_0(l_stringBuffer);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(WorkflowsValidationView__uget_logUtil(this_), jr_str("Failed to generate validation error info"), this_, jr_str("validationInfo()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return jr_str("Error Getting Validation Info");
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -106,7 +106,7 @@ static function longint WorkflowsValidationView__m_toValidationInfoDoc_0(longint
     return 0;
     return 0;
 endfunction
-static function longint WorkflowsValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint WorkflowsValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

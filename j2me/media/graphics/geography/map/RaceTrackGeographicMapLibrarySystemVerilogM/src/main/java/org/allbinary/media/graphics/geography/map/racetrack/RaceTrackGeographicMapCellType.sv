@@ -18,7 +18,7 @@
 // jfield RaceTrackGeographicMapCellType name travelCost
 static longint RaceTrackGeographicMapCellType__sinit = 0; // jglobal
 static function longint RaceTrackGeographicMapCellType__clinit();
-    if ((RaceTrackGeographicMapCellType__sinit != 0)) begin
+    if (RaceTrackGeographicMapCellType__sinit != 0) begin
         return 0;
     end
     RaceTrackGeographicMapCellType__sinit = 1;
@@ -34,7 +34,7 @@ static function longint RaceTrackGeographicMapCellType__init_4(longint this_, lo
     longint l_travelCost = p_travelCost;
     longint l_reset = p_reset;
     void'(GeographicMapCellType__init_2(this_, l_type, l_reset));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellType__initFields(this_));
@@ -47,7 +47,7 @@ static function longint RaceTrackGeographicMapCellType__new_4(longint p_name, lo
     begin
         longint this_ = jnew(jcid_RaceTrackGeographicMapCellType, jsize_RaceTrackGeographicMapCellType);
         void'(RaceTrackGeographicMapCellType__init_4(this_, p_name, p_type, p_travelCost, p_reset));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

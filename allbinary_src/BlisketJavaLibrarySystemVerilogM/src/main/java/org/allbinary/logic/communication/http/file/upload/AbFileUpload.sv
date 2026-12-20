@@ -17,7 +17,7 @@
 // jclass AbFileUpload extends FileUpload
 static longint AbFileUpload__sinit = 0; // jglobal
 static function longint AbFileUpload__clinit();
-    if ((AbFileUpload__sinit != 0)) begin
+    if (AbFileUpload__sinit != 0) begin
         return 0;
     end
     AbFileUpload__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint AbFileUpload__init_1(longint this_, longint p_fileItemFactory);
     longint l_fileItemFactory = p_fileItemFactory;
     void'(FileUpload__init_1(this_, l_fileItemFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileUpload__initFields(this_));
@@ -41,15 +41,15 @@ static function longint AbFileUpload__new_1(longint p_fileItemFactory);
     begin
         longint this_ = jnew(jcid_AbFileUpload, jsize_AbFileUpload);
         void'(AbFileUpload__init_1(this_, p_fileItemFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AbFileUpload__m_getItemIterator_1__pO(longint this_, longint p_request);
+static function longint AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest(longint this_, longint p_request);
     longint l_request = p_request;
-    return FileUpload__m_getItemIterator_1__hO(this_, ServletRequestContext__new_1(l_request));
+    return FileUpload__m_getItemIterator_1__hO__xServletRequestContext(this_, ServletRequestContext__new_1(l_request));
     return 0;
 endfunction
 

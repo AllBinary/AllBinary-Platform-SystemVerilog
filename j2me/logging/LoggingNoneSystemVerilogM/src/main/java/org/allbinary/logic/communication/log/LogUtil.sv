@@ -27,7 +27,7 @@ static function longint LogUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogUtil__clinit();
-    if ((LogUtil__sinit != 0)) begin
+    if (LogUtil__sinit != 0) begin
         return 0;
     end
     LogUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint LogUtil__s_getInstance_0();
 endfunction
 static function longint LogUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogUtil__initFields(this_));
@@ -56,17 +56,17 @@ static function longint LogUtil__new_0();
     begin
         longint this_ = jnew(jcid_LogUtil, jsize_LogUtil);
         void'(LogUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LogUtil__m_putP_1__pO(longint this_, longint p_log);
+static function longint LogUtil__m_putP_1__pO__xLog(longint this_, longint p_log);
     longint l_log = p_log;
     return 0;
 endfunction
-static function longint LogUtil__m_putF_3__pSOS(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName);
+static function longint LogUtil__m_putF_3__pSOS__xString_Any_String(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName);
     longint l_specialMessage = p_specialMessage;
     longint l_anyType = p_anyType;
     longint l_functionName = p_functionName;
@@ -78,7 +78,7 @@ static function longint LogUtil__m_putFS_3__pSSS(longint this_, longint p_specia
     longint l_functionName = p_functionName;
     return 0;
 endfunction
-static function longint LogUtil__m_put_4__pSOSO(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName, longint p_exception);
+static function longint LogUtil__m_put_4__pSOSO__xString_Any_String_Any(longint this_, longint p_specialMessage, longint p_anyType, longint p_functionName, longint p_exception);
     longint l_specialMessage = p_specialMessage;
     longint l_anyType = p_anyType;
     longint l_functionName = p_functionName;

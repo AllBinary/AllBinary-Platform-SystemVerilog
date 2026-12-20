@@ -17,7 +17,7 @@
 // jclass KeyPressesAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 static longint KeyPressesAIFactory__sinit = 0; // jglobal
 static function longint KeyPressesAIFactory__clinit();
-    if ((KeyPressesAIFactory__sinit != 0)) begin
+    if (KeyPressesAIFactory__sinit != 0) begin
         return 0;
     end
     KeyPressesAIFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint KeyPressesAIFactory__initFields(longint this_);
 endfunction
 static function longint KeyPressesAIFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return KeyPressesAIFactory__initFields(this_);
@@ -39,18 +39,18 @@ static function longint KeyPressesAIFactory__new_0();
     begin
         longint this_ = jnew(jcid_KeyPressesAIFactory, jsize_KeyPressesAIFactory);
         void'(KeyPressesAIFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint KeyPressesAIFactory__m_getInstance_3__pOOO(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
+static function longint KeyPressesAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(longint this_, longint p_hashtable, longint p_ownerLayerInterface, longint p_gameInput);
     longint l_hashtable = p_hashtable;
     longint l_ownerLayerInterface = p_ownerLayerInterface;
     longint l_gameInput = p_gameInput;
     longint l_isSingleKeyProcessing = jm_isSingleKeyProcessing_0(InputFeatureFactory__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(l_isSingleKeyProcessing)) begin

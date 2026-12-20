@@ -18,7 +18,7 @@
 // jfield RTSPlayerGameInputProcessor rtsPlayerGameInput
 static longint RTSPlayerGameInputProcessor__sinit = 0; // jglobal
 static function longint RTSPlayerGameInputProcessor__clinit();
-    if ((RTSPlayerGameInputProcessor__sinit != 0)) begin
+    if (RTSPlayerGameInputProcessor__sinit != 0) begin
         return 0;
     end
     RTSPlayerGameInputProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint RTSPlayerGameInputProcessor__init_1(longint this_, longint p_rtsPlayerGameInput);
     longint l_rtsPlayerGameInput = p_rtsPlayerGameInput;
     void'(GameInputProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSPlayerGameInputProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint RTSPlayerGameInputProcessor__new_1(longint p_rtsPlayerGa
     begin
         longint this_ = jnew(jcid_RTSPlayerGameInputProcessor, jsize_RTSPlayerGameInputProcessor);
         void'(RTSPlayerGameInputProcessor__init_1(this_, p_rtsPlayerGameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

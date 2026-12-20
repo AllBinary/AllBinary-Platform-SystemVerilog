@@ -17,7 +17,7 @@
 // jclass FallingPickupLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 static longint FallingPickupLayerFactory__sinit = 0; // jglobal
 static function longint FallingPickupLayerFactory__clinit();
-    if ((FallingPickupLayerFactory__sinit != 0)) begin
+    if (FallingPickupLayerFactory__sinit != 0) begin
         return 0;
     end
     FallingPickupLayerFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint FallingPickupLayerFactory__initFields(longint this_);
 endfunction
 static function longint FallingPickupLayerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FallingPickupLayerFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint FallingPickupLayerFactory__new_0();
     begin
         longint this_ = jnew(jcid_FallingPickupLayerFactory, jsize_FallingPickupLayerFactory);
         void'(FallingPickupLayerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

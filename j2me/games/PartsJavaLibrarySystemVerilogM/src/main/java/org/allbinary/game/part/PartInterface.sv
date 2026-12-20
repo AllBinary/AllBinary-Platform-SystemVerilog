@@ -17,7 +17,7 @@
 // jinterface PartInterface extends PaintableInterface AnimationInterfaceCompositeInterface
 static longint PartInterface__sinit = 0; // jglobal
 static function longint PartInterface__clinit();
-    if ((PartInterface__sinit != 0)) begin
+    if (PartInterface__sinit != 0) begin
         return 0;
     end
     PartInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint DragVelocityBehavior__sset_instance(longint v);
     return v;
 endfunction
 static function longint DragVelocityBehavior__clinit();
-    if ((DragVelocityBehavior__sinit != 0)) begin
+    if (DragVelocityBehavior__sinit != 0) begin
         return 0;
     end
     DragVelocityBehavior__sinit = 1;
@@ -40,7 +40,7 @@ static function longint DragVelocityBehavior__initFields(longint this_);
 endfunction
 static function longint DragVelocityBehavior__init_0(longint this_);
     void'(VelocityBehaviorBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DragVelocityBehavior__initFields(this_);
@@ -50,81 +50,81 @@ static function longint DragVelocityBehavior__new_0();
     begin
         longint this_ = jnew(jcid_DragVelocityBehavior, jsize_DragVelocityBehavior);
         void'(DragVelocityBehavior__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint DragVelocityBehavior__m_reduce_3__pOII(longint this_, longint p_velocityProperties, longint p_nominator, longint p_denominator);
+static function longint DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(longint this_, longint p_velocityProperties, longint p_nominator, longint p_denominator);
     longint l_velocityProperties = p_velocityProperties;
     longint l_nominator = p_nominator;
     longint l_denominator = p_denominator;
-    if (jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0)))) begin
+    if (jt(jb(jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0))) begin
         longint l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_multiplyint_1__hI(l_basicDecimal, l_nominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_divideint_1__hI(l_basicDecimal, l_denominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if (jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0)))) begin
+    if (jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0))) begin
         longint l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_multiplyint_1__hI(l_basicDecimal, l_nominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_divideint_1__hI(l_basicDecimal, l_denominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint DragVelocityBehavior__m_reduceX_3__pOII(longint this_, longint p_velocityProperties, longint p_nominator, longint p_denominator);
+static function longint DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(longint this_, longint p_velocityProperties, longint p_nominator, longint p_denominator);
     longint l_velocityProperties = p_velocityProperties;
     longint l_nominator = p_nominator;
     longint l_denominator = p_denominator;
     longint l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((jm_getUnscaled_0(l_basicDecimal) != 0)))) begin
+    if (jt(jb(jm_getUnscaled_0(l_basicDecimal) != 0))) begin
         void'(jm_multiplyint_1__hI(l_basicDecimal, l_nominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_divideint_1__hI(l_basicDecimal, l_denominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint DragVelocityBehavior__m_reduceY_3__pOII(longint this_, longint p_velocityProperties, longint p_nominator, longint p_denominator);
+static function longint DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(longint this_, longint p_velocityProperties, longint p_nominator, longint p_denominator);
     longint l_velocityProperties = p_velocityProperties;
     longint l_nominator = p_nominator;
     longint l_denominator = p_denominator;
-    if (jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0)))) begin
+    if (jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0))) begin
         longint l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_multiplyint_1__hI(l_basicDecimal, l_nominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_divideint_1__hI(l_basicDecimal, l_denominator));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

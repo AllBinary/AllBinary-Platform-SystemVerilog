@@ -41,7 +41,7 @@
 // jabstract WeblisketSessionInterface setUserName_1
 static longint WeblisketSessionInterface__sinit = 0; // jglobal
 static function longint WeblisketSessionInterface__clinit();
-    if ((WeblisketSessionInterface__sinit != 0)) begin
+    if (WeblisketSessionInterface__sinit != 0) begin
         return 0;
     end
     WeblisketSessionInterface__sinit = 1;

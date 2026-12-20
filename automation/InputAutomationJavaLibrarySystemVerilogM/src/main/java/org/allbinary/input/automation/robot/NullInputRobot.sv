@@ -38,7 +38,7 @@ static function longint NullInputRobot__sset_NAME(longint v);
     return v;
 endfunction
 static function longint NullInputRobot__clinit();
-    if ((NullInputRobot__sinit != 0)) begin
+    if (NullInputRobot__sinit != 0) begin
         return 0;
     end
     NullInputRobot__sinit = 1;
@@ -49,14 +49,14 @@ static function longint NullInputRobot__clinit();
 endfunction
 static function longint NullInputRobot__initFields(longint this_);
     void'(NullInputRobot__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullInputRobot__init_0(longint this_);
     void'(AbstractInputRobot__init_1(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullInputRobot__initFields(this_));
@@ -67,7 +67,7 @@ static function longint NullInputRobot__new_0();
     begin
         longint this_ = jnew(jcid_NullInputRobot, jsize_NullInputRobot);
         void'(NullInputRobot__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -85,61 +85,61 @@ static function longint NullInputRobot__m_getMousePoint_0(longint this_);
     return PointFactory__s_getInstance_2__hII(0, 0);
     return 0;
 endfunction
-static function longint NullInputRobot__m_keyPress_1__pO(longint this_, longint p_keycode);
+static function longint NullInputRobot__m_keyPress_1__pO__xInteger(longint this_, longint p_keycode);
     longint l_keycode = p_keycode;
     void'(jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this_), jr_concat(jr_str("KeyCode: "), jr_strOf(l_keycode)), this_, jr_str("keyPress")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_keyRelease_1__pO(longint this_, longint p_keycode);
+static function longint NullInputRobot__m_keyRelease_1__pO__xInteger(longint this_, longint p_keycode);
     longint l_keycode = p_keycode;
     void'(jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this_), jr_concat(jr_str("KeyCode: "), jr_strOf(l_keycode)), this_, jr_str("keyRelease")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_mouseMove_2__pOO(longint this_, longint p_x, longint p_y);
+static function longint NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer(longint this_, longint p_x, longint p_y);
     longint l_x = p_x;
     longint l_y = p_y;
     void'(jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this_), jr_concat(jr_concat(jr_concat(jr_str("X: "), jr_strOf(l_x)), jr_str(" Y: ")), jr_strOf(l_y)), this_, jr_str("mouseMove")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_mousePress_1__pO(longint this_, longint p_buttons);
+static function longint NullInputRobot__m_mousePress_1__pO__xInteger(longint this_, longint p_buttons);
     longint l_buttons = p_buttons;
     void'(jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this_), jr_concat(jr_str("Buttons: "), jr_strOf(l_buttons)), this_, jr_str("mousePress")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_mouseRelease_1__pO(longint this_, longint p_buttons);
+static function longint NullInputRobot__m_mouseRelease_1__pO__xInteger(longint this_, longint p_buttons);
     longint l_buttons = p_buttons;
     void'(jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this_), jr_concat(jr_str("Buttons: "), jr_strOf(l_buttons)), this_, jr_str("mouseRelease")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_createScreenCapture_1__pO(longint this_, longint p_screenRect);
+static function longint NullInputRobot__m_createScreenCapture_1__pO__xRectangle(longint this_, longint p_screenRect);
     longint l_screenRect = p_screenRect;
     return 0;
     return 0;
 endfunction
-static function longint NullInputRobot__m_delay_1__pO(longint this_, longint p_ms);
+static function longint NullInputRobot__m_delay_1__pO__xInteger(longint this_, longint p_ms);
     longint l_ms = p_ms;
     return 0;
 endfunction
 static function longint NullInputRobot__m_getAutoDelay_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
-static function longint NullInputRobot__m_getPixelColor_2__pOO(longint this_, longint p_x, longint p_y);
+static function longint NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer(longint this_, longint p_x, longint p_y);
     longint l_x = p_x;
     longint l_y = p_y;
     return 0;
@@ -149,11 +149,11 @@ static function longint NullInputRobot__m_isAutoWaitForIdle_0(longint this_);
     return 0;
     return 0;
 endfunction
-static function longint NullInputRobot__m_mouseWheel_1__pO(longint this_, longint p_wheelAmt);
+static function longint NullInputRobot__m_mouseWheel_1__pO__xInteger(longint this_, longint p_wheelAmt);
     longint l_wheelAmt = p_wheelAmt;
     return 0;
 endfunction
-static function longint NullInputRobot__m_setAutoDelay_1__pO(longint this_, longint p_ms);
+static function longint NullInputRobot__m_setAutoDelay_1__pO__xInteger(longint this_, longint p_ms);
     longint l_ms = p_ms;
     return 0;
 endfunction
@@ -168,28 +168,28 @@ endfunction
 static function longint NullInputRobot__m_waitForIdle_0(longint this_);
     return 0;
 endfunction
-static function longint NullInputRobot__m_mouseMove_1__pO(longint this_, longint p_point);
+static function longint NullInputRobot__m_mouseMove_1__pO__xPoint(longint this_, longint p_point);
     longint l_point = p_point;
-    void'(AbstractInputRobot__m_mouseMove_1__hO(this_, l_point));
-    if ((jexc != 0)) begin
+    void'(AbstractInputRobot__m_mouseMove_1__hO__xPoint(this_, l_point));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_mouseMoveToTarget_1__pO(longint this_, longint p_rectangle);
+static function longint NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(longint this_, longint p_rectangle);
     longint l_rectangle = p_rectangle;
-    void'(AbstractInputRobot__m_mouseMoveToTarget_1__hO(this_, l_rectangle));
-    if ((jexc != 0)) begin
+    void'(AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle(this_, l_rectangle));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint NullInputRobot__m_mouseMoveToTarget_3__pOOO(longint this_, longint p_rectangle, longint p_x, longint p_y);
+static function longint NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(longint this_, longint p_rectangle, longint p_x, longint p_y);
     longint l_rectangle = p_rectangle;
     longint l_x = p_x;
     longint l_y = p_y;
-    void'(AbstractInputRobot__m_mouseMoveToTarget_3__hOOO(this_, l_rectangle, l_x, l_y));
-    if ((jexc != 0)) begin
+    void'(AbstractInputRobot__m_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer(this_, l_rectangle, l_x, l_y));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

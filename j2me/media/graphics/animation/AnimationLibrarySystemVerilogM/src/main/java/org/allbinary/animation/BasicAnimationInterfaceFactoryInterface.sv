@@ -17,7 +17,7 @@
 // jinterface BasicAnimationInterfaceFactoryInterface
 static longint BasicAnimationInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint BasicAnimationInterfaceFactoryInterface__clinit();
-    if ((BasicAnimationInterfaceFactoryInterface__sinit != 0)) begin
+    if (BasicAnimationInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     BasicAnimationInterfaceFactoryInterface__sinit = 1;

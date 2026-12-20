@@ -27,7 +27,7 @@ static function longint PostGameCommandFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PostGameCommandFactory__clinit();
-    if ((PostGameCommandFactory__sinit != 0)) begin
+    if (PostGameCommandFactory__sinit != 0) begin
         return 0;
     end
     PostGameCommandFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PostGameCommandFactory__initFields(longint this_);
 endfunction
 static function longint PostGameCommandFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PostGameCommandFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PostGameCommandFactory__new_0();
     begin
         longint this_ = jnew(jcid_PostGameCommandFactory, jsize_PostGameCommandFactory);
         void'(PostGameCommandFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,12 +59,12 @@ endfunction
 static function longint PostGameCommandFactory__s_getInstance_0();
     void'(PostGameCommandFactory__clinit());
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint PostGameCommandFactory__m_addCommands_1__pO(longint this_, longint p_canvas);
+static function longint PostGameCommandFactory__m_addCommands_1__pO__xCanvas(longint this_, longint p_canvas);
     longint l_canvas = p_canvas;
     return 0;
 endfunction

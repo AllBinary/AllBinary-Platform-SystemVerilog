@@ -20,7 +20,7 @@
 // jabstract HitPointGameObjectInterface isDamaged_0
 static longint HitPointGameObjectInterface__sinit = 0; // jglobal
 static function longint HitPointGameObjectInterface__clinit();
-    if ((HitPointGameObjectInterface__sinit != 0)) begin
+    if (HitPointGameObjectInterface__sinit != 0) begin
         return 0;
     end
     HitPointGameObjectInterface__sinit = 1;

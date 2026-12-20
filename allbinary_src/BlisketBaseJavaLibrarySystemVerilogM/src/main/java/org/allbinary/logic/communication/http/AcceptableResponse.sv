@@ -18,7 +18,7 @@
 // jfield AcceptableResponse logUtil commonStrings
 static longint AcceptableResponse__sinit = 0; // jglobal
 static function longint AcceptableResponse__clinit();
-    if ((AcceptableResponse__sinit != 0)) begin
+    if (AcceptableResponse__sinit != 0) begin
         return 0;
     end
     AcceptableResponse__sinit = 1;
@@ -27,11 +27,11 @@ static function longint AcceptableResponse__clinit();
 endfunction
 static function longint AcceptableResponse__initFields(longint this_);
     void'(AcceptableResponse__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AcceptableResponse__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -41,25 +41,25 @@ static function longint AcceptableResponse__init_3(longint this_, longint p_cand
     longint l_tagName = p_tagName;
     longint l_index = p_index;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AcceptableResponse__initFields(this_));
     void'(jm_putF_3__hSOS(AcceptableResponse__uget_logUtil(this_), l_tagName, this_, jgetf_CONSTRUCTOR(AcceptableResponse__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_acceptableResponseUtil = AcceptableResponseUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_addAt_2__hIS(jgetf_candidateVector(l_acceptableResponseUtil), l_index, l_candidate));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_addAt_2__hIS(jgetf_tagNameVector(l_acceptableResponseUtil), l_index, l_tagName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -70,7 +70,7 @@ static function longint AcceptableResponse__new_3(longint p_candidate, longint p
     begin
         longint this_ = jnew(jcid_AcceptableResponse, jsize_AcceptableResponse);
         void'(AcceptableResponse__init_3(this_, p_candidate, p_tagName, p_index));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

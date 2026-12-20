@@ -17,7 +17,7 @@
 // jinterface ProfileActionScriptProcessorInterface extends CustomTreeNodeInterface DomNodeInterface MutableTreeNode ProfileActionScriptItemInterface
 static longint ProfileActionScriptProcessorInterface__sinit = 0; // jglobal
 static function longint ProfileActionScriptProcessorInterface__clinit();
-    if ((ProfileActionScriptProcessorInterface__sinit != 0)) begin
+    if (ProfileActionScriptProcessorInterface__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptProcessorInterface__sinit = 1;

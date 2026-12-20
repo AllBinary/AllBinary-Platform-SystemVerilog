@@ -13,7 +13,7 @@ static function longint ABStringComponent__sset_NULL_STRING_COMPONENT(longint v)
     return v;
 endfunction
 static function longint ABStringComponent__clinit();
-    if ((ABStringComponent__sinit != 0)) begin
+    if (ABStringComponent__sinit != 0) begin
         return 0;
     end
     ABStringComponent__sinit = 1;
@@ -32,7 +32,7 @@ static function longint ABStringComponent__init_2(longint this_, longint p_backg
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ABStringComponent__initFields(this_));
@@ -43,7 +43,7 @@ static function longint ABStringComponent__new_2(longint p_backgroundBasicColor,
     begin
         longint this_ = jnew(jcid_ABStringComponent, jsize_ABStringComponent);
         void'(ABStringComponent__init_2(this_, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ static function longint ABStringComponent__m_getForegroundBasicColor_0(longint t
     return jgetf_WHITE(BasicColorFactory__s_getInstance_0());
     return 0;
 endfunction
-static function longint ABStringComponent__m_setForegroundBasicColor_1__pO(longint this_, longint p_foregroundBasicColor);
+static function longint ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(longint this_, longint p_foregroundBasicColor);
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     return 0;
 endfunction

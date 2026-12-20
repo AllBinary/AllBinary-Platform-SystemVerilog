@@ -17,7 +17,7 @@
 // jclass SelectedRTSLayersPlayerDowngradeGameInputProcessor extends SelectedRTSLayersPlayerGameInputProcessor
 static longint SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit = 0; // jglobal
 static function longint SelectedRTSLayersPlayerDowngradeGameInputProcessor__clinit();
-    if ((SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit != 0)) begin
+    if (SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SelectedRTSLayersPlayerDowngradeGameInputProcessor__init_1(longint this_, longint p_selectedRTSLayersPlayerGameInput);
     longint l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput;
     void'(SelectedRTSLayersPlayerGameInputProcessor__init_1(this_, l_selectedRTSLayersPlayerGameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SelectedRTSLayersPlayerDowngradeGameInputProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint SelectedRTSLayersPlayerDowngradeGameInputProcessor__new_
     begin
         longint this_ = jnew(jcid_SelectedRTSLayersPlayerDowngradeGameInputProcessor, jsize_SelectedRTSLayersPlayerDowngradeGameInputProcessor);
         void'(SelectedRTSLayersPlayerDowngradeGameInputProcessor__init_1(this_, p_selectedRTSLayersPlayerGameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     void'(jm_downgrade_0(SelectedRTSLayersPlayerDowngradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

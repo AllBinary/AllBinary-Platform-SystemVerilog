@@ -18,7 +18,7 @@
 // jabstract HealthInterfaceCompositeInterface getHealthInterface_0
 static longint HealthInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint HealthInterfaceCompositeInterface__clinit();
-    if ((HealthInterfaceCompositeInterface__sinit != 0)) begin
+    if (HealthInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     HealthInterfaceCompositeInterface__sinit = 1;

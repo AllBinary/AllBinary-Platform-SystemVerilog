@@ -27,7 +27,7 @@ static function longint PostGameCommandFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PostGameCommandFactory__clinit();
-    if ((PostGameCommandFactory__sinit != 0)) begin
+    if (PostGameCommandFactory__sinit != 0) begin
         return 0;
     end
     PostGameCommandFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PostGameCommandFactory__initFields(longint this_);
 endfunction
 static function longint PostGameCommandFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PostGameCommandFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PostGameCommandFactory__new_0();
     begin
         longint this_ = jnew(jcid_PostGameCommandFactory, jsize_PostGameCommandFactory);
         void'(PostGameCommandFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,25 +61,25 @@ static function longint PostGameCommandFactory__s_getInstance_0();
     return PostGameCommandFactory__sget_instance();
     return 0;
 endfunction
-static function longint PostGameCommandFactory__m_addCommands_1__pO(longint this_, longint p_canvas);
+static function longint PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas(longint this_, longint p_canvas);
     longint l_canvas = p_canvas;
     longint l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jnot(jm_isOverScan_0(l_operatingSystemInterface)))) begin
             void'(jm_addCommand_1__hU(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
-        void'(jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas));
-        if ((jexc != 0)) begin
+        void'(jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

@@ -28,7 +28,7 @@ static function longint DemoGameMidletStateFactory__sset_STATE(longint v);
     return v;
 endfunction
 static function longint DemoGameMidletStateFactory__clinit();
-    if ((DemoGameMidletStateFactory__sinit != 0)) begin
+    if (DemoGameMidletStateFactory__sinit != 0) begin
         return 0;
     end
     DemoGameMidletStateFactory__sinit = 1;
@@ -38,26 +38,26 @@ static function longint DemoGameMidletStateFactory__clinit();
 endfunction
 static function longint DemoGameMidletStateFactory__initFields(longint this_);
     void'(DemoGameMidletStateFactory__uset_NONE(this_, DemoGameMidletState__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DemoGameMidletStateFactory__uset_START_DEMO(this_, DemoGameMidletState__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DemoGameMidletStateFactory__uset_START_GAME(this_, DemoGameMidletState__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DemoGameMidletStateFactory__uset_START_INPUT_MAPPING(this_, DemoGameMidletState__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint DemoGameMidletStateFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DemoGameMidletStateFactory__initFields(this_));
@@ -68,7 +68,7 @@ static function longint DemoGameMidletStateFactory__new_0();
     begin
         longint this_ = jnew(jcid_DemoGameMidletStateFactory, jsize_DemoGameMidletStateFactory);
         void'(DemoGameMidletStateFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

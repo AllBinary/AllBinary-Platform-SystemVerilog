@@ -19,7 +19,7 @@
 // jabstract AnimationInterface paintThreedXYZ_4
 static longint AnimationInterface__sinit = 0; // jglobal
 static function longint AnimationInterface__clinit();
-    if ((AnimationInterface__sinit != 0)) begin
+    if (AnimationInterface__sinit != 0) begin
         return 0;
     end
     AnimationInterface__sinit = 1;

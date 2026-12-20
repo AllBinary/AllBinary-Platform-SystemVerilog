@@ -17,7 +17,7 @@
 // jclass GenericInputAutomationAction extends Object implements InputAutomationActionInterface
 static longint GenericInputAutomationAction__sinit = 0; // jglobal
 static function longint GenericInputAutomationAction__clinit();
-    if ((GenericInputAutomationAction__sinit != 0)) begin
+    if (GenericInputAutomationAction__sinit != 0) begin
         return 0;
     end
     GenericInputAutomationAction__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GenericInputAutomationAction__initFields(longint this_);
 endfunction
 static function longint GenericInputAutomationAction__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericInputAutomationAction__initFields(this_));
@@ -40,7 +40,7 @@ static function longint GenericInputAutomationAction__new_0();
     begin
         longint this_ = jnew(jcid_GenericInputAutomationAction, jsize_GenericInputAutomationAction);
         void'(GenericInputAutomationAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

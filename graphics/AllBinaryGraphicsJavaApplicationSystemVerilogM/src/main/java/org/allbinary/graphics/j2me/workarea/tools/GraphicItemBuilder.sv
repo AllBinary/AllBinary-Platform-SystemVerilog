@@ -17,7 +17,7 @@
 // jclass GraphicItemBuilder extends Object
 static longint GraphicItemBuilder__sinit = 0; // jglobal
 static function longint GraphicItemBuilder__clinit();
-    if ((GraphicItemBuilder__sinit != 0)) begin
+    if (GraphicItemBuilder__sinit != 0) begin
         return 0;
     end
     GraphicItemBuilder__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GraphicItemBuilder__initFields(longint this_);
 endfunction
 static function longint GraphicItemBuilder__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicItemBuilder__initFields(this_));
@@ -40,7 +40,7 @@ static function longint GraphicItemBuilder__new_0();
     begin
         longint this_ = jnew(jcid_GraphicItemBuilder, jsize_GraphicItemBuilder);
         void'(GraphicItemBuilder__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,14 +51,14 @@ static function longint GraphicItemBuilder__s_getInstance_1__pO(longint p_node);
     begin
         longint l_node = p_node;
         longint l_graphicItemName = jm_getNodeName_0(l_node);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0)))) begin
+        if (jt(jb(jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0))) begin
             return LinesGraphicItem__new_1(l_node);
         end else begin
             void'(jthrow(Exception__new_1(jr_concat(jr_str("Graphic Item Does Not Exist: "), l_graphicItemName))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

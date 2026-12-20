@@ -17,7 +17,7 @@
 // jinterface TagHelperInterface
 static longint TagHelperInterface__sinit = 0; // jglobal
 static function longint TagHelperInterface__clinit();
-    if ((TagHelperInterface__sinit != 0)) begin
+    if (TagHelperInterface__sinit != 0) begin
         return 0;
     end
     TagHelperInterface__sinit = 1;

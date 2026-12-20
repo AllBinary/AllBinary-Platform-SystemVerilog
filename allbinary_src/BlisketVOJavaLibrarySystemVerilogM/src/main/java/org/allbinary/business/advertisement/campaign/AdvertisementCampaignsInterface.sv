@@ -21,7 +21,7 @@
 // jabstract AdvertisementCampaignsInterface isEnabled_0
 static longint AdvertisementCampaignsInterface__sinit = 0; // jglobal
 static function longint AdvertisementCampaignsInterface__clinit();
-    if ((AdvertisementCampaignsInterface__sinit != 0)) begin
+    if (AdvertisementCampaignsInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementCampaignsInterface__sinit = 1;

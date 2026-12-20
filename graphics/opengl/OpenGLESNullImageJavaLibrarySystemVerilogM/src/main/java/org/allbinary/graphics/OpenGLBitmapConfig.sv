@@ -18,7 +18,7 @@
 // jfield OpenGLBitmapConfig bitmapConfig
 static longint OpenGLBitmapConfig__sinit = 0; // jglobal
 static function longint OpenGLBitmapConfig__clinit();
-    if ((OpenGLBitmapConfig__sinit != 0)) begin
+    if (OpenGLBitmapConfig__sinit != 0) begin
         return 0;
     end
     OpenGLBitmapConfig__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint OpenGLBitmapConfig__init_1(longint this_, longint p_bitmapConfig);
     longint l_bitmapConfig = p_bitmapConfig;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLBitmapConfig__initFields(this_));
@@ -43,7 +43,7 @@ static function longint OpenGLBitmapConfig__new_1(longint p_bitmapConfig);
     begin
         longint this_ = jnew(jcid_OpenGLBitmapConfig, jsize_OpenGLBitmapConfig);
         void'(OpenGLBitmapConfig__init_1(this_, p_bitmapConfig));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

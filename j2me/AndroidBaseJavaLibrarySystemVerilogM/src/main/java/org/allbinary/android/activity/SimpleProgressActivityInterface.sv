@@ -21,7 +21,7 @@
 // jabstract SimpleProgressActivityInterface onShowProgress_2
 static longint SimpleProgressActivityInterface__sinit = 0; // jglobal
 static function longint SimpleProgressActivityInterface__clinit();
-    if ((SimpleProgressActivityInterface__sinit != 0)) begin
+    if (SimpleProgressActivityInterface__sinit != 0) begin
         return 0;
     end
     SimpleProgressActivityInterface__sinit = 1;

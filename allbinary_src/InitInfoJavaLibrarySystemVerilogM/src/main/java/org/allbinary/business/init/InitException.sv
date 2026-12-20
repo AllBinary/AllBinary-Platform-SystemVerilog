@@ -17,7 +17,7 @@
 // jclass InitException extends Exception
 static longint InitException__sinit = 0; // jglobal
 static function longint InitException__clinit();
-    if ((InitException__sinit != 0)) begin
+    if (InitException__sinit != 0) begin
         return 0;
     end
     InitException__sinit = 1;
@@ -29,7 +29,7 @@ static function longint InitException__initFields(longint this_);
 endfunction
 static function longint InitException__init_0(longint this_);
     void'(Exception__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InitException__initFields(this_));
@@ -40,7 +40,7 @@ static function longint InitException__new_0();
     begin
         longint this_ = jnew(jcid_InitException, jsize_InitException);
         void'(InitException__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ endfunction
 static function longint InitException__init_1(longint this_, longint p_msg);
     longint l_msg = p_msg;
     void'(Exception__init_1(this_, l_msg));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InitException__initFields(this_));
@@ -60,7 +60,7 @@ static function longint InitException__new_1(longint p_msg);
     begin
         longint this_ = jnew(jcid_InitException, jsize_InitException);
         void'(InitException__init_1(this_, p_msg));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint OnDemandResources__sset_NULL_ON_DEMAND_RESOURCES(longint
     return v;
 endfunction
 static function longint OnDemandResources__clinit();
-    if ((OnDemandResources__sinit != 0)) begin
+    if (OnDemandResources__sinit != 0) begin
         return 0;
     end
     OnDemandResources__sinit = 1;
@@ -38,14 +38,14 @@ static function longint OnDemandResources__clinit();
 endfunction
 static function longint OnDemandResources__initFields(longint this_);
     void'(OnDemandResources__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OnDemandResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OnDemandResources__initFields(this_));
@@ -56,7 +56,7 @@ static function longint OnDemandResources__new_0();
     begin
         longint this_ = jnew(jcid_OnDemandResources, jsize_OnDemandResources);
         void'(OnDemandResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -68,7 +68,7 @@ endfunction
 static function longint OnDemandResources__m_init_0(longint this_);
     return 0;
 endfunction
-static function longint OnDemandResources__m_initAt_5__pOOISI(longint this_, longint p_imageCache, longint p_resourceAnimationInterfaceFactoryInterfaceFactory, longint p_portion, longint p_loadingString, longint p_index);
+static function longint OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(longint this_, longint p_imageCache, longint p_resourceAnimationInterfaceFactoryInterfaceFactory, longint p_portion, longint p_loadingString, longint p_index);
     longint l_imageCache = p_imageCache;
     longint l_resourceAnimationInterfaceFactoryInterfaceFactory = p_resourceAnimationInterfaceFactoryInterfaceFactory;
     longint l_portion = p_portion;

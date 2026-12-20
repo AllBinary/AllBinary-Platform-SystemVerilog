@@ -28,7 +28,7 @@ static function longint TimeData__sset_instance(longint v);
     return v;
 endfunction
 static function longint TimeData__clinit();
-    if ((TimeData__sinit != 0)) begin
+    if (TimeData__sinit != 0) begin
         return 0;
     end
     TimeData__sinit = 1;
@@ -38,15 +38,15 @@ static function longint TimeData__clinit();
 endfunction
 static function longint TimeData__initFields(longint this_);
     void'(TimeData__uset_NAME(this_, jr_str("TIME_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TimeData__uset_START(this_, jr_str("TIME_START")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TimeData__uset_END(this_, jr_str("TIME_END")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint TimeData__s_getInstance_0();
 endfunction
 static function longint TimeData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TimeData__initFields(this_));
@@ -69,7 +69,7 @@ static function longint TimeData__new_0();
     begin
         longint this_ = jnew(jcid_TimeData, jsize_TimeData);
         void'(TimeData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

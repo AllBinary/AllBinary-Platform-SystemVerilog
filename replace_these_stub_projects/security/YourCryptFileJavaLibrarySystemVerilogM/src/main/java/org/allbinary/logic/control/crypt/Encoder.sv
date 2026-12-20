@@ -3,7 +3,7 @@
 // jclass Encoder extends Object
 static longint Encoder__sinit = 0; // jglobal
 static function longint Encoder__clinit();
-    if ((Encoder__sinit != 0)) begin
+    if (Encoder__sinit != 0) begin
         return 0;
     end
     Encoder__sinit = 1;
@@ -15,7 +15,7 @@ static function longint Encoder__initFields(longint this_);
 endfunction
 static function longint Encoder__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Encoder__initFields(this_));
@@ -26,7 +26,7 @@ static function longint Encoder__new_0();
     begin
         longint this_ = jnew(jcid_Encoder, jsize_Encoder);
         void'(Encoder__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

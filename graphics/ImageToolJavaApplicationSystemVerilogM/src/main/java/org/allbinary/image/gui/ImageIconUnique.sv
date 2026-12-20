@@ -18,7 +18,7 @@
 // jfield ImageIconUnique id
 static longint ImageIconUnique__sinit = 0; // jglobal
 static function longint ImageIconUnique__clinit();
-    if ((ImageIconUnique__sinit != 0)) begin
+    if (ImageIconUnique__sinit != 0) begin
         return 0;
     end
     ImageIconUnique__sinit = 1;
@@ -32,12 +32,12 @@ static function longint ImageIconUnique__init_2(longint this_, longint p_buffere
     longint l_bufferedImage = p_bufferedImage;
     longint l_index = p_index;
     void'(ImageIcon__init_1(this_, l_bufferedImage));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageIconUnique__initFields(this_));
     void'(jm_setId_1__hI(this_, l_index));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,7 +47,7 @@ static function longint ImageIconUnique__new_2(longint p_bufferedImage, longint 
     begin
         longint this_ = jnew(jcid_ImageIconUnique, jsize_ImageIconUnique);
         void'(ImageIconUnique__init_2(this_, p_bufferedImage, p_index));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

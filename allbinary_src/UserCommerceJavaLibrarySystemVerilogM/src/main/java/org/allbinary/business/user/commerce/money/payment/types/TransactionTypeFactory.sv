@@ -28,7 +28,7 @@ static function longint TransactionTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TransactionTypeFactory__clinit();
-    if ((TransactionTypeFactory__sinit != 0)) begin
+    if (TransactionTypeFactory__sinit != 0) begin
         return 0;
     end
     TransactionTypeFactory__sinit = 1;
@@ -38,34 +38,34 @@ static function longint TransactionTypeFactory__clinit();
 endfunction
 static function longint TransactionTypeFactory__initFields(longint this_);
     void'(TransactionTypeFactory__uset_SALE(this_, TransactionType__new_1(jr_str("Sale"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransactionTypeFactory__uset_CREDIT(this_, TransactionType__new_1(jr_str("Credit"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransactionTypeFactory__uset_AUTHORIZATION(this_, TransactionType__new_1(jr_str("Authorization"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransactionTypeFactory__uset_DELAYEDCAPTURE(this_, TransactionType__new_1(jr_str("Delayed Capture"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransactionTypeFactory__uset_VOID(this_, TransactionType__new_1(jr_str("Void"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransactionTypeFactory__uset_INQUIRY(this_, TransactionType__new_1(jr_str("Inquiry"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TransactionTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TransactionTypeFactory__initFields(this_);
@@ -75,7 +75,7 @@ static function longint TransactionTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_TransactionTypeFactory, jsize_TransactionTypeFactory);
         void'(TransactionTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

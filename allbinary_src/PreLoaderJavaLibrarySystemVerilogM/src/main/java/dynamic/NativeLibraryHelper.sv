@@ -18,7 +18,7 @@
 // jfield NativeLibraryHelper library
 static longint NativeLibraryHelper__sinit = 0; // jglobal
 static function longint NativeLibraryHelper__clinit();
-    if ((NativeLibraryHelper__sinit != 0)) begin
+    if (NativeLibraryHelper__sinit != 0) begin
         return 0;
     end
     NativeLibraryHelper__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint NativeLibraryHelper__init_1(longint this_, longint p_library);
     longint l_library = p_library;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NativeLibraryHelper__initFields(this_));
@@ -43,7 +43,7 @@ static function longint NativeLibraryHelper__new_1(longint p_library);
     begin
         longint this_ = jnew(jcid_NativeLibraryHelper, jsize_NativeLibraryHelper);
         void'(NativeLibraryHelper__init_1(this_, p_library));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint NativeLibraryHelper__new_1(longint p_library);
 endfunction
 static function longint NativeLibraryHelper__m_load_0(longint this_);
     void'(System__s_loadLibrary_1__hS(NativeLibraryHelper__uget_library(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -14,7 +14,7 @@ static function longint CacheTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint CacheTypeFactory__clinit();
-    if ((CacheTypeFactory__sinit != 0)) begin
+    if (CacheTypeFactory__sinit != 0) begin
         return 0;
     end
     CacheTypeFactory__sinit = 1;
@@ -24,26 +24,26 @@ static function longint CacheTypeFactory__clinit();
 endfunction
 static function longint CacheTypeFactory__initFields(longint this_);
     void'(CacheTypeFactory__uset_NO_CACHE(this_, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CacheTypeFactory__uset_CACHE(this_, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CacheTypeFactory__uset_SET(this_, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Set"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CacheTypeFactory__uset_CACHE_VECTOR(this_, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CacheTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CacheTypeFactory__initFields(this_);
@@ -53,7 +53,7 @@ static function longint CacheTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_CacheTypeFactory, jsize_CacheTypeFactory);
         void'(CacheTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

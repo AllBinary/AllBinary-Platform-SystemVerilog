@@ -18,7 +18,7 @@
 // jabstract TrackingEventListenerInterface onMovement_1
 static longint TrackingEventListenerInterface__sinit = 0; // jglobal
 static function longint TrackingEventListenerInterface__clinit();
-    if ((TrackingEventListenerInterface__sinit != 0)) begin
+    if (TrackingEventListenerInterface__sinit != 0) begin
         return 0;
     end
     TrackingEventListenerInterface__sinit = 1;

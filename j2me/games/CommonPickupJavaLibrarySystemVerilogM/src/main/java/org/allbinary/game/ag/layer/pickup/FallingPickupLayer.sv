@@ -27,7 +27,7 @@ static function longint FallingPickupLayer__sset_NAME(longint v);
     return v;
 endfunction
 static function longint FallingPickupLayer__clinit();
-    if ((FallingPickupLayer__sinit != 0)) begin
+    if (FallingPickupLayer__sinit != 0) begin
         return 0;
     end
     FallingPickupLayer__sinit = 1;
@@ -41,7 +41,7 @@ endfunction
 static function longint FallingPickupLayer__init_1(longint this_, longint p_remoteInfo);
     longint l_remoteInfo = p_remoteInfo;
     void'(PickupLayer__init_7(this_, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FallingPickupLayer__initFields(this_));
@@ -52,16 +52,16 @@ static function longint FallingPickupLayer__new_1(longint p_remoteInfo);
     begin
         longint this_ = jnew(jcid_FallingPickupLayer, jsize_FallingPickupLayer);
         void'(FallingPickupLayer__init_1(this_, p_remoteInfo));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint FallingPickupLayer__m_processTick_1__pO(longint this_, longint p_allBinaryLayerManager);
+static function longint FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(longint this_, longint p_allBinaryLayerManager);
     longint l_allBinaryLayerManager = p_allBinaryLayerManager;
-    void'(jm_setPosition_3__hUUU(this_, FallingPickupLayer__uget_x(this_), ji((FallingPickupLayer__uget_y(this_) + 1)), FallingPickupLayer__uget_z(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_setPosition_3__hUUU(this_, FallingPickupLayer__uget_x(this_), ji(FallingPickupLayer__uget_y(this_) + 1), FallingPickupLayer__uget_z(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -17,7 +17,7 @@
 // jfield RTSLayerEvent rtsLayer
 static longint RTSLayerEvent__sinit = 0; // jglobal
 static function longint RTSLayerEvent__clinit();
-    if ((RTSLayerEvent__sinit != 0)) begin
+    if (RTSLayerEvent__sinit != 0) begin
         return 0;
     end
     RTSLayerEvent__sinit = 1;
@@ -26,7 +26,7 @@ static function longint RTSLayerEvent__clinit();
 endfunction
 static function longint RTSLayerEvent__initFields(longint this_);
     void'(RTSLayerEvent__uset_rtsLayer(this_, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -34,7 +34,7 @@ endfunction
 static function longint RTSLayerEvent__init_1(longint this_, longint p_rtsLayer);
     longint l_rtsLayer = p_rtsLayer;
     void'(AllBinaryEventObject__init_1(this_, l_rtsLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSLayerEvent__initFields(this_));
@@ -45,7 +45,7 @@ static function longint RTSLayerEvent__new_1(longint p_rtsLayer);
     begin
         longint this_ = jnew(jcid_RTSLayerEvent, jsize_RTSLayerEvent);
         void'(RTSLayerEvent__init_1(this_, p_rtsLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,19 +53,19 @@ static function longint RTSLayerEvent__new_1(longint p_rtsLayer);
 endfunction
 static function longint RTSLayerEvent__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("RTSLayerEvent: \n")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("RTSLayer: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);
@@ -75,7 +75,7 @@ static function longint RTSLayerEvent__m_getRtsLayer_0(longint this_);
     return RTSLayerEvent__uget_rtsLayer(this_);
     return 0;
 endfunction
-static function longint RTSLayerEvent__m_setRtsLayer_1__pO(longint this_, longint p_rtsLayer);
+static function longint RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(longint this_, longint p_rtsLayer);
     longint l_rtsLayer = p_rtsLayer;
     void'(RTSLayerEvent__uset_rtsLayer(this_, l_rtsLayer));
     return 0;

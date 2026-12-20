@@ -27,7 +27,7 @@ static function longint LicenseInterfaceSingleton__sset_licenseInterface(longint
     return v;
 endfunction
 static function longint LicenseInterfaceSingleton__clinit();
-    if ((LicenseInterfaceSingleton__sinit != 0)) begin
+    if (LicenseInterfaceSingleton__sinit != 0) begin
         return 0;
     end
     LicenseInterfaceSingleton__sinit = 1;
@@ -40,7 +40,7 @@ static function longint LicenseInterfaceSingleton__initFields(longint this_);
 endfunction
 static function longint LicenseInterfaceSingleton__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LicenseInterfaceSingleton__initFields(this_);
@@ -50,7 +50,7 @@ static function longint LicenseInterfaceSingleton__new_0();
     begin
         longint this_ = jnew(jcid_LicenseInterfaceSingleton, jsize_LicenseInterfaceSingleton);
         void'(LicenseInterfaceSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,7 +65,7 @@ static function longint LicenseInterfaceSingleton__s_init_1__pO(longint p_licens
     void'(LicenseInterfaceSingleton__clinit());
     begin
         longint l_licenseInterface = p_licenseInterface;
-        if (jt(jb((l_licenseInterface != 0)))) begin
+        if (jt(jb(l_licenseInterface != 0))) begin
             void'(LicenseInterfaceSingleton__sset_licenseInterface(l_licenseInterface));
         end
         return 0;

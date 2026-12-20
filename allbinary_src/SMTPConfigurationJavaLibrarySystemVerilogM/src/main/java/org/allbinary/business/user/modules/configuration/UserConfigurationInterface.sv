@@ -23,7 +23,7 @@
 // jabstract UserConfigurationInterface setTimeLastModified_1
 static longint UserConfigurationInterface__sinit = 0; // jglobal
 static function longint UserConfigurationInterface__clinit();
-    if ((UserConfigurationInterface__sinit != 0)) begin
+    if (UserConfigurationInterface__sinit != 0) begin
         return 0;
     end
     UserConfigurationInterface__sinit = 1;

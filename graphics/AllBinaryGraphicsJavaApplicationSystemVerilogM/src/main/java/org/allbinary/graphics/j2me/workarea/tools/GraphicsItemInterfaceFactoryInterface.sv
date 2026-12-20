@@ -18,7 +18,7 @@
 // jabstract GraphicsItemInterfaceFactoryInterface getInstance_1
 static longint GraphicsItemInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint GraphicsItemInterfaceFactoryInterface__clinit();
-    if ((GraphicsItemInterfaceFactoryInterface__sinit != 0)) begin
+    if (GraphicsItemInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     GraphicsItemInterfaceFactoryInterface__sinit = 1;

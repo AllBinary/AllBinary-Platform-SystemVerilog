@@ -28,7 +28,7 @@ static function longint UserName__sset_instance(longint v);
     return v;
 endfunction
 static function longint UserName__clinit();
-    if ((UserName__sinit != 0)) begin
+    if (UserName__sinit != 0) begin
         return 0;
     end
     UserName__sinit = 1;
@@ -38,7 +38,7 @@ static function longint UserName__clinit();
 endfunction
 static function longint UserName__initFields(longint this_);
     void'(UserName__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint UserName__s_getInstance_0();
 endfunction
 static function longint UserName__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserName__initFields(this_));
@@ -61,7 +61,7 @@ static function longint UserName__new_0();
     begin
         longint this_ = jnew(jcid_UserName, jsize_UserName);
         void'(UserName__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -70,12 +70,12 @@ endfunction
 static function longint UserName__init_1(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserName__initFields(this_));
     void'(UserName__uset_userName(this_, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -85,7 +85,7 @@ static function longint UserName__new_1(longint p_hashMap);
     begin
         longint this_ = jnew(jcid_UserName, jsize_UserName);
         void'(UserName__init_1(this_, p_hashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -96,18 +96,18 @@ static function longint UserName__m_isValid_0(longint this_);
         return jm_isValid_1__hS(this_, UserName__uget_userName(this_));
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(UserName__uget_logUtil(this_), jr_str("Failed to validate form"), this_, jr_str("isUserNameValid()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -119,26 +119,26 @@ endfunction
 static function longint UserName__m_isValid_1__pS(longint this_, longint p_aUserName);
     longint l_aUserName = p_aUserName;
     longint l_commonStrings = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     while (1) begin
         longint l_booleanFactory = BooleanFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_valid = jgetf_TRUE(l_booleanFactory);
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0())))) begin
                 void'(jm_putF_3__hSOS(UserName__uget_logUtil(this_), jr_concat(jr_str("UserName: "), l_aUserName), this_, jgetf_IS_VALID(l_commonStrings)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             if (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN())))) begin
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0())))) begin
                     void'(jm_putF_3__hSOS(UserName__uget_logUtil(this_), jr_str("UserName is invalid"), this_, jgetf_IS_VALID(l_commonStrings)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end
@@ -148,18 +148,18 @@ static function longint UserName__m_isValid_1__pS(longint this_, longint p_aUser
             break;
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(UserName__uget_logUtil(this_), jr_str("Failed to validate form"), this_, jgetf_IS_VALID(l_commonStrings), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

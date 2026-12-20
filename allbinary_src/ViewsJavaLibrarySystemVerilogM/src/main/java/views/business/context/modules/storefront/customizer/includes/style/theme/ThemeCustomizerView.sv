@@ -18,7 +18,7 @@
 // jfield ThemeCustomizerView logUtil validationInterface
 static longint ThemeCustomizerView__sinit = 0; // jglobal
 static function longint ThemeCustomizerView__clinit();
-    if ((ThemeCustomizerView__sinit != 0)) begin
+    if (ThemeCustomizerView__sinit != 0) begin
         return 0;
     end
     ThemeCustomizerView__sinit = 1;
@@ -27,7 +27,7 @@ static function longint ThemeCustomizerView__clinit();
 endfunction
 static function longint ThemeCustomizerView__initFields(longint this_);
     void'(ThemeCustomizerView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,7 +35,7 @@ endfunction
 static function longint ThemeCustomizerView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(HttpStoreComponentView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThemeCustomizerView__initFields(this_));
@@ -46,15 +46,15 @@ static function longint ThemeCustomizerView__new_1(longint p_transformInfoInterf
     begin
         longint this_ = jnew(jcid_ThemeCustomizerView, jsize_ThemeCustomizerView);
         void'(ThemeCustomizerView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint ThemeCustomizerView__m_addDomNodeInterfaces_0(longint this_);
-    void'(jm_addDomNodeInterface_1__hO(this_, ThemeCustomizerView__uget_validationInterface(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, ThemeCustomizerView__uget_validationInterface(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,27 +62,27 @@ endfunction
 static function longint ThemeCustomizerView__m_view_0(longint this_);
     while (1) begin
         void'(jm_addDomNodeInterfaces_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return HttpStoreComponentView__m_view_0(this_);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(ThemeCustomizerView__uget_logUtil(this_), jgetf_EXCEPTION(ThemeCustomizerView__uget_commonStrings(this_)), this_, jr_str("view()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         void'(jthrow(l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

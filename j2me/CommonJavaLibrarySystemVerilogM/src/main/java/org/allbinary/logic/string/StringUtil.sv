@@ -28,7 +28,7 @@ static function longint StringUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint StringUtil__clinit();
-    if ((StringUtil__sinit != 0)) begin
+    if (StringUtil__sinit != 0) begin
         return 0;
     end
     StringUtil__sinit = 1;
@@ -38,27 +38,27 @@ static function longint StringUtil__clinit();
 endfunction
 static function longint StringUtil__initFields(longint this_);
     void'(StringUtil__uset_INIT_STRING(this_, jr_newString1(jr_str(""))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StringUtil__uset_NULL_STRING(this_, jr_str("null")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StringUtil__uset_EMPTY_STRING(this_, jr_str("")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StringUtil__uset_ONE_EMPTY_STRING_ARRAY(this_, jr_ai1(jr_newArray(1), 0, StringUtil__uget_EMPTY_STRING(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StringUtil__uset_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(this_, jr_newArray2(0, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StringUtil__uset_stringArray(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint StringUtil__s_getInstance_0();
 endfunction
 static function longint StringUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StringUtil__initFields(this_));
@@ -81,7 +81,7 @@ static function longint StringUtil__new_0();
     begin
         longint this_ = jnew(jcid_StringUtil, jsize_StringUtil);
         void'(StringUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -101,34 +101,34 @@ static function longint StringUtil__m_count_2__pSC(longint this_, longint p_stri
     longint l_aChar = p_aChar;
     longint l_count = 0;
     longint l_size = jm_length_0(l_string);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_index = 0;
         bit jfirst_N66891 = 1'b1;
         while (1) begin
-            if ((!jfirst_N66891)) begin
-                l_index = ji((l_index + 1));
+            if (!jfirst_N66891) begin
+                l_index = ji(l_index + 1);
             end
             jfirst_N66891 = 1'b0;
-            if ((!jt(jb((l_index < l_size))))) begin
+            if (!jt(jb(l_index < l_size))) begin
                 break;
             end
-            if (jt(jb((jm_charAt_1__hI(l_string, l_index) == l_aChar)))) begin
-                l_count = ji((l_count + 1));
+            if (jt(jb(jm_charAt_1__hI(l_string, l_index) == l_aChar))) begin
+                l_count = ji(l_count + 1);
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_count;
     return 0;
 endfunction
-static function longint StringUtil__m_toString_1__pO(longint this_, longint p_anyType);
+static function longint StringUtil__m_toString_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
-    if (jt(jb((l_anyType != 0)))) begin
+    if (jt(jb(l_anyType != 0))) begin
         return jm_toString_0(l_anyType);
     end else begin
         return StringUtil__uget_NULL_STRING(this_);

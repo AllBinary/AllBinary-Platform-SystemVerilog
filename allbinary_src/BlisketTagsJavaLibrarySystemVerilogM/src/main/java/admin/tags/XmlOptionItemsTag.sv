@@ -17,7 +17,7 @@
 // jclass XmlOptionItemsTag extends TableTag
 static longint XmlOptionItemsTag__sinit = 0; // jglobal
 static function longint XmlOptionItemsTag__clinit();
-    if ((XmlOptionItemsTag__sinit != 0)) begin
+    if (XmlOptionItemsTag__sinit != 0) begin
         return 0;
     end
     XmlOptionItemsTag__sinit = 1;
@@ -29,16 +29,16 @@ static function longint XmlOptionItemsTag__initFields(longint this_);
 endfunction
 static function longint XmlOptionItemsTag__init_0(longint this_);
     void'(TableTag__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(XmlOptionItemsTag__initFields(this_));
-    void'(jm_setTagHelperFactory_1__hO(this_, XmlOptionItemsHelperFactory__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_setTagHelperFactory_1__hO__xXmlOptionItemsHelperFactory(this_, XmlOptionItemsHelperFactory__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setTagRequestHelperFactory_1__hO(this_, XmlOptionItemsRequestHelperFactory__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_setTagRequestHelperFactory_1__hO__xXmlOptionItemsRequestHelperFactory(this_, XmlOptionItemsRequestHelperFactory__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -48,7 +48,7 @@ static function longint XmlOptionItemsTag__new_0();
     begin
         longint this_ = jnew(jcid_XmlOptionItemsTag, jsize_XmlOptionItemsTag);
         void'(XmlOptionItemsTag__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

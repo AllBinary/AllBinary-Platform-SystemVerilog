@@ -28,7 +28,7 @@ static function longint NoMovementFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint NoMovementFactory__clinit();
-    if ((NoMovementFactory__sinit != 0)) begin
+    if (NoMovementFactory__sinit != 0) begin
         return 0;
     end
     NoMovementFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint NoMovementFactory__clinit();
 endfunction
 static function longint NoMovementFactory__initFields(longint this_);
     void'(NoMovementFactory__uset_movement(this_, Movement__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NoMovementFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoMovementFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint NoMovementFactory__new_0();
     begin
         longint this_ = jnew(jcid_NoMovementFactory, jsize_NoMovementFactory);
         void'(NoMovementFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

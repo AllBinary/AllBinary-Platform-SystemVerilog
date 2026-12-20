@@ -28,7 +28,7 @@ static function longint HttpData__sset_instance(longint v);
     return v;
 endfunction
 static function longint HttpData__clinit();
-    if ((HttpData__sinit != 0)) begin
+    if (HttpData__sinit != 0) begin
         return 0;
     end
     HttpData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint HttpData__clinit();
 endfunction
 static function longint HttpData__initFields(longint this_);
     void'(HttpData__uset_URL_LABEL(this_, jr_str("Url: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,13 +50,13 @@ static function longint HttpData__s_getInstance_0();
 endfunction
 static function longint HttpData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HttpData__initFields(this_));
     begin
         longint l_commonSeps = CommonSeps__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(HttpData__uset_EQUALS(this_, jgetf_EQUALS(l_commonSeps)));
@@ -70,7 +70,7 @@ static function longint HttpData__new_0();
     begin
         longint this_ = jnew(jcid_HttpData, jsize_HttpData);
         void'(HttpData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

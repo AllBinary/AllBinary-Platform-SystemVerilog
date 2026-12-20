@@ -28,12 +28,12 @@ static function longint GameKeyEvent__sset_NONE(longint v);
     return v;
 endfunction
 static function longint GameKeyEvent__clinit();
-    if ((GameKeyEvent__sinit != 0)) begin
+    if (GameKeyEvent__sinit != 0) begin
         return 0;
     end
     GameKeyEvent__sinit = 1;
     void'(AllBinaryEventObject__clinit());
-    GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), ((-1)), ((-1)), ((-1)), ((-1)), 0);
+    GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), (-1), (-1), (-1), (-1), 0);
     return 0;
 endfunction
 static function longint GameKeyEvent__initFields(longint this_);
@@ -57,22 +57,22 @@ static function longint GameKeyEvent__init_6(longint this_, longint p_anyType, l
     longint l_key = p_key;
     longint l_repeated = p_repeated;
     void'(AllBinaryEventObject__init_1(this_, l_anyType));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameKeyEvent__initFields(this_));
     void'(GameKeyEvent__uset_sourceId(this_, l_sourceId));
     void'(jm_setOriginalKey_1__hI(this_, l_originalKey));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameKeyEvent__uset_key(this_, l_key));
     void'(jm_setGameActionKey_1__hI(this_, l_gameActionKey));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setRepeatEvents_1__hZ(this_, l_repeated));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -82,16 +82,16 @@ static function longint GameKeyEvent__new_6(longint p_anyType, longint p_sourceI
     begin
         longint this_ = jnew(jcid_GameKeyEvent, jsize_GameKeyEvent);
         void'(GameKeyEvent__init_6(this_, p_anyType, p_sourceId, p_originalKey, p_gameActionKey, p_key, p_repeated));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint GameKeyEvent__m_init_1__pO(longint this_, longint p_anyType);
+static function longint GameKeyEvent__m_init_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
-    void'(jm_setSource_1__hO(this_, l_anyType));
-    if ((jexc != 0)) begin
+    void'(jm_setSource_1__hO__xAny(this_, l_anyType));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -111,15 +111,15 @@ static function longint GameKeyEvent__m_getKey_0(longint this_);
 endfunction
 static function longint GameKeyEvent__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jr_str("\nKey: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

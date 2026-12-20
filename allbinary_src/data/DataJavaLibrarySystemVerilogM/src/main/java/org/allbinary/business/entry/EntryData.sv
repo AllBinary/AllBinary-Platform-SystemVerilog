@@ -28,7 +28,7 @@ static function longint EntryData__sset_instance(longint v);
     return v;
 endfunction
 static function longint EntryData__clinit();
-    if ((EntryData__sinit != 0)) begin
+    if (EntryData__sinit != 0) begin
         return 0;
     end
     EntryData__sinit = 1;
@@ -38,39 +38,39 @@ static function longint EntryData__clinit();
 endfunction
 static function longint EntryData__initFields(longint this_);
     void'(EntryData__uset_ID(this_, jr_str("ENTRY_ID")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_ENCRYPTION(this_, jr_str("ENTRY_ENCRYPTION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_TIMECREATED(this_, jr_str("ENTRY_TIMECREATED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_LASTMODIFIED(this_, jr_str("ENTRY_LASTMODIFIED")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_DEFAULT(this_, jr_str("ENTRY_DEFAULT")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_SPECIAL(this_, jr_str("ENTRY_SPECIAL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_ENABLE(this_, jr_str("ENTRY_ENABLE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_YES(this_, jr_str("Yes")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__uset_NO(this_, jr_str("No")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -82,7 +82,7 @@ static function longint EntryData__s_getInstance_0();
 endfunction
 static function longint EntryData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EntryData__initFields(this_));
@@ -93,7 +93,7 @@ static function longint EntryData__new_0();
     begin
         longint this_ = jnew(jcid_EntryData, jsize_EntryData);
         void'(EntryData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

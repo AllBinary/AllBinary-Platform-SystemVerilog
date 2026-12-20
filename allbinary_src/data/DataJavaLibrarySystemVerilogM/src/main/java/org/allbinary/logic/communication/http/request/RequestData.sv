@@ -57,7 +57,7 @@ static function longint RequestData__sset_VISITORS(longint v);
     return v;
 endfunction
 static function longint RequestData__clinit();
-    if ((RequestData__sinit != 0)) begin
+    if (RequestData__sinit != 0) begin
         return 0;
     end
     RequestData__sinit = 1;
@@ -73,7 +73,7 @@ static function longint RequestData__initFields(longint this_);
 endfunction
 static function longint RequestData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RequestData__initFields(this_));
@@ -84,7 +84,7 @@ static function longint RequestData__new_0();
     begin
         longint this_ = jnew(jcid_RequestData, jsize_RequestData);
         void'(RequestData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

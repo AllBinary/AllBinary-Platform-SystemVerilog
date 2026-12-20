@@ -27,7 +27,7 @@ static function longint HttpFilePermissionsUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint HttpFilePermissionsUtil__clinit();
-    if ((HttpFilePermissionsUtil__sinit != 0)) begin
+    if (HttpFilePermissionsUtil__sinit != 0) begin
         return 0;
     end
     HttpFilePermissionsUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint HttpFilePermissionsUtil__initFields(longint this_);
 endfunction
 static function longint HttpFilePermissionsUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return HttpFilePermissionsUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint HttpFilePermissionsUtil__new_0();
     begin
         longint this_ = jnew(jcid_HttpFilePermissionsUtil, jsize_HttpFilePermissionsUtil);
         void'(HttpFilePermissionsUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,15 +61,15 @@ static function longint HttpFilePermissionsUtil__s_getInstance_0();
     return HttpFilePermissionsUtil__sget_instance();
     return 0;
 endfunction
-static function longint HttpFilePermissionsUtil__m_create_1__pO(longint this_, longint p_path);
+static function longint HttpFilePermissionsUtil__m_create_1__pO__xAbPath(longint this_, longint p_path);
     longint l_path = p_path;
-    longint l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
-    if ((jexc != 0)) begin
+    longint l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path);
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jnot(jm_isFile_0(l_file)))) begin
         void'(jm_createNewFile_0(l_file));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

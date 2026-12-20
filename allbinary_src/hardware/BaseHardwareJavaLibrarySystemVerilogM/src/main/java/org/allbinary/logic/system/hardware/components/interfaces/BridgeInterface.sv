@@ -17,7 +17,7 @@
 // jinterface BridgeInterface
 static longint BridgeInterface__sinit = 0; // jglobal
 static function longint BridgeInterface__clinit();
-    if ((BridgeInterface__sinit != 0)) begin
+    if (BridgeInterface__sinit != 0) begin
         return 0;
     end
     BridgeInterface__sinit = 1;

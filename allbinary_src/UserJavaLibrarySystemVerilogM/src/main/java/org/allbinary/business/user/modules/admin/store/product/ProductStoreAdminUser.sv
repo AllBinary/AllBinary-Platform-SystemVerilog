@@ -17,7 +17,7 @@
 // jclass ProductStoreAdminUser extends User
 static longint ProductStoreAdminUser__sinit = 0; // jglobal
 static function longint ProductStoreAdminUser__clinit();
-    if ((ProductStoreAdminUser__sinit != 0)) begin
+    if (ProductStoreAdminUser__sinit != 0) begin
         return 0;
     end
     ProductStoreAdminUser__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ProductStoreAdminUser__initFields(longint this_);
 endfunction
 static function longint ProductStoreAdminUser__init_0(longint this_);
     void'(User__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProductStoreAdminUser__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ProductStoreAdminUser__new_0();
     begin
         longint this_ = jnew(jcid_ProductStoreAdminUser, jsize_ProductStoreAdminUser);
         void'(ProductStoreAdminUser__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -49,7 +49,7 @@ endfunction
 static function longint ProductStoreAdminUser__init_1(longint this_, longint p_userHashMap);
     longint l_userHashMap = p_userHashMap;
     void'(User__init_1(this_, l_userHashMap));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProductStoreAdminUser__initFields(this_));
@@ -60,28 +60,28 @@ static function longint ProductStoreAdminUser__new_1(longint p_userHashMap);
     begin
         longint this_ = jnew(jcid_ProductStoreAdminUser, jsize_ProductStoreAdminUser);
         void'(ProductStoreAdminUser__init_1(this_, p_userHashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ProductStoreAdminUser__m_validateSession_1__pO(longint this_, longint p_weblisketSession);
+static function longint ProductStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface(longint this_, longint p_weblisketSession);
     longint l_weblisketSession = p_weblisketSession;
-    void'(User__m_validateSession_1__hO(this_, l_weblisketSession));
-    if ((jexc != 0)) begin
+    void'(User__m_validateSession_1__hO__xWeblisketSessionInterface(this_, l_weblisketSession));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_updateSession_1__hO(this_, l_weblisketSession));
-    if ((jexc != 0)) begin
+    void'(jm_updateSession_1__hO__xWeblisketSessionInterface(this_, l_weblisketSession));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ProductStoreAdminUser__m_updateSession_1__pO(longint this_, longint p_weblisketSession);
+static function longint ProductStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface(longint this_, longint p_weblisketSession);
     longint l_weblisketSession = p_weblisketSession;
     void'(jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

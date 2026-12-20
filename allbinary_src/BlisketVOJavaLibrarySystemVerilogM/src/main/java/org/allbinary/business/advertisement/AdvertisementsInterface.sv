@@ -34,7 +34,7 @@
 // jabstract AdvertisementsInterface toString_0
 static longint AdvertisementsInterface__sinit = 0; // jglobal
 static function longint AdvertisementsInterface__clinit();
-    if ((AdvertisementsInterface__sinit != 0)) begin
+    if (AdvertisementsInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementsInterface__sinit = 1;

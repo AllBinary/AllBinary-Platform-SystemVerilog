@@ -27,7 +27,7 @@ static function longint EarlySoundsFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint EarlySoundsFactory__clinit();
-    if ((EarlySoundsFactory__sinit != 0)) begin
+    if (EarlySoundsFactory__sinit != 0) begin
         return 0;
     end
     EarlySoundsFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint EarlySoundsFactory__initFields(longint this_);
 endfunction
 static function longint EarlySoundsFactory__init_0(longint this_);
     void'(BaseSoundsFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return EarlySoundsFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint EarlySoundsFactory__new_0();
     begin
         longint this_ = jnew(jcid_EarlySoundsFactory, jsize_EarlySoundsFactory);
         void'(EarlySoundsFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,17 +58,17 @@ static function longint EarlySoundsFactory__new_0();
 endfunction
 static function longint EarlySoundsFactory__m_getSoundInterfaceArray_0(longint this_);
     longint l_soundInterfaceArray = jr_newArray(2);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_index = 0;
         void'(jr_aset(l_soundInterfaceArray, jr_postinc(l_index), SelectSound__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jr_aset(l_soundInterfaceArray, jr_postinc(l_index), ErrorSound__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_soundInterfaceArray;

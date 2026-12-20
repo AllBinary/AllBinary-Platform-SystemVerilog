@@ -18,7 +18,7 @@
 // jfield AllBinaryAdjustedSpriteRotationAnimation dx dy
 static longint AllBinaryAdjustedSpriteRotationAnimation__sinit = 0; // jglobal
 static function longint AllBinaryAdjustedSpriteRotationAnimation__clinit();
-    if ((AllBinaryAdjustedSpriteRotationAnimation__sinit != 0)) begin
+    if (AllBinaryAdjustedSpriteRotationAnimation__sinit != 0) begin
         return 0;
     end
     AllBinaryAdjustedSpriteRotationAnimation__sinit = 1;
@@ -35,7 +35,7 @@ static function longint AllBinaryAdjustedSpriteRotationAnimation__init_5(longint
     longint l_dy = p_dy;
     longint l_animationBehavior = p_animationBehavior;
     void'(AllBinarySpriteRotationAnimation__init_3(this_, l_sprite, l_image, l_animationBehavior));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryAdjustedSpriteRotationAnimation__initFields(this_));
@@ -48,22 +48,22 @@ static function longint AllBinaryAdjustedSpriteRotationAnimation__new_5(longint 
     begin
         longint this_ = jnew(jcid_AllBinaryAdjustedSpriteRotationAnimation, jsize_AllBinaryAdjustedSpriteRotationAnimation);
         void'(AllBinaryAdjustedSpriteRotationAnimation__init_5(this_, p_sprite, p_image, p_dx, p_dy, p_animationBehavior));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(longint this_, longint p_g, longint p_x, longint p_y);
+static function longint AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(longint this_, longint p_g, longint p_x, longint p_y);
     longint l_g = p_g;
     longint l_x = p_x;
     longint l_y = p_y;
-    void'(jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this_), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this_))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this_)))));
-    if ((jexc != 0)) begin
+    void'(jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this_), ji(l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this_)), ji(l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this_))));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paint_1__hO(this_, l_g));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(this_, l_g));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

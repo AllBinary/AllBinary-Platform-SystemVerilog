@@ -18,7 +18,7 @@
 // jfield MidletExitProcessor midlet
 static longint MidletExitProcessor__sinit = 0; // jglobal
 static function longint MidletExitProcessor__clinit();
-    if ((MidletExitProcessor__sinit != 0)) begin
+    if (MidletExitProcessor__sinit != 0) begin
         return 0;
     end
     MidletExitProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint MidletExitProcessor__init_1(longint this_, longint p_midlet);
     longint l_midlet = p_midlet;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MidletExitProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint MidletExitProcessor__new_1(longint p_midlet);
     begin
         longint this_ = jnew(jcid_MidletExitProcessor, jsize_MidletExitProcessor);
         void'(MidletExitProcessor__init_1(this_, p_midlet));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,7 +51,7 @@ static function longint MidletExitProcessor__new_1(longint p_midlet);
 endfunction
 static function longint MidletExitProcessor__m_process_0(longint this_);
     void'(System__s_exit_1__hI(0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

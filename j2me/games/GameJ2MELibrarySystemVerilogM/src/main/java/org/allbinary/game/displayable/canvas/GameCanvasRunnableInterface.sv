@@ -31,7 +31,7 @@
 // jabstract GameCanvasRunnableInterface getType_0
 static longint GameCanvasRunnableInterface__sinit = 0; // jglobal
 static function longint GameCanvasRunnableInterface__clinit();
-    if ((GameCanvasRunnableInterface__sinit != 0)) begin
+    if (GameCanvasRunnableInterface__sinit != 0) begin
         return 0;
     end
     GameCanvasRunnableInterface__sinit = 1;

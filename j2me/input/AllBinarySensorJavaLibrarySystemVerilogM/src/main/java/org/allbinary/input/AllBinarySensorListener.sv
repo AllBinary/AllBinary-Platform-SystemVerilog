@@ -18,7 +18,7 @@
 // jabstract AllBinarySensorListener onSensorChange_0
 static longint AllBinarySensorListener__sinit = 0; // jglobal
 static function longint AllBinarySensorListener__clinit();
-    if ((AllBinarySensorListener__sinit != 0)) begin
+    if (AllBinarySensorListener__sinit != 0) begin
         return 0;
     end
     AllBinarySensorListener__sinit = 1;

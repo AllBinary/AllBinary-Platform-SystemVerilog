@@ -18,7 +18,7 @@
 // jabstract TimeFiredInterface getLastFireTime_0
 static longint TimeFiredInterface__sinit = 0; // jglobal
 static function longint TimeFiredInterface__clinit();
-    if ((TimeFiredInterface__sinit != 0)) begin
+    if (TimeFiredInterface__sinit != 0) begin
         return 0;
     end
     TimeFiredInterface__sinit = 1;

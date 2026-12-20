@@ -28,7 +28,7 @@ static function longint RegistrationConfiguration__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint RegistrationConfiguration__clinit();
-    if ((RegistrationConfiguration__sinit != 0)) begin
+    if (RegistrationConfiguration__sinit != 0) begin
         return 0;
     end
     RegistrationConfiguration__sinit = 1;
@@ -38,58 +38,58 @@ static function longint RegistrationConfiguration__clinit();
 endfunction
 static function longint RegistrationConfiguration__initFields(longint this_);
     void'(RegistrationConfiguration__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RegistrationConfiguration__uset_registrationCode(this_, jr_str("No Registration Code")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RegistrationConfiguration__uset_NAME(this_, jr_str("registrationid")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RegistrationConfiguration__uset_FILE(this_, jr_str("Registration.dat")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RegistrationConfiguration__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RegistrationConfiguration__initFields(this_));
     while (1) begin
         if (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this_)))) begin
             void'(jm_read_0(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end else begin
             void'(jm_write_0(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_put_4__hSOSU(RegistrationConfiguration__uget_logUtil(this_), jgetf_EXCEPTION(l_commonStrings), this_, jgetf_CONSTRUCTOR(l_commonStrings), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -99,7 +99,7 @@ static function longint RegistrationConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_RegistrationConfiguration, jsize_RegistrationConfiguration);
         void'(RegistrationConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -112,25 +112,25 @@ static function longint RegistrationConfiguration__s_getInstance_0();
 endfunction
 static function longint RegistrationConfiguration__m_read_0(longint this_);
     longint l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_dataInputStream = DataInputStream__new_1(l_fileInputStream);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_setRegistrationCode_1__hS(this_, jm_readUTF_0(l_dataInputStream)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Read Configuration: ")), jm_toString_0(this_))), this_, jr_str("read")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -141,29 +141,29 @@ static function longint RegistrationConfiguration__m_write_0(longint this_);
     longint l_dataOutputStream = 0;
     while (1) begin
         void'(jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Write Configuration: ")), jm_toString_0(this_))), this_, jr_str("write")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this_));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_writeUTF_1__hO(l_dataOutputStream, jm_getRegistrationCode_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_flush_0(l_dataOutputStream));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 break;
@@ -171,17 +171,17 @@ static function longint RegistrationConfiguration__m_write_0(longint this_);
         end
     end
     begin
-        longint jsave_N71475 = jexc;
+        longint jsave_N71595 = jexc;
         jexc = 0;
-        void'(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream));
-        if ((jexc != 0)) begin
+        void'(jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream));
+        if (jexc != 0) begin
             return 0;
         end
-        if ((jexc == 0)) begin
-            jexc = jsave_N71475;
+        if (jexc == 0) begin
+            jexc = jsave_N71595;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

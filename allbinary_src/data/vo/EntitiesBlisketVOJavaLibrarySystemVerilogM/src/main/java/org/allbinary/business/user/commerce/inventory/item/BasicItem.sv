@@ -18,7 +18,7 @@
 // jfield BasicItem logUtil commonStrings basicItemData itemId number inBaskets weight enabled newOrUsed summary distributor idUsedByDistributor producedBy productionDate startProductionDate description keywords category type smallImage mediumImage largeImage price comment customs downloads groups options permissions specials downloadable timeEntered lastModified
 static longint BasicItem__sinit = 0; // jglobal
 static function longint BasicItem__clinit();
-    if ((BasicItem__sinit != 0)) begin
+    if (BasicItem__sinit != 0) begin
         return 0;
     end
     BasicItem__sinit = 1;
@@ -27,15 +27,15 @@ static function longint BasicItem__clinit();
 endfunction
 static function longint BasicItem__initFields(longint this_);
     void'(BasicItem__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_basicItemData(this_, BasicItemData__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -43,130 +43,130 @@ endfunction
 static function longint BasicItem__init_1(longint this_, longint p_itemHashMap);
     longint l_itemHashMap = p_itemHashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__initFields(this_));
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         void'(jm_putF_3__hSOS(BasicItem__uget_logUtil(this_), jgetf_START(BasicItem__uget_commonStrings(this_)), this_, jr_str("Constructor(HashMap)")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(BasicItem__uset_itemId(this_, jm_get_1__hS(l_itemHashMap, jgetf_ID(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_number(this_, jm_get_1__hS(l_itemHashMap, jgetf_NUMBER(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_inBaskets(this_, jm_get_1__hS(l_itemHashMap, jgetf_INBASKETS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_weight(this_, jm_get_1__hS(l_itemHashMap, jgetf_WEIGHT(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_enabled(this_, jm_get_1__hS(l_itemHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_newOrUsed(this_, jm_get_1__hS(l_itemHashMap, jgetf_NEWORUSED(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_summary(this_, jm_get_1__hS(l_itemHashMap, jgetf_SUMMARY(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_distributor(this_, jm_get_1__hS(l_itemHashMap, jgetf_DISTRIBUTOR(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_idUsedByDistributor(this_, jm_get_1__hS(l_itemHashMap, jgetf_IDUSEDBYDISTRIBUTOR(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_producedBy(this_, jm_get_1__hS(l_itemHashMap, jgetf_PRODUCEDBY(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_productionDate(this_, jm_get_1__hS(l_itemHashMap, jgetf_PRODUCTIONDATE(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_startProductionDate(this_, jm_get_1__hS(l_itemHashMap, jgetf_STARTPRODUCTIONDATE(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_description(this_, jm_get_1__hS(l_itemHashMap, jgetf_DESCRIPTION(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_keywords(this_, jm_get_1__hS(l_itemHashMap, jgetf_KEYWORDS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_category(this_, jm_get_1__hU(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_type(this_, jm_get_1__hS(l_itemHashMap, jgetf_TYPE(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_smallImage(this_, jm_get_1__hS(l_itemHashMap, jgetf_SMALLIMAGE(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_mediumImage(this_, jm_get_1__hS(l_itemHashMap, jgetf_MEDIUMIMAGE(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_largeImage(this_, jm_get_1__hS(l_itemHashMap, jgetf_LARGEIMAGE(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_timeEntered(this_, jm_get_1__hS(l_itemHashMap, jgetf_TIMECREATED(EntryData__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_lastModified(this_, jm_get_1__hS(l_itemHashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_price(this_, Money__new_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this_))))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_comment(this_, jm_get_1__hS(l_itemHashMap, jgetf_COMMENT(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_customs(this_, jm_get_1__hS(l_itemHashMap, jgetf_CUSTOMS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setDownloads_1__hO(this_, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    void'(jm_setDownloads_1__hO__xString(this_, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this_)))));
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_groups(this_, jm_get_1__hS(l_itemHashMap, jgetf_GROUPS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_options(this_, jm_get_1__hS(l_itemHashMap, jgetf_OPTIONS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_permissions(this_, jm_get_1__hS(l_itemHashMap, jgetf_PERMISSIONS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__uset_specials(this_, jm_get_1__hS(l_itemHashMap, jgetf_SPECIALS(BasicItem__uget_basicItemData(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -176,7 +176,7 @@ static function longint BasicItem__new_1(longint p_itemHashMap);
     begin
         longint this_ = jnew(jcid_BasicItem, jsize_BasicItem);
         void'(BasicItem__init_1(this_, p_itemHashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -184,27 +184,27 @@ static function longint BasicItem__new_1(longint p_itemHashMap);
 endfunction
 static function longint BasicItem__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicItem__initFields(this_));
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         void'(jm_putF_3__hSOS(BasicItem__uget_logUtil(this_), jgetf_START(BasicItem__uget_commonStrings(this_)), this_, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     begin
         longint l_EMPTY = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(BasicItem__uset_itemId(this_, jm_getNext_0(ProductIdGenerator__new_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(BasicItem__uset_number(this_, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(BasicItem__uset_inBaskets(this_, l_EMPTY));
@@ -227,13 +227,13 @@ static function longint BasicItem__init_0(longint this_);
         void'(BasicItem__uset_timeEntered(this_, l_EMPTY));
         void'(BasicItem__uset_lastModified(this_, l_EMPTY));
         void'(BasicItem__uset_price(this_, Money__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(BasicItem__uset_comment(this_, l_EMPTY));
         void'(BasicItem__uset_customs(this_, l_EMPTY));
         void'(jm_setDownloads_1__hS(this_, l_EMPTY));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(BasicItem__uset_groups(this_, l_EMPTY));
@@ -248,7 +248,7 @@ static function longint BasicItem__new_0();
     begin
         longint this_ = jnew(jcid_BasicItem, jsize_BasicItem);
         void'(BasicItem__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -354,7 +354,7 @@ static function longint BasicItem__m_setLastModified_1__pS(longint this_, longin
     void'(BasicItem__uset_lastModified(this_, l_value));
     return 0;
 endfunction
-static function longint BasicItem__m_setPrice_1__pO(longint this_, longint p_value);
+static function longint BasicItem__m_setPrice_1__pO__xMoney(longint this_, longint p_value);
     longint l_value = p_value;
     void'(BasicItem__uset_price(this_, l_value));
     return 0;
@@ -374,12 +374,12 @@ static function longint BasicItem__m_setDownloads_1__pS(longint this_, longint p
     void'(BasicItem__uset_downloads(this_, l_value));
     if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), BasicItem__uget_downloads(this_))))) begin
         longint l_downloadInteger = Integer__s_valueOfString_1(BasicItem__uget_downloads(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((jm_intValue_0(l_downloadInteger) != 0)))) begin
+        if (jt(jb(jm_intValue_0(l_downloadInteger) != 0))) begin
             void'(jm_setDownloadable_1__hZ(this_, 1));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -538,11 +538,11 @@ static function longint BasicItem__m_getEnabled_0(longint this_);
 endfunction
 static function longint BasicItem__m_getTotal_0(longint this_);
     longint l_itemTotal = Money__new_1(BasicItem__uget_price(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_multiply_1__hI(l_itemTotal, jm_intValue_0(Integer__new_1(BasicItem__uget_number(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_itemTotal;
@@ -551,135 +551,135 @@ endfunction
 static function longint BasicItem__m_toHashMap_0(longint this_);
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         void'(jm_putF_3__hSOS(BasicItem__uget_logUtil(this_), jgetf_START(BasicItem__uget_commonStrings(this_)), this_, jr_str("toHashMap")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     begin
         longint l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_ID(BasicItem__uget_basicItemData(this_)), BasicItem__uget_itemId(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_NUMBER(BasicItem__uget_basicItemData(this_)), BasicItem__uget_number(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_INBASKETS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_inBaskets(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_WEIGHT(BasicItem__uget_basicItemData(this_)), BasicItem__uget_weight(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_ENABLE(EntryData__s_getInstance_0()), BasicItem__uget_enabled(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_NEWORUSED(BasicItem__uget_basicItemData(this_)), BasicItem__uget_newOrUsed(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_SUMMARY(BasicItem__uget_basicItemData(this_)), BasicItem__uget_summary(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_DISTRIBUTOR(BasicItem__uget_basicItemData(this_)), BasicItem__uget_distributor(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_IDUSEDBYDISTRIBUTOR(BasicItem__uget_basicItemData(this_)), BasicItem__uget_idUsedByDistributor(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_PRODUCEDBY(BasicItem__uget_basicItemData(this_)), BasicItem__uget_producedBy(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_PRODUCTIONDATE(BasicItem__uget_basicItemData(this_)), BasicItem__uget_productionDate(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_STARTPRODUCTIONDATE(BasicItem__uget_basicItemData(this_)), BasicItem__uget_startProductionDate(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_DESCRIPTION(BasicItem__uget_basicItemData(this_)), BasicItem__uget_description(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_KEYWORDS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_keywords(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hUS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this_)), BasicItem__uget_category(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_TYPE(BasicItem__uget_basicItemData(this_)), BasicItem__uget_type(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_SMALLIMAGE(BasicItem__uget_basicItemData(this_)), BasicItem__uget_smallImage(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_MEDIUMIMAGE(BasicItem__uget_basicItemData(this_)), BasicItem__uget_mediumImage(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_put_2__hSS(l_hashMap, jgetf_LARGEIMAGE(BasicItem__uget_basicItemData(this_)), BasicItem__uget_largeImage(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_calendar = Calendar__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_time = jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_time));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this_)), jm_toString_0(BasicItem__uget_price(this_))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_COMMENT(BasicItem__uget_basicItemData(this_)), BasicItem__uget_comment(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_CUSTOMS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_customs(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSO(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this_)), jm_getDownloads_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_GROUPS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_groups(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_OPTIONS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_options(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_PERMISSIONS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_permissions(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_put_2__hSS(l_hashMap, jgetf_SPECIALS(BasicItem__uget_basicItemData(this_)), BasicItem__uget_specials(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_hashMap;
@@ -691,139 +691,139 @@ endfunction
 static function longint BasicItem__m_toVector_0(longint this_);
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) begin
         void'(jm_putF_3__hSOS(BasicItem__uget_logUtil(this_), jgetf_START(BasicItem__uget_commonStrings(this_)), this_, jr_str("toVector")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     begin
         longint l_values = BasicArrayListD__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_itemId(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_number(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_inBaskets(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_weight(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_enabled(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_newOrUsed(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_summary(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_distributor(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_idUsedByDistributor(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_producedBy(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_productionDate(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_startProductionDate(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_description(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_keywords(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_category(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hS(l_values, BasicItem__uget_type(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hO(l_values, jm_getSmallImage_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hO(l_values, jm_getMediumImage_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hO(l_values, jm_getLargeImage_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_calendar = Calendar__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_time = jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, l_time));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, l_time));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, jm_toString_0(BasicItem__uget_price(this_))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, BasicItem__uget_comment(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, BasicItem__uget_customs(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hO(l_values, jm_getDownloads_0(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, BasicItem__uget_groups(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, BasicItem__uget_options(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, BasicItem__uget_permissions(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hS(l_values, BasicItem__uget_specials(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_values;

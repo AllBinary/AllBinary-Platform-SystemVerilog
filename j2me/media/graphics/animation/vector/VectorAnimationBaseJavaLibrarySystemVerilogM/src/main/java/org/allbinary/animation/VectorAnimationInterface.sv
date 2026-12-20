@@ -18,7 +18,7 @@
 // jabstract VectorAnimationInterface getPoints_1
 static longint VectorAnimationInterface__sinit = 0; // jglobal
 static function longint VectorAnimationInterface__clinit();
-    if ((VectorAnimationInterface__sinit != 0)) begin
+    if (VectorAnimationInterface__sinit != 0) begin
         return 0;
     end
     VectorAnimationInterface__sinit = 1;

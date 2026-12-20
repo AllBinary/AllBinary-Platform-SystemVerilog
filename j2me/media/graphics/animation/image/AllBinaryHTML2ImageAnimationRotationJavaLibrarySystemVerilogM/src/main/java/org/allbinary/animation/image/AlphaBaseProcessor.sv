@@ -27,7 +27,7 @@ static function longint AlphaBaseProcessor__sset_instance(longint v);
     return v;
 endfunction
 static function longint AlphaBaseProcessor__clinit();
-    if ((AlphaBaseProcessor__sinit != 0)) begin
+    if (AlphaBaseProcessor__sinit != 0) begin
         return 0;
     end
     AlphaBaseProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint AlphaBaseProcessor__initFields(longint this_);
 endfunction
 static function longint AlphaBaseProcessor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AlphaBaseProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint AlphaBaseProcessor__new_0();
     begin
         longint this_ = jnew(jcid_AlphaBaseProcessor, jsize_AlphaBaseProcessor);
         void'(AlphaBaseProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint AlphaBaseProcessor__s_getInstance_0();
     return AlphaBaseProcessor__sget_instance();
     return 0;
 endfunction
-static function longint AlphaBaseProcessor__m_setAlpha_4__pOOOI(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_alpha);
+static function longint AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_alpha);
     longint l_imageModifierUtil = p_imageModifierUtil;
     longint l_originalImage = p_originalImage;
     longint l_imageToShow = p_imageToShow;

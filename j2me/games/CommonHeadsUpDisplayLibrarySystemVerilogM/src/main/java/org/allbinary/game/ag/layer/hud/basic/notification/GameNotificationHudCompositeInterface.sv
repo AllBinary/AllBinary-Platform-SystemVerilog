@@ -18,7 +18,7 @@
 // jabstract GameNotificationHudCompositeInterface getGameNotificationHud_0
 static longint GameNotificationHudCompositeInterface__sinit = 0; // jglobal
 static function longint GameNotificationHudCompositeInterface__clinit();
-    if ((GameNotificationHudCompositeInterface__sinit != 0)) begin
+    if (GameNotificationHudCompositeInterface__sinit != 0) begin
         return 0;
     end
     GameNotificationHudCompositeInterface__sinit = 1;

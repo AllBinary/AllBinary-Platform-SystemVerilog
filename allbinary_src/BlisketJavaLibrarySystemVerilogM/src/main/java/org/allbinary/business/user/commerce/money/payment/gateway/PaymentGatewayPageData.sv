@@ -68,7 +68,7 @@ static function longint PaymentGatewayPageData__sset_STARTCHECKOUT(longint v);
     return v;
 endfunction
 static function longint PaymentGatewayPageData__clinit();
-    if ((PaymentGatewayPageData__sinit != 0)) begin
+    if (PaymentGatewayPageData__sinit != 0) begin
         return 0;
     end
     PaymentGatewayPageData__sinit = 1;
@@ -87,190 +87,190 @@ static function longint PaymentGatewayPageData__init_2(longint this_, longint p_
     longint l_location = p_location;
     longint l_paymentMethod = p_paymentMethod;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentGatewayPageData__initFields(this_));
     begin
         longint l_paymentMethodString = jr_concat(PaymentGatewayPageData__sget_NAME(), l_paymentMethod);
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_location));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("MakePayment")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_MAKEPAYMENT(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Checkout")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_CHECKOUT(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Shipping")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_SHIPPING(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("ShippingAddress")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_SHIPPINGADDRESS(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("ShippingAddressAction")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_SHIPPINGADDRESSACTION(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("BillingAddress")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_BILLINGADDRESS(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Payment")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_PAYMENT(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("Authorize")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_AUTHORIZE(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, l_paymentMethodString));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_str("PaymentFinish")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(PaymentGatewayPageData__uset_FINISH(this_, jm_toString_0(l_stringBuffer)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -281,7 +281,7 @@ static function longint PaymentGatewayPageData__new_2(longint p_location, longin
     begin
         longint this_ = jnew(jcid_PaymentGatewayPageData, jsize_PaymentGatewayPageData);
         void'(PaymentGatewayPageData__init_2(this_, p_location, p_paymentMethod));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

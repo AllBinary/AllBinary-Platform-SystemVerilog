@@ -18,7 +18,7 @@
 // jfield StoreFrontHelper storeFrontInterface currentLocation currentHomeLocation
 static longint StoreFrontHelper__sinit = 0; // jglobal
 static function longint StoreFrontHelper__clinit();
-    if ((StoreFrontHelper__sinit != 0)) begin
+    if (StoreFrontHelper__sinit != 0) begin
         return 0;
     end
     StoreFrontHelper__sinit = 1;
@@ -32,35 +32,35 @@ static function longint StoreFrontHelper__init_2(longint this_, longint p_hashMa
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
     void'(TagHelper__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontHelper__initFields(this_));
     begin
         longint l_storeName = jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_storeName != 0)))) begin
+        if (jt(jb(l_storeName != 0))) begin
             void'(StoreFrontHelper__uset_storeFrontInterface(this_, StoreFrontFactory__s_getInstance_1__hS(l_storeName)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(StoreFrontHelper__uset_currentLocation(this_, jm_all_1__hS(Replace__new_2(jgetf_SPACE(CommonSeps__s_getInstance_0()), jr_str("%20")), jr_concat(jm_getCurrentHostName_0(StoreFrontHelper__uget_storeFrontInterface(this_)), jm_getCurrentHostNamePath_0(StoreFrontHelper__uget_storeFrontInterface(this_))))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(StoreFrontHelper__uset_currentHomeLocation(this_, jm_all_1__hS(Replace__new_2(jgetf_SPACE(CommonSeps__s_getInstance_0()), jr_str("%20")), jr_concat(jm_getCurrentHomeHostName_0(StoreFrontHelper__uget_storeFrontInterface(this_)), jm_getCurrentHomeHostNamePath_0(StoreFrontHelper__uget_storeFrontInterface(this_))))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             longint l_stringUtil = StringUtil__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(StoreFrontHelper__uset_storeFrontInterface(this_, StoreFront__new_0()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(StoreFrontHelper__uset_currentLocation(this_, jgetf_EMPTY_STRING(l_stringUtil)));
@@ -74,7 +74,7 @@ static function longint StoreFrontHelper__new_2(longint p_hashMap, longint p_pag
     begin
         longint this_ = jnew(jcid_StoreFrontHelper, jsize_StoreFrontHelper);
         void'(StoreFrontHelper__init_2(this_, p_hashMap, p_pageContext));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

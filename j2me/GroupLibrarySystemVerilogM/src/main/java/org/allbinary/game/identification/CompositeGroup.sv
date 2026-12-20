@@ -18,7 +18,7 @@
 // jfield CompositeGroup logUtil groupInterface list
 static longint CompositeGroup__sinit = 0; // jglobal
 static function longint CompositeGroup__clinit();
-    if ((CompositeGroup__sinit != 0)) begin
+    if (CompositeGroup__sinit != 0) begin
         return 0;
     end
     CompositeGroup__sinit = 1;
@@ -27,11 +27,11 @@ static function longint CompositeGroup__clinit();
 endfunction
 static function longint CompositeGroup__initFields(longint this_);
     void'(CompositeGroup__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeGroup__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -39,7 +39,7 @@ endfunction
 static function longint CompositeGroup__init_1(longint this_, longint p_groupInterface);
     longint l_groupInterface = p_groupInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeGroup__initFields(this_));
@@ -51,7 +51,7 @@ static function longint CompositeGroup__new_1(longint p_groupInterface);
     begin
         longint this_ = jnew(jcid_CompositeGroup, jsize_CompositeGroup);
         void'(CompositeGroup__init_1(this_, p_groupInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,58 +59,58 @@ static function longint CompositeGroup__new_1(longint p_groupInterface);
 endfunction
 static function longint CompositeGroup__m_clear_0(longint this_);
     void'(jm_clear_0(CompositeGroup__uget_list(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint CompositeGroup__m_add_1__pO(longint this_, longint p_groupInterface);
+static function longint CompositeGroup__m_add_1__pO__xGroup(longint this_, longint p_groupInterface);
     longint l_groupInterface = p_groupInterface;
     longint l_commonStrings = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_groupCommonFactory = GroupCommonFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_stringBuffer = StringMaker__new_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jm_toString_0(l_groupInterface)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this_), jm_toString_0(l_stringBuffer), this_, jgetf_ADD(l_commonStrings)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_add_1__hO(CompositeGroup__uget_list(this_), l_groupInterface));
-            if ((jexc != 0)) begin
+            void'(jm_add_1__hO__xGroup(CompositeGroup__uget_list(this_), l_groupInterface));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
         end
     end
 endfunction
-static function longint CompositeGroup__m_isInGroup_1__pO(longint this_, longint p_groupInterface);
+static function longint CompositeGroup__m_isInGroup_1__pO__xGroup(longint this_, longint p_groupInterface);
     longint l_groupInterface = p_groupInterface;
-    if (jt(jm_contains_1__hO(CompositeGroup__uget_list(this_), l_groupInterface))) begin
+    if (jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this_), l_groupInterface))) begin
         return 1;
     end else begin
         return 0;

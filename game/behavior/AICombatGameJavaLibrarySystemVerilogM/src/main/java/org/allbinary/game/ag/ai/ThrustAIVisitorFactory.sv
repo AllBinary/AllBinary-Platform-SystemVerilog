@@ -27,7 +27,7 @@ static function longint ThrustAIVisitorFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ThrustAIVisitorFactory__clinit();
-    if ((ThrustAIVisitorFactory__sinit != 0)) begin
+    if (ThrustAIVisitorFactory__sinit != 0) begin
         return 0;
     end
     ThrustAIVisitorFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ThrustAIVisitorFactory__initFields(longint this_);
 endfunction
 static function longint ThrustAIVisitorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ThrustAIVisitorFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ThrustAIVisitorFactory__new_0();
     begin
         longint this_ = jnew(jcid_ThrustAIVisitorFactory, jsize_ThrustAIVisitorFactory);
         void'(ThrustAIVisitorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

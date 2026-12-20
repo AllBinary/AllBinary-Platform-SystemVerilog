@@ -18,7 +18,7 @@
 // jfield TransformInfoInterfaceView transformInfoInterface
 static longint TransformInfoInterfaceView__sinit = 0; // jglobal
 static function longint TransformInfoInterfaceView__clinit();
-    if ((TransformInfoInterfaceView__sinit != 0)) begin
+    if (TransformInfoInterfaceView__sinit != 0) begin
         return 0;
     end
     TransformInfoInterfaceView__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint TransformInfoInterfaceView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoInterfaceView__initFields(this_));
@@ -43,13 +43,13 @@ static function longint TransformInfoInterfaceView__new_1(longint p_transformInf
     begin
         longint this_ = jnew(jcid_TransformInfoInterfaceView, jsize_TransformInfoInterfaceView);
         void'(TransformInfoInterfaceView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TransformInfoInterfaceView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this_)));
     return 0;

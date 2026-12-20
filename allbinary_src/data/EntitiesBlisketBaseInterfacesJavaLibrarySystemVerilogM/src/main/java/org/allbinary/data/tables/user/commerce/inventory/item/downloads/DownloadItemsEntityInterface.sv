@@ -20,7 +20,7 @@
 // jabstract DownloadItemsEntityInterface update_1
 static longint DownloadItemsEntityInterface__sinit = 0; // jglobal
 static function longint DownloadItemsEntityInterface__clinit();
-    if ((DownloadItemsEntityInterface__sinit != 0)) begin
+    if (DownloadItemsEntityInterface__sinit != 0) begin
         return 0;
     end
     DownloadItemsEntityInterface__sinit = 1;

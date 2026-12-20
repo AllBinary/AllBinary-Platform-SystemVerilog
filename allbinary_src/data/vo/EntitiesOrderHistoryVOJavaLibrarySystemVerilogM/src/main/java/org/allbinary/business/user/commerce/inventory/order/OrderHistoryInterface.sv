@@ -44,7 +44,7 @@
 // jabstract OrderHistoryInterface getPaymentMethod_0
 static longint OrderHistoryInterface__sinit = 0; // jglobal
 static function longint OrderHistoryInterface__clinit();
-    if ((OrderHistoryInterface__sinit != 0)) begin
+    if (OrderHistoryInterface__sinit != 0) begin
         return 0;
     end
     OrderHistoryInterface__sinit = 1;

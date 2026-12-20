@@ -17,7 +17,7 @@
 // jinterface MediaInterface
 static longint MediaInterface__sinit = 0; // jglobal
 static function longint MediaInterface__clinit();
-    if ((MediaInterface__sinit != 0)) begin
+    if (MediaInterface__sinit != 0) begin
         return 0;
     end
     MediaInterface__sinit = 1;

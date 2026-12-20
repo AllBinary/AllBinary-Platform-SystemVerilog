@@ -17,7 +17,7 @@
 // jclass MiddleRelativeLayerRelationship extends RelativeLayerRelationship
 static longint MiddleRelativeLayerRelationship__sinit = 0; // jglobal
 static function longint MiddleRelativeLayerRelationship__clinit();
-    if ((MiddleRelativeLayerRelationship__sinit != 0)) begin
+    if (MiddleRelativeLayerRelationship__sinit != 0) begin
         return 0;
     end
     MiddleRelativeLayerRelationship__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint MiddleRelativeLayerRelationship__init_1(longint this_, longint p_layer);
     longint l_layer = p_layer;
     void'(RelativeLayerRelationship__init_3(this_, l_layer, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getHalfWidth_0(l_layer), jm_getHalfHeight_0(l_layer)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MiddleRelativeLayerRelationship__initFields(this_));
@@ -41,7 +41,7 @@ static function longint MiddleRelativeLayerRelationship__new_1(longint p_layer);
     begin
         longint this_ = jnew(jcid_MiddleRelativeLayerRelationship, jsize_MiddleRelativeLayerRelationship);
         void'(MiddleRelativeLayerRelationship__init_1(this_, p_layer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint CommonButtons__sset_instance(longint v);
     return v;
 endfunction
 static function longint CommonButtons__clinit();
-    if ((CommonButtons__sinit != 0)) begin
+    if (CommonButtons__sinit != 0) begin
         return 0;
     end
     CommonButtons__sinit = 1;
@@ -46,49 +46,49 @@ static function longint CommonButtons__s_getInstance_0();
 endfunction
 static function longint CommonButtons__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CommonButtons__initFields(this_));
     begin
         longint l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_commonButtonSize = 128;
-            while (jt(jb((l_commonButtonSize > 64)))) begin
+            while (jt(jb(l_commonButtonSize > 64))) begin
                 longint l_totalColumns = jidiv(jm_getLastWidth_0(l_displayInfo), l_commonButtonSize);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 begin
                     longint l_totalRows = jidiv(jm_getLastHeight_0(l_displayInfo), l_commonButtonSize);
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     begin
                         longint l_max = l_totalColumns;
-                        if (jt(jb((l_totalRows > l_max)))) begin
+                        if (jt(jb(l_totalRows > l_max))) begin
                             l_max = l_totalRows;
                         end
-                        if (jt(jb((l_max > 9)))) begin
+                        if (jt(jb(l_max > 9))) begin
                             break;
                         end
                         l_commonButtonSize = jishr(l_commonButtonSize, 1);
                     end
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(CommonButtons__uset_STANDARD_BUTTON_SIZE(this_, l_commonButtonSize));
             void'(CommonButtons__uset_NORMAL_BUTTON(this_, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), CommonButtons__uget_STANDARD_BUTTON_SIZE(this_), CommonButtons__uget_STANDARD_BUTTON_SIZE(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(CommonButtons__uset_LARGE_BUTTON(this_, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jishl(CommonButtons__uget_STANDARD_BUTTON_SIZE(this_), 1), jishl(CommonButtons__uget_STANDARD_BUTTON_SIZE(this_), 1))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -100,7 +100,7 @@ static function longint CommonButtons__new_0();
     begin
         longint this_ = jnew(jcid_CommonButtons, jsize_CommonButtons);
         void'(CommonButtons__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

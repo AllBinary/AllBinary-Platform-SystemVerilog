@@ -37,7 +37,7 @@ static function longint CustomLoaderHelperFactory__sset_FACTORYNAME(longint v);
     return v;
 endfunction
 static function longint CustomLoaderHelperFactory__clinit();
-    if ((CustomLoaderHelperFactory__sinit != 0)) begin
+    if (CustomLoaderHelperFactory__sinit != 0) begin
         return 0;
     end
     CustomLoaderHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint CustomLoaderHelperFactory__initFields(longint this_);
 endfunction
 static function longint CustomLoaderHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomLoaderHelperFactory__initFields(this_));
@@ -62,25 +62,25 @@ static function longint CustomLoaderHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_CustomLoaderHelperFactory, jsize_CustomLoaderHelperFactory);
         void'(CustomLoaderHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CustomLoaderHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_pageContext);
+static function longint CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(longint this_, longint p_hashMap, longint p_pageContext);
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
     longint l_abeClientInformation = ServiceClientInformationInterfaceFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    return HelperFactory__s_getInstance_5__hOSSOO(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
+    return HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
     return 0;
 endfunction
-static function longint CustomLoaderHelperFactory__m_getInstance_1__pO(longint this_, longint p_abeClientInformation);
+static function longint CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface(longint this_, longint p_abeClientInformation);
     longint l_abeClientInformation = p_abeClientInformation;
-    return HelperFactory__s_getInstance_3__hOSS(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__sget_CLASSNAME());
+    return HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__sget_CLASSNAME());
     return 0;
 endfunction
 

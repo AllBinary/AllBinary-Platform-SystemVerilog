@@ -18,7 +18,7 @@
 // jfield FormPaintable form
 static longint FormPaintable__sinit = 0; // jglobal
 static function longint FormPaintable__clinit();
-    if ((FormPaintable__sinit != 0)) begin
+    if (FormPaintable__sinit != 0) begin
         return 0;
     end
     FormPaintable__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint FormPaintable__init_1(longint this_, longint p_form);
     longint l_form = p_form;
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FormPaintable__initFields(this_));
@@ -43,16 +43,16 @@ static function longint FormPaintable__new_1(longint p_form);
     begin
         longint this_ = jnew(jcid_FormPaintable, jsize_FormPaintable);
         void'(FormPaintable__init_1(this_, p_form));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint FormPaintable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint FormPaintable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(jm_paint_1__hO(FormPaintable__uget_form(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

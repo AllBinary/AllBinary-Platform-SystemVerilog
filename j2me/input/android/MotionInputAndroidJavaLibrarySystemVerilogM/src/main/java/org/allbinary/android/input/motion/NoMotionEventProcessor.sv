@@ -27,7 +27,7 @@ static function longint NoMotionEventProcessor__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint NoMotionEventProcessor__clinit();
-    if ((NoMotionEventProcessor__sinit != 0)) begin
+    if (NoMotionEventProcessor__sinit != 0) begin
         return 0;
     end
     NoMotionEventProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoMotionEventProcessor__initFields(longint this_);
 endfunction
 static function longint NoMotionEventProcessor__init_0(longint this_);
     void'(MotionEventProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoMotionEventProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NoMotionEventProcessor__new_0();
     begin
         longint this_ = jnew(jcid_NoMotionEventProcessor, jsize_NoMotionEventProcessor);
         void'(NoMotionEventProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -19,7 +19,7 @@
 // jabstract VectorInterface setPoints_1
 static longint VectorInterface__sinit = 0; // jglobal
 static function longint VectorInterface__clinit();
-    if ((VectorInterface__sinit != 0)) begin
+    if (VectorInterface__sinit != 0) begin
         return 0;
     end
     VectorInterface__sinit = 1;

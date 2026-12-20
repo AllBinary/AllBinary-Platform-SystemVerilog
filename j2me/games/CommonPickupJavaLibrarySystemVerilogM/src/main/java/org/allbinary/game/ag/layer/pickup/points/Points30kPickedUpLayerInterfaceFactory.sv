@@ -28,7 +28,7 @@ static function longint Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLay
     return v;
 endfunction
 static function longint Points30kPickedUpLayerInterfaceFactory__clinit();
-    if ((Points30kPickedUpLayerInterfaceFactory__sinit != 0)) begin
+    if (Points30kPickedUpLayerInterfaceFactory__sinit != 0) begin
         return 0;
     end
     Points30kPickedUpLayerInterfaceFactory__sinit = 1;
@@ -37,8 +37,8 @@ static function longint Points30kPickedUpLayerInterfaceFactory__clinit();
     return 0;
 endfunction
 static function longint Points30kPickedUpLayerInterfaceFactory__initFields(longint this_);
-    void'(Points30kPickedUpLayerInterfaceFactory__uset_pool(this_, PointsLayerCircularStaticPool__new_2(PointsLayerFactory__new_1(ji((jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()) * 30000))), 1)));
-    if ((jexc != 0)) begin
+    void'(Points30kPickedUpLayerInterfaceFactory__uset_pool(this_, PointsLayerCircularStaticPool__new_2(PointsLayerFactory__new_1(ji(jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()) * 30000)), 1)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,14 +46,14 @@ endfunction
 static function longint Points30kPickedUpLayerInterfaceFactory__s_init_0();
     void'(Points30kPickedUpLayerInterfaceFactory__clinit());
     void'(Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(Points30kPickedUpLayerInterfaceFactory__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint Points30kPickedUpLayerInterfaceFactory__init_0(longint this_);
     void'(PickedUpLayerInterfaceFactory__init_3(this_, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_3(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_3(PointsResources__s_getInstance_0())), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Points30kPickedUpLayerInterfaceFactory__initFields(this_));
@@ -64,7 +64,7 @@ static function longint Points30kPickedUpLayerInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_Points30kPickedUpLayerInterfaceFactory, jsize_Points30kPickedUpLayerInterfaceFactory);
         void'(Points30kPickedUpLayerInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -79,10 +79,10 @@ static function longint Points30kPickedUpLayerInterfaceFactory__s_getInstance_0(
     return Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
     return 0;
 endfunction
-static function longint Points30kPickedUpLayerInterfaceFactory__m_process_1__pO(longint this_, longint p_sourceLayerInterface);
+static function longint Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(longint this_, longint p_sourceLayerInterface);
     longint l_sourceLayerInterface = p_sourceLayerInterface;
-    void'(jm_visit_1__hO(Points30kPickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface));
-    if ((jexc != 0)) begin
+    void'(jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

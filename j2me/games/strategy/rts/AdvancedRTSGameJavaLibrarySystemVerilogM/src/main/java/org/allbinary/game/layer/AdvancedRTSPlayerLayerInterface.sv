@@ -21,7 +21,7 @@
 // jabstract AdvancedRTSPlayerLayerInterface getDecalBasicColor_0
 static longint AdvancedRTSPlayerLayerInterface__sinit = 0; // jglobal
 static function longint AdvancedRTSPlayerLayerInterface__clinit();
-    if ((AdvancedRTSPlayerLayerInterface__sinit != 0)) begin
+    if (AdvancedRTSPlayerLayerInterface__sinit != 0) begin
         return 0;
     end
     AdvancedRTSPlayerLayerInterface__sinit = 1;

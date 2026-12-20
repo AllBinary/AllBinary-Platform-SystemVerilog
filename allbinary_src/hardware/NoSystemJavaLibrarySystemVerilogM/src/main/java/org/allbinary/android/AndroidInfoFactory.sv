@@ -28,7 +28,7 @@ static function longint AndroidInfoFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AndroidInfoFactory__clinit();
-    if ((AndroidInfoFactory__sinit != 0)) begin
+    if (AndroidInfoFactory__sinit != 0) begin
         return 0;
     end
     AndroidInfoFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint AndroidInfoFactory__clinit();
 endfunction
 static function longint AndroidInfoFactory__initFields(longint this_);
     void'(AndroidInfoFactory__uset_version(this_, 8));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AndroidInfoFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AndroidInfoFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint AndroidInfoFactory__new_0();
     begin
         longint this_ = jnew(jcid_AndroidInfoFactory, jsize_AndroidInfoFactory);
         void'(AndroidInfoFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

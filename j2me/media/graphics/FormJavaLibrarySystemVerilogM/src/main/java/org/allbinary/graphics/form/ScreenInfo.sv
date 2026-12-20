@@ -14,7 +14,7 @@ static function longint ScreenInfo__sset_instance(longint v);
     return v;
 endfunction
 static function longint ScreenInfo__clinit();
-    if ((ScreenInfo__sinit != 0)) begin
+    if (ScreenInfo__sinit != 0) begin
         return 0;
     end
     ScreenInfo__sinit = 1;
@@ -24,26 +24,26 @@ static function longint ScreenInfo__clinit();
 endfunction
 static function longint ScreenInfo__initFields(longint this_);
     void'(ScreenInfo__uset_SMALL_WIDTH(this_, 320));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScreenInfo__uset_SMALL_HEIGHT(this_, 240));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScreenInfo__uset_MEDIUM_WIDTH(this_, 800));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScreenInfo__uset_MEDIUM_HEIGHT(this_, 600));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ScreenInfo__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ScreenInfo__initFields(this_);
@@ -53,7 +53,7 @@ static function longint ScreenInfo__new_0();
     begin
         longint this_ = jnew(jcid_ScreenInfo, jsize_ScreenInfo);
         void'(ScreenInfo__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

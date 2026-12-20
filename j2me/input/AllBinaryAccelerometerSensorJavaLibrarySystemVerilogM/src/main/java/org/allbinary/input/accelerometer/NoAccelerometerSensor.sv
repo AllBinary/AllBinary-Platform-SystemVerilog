@@ -17,7 +17,7 @@
 // jclass NoAccelerometerSensor extends AllBinaryOrientationSensor
 static longint NoAccelerometerSensor__sinit = 0; // jglobal
 static function longint NoAccelerometerSensor__clinit();
-    if ((NoAccelerometerSensor__sinit != 0)) begin
+    if (NoAccelerometerSensor__sinit != 0) begin
         return 0;
     end
     NoAccelerometerSensor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoAccelerometerSensor__initFields(longint this_);
 endfunction
 static function longint NoAccelerometerSensor__init_0(longint this_);
     void'(AllBinaryOrientationSensor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoAccelerometerSensor__initFields(this_));
@@ -40,7 +40,7 @@ static function longint NoAccelerometerSensor__new_0();
     begin
         longint this_ = jnew(jcid_NoAccelerometerSensor, jsize_NoAccelerometerSensor);
         void'(NoAccelerometerSensor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint HtmlMetaAttributeValuesData__sset_instance(longint v);
     return v;
 endfunction
 static function longint HtmlMetaAttributeValuesData__clinit();
-    if ((HtmlMetaAttributeValuesData__sinit != 0)) begin
+    if (HtmlMetaAttributeValuesData__sinit != 0) begin
         return 0;
     end
     HtmlMetaAttributeValuesData__sinit = 1;
@@ -38,15 +38,15 @@ static function longint HtmlMetaAttributeValuesData__clinit();
 endfunction
 static function longint HtmlMetaAttributeValuesData__initFields(longint this_);
     void'(HtmlMetaAttributeValuesData__uset_ABSTRACT(this_, jr_str("abstract")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetaAttributeValuesData__uset_DESCRIPTION(this_, jr_str("description")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetaAttributeValuesData__uset_KEYWORDS(this_, jr_str("keywords")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint HtmlMetaAttributeValuesData__s_getInstance_0();
 endfunction
 static function longint HtmlMetaAttributeValuesData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlMetaAttributeValuesData__initFields(this_));
@@ -69,7 +69,7 @@ static function longint HtmlMetaAttributeValuesData__new_0();
     begin
         longint this_ = jnew(jcid_HtmlMetaAttributeValuesData, jsize_HtmlMetaAttributeValuesData);
         void'(HtmlMetaAttributeValuesData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

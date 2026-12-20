@@ -28,7 +28,7 @@ static function longint GPoint__sset_POINT_LABEL(longint v);
     return v;
 endfunction
 static function longint GPoint__clinit();
-    if ((GPoint__sinit != 0)) begin
+    if (GPoint__sinit != 0) begin
         return 0;
     end
     GPoint__sinit = 1;
@@ -52,7 +52,7 @@ static function longint GPoint__init_3(longint this_, longint p_x, longint p_y, 
     longint l_y = p_y;
     longint l_z = p_z;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GPoint__initFields(this_));
@@ -66,7 +66,7 @@ static function longint GPoint__new_3(longint p_x, longint p_y, longint p_z);
     begin
         longint this_ = jnew(jcid_GPoint, jsize_GPoint);
         void'(GPoint__init_3(this_, p_x, p_y, p_z));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -107,48 +107,48 @@ static function longint GPoint__s_toStringStatic_3__pIII(longint p_x, longint p_
         longint l_y = p_y;
         longint l_z = p_z;
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_positionStrings = PositionStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, GPoint__sget_POINT_LABEL()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_appendint_1__hI(l_stringBuffer, l_x));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_appendint_1__hI(l_stringBuffer, l_y));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_appendint_1__hI(l_stringBuffer, l_z));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return jm_toString_0(l_stringBuffer);

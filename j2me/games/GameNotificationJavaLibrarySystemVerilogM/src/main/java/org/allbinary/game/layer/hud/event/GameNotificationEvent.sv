@@ -18,7 +18,7 @@
 // jfield GameNotificationEvent string seconds basicColor removeable
 static longint GameNotificationEvent__sinit = 0; // jglobal
 static function longint GameNotificationEvent__clinit();
-    if ((GameNotificationEvent__sinit != 0)) begin
+    if (GameNotificationEvent__sinit != 0) begin
         return 0;
     end
     GameNotificationEvent__sinit = 1;
@@ -27,11 +27,11 @@ static function longint GameNotificationEvent__clinit();
 endfunction
 static function longint GameNotificationEvent__initFields(longint this_);
     void'(GameNotificationEvent__uset_string(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameNotificationEvent__uset_basicColor(this_, jgetf_BLACK(BasicColorFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -43,17 +43,17 @@ static function longint GameNotificationEvent__init_5(longint this_, longint p_a
     longint l_basicColor = p_basicColor;
     longint l_permanent = p_permanent;
     void'(AllBinaryEventObject__init_1(this_, l_anyType));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameNotificationEvent__initFields(this_));
     void'(jm_setString_1__hS(this_, l_string));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameNotificationEvent__uset_seconds(this_, l_seconds));
-    void'(jm_setBasicColorP_1__hO(this_, l_basicColor));
-    if ((jexc != 0)) begin
+    void'(jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor));
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameNotificationEvent__uset_removeable(this_, l_permanent));
@@ -64,7 +64,7 @@ static function longint GameNotificationEvent__new_5(longint p_anyType, longint 
     begin
         longint this_ = jnew(jcid_GameNotificationEvent, jsize_GameNotificationEvent);
         void'(GameNotificationEvent__init_5(this_, p_anyType, p_string, p_seconds, p_basicColor, p_permanent));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -91,7 +91,7 @@ static function longint GameNotificationEvent__m_setString_1__pS(longint this_, 
     void'(GameNotificationEvent__uset_string(this_, l_string));
     return 0;
 endfunction
-static function longint GameNotificationEvent__m_setBasicColorP_1__pO(longint this_, longint p_basicColor);
+static function longint GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(longint this_, longint p_basicColor);
     longint l_basicColor = p_basicColor;
     void'(GameNotificationEvent__uset_basicColor(this_, l_basicColor));
     return 0;

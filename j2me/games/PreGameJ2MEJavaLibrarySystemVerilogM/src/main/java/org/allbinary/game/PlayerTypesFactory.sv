@@ -28,7 +28,7 @@ static function longint PlayerTypesFactory__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint PlayerTypesFactory__clinit();
-    if ((PlayerTypesFactory__sinit != 0)) begin
+    if (PlayerTypesFactory__sinit != 0) begin
         return 0;
     end
     PlayerTypesFactory__sinit = 1;
@@ -38,22 +38,22 @@ static function longint PlayerTypesFactory__clinit();
 endfunction
 static function longint PlayerTypesFactory__initFields(longint this_);
     void'(PlayerTypesFactory__uset_PLAYER_TYPE_ONE(this_, PlayerType__new_2(jr_str("Player Type One"), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerTypesFactory__uset_PLAYER_TYPE_TWO(this_, PlayerType__new_2(jr_str("Player Type Two"), 1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerTypesFactory__uset_PLAYER_TYPE_THREE(this_, PlayerType__new_2(jr_str("Player Type Three"), 2)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlayerTypesFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlayerTypesFactory__initFields(this_);
@@ -63,7 +63,7 @@ static function longint PlayerTypesFactory__new_0();
     begin
         longint this_ = jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory);
         void'(PlayerTypesFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

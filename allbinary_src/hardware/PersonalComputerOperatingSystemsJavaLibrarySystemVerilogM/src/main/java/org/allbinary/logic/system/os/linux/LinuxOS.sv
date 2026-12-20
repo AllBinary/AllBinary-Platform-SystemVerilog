@@ -17,7 +17,7 @@
 // jclass LinuxOS extends GenericOperatingSystem
 static longint LinuxOS__sinit = 0; // jglobal
 static function longint LinuxOS__clinit();
-    if ((LinuxOS__sinit != 0)) begin
+    if (LinuxOS__sinit != 0) begin
         return 0;
     end
     LinuxOS__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LinuxOS__initFields(longint this_);
 endfunction
 static function longint LinuxOS__init_0(longint this_);
     void'(GenericOperatingSystem__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LinuxOS__initFields(this_));
@@ -41,7 +41,7 @@ static function longint LinuxOS__new_0();
     begin
         longint this_ = jnew(jcid_LinuxOS, jsize_LinuxOS);
         void'(LinuxOS__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

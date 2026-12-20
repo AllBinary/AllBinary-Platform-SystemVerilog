@@ -27,7 +27,7 @@ static function longint SoundThreadPool__sset_instance(longint v);
     return v;
 endfunction
 static function longint SoundThreadPool__clinit();
-    if ((SoundThreadPool__sinit != 0)) begin
+    if (SoundThreadPool__sinit != 0) begin
         return 0;
     end
     SoundThreadPool__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SoundThreadPool__initFields(longint this_);
 endfunction
 static function longint SoundThreadPool__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SoundThreadPool__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SoundThreadPool__new_0();
     begin
         longint this_ = jnew(jcid_SoundThreadPool, jsize_SoundThreadPool);
         void'(SoundThreadPool__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

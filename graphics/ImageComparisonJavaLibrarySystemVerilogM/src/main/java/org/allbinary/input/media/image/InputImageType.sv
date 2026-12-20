@@ -68,7 +68,7 @@ static function longint InputImageType__sset_MOTION(longint v);
     return v;
 endfunction
 static function longint InputImageType__clinit();
-    if ((InputImageType__sinit != 0)) begin
+    if (InputImageType__sinit != 0) begin
         return 0;
     end
     InputImageType__sinit = 1;
@@ -87,18 +87,18 @@ static function longint InputImageType__init_2(longint this_, longint p_name, lo
     longint l_name = p_name;
     longint l_index = p_index;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputImageType__initFields(this_));
     void'(InputImageType__uset_name(this_, l_name));
     void'(InputImageType__uset_index(this_, l_index));
     void'(jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this_), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -108,7 +108,7 @@ static function longint InputImageType__new_2(longint p_name, longint p_index);
     begin
         longint this_ = jnew(jcid_InputImageType, jsize_InputImageType);
         void'(InputImageType__init_2(this_, p_name, p_index));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

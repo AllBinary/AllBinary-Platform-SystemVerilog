@@ -28,7 +28,7 @@ static function longint TestModuleFactory__sset_NAME(longint v);
     return v;
 endfunction
 static function longint TestModuleFactory__clinit();
-    if ((TestModuleFactory__sinit != 0)) begin
+    if (TestModuleFactory__sinit != 0) begin
         return 0;
     end
     TestModuleFactory__sinit = 1;
@@ -41,7 +41,7 @@ static function longint TestModuleFactory__initFields(longint this_);
 endfunction
 static function longint TestModuleFactory__init_0(longint this_);
     void'(AbstractInputAutomationFactory__init_2(this_, TestModuleFactory__uget_NAME(this_), BlankModuleConfigurationJPanel__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TestModuleFactory__initFields(this_));
@@ -52,7 +52,7 @@ static function longint TestModuleFactory__new_0();
     begin
         longint this_ = jnew(jcid_TestModuleFactory, jsize_TestModuleFactory);
         void'(TestModuleFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

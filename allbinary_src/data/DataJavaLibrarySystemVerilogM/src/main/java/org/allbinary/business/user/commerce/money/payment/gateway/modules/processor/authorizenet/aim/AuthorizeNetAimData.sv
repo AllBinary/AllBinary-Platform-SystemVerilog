@@ -97,7 +97,7 @@ static function longint AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB(longint 
     return v;
 endfunction
 static function longint AuthorizeNetAimData__clinit();
-    if ((AuthorizeNetAimData__sinit != 0)) begin
+    if (AuthorizeNetAimData__sinit != 0) begin
         return 0;
     end
     AuthorizeNetAimData__sinit = 1;
@@ -117,7 +117,7 @@ static function longint AuthorizeNetAimData__initFields(longint this_);
 endfunction
 static function longint AuthorizeNetAimData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AuthorizeNetAimData__initFields(this_));
@@ -128,7 +128,7 @@ static function longint AuthorizeNetAimData__new_0();
     begin
         longint this_ = jnew(jcid_AuthorizeNetAimData, jsize_AuthorizeNetAimData);
         void'(AuthorizeNetAimData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass NullServiceReference extends Object
 static longint NullServiceReference__sinit = 0; // jglobal
 static function longint NullServiceReference__clinit();
-    if ((NullServiceReference__sinit != 0)) begin
+    if (NullServiceReference__sinit != 0) begin
         return 0;
     end
     NullServiceReference__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NullServiceReference__initFields(longint this_);
 endfunction
 static function longint NullServiceReference__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullServiceReference__initFields(this_);
@@ -39,7 +39,7 @@ static function longint NullServiceReference__new_0();
     begin
         longint this_ = jnew(jcid_NullServiceReference, jsize_NullServiceReference);
         void'(NullServiceReference__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,10 +54,10 @@ static function longint NullServiceReference__m_getPropertyKeys_0(longint this_)
     return jm_getArrayInstance_0(StringUtil__s_getInstance_0());
     return 0;
 endfunction
-static function longint NullServiceReference__m_compareTo_1__pO(longint this_, longint p_o);
+static function longint NullServiceReference__m_compareTo_1__pO__xAny(longint this_, longint p_o);
     longint l_o = p_o;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

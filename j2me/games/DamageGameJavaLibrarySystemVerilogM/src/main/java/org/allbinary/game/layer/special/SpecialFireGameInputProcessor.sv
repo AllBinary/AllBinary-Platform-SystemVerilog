@@ -17,7 +17,7 @@
 // jclass SpecialFireGameInputProcessor extends SpecialGameInputProcessor
 static longint SpecialFireGameInputProcessor__sinit = 0; // jglobal
 static function longint SpecialFireGameInputProcessor__clinit();
-    if ((SpecialFireGameInputProcessor__sinit != 0)) begin
+    if (SpecialFireGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SpecialFireGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SpecialFireGameInputProcessor__init_1(longint this_, longint p_collidableDestroyableDamageableLayer);
     longint l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
     void'(SpecialGameInputProcessor__init_1(this_, l_collidableDestroyableDamageableLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialFireGameInputProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint SpecialFireGameInputProcessor__new_1(longint p_collidabl
     begin
         longint this_ = jnew(jcid_SpecialFireGameInputProcessor, jsize_SpecialFireGameInputProcessor);
         void'(SpecialFireGameInputProcessor__init_1(this_, p_collidableDestroyableDamageableLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SpecialFireGameInputProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint SpecialFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
-    void'(jm_fire_2__hOO(SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_), l_allbinaryLayerManager, l_gameKeyEvent));
-    if ((jexc != 0)) begin
+    void'(jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_), l_allbinaryLayerManager, l_gameKeyEvent));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

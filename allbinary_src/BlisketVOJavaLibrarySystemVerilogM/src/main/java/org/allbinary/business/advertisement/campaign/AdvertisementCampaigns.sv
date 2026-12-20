@@ -18,7 +18,7 @@
 // jfield AdvertisementCampaigns advertisementsVector
 static longint AdvertisementCampaigns__sinit = 0; // jglobal
 static function longint AdvertisementCampaigns__clinit();
-    if ((AdvertisementCampaigns__sinit != 0)) begin
+    if (AdvertisementCampaigns__sinit != 0) begin
         return 0;
     end
     AdvertisementCampaigns__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint AdvertisementCampaigns__init_1(longint this_, longint p_vector);
     longint l_vector = p_vector;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementCampaigns__initFields(this_));
@@ -43,16 +43,16 @@ static function longint AdvertisementCampaigns__new_1(longint p_vector);
     begin
         longint this_ = jnew(jcid_AdvertisementCampaigns, jsize_AdvertisementCampaigns);
         void'(AdvertisementCampaigns__init_1(this_, p_vector));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AdvertisementCampaigns__m_add_1__pO(longint this_, longint p_advertisementInterface);
+static function longint AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface(longint this_, longint p_advertisementInterface);
     longint l_advertisementInterface = p_advertisementInterface;
-    void'(jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this_), l_advertisementInterface));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this_), l_advertisementInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint AdvertisementCampaigns__m_isEnabled_0(longint this_);
     return 1;
     return 0;
 endfunction
-static function longint AdvertisementCampaigns__m_search_1__pO(longint this_, longint p_advertisementSearchInterface);
+static function longint AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface(longint this_, longint p_advertisementSearchInterface);
     longint l_advertisementSearchInterface = p_advertisementSearchInterface;
     return 0;
     return 0;

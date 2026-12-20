@@ -18,7 +18,7 @@
 // jfield TouchScreenType name
 static longint TouchScreenType__sinit = 0; // jglobal
 static function longint TouchScreenType__clinit();
-    if ((TouchScreenType__sinit != 0)) begin
+    if (TouchScreenType__sinit != 0) begin
         return 0;
     end
     TouchScreenType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint TouchScreenType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchScreenType__initFields(this_));
@@ -43,7 +43,7 @@ static function longint TouchScreenType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_TouchScreenType, jsize_TouchScreenType);
         void'(TouchScreenType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

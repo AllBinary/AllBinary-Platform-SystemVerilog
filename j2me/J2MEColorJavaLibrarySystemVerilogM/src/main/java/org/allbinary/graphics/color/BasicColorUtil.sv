@@ -28,7 +28,7 @@ static function longint BasicColorUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint BasicColorUtil__clinit();
-    if ((BasicColorUtil__sinit != 0)) begin
+    if (BasicColorUtil__sinit != 0) begin
         return 0;
     end
     BasicColorUtil__sinit = 1;
@@ -38,26 +38,26 @@ static function longint BasicColorUtil__clinit();
 endfunction
 static function longint BasicColorUtil__initFields(longint this_);
     void'(BasicColorUtil__uset_ZERO_ARRAY(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicColorUtil__uset_ALPHA(this_, ji(64'shFF000000)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicColorUtil__uset_isAlpha(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicColorUtil__uset_ffOpaque(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint BasicColorUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicColorUtil__initFields(this_);
@@ -67,7 +67,7 @@ static function longint BasicColorUtil__new_0();
     begin
         longint this_ = jnew(jcid_BasicColorUtil, jsize_BasicColorUtil);
         void'(BasicColorUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -88,9 +88,9 @@ static function longint BasicColorUtil__m_getRGB_3__pIII(longint this_, longint 
             l_value = BasicColorUtil__uget_ALPHA(this_);
         end
     end
-    l_value = (((jishl(l_red, 16)) | l_value));
-    l_value = (((jishl(l_green, 8)) | l_value));
-    l_value = ((l_blue | l_value));
+    l_value = ((jishl(l_red, 16)) | l_value);
+    l_value = ((jishl(l_green, 8)) | l_value);
+    l_value = (l_blue | l_value);
     return l_value;
     return 0;
 endfunction
@@ -99,18 +99,18 @@ static function longint BasicColorUtil__m_getARGB_4__pIIII(longint this_, longin
     longint l_r = p_r;
     longint l_g = p_g;
     longint l_b = p_b;
-    return ji((ji((ji((((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this_)))) + ((((jishl(l_r, 16)) & 64'sh00FF0000))))) + ((((jishl(l_g, 8)) & 64'sh0000FF00))))) + (((l_b & 64'sh000000FF)))));
+    return ji(ji(ji((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this_))) + (((jishl(l_r, 16)) & 64'sh00FF0000))) + (((jishl(l_g, 8)) & 64'sh0000FF00))) + ((l_b & 64'sh000000FF)));
     return 0;
 endfunction
 static function longint BasicColorUtil__m_get_2__pII(longint this_, longint p_alphaValue, longint p_color);
     longint l_alphaValue = p_alphaValue;
     longint l_color = p_color;
-    return ji((((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this_)))) + l_color));
+    return ji((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this_))) + l_color);
     return 0;
 endfunction
 static function longint BasicColorUtil__m_invert_1__pI(longint this_, longint p_color);
     longint l_color = p_color;
-    return (((ji((64'shFFFFFF - l_color))) | BasicColorUtil__uget_ALPHA(this_)));
+    return ((ji(64'shFFFFFF - l_color)) | BasicColorUtil__uget_ALPHA(this_));
     return 0;
 endfunction
 

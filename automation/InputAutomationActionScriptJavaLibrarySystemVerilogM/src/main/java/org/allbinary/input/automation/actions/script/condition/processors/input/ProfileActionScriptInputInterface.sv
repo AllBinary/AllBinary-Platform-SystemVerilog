@@ -21,7 +21,7 @@
 // jabstract ProfileActionScriptInputInterface setTime_1
 static longint ProfileActionScriptInputInterface__sinit = 0; // jglobal
 static function longint ProfileActionScriptInputInterface__clinit();
-    if ((ProfileActionScriptInputInterface__sinit != 0)) begin
+    if (ProfileActionScriptInputInterface__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptInputInterface__sinit = 1;

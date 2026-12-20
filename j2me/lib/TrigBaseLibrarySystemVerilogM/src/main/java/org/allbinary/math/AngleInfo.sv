@@ -28,7 +28,7 @@ static function longint AngleInfo__sset_ANGLE(longint v);
     return v;
 endfunction
 static function longint AngleInfo__clinit();
-    if ((AngleInfo__sinit != 0)) begin
+    if (AngleInfo__sinit != 0) begin
         return 0;
     end
     AngleInfo__sinit = 1;
@@ -38,11 +38,11 @@ static function longint AngleInfo__clinit();
 endfunction
 static function longint AngleInfo__initFields(longint this_);
     void'(AngleInfo__uset_angle(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AngleInfo__uset_frameUtil(this_, FrameUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ endfunction
 static function longint AngleInfo__init_1(longint this_, longint p_angleIncrementInfo);
     longint l_angleIncrementInfo = p_angleIncrementInfo;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AngleInfo__initFields(this_));
@@ -70,7 +70,7 @@ static function longint AngleInfo__new_1(longint p_angleIncrementInfo);
     begin
         longint this_ = jnew(jcid_AngleInfo, jsize_AngleInfo);
         void'(AngleInfo__init_1(this_, p_angleIncrementInfo));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -78,12 +78,12 @@ static function longint AngleInfo__new_1(longint p_angleIncrementInfo);
 endfunction
 static function longint AngleInfo__m_adjustAngle_1__pI(longint this_, longint p_frame);
     longint l_frame = p_frame;
-    longint l_newAngle = ji((ji((jm_getAngleIncrement_0(AngleInfo__uget_angleIncrementInfo(this_)) * l_frame)) - 90));
-    if ((jexc != 0)) begin
+    longint l_newAngle = ji(ji(jm_getAngleIncrement_0(AngleInfo__uget_angleIncrementInfo(this_)) * l_frame) - 90);
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setAngle_1__hI(this_, jr_i16(jm_adjustAngleToFrameAngle_1__hI(AngleInfo__uget_frameUtil(this_), l_newAngle))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -103,23 +103,23 @@ static function longint AngleInfo__m_getAngleIncrementInfo_0(longint this_);
 endfunction
 static function longint AngleInfo__m_toString_0(longint this_);
     longint l_stringBuffer = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, AngleInfo__sget_ANGLE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_appendshort_1__hI(l_stringBuffer, AngleInfo__uget_angle(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toString_0(l_stringBuffer);

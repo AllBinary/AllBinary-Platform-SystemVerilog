@@ -28,7 +28,7 @@ static function longint GamePersistanceStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint GamePersistanceStrings__clinit();
-    if ((GamePersistanceStrings__sinit != 0)) begin
+    if (GamePersistanceStrings__sinit != 0) begin
         return 0;
     end
     GamePersistanceStrings__sinit = 1;
@@ -38,26 +38,26 @@ static function longint GamePersistanceStrings__clinit();
 endfunction
 static function longint GamePersistanceStrings__initFields(longint this_);
     void'(GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(this_, jr_str("_SG")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(this_, jr_str("_SGC")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(this_, jr_str("_DIM")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(this_, jr_str("_SIC")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GamePersistanceStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GamePersistanceStrings__initFields(this_);
@@ -67,7 +67,7 @@ static function longint GamePersistanceStrings__new_0();
     begin
         longint this_ = jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings);
         void'(GamePersistanceStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

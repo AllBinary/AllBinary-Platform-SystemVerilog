@@ -17,7 +17,7 @@
 // jclass FullTouchButton extends TouchButton
 static longint FullTouchButton__sinit = 0; // jglobal
 static function longint FullTouchButton__clinit();
-    if ((FullTouchButton__sinit != 0)) begin
+    if (FullTouchButton__sinit != 0) begin
         return 0;
     end
     FullTouchButton__sinit = 1;
@@ -49,7 +49,7 @@ static function longint FullTouchButton__init_7(longint this_, longint p_touchBu
     longint l_xBorder = p_xBorder;
     longint l_yBorder = p_yBorder;
     void'(TouchButton__init_7(this_, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(FullTouchButton__initFields(this_));
@@ -60,7 +60,7 @@ static function longint FullTouchButton__new_7(longint p_touchButtonInput, longi
     begin
         longint this_ = jnew(jcid_FullTouchButton, jsize_FullTouchButton);
         void'(FullTouchButton__init_7(this_, p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -69,38 +69,38 @@ endfunction
 static function longint FullTouchButton__m_updateRectangle_0(longint this_);
     while (1) begin
         longint l_pointFactory = PointFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
-            longint l_x = ji((jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_)) * jm_getColumn_0(FullTouchButton__uget_cellPositionP(this_))));
-            if ((jexc != 0)) begin
+            longint l_x = ji(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_)) * jm_getColumn_0(FullTouchButton__uget_cellPositionP(this_)));
+            if (jexc != 0) begin
                 break;
             end
             begin
-                longint l_y = ji((jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_)) * jm_getRow_0(FullTouchButton__uget_cellPositionP(this_))));
-                if ((jexc != 0)) begin
+                longint l_y = ji(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_)) * jm_getRow_0(FullTouchButton__uget_cellPositionP(this_)));
+                if (jexc != 0) begin
                     break;
                 end
-                void'(FullTouchButton__uset_rectangleP(this_, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji((jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_)) + (ji((2 * FullTouchButton__uget_xBorder(this_)))))), ji((jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_)) + (ji((2 * FullTouchButton__uget_yBorder(this_)))))))));
-                if ((jexc != 0)) begin
+                void'(FullTouchButton__uset_rectangleP(this_, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_)) + (ji(2 * FullTouchButton__uget_xBorder(this_)))), ji(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_)) + (ji(2 * FullTouchButton__uget_yBorder(this_)))))));
+                if (jexc != 0) begin
                     break;
                 end
                 begin
                     longint l_point = jm_getPoint_0(FullTouchButton__uget_rectangleP(this_));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
-                    void'(FullTouchButton__uset_animationX(this_, ji((jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this_)))));
-                    if ((jexc != 0)) begin
+                    void'(FullTouchButton__uset_animationX(this_, ji(jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this_))));
+                    if (jexc != 0) begin
                         break;
                     end
-                    void'(FullTouchButton__uset_animationY(this_, ji((jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this_)))));
-                    if ((jexc != 0)) begin
+                    void'(FullTouchButton__uset_animationY(this_, ji(jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this_))));
+                    if (jexc != 0) begin
                         break;
                     end
-                    void'(FullTouchButton__uset_hintAnimationY(this_, jishr(ji((FullTouchButton__uget_animationY(this_) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this_)))), 1)));
-                    if ((jexc != 0)) begin
+                    void'(FullTouchButton__uset_hintAnimationY(this_, jishr(ji(FullTouchButton__uget_animationY(this_) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this_))), 1)));
+                    if (jexc != 0) begin
                         break;
                     end
                     break;
@@ -108,15 +108,15 @@ static function longint FullTouchButton__m_updateRectangle_0(longint this_);
             end
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this_), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this_)), this_, jr_str("updateRectangle"), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

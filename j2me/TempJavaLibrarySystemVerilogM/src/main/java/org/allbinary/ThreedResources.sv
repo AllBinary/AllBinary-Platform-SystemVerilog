@@ -27,7 +27,7 @@ static function longint ThreedResources__sset_threedResources(longint v);
     return v;
 endfunction
 static function longint ThreedResources__clinit();
-    if ((ThreedResources__sinit != 0)) begin
+    if (ThreedResources__sinit != 0) begin
         return 0;
     end
     ThreedResources__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ThreedResources__initFields(longint this_);
 endfunction
 static function longint ThreedResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ThreedResources__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ThreedResources__new_0();
     begin
         longint this_ = jnew(jcid_ThreedResources, jsize_ThreedResources);
         void'(ThreedResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -20,7 +20,7 @@
 // jabstract PopupMenuInterface toggleMenu_0
 static longint PopupMenuInterface__sinit = 0; // jglobal
 static function longint PopupMenuInterface__clinit();
-    if ((PopupMenuInterface__sinit != 0)) begin
+    if (PopupMenuInterface__sinit != 0) begin
         return 0;
     end
     PopupMenuInterface__sinit = 1;

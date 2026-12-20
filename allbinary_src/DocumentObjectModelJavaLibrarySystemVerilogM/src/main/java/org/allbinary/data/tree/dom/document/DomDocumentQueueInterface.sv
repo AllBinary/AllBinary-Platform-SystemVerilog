@@ -19,7 +19,7 @@
 // jabstract DomDocumentQueueInterface remove_0
 static longint DomDocumentQueueInterface__sinit = 0; // jglobal
 static function longint DomDocumentQueueInterface__clinit();
-    if ((DomDocumentQueueInterface__sinit != 0)) begin
+    if (DomDocumentQueueInterface__sinit != 0) begin
         return 0;
     end
     DomDocumentQueueInterface__sinit = 1;

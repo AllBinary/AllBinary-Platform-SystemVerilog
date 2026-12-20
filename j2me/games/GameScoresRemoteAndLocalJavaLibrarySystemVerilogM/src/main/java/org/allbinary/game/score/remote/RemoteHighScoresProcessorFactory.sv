@@ -27,7 +27,7 @@ static function longint RemoteHighScoresProcessorFactory__sset_SINGLETON(longint
     return v;
 endfunction
 static function longint RemoteHighScoresProcessorFactory__clinit();
-    if ((RemoteHighScoresProcessorFactory__sinit != 0)) begin
+    if (RemoteHighScoresProcessorFactory__sinit != 0) begin
         return 0;
     end
     RemoteHighScoresProcessorFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RemoteHighScoresProcessorFactory__initFields(longint thi
 endfunction
 static function longint RemoteHighScoresProcessorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RemoteHighScoresProcessorFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint RemoteHighScoresProcessorFactory__new_0();
     begin
         longint this_ = jnew(jcid_RemoteHighScoresProcessorFactory, jsize_RemoteHighScoresProcessorFactory);
         void'(RemoteHighScoresProcessorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

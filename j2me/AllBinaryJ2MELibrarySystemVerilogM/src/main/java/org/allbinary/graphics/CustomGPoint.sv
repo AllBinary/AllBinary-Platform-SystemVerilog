@@ -28,7 +28,7 @@ static function longint CustomGPoint__sset_NULL_CUSTOM_POINT(longint v);
     return v;
 endfunction
 static function longint CustomGPoint__clinit();
-    if ((CustomGPoint__sinit != 0)) begin
+    if (CustomGPoint__sinit != 0) begin
         return 0;
     end
     CustomGPoint__sinit = 1;
@@ -61,7 +61,7 @@ static function longint CustomGPoint__init_3(longint this_, longint p_x, longint
     longint l_y = p_y;
     longint l_z = p_z;
     void'(GPoint__init_3(this_, l_x, l_y, l_z));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomGPoint__initFields(this_));
@@ -72,7 +72,7 @@ static function longint CustomGPoint__new_3(longint p_x, longint p_y, longint p_
     begin
         longint this_ = jnew(jcid_CustomGPoint, jsize_CustomGPoint);
         void'(CustomGPoint__init_3(this_, p_x, p_y, p_z));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -14,7 +14,7 @@ static function longint AndroidResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint AndroidResources__clinit();
-    if ((AndroidResources__sinit != 0)) begin
+    if (AndroidResources__sinit != 0) begin
         return 0;
     end
     AndroidResources__sinit = 1;
@@ -24,30 +24,30 @@ static function longint AndroidResources__clinit();
 endfunction
 static function longint AndroidResources__initFields(longint this_);
     void'(AndroidResources__uset_drawable(this_, drawable__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidResources__uset_id(this_, id__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidResources__uset_layout(this_, layout__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidResources__uset_raw(this_, raw__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidResources__uset_string(this_, string__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AndroidResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AndroidResources__initFields(this_);
@@ -57,7 +57,7 @@ static function longint AndroidResources__new_0();
     begin
         longint this_ = jnew(jcid_AndroidResources, jsize_AndroidResources);
         void'(AndroidResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

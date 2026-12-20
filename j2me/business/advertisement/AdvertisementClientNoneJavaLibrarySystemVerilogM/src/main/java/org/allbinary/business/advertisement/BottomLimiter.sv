@@ -28,7 +28,7 @@ static function longint BottomLimiter__sset_instance(longint v);
     return v;
 endfunction
 static function longint BottomLimiter__clinit();
-    if ((BottomLimiter__sinit != 0)) begin
+    if (BottomLimiter__sinit != 0) begin
         return 0;
     end
     BottomLimiter__sinit = 1;
@@ -46,7 +46,7 @@ static function longint BottomLimiter__s_getInstance_0();
 endfunction
 static function longint BottomLimiter__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BottomLimiter__initFields(this_));
@@ -57,7 +57,7 @@ static function longint BottomLimiter__new_0();
     begin
         longint this_ = jnew(jcid_BottomLimiter, jsize_BottomLimiter);
         void'(BottomLimiter__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,12 +72,12 @@ static function longint BottomLimiter__m_init_2__pII(longint this_, longint p_lo
 endfunction
 static function longint BottomLimiter__m_update_0(longint this_);
     longint l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jm_isShowingAt_0(l_gameAdState))) begin
@@ -85,8 +85,8 @@ static function longint BottomLimiter__m_update_0(longint this_);
         end else begin
             void'(BottomLimiter__uset_deltaY(this_, BottomLimiter__uget_lower(this_)));
         end
-        void'(BottomLimiter__uset_bottom(this_, ji((jm_getLastHeight_0(l_displayInfo) - BottomLimiter__uget_deltaY(this_)))));
-        if ((jexc != 0)) begin
+        void'(BottomLimiter__uset_bottom(this_, ji(jm_getLastHeight_0(l_displayInfo) - BottomLimiter__uget_deltaY(this_))));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

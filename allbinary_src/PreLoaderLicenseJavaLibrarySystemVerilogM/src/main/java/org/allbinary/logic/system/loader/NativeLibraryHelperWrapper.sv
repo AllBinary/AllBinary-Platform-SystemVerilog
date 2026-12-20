@@ -18,7 +18,7 @@
 // jfield NativeLibraryHelperWrapper libraryName loader anyType
 static longint NativeLibraryHelperWrapper__sinit = 0; // jglobal
 static function longint NativeLibraryHelperWrapper__clinit();
-    if ((NativeLibraryHelperWrapper__sinit != 0)) begin
+    if (NativeLibraryHelperWrapper__sinit != 0) begin
         return 0;
     end
     NativeLibraryHelperWrapper__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint NativeLibraryHelperWrapper__init_1(longint this_, longint p_libraryName);
     longint l_libraryName = p_libraryName;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NativeLibraryHelperWrapper__initFields(this_));
     void'(jm_setLibraryName_1__hS(this_, l_libraryName));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint NativeLibraryHelperWrapper__new_1(longint p_libraryName)
     begin
         longint this_ = jnew(jcid_NativeLibraryHelperWrapper, jsize_NativeLibraryHelperWrapper);
         void'(NativeLibraryHelperWrapper__init_1(this_, p_libraryName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,52 +54,52 @@ static function longint NativeLibraryHelperWrapper__new_1(longint p_libraryName)
 endfunction
 static function longint NativeLibraryHelperWrapper__m_load_0(longint this_);
     longint l_params = jr_newArray(1);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jr_aset(l_params, 0, jm_getLibraryName_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_classes = jr_newArray(1);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jr_aset(l_classes, 0, jr_classNameOf(jm_getLibraryName_0(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(NativeLibraryHelperWrapper__uset_loader(this_, NativeLibraryClassLoader__new_1(jm_getClassLoader_0(jr_classNameOf(this_)))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_myClass = jm_loadClass_1__hS(NativeLibraryHelperWrapper__uget_loader(this_), jr_str("dynamic.NativeLibraryHelper"));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
-                longint l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes);
-                if ((jexc != 0)) begin
+                longint l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes);
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(NativeLibraryHelperWrapper__uset_anyType(this_, jm_newInstance_1__hA(l_constructor, l_params)));
-                if ((jexc != 0)) begin
+                void'(NativeLibraryHelperWrapper__uset_anyType(this_, jm_newInstance_1__hA__xAnyA(l_constructor, l_params)));
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_commonStrings = CommonStrings__s_getInstance_0();
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
                         longint l_method = jm_getMethod_2__hSN(jr_classNameOf(NativeLibraryHelperWrapper__uget_anyType(this_)), jgetf_LOAD(l_commonStrings), 0);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
                         void'(jm_invoke_2__hON(l_method, NativeLibraryHelperWrapper__uget_anyType(this_), 0));
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
                         return 0;
@@ -113,11 +113,11 @@ static function longint NativeLibraryHelperWrapper__m_unload_0(longint this_);
     void'(NativeLibraryHelperWrapper__uset_anyType(this_, 0));
     void'(NativeLibraryHelperWrapper__uset_loader(this_, 0));
     void'(System__s_gc_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(System__s_gc_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

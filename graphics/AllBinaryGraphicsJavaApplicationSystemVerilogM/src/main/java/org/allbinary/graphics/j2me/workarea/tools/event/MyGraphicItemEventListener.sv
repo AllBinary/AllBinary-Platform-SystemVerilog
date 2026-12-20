@@ -22,7 +22,7 @@
 // jabstract MyGraphicItemEventListener deselect_1
 static longint MyGraphicItemEventListener__sinit = 0; // jglobal
 static function longint MyGraphicItemEventListener__clinit();
-    if ((MyGraphicItemEventListener__sinit != 0)) begin
+    if (MyGraphicItemEventListener__sinit != 0) begin
         return 0;
     end
     MyGraphicItemEventListener__sinit = 1;

@@ -27,7 +27,7 @@ static function longint SWTRunnableProcessor__sset_instanceR(longint v);
     return v;
 endfunction
 static function longint SWTRunnableProcessor__clinit();
-    if ((SWTRunnableProcessor__sinit != 0)) begin
+    if (SWTRunnableProcessor__sinit != 0) begin
         return 0;
     end
     SWTRunnableProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SWTRunnableProcessor__initFields(longint this_);
 endfunction
 static function longint SWTRunnableProcessor__init_0(longint this_);
     void'(SWTProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SWTRunnableProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SWTRunnableProcessor__new_0();
     begin
         longint this_ = jnew(jcid_SWTRunnableProcessor, jsize_SWTRunnableProcessor);
         void'(SWTRunnableProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint SWTRunnableProcessor__s_getInstance_0();
     return SWTRunnableProcessor__sget_instanceR();
     return 0;
 endfunction
-static function longint SWTRunnableProcessor__m_process_1__pO(longint this_, longint p_display);
+static function longint SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(longint this_, longint p_display);
     longint l_display = p_display;
     return 0;
 endfunction

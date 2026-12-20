@@ -17,7 +17,7 @@
 // jclass GeologicalGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
 static longint GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit = 0; // jglobal
 static function longint GeologicalGeographicMapCellPositionFactoryInitVisitor__clinit();
-    if ((GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit != 0)) begin
+    if (GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit != 0) begin
         return 0;
     end
     GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GeologicalGeographicMapCellPositionFactoryInitVisitor__i
 endfunction
 static function longint GeologicalGeographicMapCellPositionFactoryInitVisitor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GeologicalGeographicMapCellPositionFactoryInitVisitor__initFields(this_);
@@ -39,18 +39,18 @@ static function longint GeologicalGeographicMapCellPositionFactoryInitVisitor__n
     begin
         longint this_ = jnew(jcid_GeologicalGeographicMapCellPositionFactoryInitVisitor, jsize_GeologicalGeographicMapCellPositionFactoryInitVisitor);
         void'(GeologicalGeographicMapCellPositionFactoryInitVisitor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(longint this_, longint p_tiledLayer, longint p_cellPosition);
+static function longint GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(longint this_, longint p_tiledLayer, longint p_cellPosition);
     longint l_tiledLayer = p_tiledLayer;
     longint l_cellPosition = p_cellPosition;
     longint l_geologicalGeographicMapCellPosition = (l_cellPosition);
     void'(jm_init_0(jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

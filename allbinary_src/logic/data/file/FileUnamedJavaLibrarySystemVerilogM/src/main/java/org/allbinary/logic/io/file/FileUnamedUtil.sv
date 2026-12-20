@@ -28,7 +28,7 @@ static function longint FileUnamedUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint FileUnamedUtil__clinit();
-    if ((FileUnamedUtil__sinit != 0)) begin
+    if (FileUnamedUtil__sinit != 0) begin
         return 0;
     end
     FileUnamedUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint FileUnamedUtil__clinit();
 endfunction
 static function longint FileUnamedUtil__initFields(longint this_);
     void'(FileUnamedUtil__uset_commonSeps(this_, CommonSeps__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint FileUnamedUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FileUnamedUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint FileUnamedUtil__new_0();
     begin
         longint this_ = jnew(jcid_FileUnamedUtil, jsize_FileUnamedUtil);
         void'(FileUnamedUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -69,15 +69,15 @@ endfunction
 static function longint FileUnamedUtil__m_process_1__pS(longint this_, longint p_string);
     longint l_string = p_string;
     longint l_simplifiedString = jm_toLowerCase_0(l_string);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_SPACE(FileUnamedUtil__uget_commonSeps(this_)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_DASH(FileUnamedUtil__uget_commonSeps(this_)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_simplifiedString;

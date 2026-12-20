@@ -18,7 +18,7 @@
 // jabstract HealthListenerInterface onHealthChange_0
 static longint HealthListenerInterface__sinit = 0; // jglobal
 static function longint HealthListenerInterface__clinit();
-    if ((HealthListenerInterface__sinit != 0)) begin
+    if (HealthListenerInterface__sinit != 0) begin
         return 0;
     end
     HealthListenerInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint EnumerationUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint EnumerationUtil__clinit();
-    if ((EnumerationUtil__sinit != 0)) begin
+    if (EnumerationUtil__sinit != 0) begin
         return 0;
     end
     EnumerationUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint EnumerationUtil__initFields(longint this_);
 endfunction
 static function longint EnumerationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return EnumerationUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint EnumerationUtil__new_0();
     begin
         longint this_ = jnew(jcid_EnumerationUtil, jsize_EnumerationUtil);
         void'(EnumerationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,29 +61,29 @@ static function longint EnumerationUtil__s_getInstance_0();
     return EnumerationUtil__sget_instance();
     return 0;
 endfunction
-static function longint EnumerationUtil__m_hasMoreElements_1__pO(longint this_, longint p_enumeration);
+static function longint EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(longint this_, longint p_enumeration);
     longint l_enumeration = p_enumeration;
     return jm_hasMoreElements_0(l_enumeration);
     return 0;
 endfunction
-static function longint EnumerationUtil__m_nextElement_1__pO(longint this_, longint p_enumeration);
+static function longint EnumerationUtil__m_nextElement_1__pO__xEnumeration(longint this_, longint p_enumeration);
     longint l_enumeration = p_enumeration;
     return jm_nextElement_0(l_enumeration);
     return 0;
 endfunction
-static function longint EnumerationUtil__m_getAsArray_1__pO(longint this_, longint p_enumeration);
+static function longint EnumerationUtil__m_getAsArray_1__pO__xEnumeration(longint this_, longint p_enumeration);
     longint l_enumeration = p_enumeration;
     longint l_basicArrayList = BasicArrayListD__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    while (jt(jm_hasMoreElements_1__hO(this_, l_enumeration))) begin
-        void'(jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this_, l_enumeration)));
-        if ((jexc != 0)) begin
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(this_, l_enumeration))) begin
+        void'(jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this_, l_enumeration)));
+        if (jexc != 0) begin
             break;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_toArray_0(l_basicArrayList);

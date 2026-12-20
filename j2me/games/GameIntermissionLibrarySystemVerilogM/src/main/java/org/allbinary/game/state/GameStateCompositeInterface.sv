@@ -19,7 +19,7 @@
 // jabstract GameStateCompositeInterface getGameState_0
 static longint GameStateCompositeInterface__sinit = 0; // jglobal
 static function longint GameStateCompositeInterface__clinit();
-    if ((GameStateCompositeInterface__sinit != 0)) begin
+    if (GameStateCompositeInterface__sinit != 0) begin
         return 0;
     end
     GameStateCompositeInterface__sinit = 1;

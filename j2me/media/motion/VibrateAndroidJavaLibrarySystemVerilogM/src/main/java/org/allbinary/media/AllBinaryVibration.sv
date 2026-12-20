@@ -28,7 +28,7 @@ static function longint AllBinaryVibration__sset_VIBRATION(longint v);
     return v;
 endfunction
 static function longint AllBinaryVibration__clinit();
-    if ((AllBinaryVibration__sinit != 0)) begin
+    if (AllBinaryVibration__sinit != 0) begin
         return 0;
     end
     AllBinaryVibration__sinit = 1;
@@ -38,14 +38,14 @@ static function longint AllBinaryVibration__clinit();
 endfunction
 static function longint AllBinaryVibration__initFields(longint this_);
     void'(AllBinaryVibration__uset_vibrator(this_, jm_getSystemService_1__hU(jm_getContext_0(ResourceUtil__s_getInstance_0()), Context__sget_VIBRATOR_SERVICE())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AllBinaryVibration__init_0(longint this_);
     void'(AllBinaryVibrationME__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryVibration__initFields(this_));
@@ -56,7 +56,7 @@ static function longint AllBinaryVibration__new_0();
     begin
         longint this_ = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration);
         void'(AllBinaryVibration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -69,11 +69,11 @@ static function longint AllBinaryVibration__s_getInstance_0();
 endfunction
 static function longint AllBinaryVibration__s_init_0();
     void'(AllBinaryVibration__clinit());
-    if (jt(jb((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0)))) begin
+    if (jt(jb(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0))) begin
         void'(AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION()));
     end else begin
         void'(AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -84,7 +84,7 @@ static function longint AllBinaryVibration__m_vibrate_3__pIII(longint this_, lon
     longint l_type = p_type;
     longint l_volume = p_volume;
     void'(jm_vibrate_1__hL(AllBinaryVibration__uget_vibrator(this_), l_duration));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

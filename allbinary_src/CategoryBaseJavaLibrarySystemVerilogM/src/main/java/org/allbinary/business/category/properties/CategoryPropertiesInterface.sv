@@ -24,7 +24,7 @@
 // jabstract CategoryPropertiesInterface isRealRoot_0
 static longint CategoryPropertiesInterface__sinit = 0; // jglobal
 static function longint CategoryPropertiesInterface__clinit();
-    if ((CategoryPropertiesInterface__sinit != 0)) begin
+    if (CategoryPropertiesInterface__sinit != 0) begin
         return 0;
     end
     CategoryPropertiesInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield BufferedLineReader tmpIn
 static longint BufferedLineReader__sinit = 0; // jglobal
 static function longint BufferedLineReader__clinit();
-    if ((BufferedLineReader__sinit != 0)) begin
+    if (BufferedLineReader__sinit != 0) begin
         return 0;
     end
     BufferedLineReader__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint BufferedLineReader__init_1(longint this_, longint p_file);
     longint l_file = p_file;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BufferedLineReader__initFields(this_));
-    void'(BufferedLineReader__uset_tmpIn(this_, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file)))));
-    if ((jexc != 0)) begin
+    void'(BufferedLineReader__uset_tmpIn(this_, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint BufferedLineReader__new_1(longint p_file);
     begin
         longint this_ = jnew(jcid_BufferedLineReader, jsize_BufferedLineReader);
         void'(BufferedLineReader__init_1(this_, p_file));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

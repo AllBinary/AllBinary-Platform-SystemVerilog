@@ -27,7 +27,7 @@
 // jabstract AdvertisementAreaInterface setCampaign_1
 static longint AdvertisementAreaInterface__sinit = 0; // jglobal
 static function longint AdvertisementAreaInterface__clinit();
-    if ((AdvertisementAreaInterface__sinit != 0)) begin
+    if (AdvertisementAreaInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementAreaInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint StoreFrontOrdersHistoryStatisticsData__sset_instance(lon
     return v;
 endfunction
 static function longint StoreFrontOrdersHistoryStatisticsData__clinit();
-    if ((StoreFrontOrdersHistoryStatisticsData__sinit != 0)) begin
+    if (StoreFrontOrdersHistoryStatisticsData__sinit != 0) begin
         return 0;
     end
     StoreFrontOrdersHistoryStatisticsData__sinit = 1;
@@ -38,27 +38,27 @@ static function longint StoreFrontOrdersHistoryStatisticsData__clinit();
 endfunction
 static function longint StoreFrontOrdersHistoryStatisticsData__initFields(longint this_);
     void'(StoreFrontOrdersHistoryStatisticsData__uset_NAME(this_, jr_str("STOREFRONT_ORDERS_HISTORY_STATISTICS_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersHistoryStatisticsData__uset_NUMBEROFORDERS(this_, jr_str("STOREFRONT_ORDERS_HISTORY_STATISTICS_NUMBER_OF_ORDERS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersHistoryStatisticsData__uset_SUBTOTAL(this_, jr_str("STOREFRONT_ORDERS_HISTORY_STATISTICS_SUBTOTAL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersHistoryStatisticsData__uset_SHIPPINGCOST(this_, jr_str("STOREFRONT_ORDERS_HISTORY_STATISTICS_SHIPPINGCOST")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersHistoryStatisticsData__uset_TAXES(this_, jr_str("STOREFRONT_ORDERS_HISTORY_STATISTICS_TAXES")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersHistoryStatisticsData__uset_TOTAL(this_, jr_str("STOREFRONT_ORDERS_HISTORY_STATISTICS_TOTAL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()
 endfunction
 static function longint StoreFrontOrdersHistoryStatisticsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontOrdersHistoryStatisticsData__initFields(this_));
@@ -81,7 +81,7 @@ static function longint StoreFrontOrdersHistoryStatisticsData__new_0();
     begin
         longint this_ = jnew(jcid_StoreFrontOrdersHistoryStatisticsData, jsize_StoreFrontOrdersHistoryStatisticsData);
         void'(StoreFrontOrdersHistoryStatisticsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

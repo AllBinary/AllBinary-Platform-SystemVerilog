@@ -17,7 +17,7 @@
 // jclass AutoSearchValidationInventoryView extends InventorySearch
 static longint AutoSearchValidationInventoryView__sinit = 0; // jglobal
 static function longint AutoSearchValidationInventoryView__clinit();
-    if ((AutoSearchValidationInventoryView__sinit != 0)) begin
+    if (AutoSearchValidationInventoryView__sinit != 0) begin
         return 0;
     end
     AutoSearchValidationInventoryView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint AutoSearchValidationInventoryView__init_1(longint this_, longint p_searchRequest);
     longint l_searchRequest = p_searchRequest;
     void'(InventorySearch__init_1(this_, l_searchRequest));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AutoSearchValidationInventoryView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AutoSearchValidationInventoryView__new_1(longint p_searc
     begin
         longint this_ = jnew(jcid_AutoSearchValidationInventoryView, jsize_AutoSearchValidationInventoryView);
         void'(AutoSearchValidationInventoryView__init_1(this_, p_searchRequest));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint AutoSearchValidationInventoryView__m_toValidationInfoDoc
     return 0;
     return 0;
 endfunction
-static function longint AutoSearchValidationInventoryView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint AutoSearchValidationInventoryView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

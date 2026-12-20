@@ -21,7 +21,7 @@
 // jabstract ProgressActivityInterface onTitleProgressBarSetProgress_1
 static longint ProgressActivityInterface__sinit = 0; // jglobal
 static function longint ProgressActivityInterface__clinit();
-    if ((ProgressActivityInterface__sinit != 0)) begin
+    if (ProgressActivityInterface__sinit != 0) begin
         return 0;
     end
     ProgressActivityInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint LogConfigTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint LogConfigTypeFactory__clinit();
-    if ((LogConfigTypeFactory__sinit != 0)) begin
+    if (LogConfigTypeFactory__sinit != 0) begin
         return 0;
     end
     LogConfigTypeFactory__sinit = 1;
@@ -38,27 +38,27 @@ static function longint LogConfigTypeFactory__clinit();
 endfunction
 static function longint LogConfigTypeFactory__initFields(longint this_);
     void'(LogConfigTypeFactory__uset_NO_DESCRIPTION(this_, jr_str("No Description")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_INIT_SERVER(this_, LogConfigType__new_2(jr_str("Init Server"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_LOBBY_SERVER(this_, LogConfigType__new_2(jr_str("Lobby Server"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_GAME_SERVER(this_, LogConfigType__new_2(jr_str("Game Server"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_GAME_SIMULATOR(this_, LogConfigType__new_2(jr_str("Game Simulator"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__uset_CUSTOM_TYPES(this_, LogConfigType__new_2(jr_str("Custom Types"), LogConfigTypeFactory__uget_NO_DESCRIPTION(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,12 +70,12 @@ static function longint LogConfigTypeFactory__s_getInstance_0();
 endfunction
 static function longint LogConfigTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogConfigTypeFactory__initFields(this_));
     void'(jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_INIT_SERVER(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -85,7 +85,7 @@ static function longint LogConfigTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
         void'(LogConfigTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

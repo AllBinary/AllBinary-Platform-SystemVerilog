@@ -18,7 +18,7 @@
 // jfield VehicleFrictionProperties TIRE_FRICTION_NOMINATOR BRAKE_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR CRASH_FRICTION_NOMINATOR
 static longint VehicleFrictionProperties__sinit = 0; // jglobal
 static function longint VehicleFrictionProperties__clinit();
-    if ((VehicleFrictionProperties__sinit != 0)) begin
+    if (VehicleFrictionProperties__sinit != 0) begin
         return 0;
     end
     VehicleFrictionProperties__sinit = 1;
@@ -34,24 +34,24 @@ static function longint VehicleFrictionProperties__init_4(longint this_, longint
     longint l_airFriction = p_airFriction;
     longint l_crashFriction = p_crashFriction;
     void'(FrictionProperties__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VehicleFrictionProperties__initFields(this_));
-    void'(VehicleFrictionProperties__uset_TIRE_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_tireFriction))));
-    if ((jexc != 0)) begin
+    void'(VehicleFrictionProperties__uset_TIRE_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_tireFriction)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(VehicleFrictionProperties__uset_BRAKE_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_brakeFriction))));
-    if ((jexc != 0)) begin
+    void'(VehicleFrictionProperties__uset_BRAKE_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_brakeFriction)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(VehicleFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction))));
-    if ((jexc != 0)) begin
+    void'(VehicleFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_airFriction)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(VehicleFrictionProperties__uset_CRASH_FRICTION_NOMINATOR(this_, ji((FrictionData__s_getFrictionDenominator_0() - l_crashFriction))));
-    if ((jexc != 0)) begin
+    void'(VehicleFrictionProperties__uset_CRASH_FRICTION_NOMINATOR(this_, ji(FrictionData__s_getFrictionDenominator_0() - l_crashFriction)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -61,7 +61,7 @@ static function longint VehicleFrictionProperties__new_4(longint p_tireFriction,
     begin
         longint this_ = jnew(jcid_VehicleFrictionProperties, jsize_VehicleFrictionProperties);
         void'(VehicleFrictionProperties__init_4(this_, p_tireFriction, p_brakeFriction, p_airFriction, p_crashFriction));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

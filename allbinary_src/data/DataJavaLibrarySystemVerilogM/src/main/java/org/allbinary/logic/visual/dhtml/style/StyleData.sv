@@ -28,7 +28,7 @@ static function longint StyleData__sset_instance(longint v);
     return v;
 endfunction
 static function longint StyleData__clinit();
-    if ((StyleData__sinit != 0)) begin
+    if (StyleData__sinit != 0) begin
         return 0;
     end
     StyleData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint StyleData__clinit();
 endfunction
 static function longint StyleData__initFields(longint this_);
     void'(StyleData__uset_NAME(this_, jr_str("STYLE_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StyleData__uset_NAMEMAXLEN(this_, 255));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint StyleData__s_getInstance_0();
 endfunction
 static function longint StyleData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StyleData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint StyleData__new_0();
     begin
         longint this_ = jnew(jcid_StyleData, jsize_StyleData);
         void'(StyleData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

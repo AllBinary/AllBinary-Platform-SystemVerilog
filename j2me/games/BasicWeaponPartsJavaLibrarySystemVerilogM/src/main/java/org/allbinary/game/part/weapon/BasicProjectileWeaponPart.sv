@@ -18,7 +18,7 @@
 // jfield BasicProjectileWeaponPart weaponLayerCircularStaticPool
 static longint BasicProjectileWeaponPart__sinit = 0; // jglobal
 static function longint BasicProjectileWeaponPart__clinit();
-    if ((BasicProjectileWeaponPart__sinit != 0)) begin
+    if (BasicProjectileWeaponPart__sinit != 0) begin
         return 0;
     end
     BasicProjectileWeaponPart__sinit = 1;
@@ -45,7 +45,7 @@ static function longint BasicProjectileWeaponPart__init_6(longint this_, longint
     longint l_scoreableInterface = p_scoreableInterface;
     longint l_relativeRelationship = p_relativeRelationship;
     void'(BasicWeaponPart__init_5(this_, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicProjectileWeaponPart__initFields(this_));
@@ -57,24 +57,24 @@ static function longint BasicProjectileWeaponPart__new_6(longint p_animationInte
     begin
         longint this_ = jnew(jcid_BasicProjectileWeaponPart, jsize_BasicProjectileWeaponPart);
         void'(BasicProjectileWeaponPart__init_6(this_, p_animationInterface, p_sourceLayerInterface, p_weaponLayerCircularStaticPool, p_weaponProperties, p_scoreableInterface, p_relativeRelationship));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint BasicProjectileWeaponPart__m_processScore_5__pOIIOO(longint this_, longint p_allbinaryLayerManager, longint p_angle, longint p_otherAngle, longint p_weaponProperties, longint p_scoreableInterface);
+static function longint BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(longint this_, longint p_allbinaryLayerManager, longint p_angle, longint p_otherAngle, longint p_weaponProperties, longint p_scoreableInterface);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_angle = p_angle;
     longint l_otherAngle = p_otherAngle;
     longint l_weaponProperties = p_weaponProperties;
     longint l_scoreableInterface = p_scoreableInterface;
     longint l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this_), jm_getOwnerLayerInterface_0(this_), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

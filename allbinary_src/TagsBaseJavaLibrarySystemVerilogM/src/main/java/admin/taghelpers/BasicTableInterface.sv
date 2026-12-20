@@ -21,7 +21,7 @@
 // jabstract BasicTableInterface backup_0
 static longint BasicTableInterface__sinit = 0; // jglobal
 static function longint BasicTableInterface__clinit();
-    if ((BasicTableInterface__sinit != 0)) begin
+    if (BasicTableInterface__sinit != 0) begin
         return 0;
     end
     BasicTableInterface__sinit = 1;

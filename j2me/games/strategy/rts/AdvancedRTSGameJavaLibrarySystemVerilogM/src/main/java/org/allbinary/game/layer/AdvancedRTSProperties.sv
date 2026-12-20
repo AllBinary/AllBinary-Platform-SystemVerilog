@@ -18,7 +18,7 @@
 // jfield AdvancedRTSProperties shakeListener vibration duration waypointBehaviorBase
 static longint AdvancedRTSProperties__sinit = 0; // jglobal
 static function longint AdvancedRTSProperties__clinit();
-    if ((AdvancedRTSProperties__sinit != 0)) begin
+    if (AdvancedRTSProperties__sinit != 0) begin
         return 0;
     end
     AdvancedRTSProperties__sinit = 1;
@@ -35,7 +35,7 @@ static function longint AdvancedRTSProperties__s_createPropertiesSimulated_0();
 endfunction
 static function longint AdvancedRTSProperties__s_createProperties_0();
     void'(AdvancedRTSProperties__clinit());
-    return AdvancedRTSProperties__new_4(ShakeAnimationListenerFactory__s_getInstance_0(), AllBinaryVibration__s_getInstance_0(), ji((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) * 100)), WaypointBehaviorBase__new_0());
+    return AdvancedRTSProperties__new_4(ShakeAnimationListenerFactory__s_getInstance_0(), AllBinaryVibration__s_getInstance_0(), ji(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) * 100), WaypointBehaviorBase__new_0());
     return 0;
 endfunction
 static function longint AdvancedRTSProperties__init_4(longint this_, longint p_shakeListener, longint p_vibration, longint p_duration, longint p_waypointBehaviorBase);
@@ -44,7 +44,7 @@ static function longint AdvancedRTSProperties__init_4(longint this_, longint p_s
     longint l_duration = p_duration;
     longint l_waypointBehaviorBase = p_waypointBehaviorBase;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvancedRTSProperties__initFields(this_));
@@ -59,7 +59,7 @@ static function longint AdvancedRTSProperties__new_4(longint p_shakeListener, lo
     begin
         longint this_ = jnew(jcid_AdvancedRTSProperties, jsize_AdvancedRTSProperties);
         void'(AdvancedRTSProperties__init_4(this_, p_shakeListener, p_vibration, p_duration, p_waypointBehaviorBase));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

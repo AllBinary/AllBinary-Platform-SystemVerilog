@@ -17,7 +17,7 @@
 // jclass LifeLayer extends AllBinaryLayer implements LifeVisitorInterface
 static longint LifeLayer__sinit = 0; // jglobal
 static function longint LifeLayer__clinit();
-    if ((LifeLayer__sinit != 0)) begin
+    if (LifeLayer__sinit != 0) begin
         return 0;
     end
     LifeLayer__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LifeLayer__initFields(longint this_);
 endfunction
 static function longint LifeLayer__init_0(longint this_);
     void'(AllBinaryLayer__init_3(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LifeLayer__initFields(this_));
@@ -40,20 +40,20 @@ static function longint LifeLayer__new_0();
     begin
         longint this_ = jnew(jcid_LifeLayer, jsize_LifeLayer);
         void'(LifeLayer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LifeLayer__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint LifeLayer__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction
-static function longint LifeLayer__m_visit_1__pO(longint this_, longint p_lifeInterface);
+static function longint LifeLayer__m_visit_1__pO__xLife(longint this_, longint p_lifeInterface);
     longint l_lifeInterface = p_lifeInterface;
     void'(jm_add_1__hI(l_lifeInterface, jr_i16(1)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

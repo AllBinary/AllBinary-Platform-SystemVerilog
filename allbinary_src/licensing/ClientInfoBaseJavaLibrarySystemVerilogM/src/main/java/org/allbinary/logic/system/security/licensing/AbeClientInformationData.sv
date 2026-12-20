@@ -28,7 +28,7 @@ static function longint AbeClientInformationData__sset_instance(longint v);
     return v;
 endfunction
 static function longint AbeClientInformationData__clinit();
-    if ((AbeClientInformationData__sinit != 0)) begin
+    if (AbeClientInformationData__sinit != 0) begin
         return 0;
     end
     AbeClientInformationData__sinit = 1;
@@ -38,67 +38,67 @@ static function longint AbeClientInformationData__clinit();
 endfunction
 static function longint AbeClientInformationData__initFields(longint this_);
     void'(AbeClientInformationData__uset_KEY(this_, jr_str("KEY")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_NAME(this_, jr_str("NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_VERSION(this_, jr_str("VERSION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_SPECIALNAME(this_, jr_str("SPECIALNAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_LICENSEID(this_, jr_str("LICENSEID")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_LICENSE_TYPE(this_, jr_str("LICENSETYPE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_PREVIOUSLICENSEID(this_, jr_str("PREVIOUSLICENSEID")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_OSNAME(this_, jr_str("OSNAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_OSARCH(this_, jr_str("OSARCH")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_OSVERSION(this_, jr_str("OSVERSION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_OS(this_, jr_str("OS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_HARDWARE(this_, jr_str("HARDWARE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_LICENSESERVERS(this_, jr_str("LICENSESERVERS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_NEWLICENSE(this_, jr_str("NEWLICENSE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_ISNEW(this_, jr_str("ISNEW")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__uset_SPECIAL(this_, jr_str("SPECIAL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -110,7 +110,7 @@ static function longint AbeClientInformationData__s_getInstance_0();
 endfunction
 static function longint AbeClientInformationData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbeClientInformationData__initFields(this_));
@@ -121,7 +121,7 @@ static function longint AbeClientInformationData__new_0();
     begin
         longint this_ = jnew(jcid_AbeClientInformationData, jsize_AbeClientInformationData);
         void'(AbeClientInformationData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

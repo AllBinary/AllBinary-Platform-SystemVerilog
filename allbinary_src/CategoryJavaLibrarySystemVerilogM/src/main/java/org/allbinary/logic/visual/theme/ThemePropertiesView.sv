@@ -18,7 +18,7 @@
 // jfield ThemePropertiesView themeInterface
 static longint ThemePropertiesView__sinit = 0; // jglobal
 static function longint ThemePropertiesView__clinit();
-    if ((ThemePropertiesView__sinit != 0)) begin
+    if (ThemePropertiesView__sinit != 0) begin
         return 0;
     end
     ThemePropertiesView__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ThemePropertiesView__init_1(longint this_, longint p_themeInterface);
     longint l_themeInterface = p_themeInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThemePropertiesView__initFields(this_));
@@ -43,16 +43,16 @@ static function longint ThemePropertiesView__new_1(longint p_themeInterface);
     begin
         longint this_ = jnew(jcid_ThemePropertiesView, jsize_ThemePropertiesView);
         void'(ThemePropertiesView__init_1(this_, p_themeInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ThemePropertiesView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint ThemePropertiesView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     longint l_node = ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return l_node;

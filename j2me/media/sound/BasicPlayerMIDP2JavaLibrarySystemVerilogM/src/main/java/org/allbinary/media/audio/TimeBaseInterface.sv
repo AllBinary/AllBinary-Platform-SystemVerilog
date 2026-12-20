@@ -19,7 +19,7 @@
 // jabstract TimeBaseInterface setTimeBase_1
 static longint TimeBaseInterface__sinit = 0; // jglobal
 static function longint TimeBaseInterface__clinit();
-    if ((TimeBaseInterface__sinit != 0)) begin
+    if (TimeBaseInterface__sinit != 0) begin
         return 0;
     end
     TimeBaseInterface__sinit = 1;

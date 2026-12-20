@@ -18,7 +18,7 @@
 // jfield ImmutableBasicArrayList name
 static longint ImmutableBasicArrayList__sinit = 0; // jglobal
 static function longint ImmutableBasicArrayList__clinit();
-    if ((ImmutableBasicArrayList__sinit != 0)) begin
+    if (ImmutableBasicArrayList__sinit != 0) begin
         return 0;
     end
     ImmutableBasicArrayList__sinit = 1;
@@ -32,7 +32,7 @@ static function longint ImmutableBasicArrayList__init_2(longint this_, longint p
     longint l_name = p_name;
     longint l_size = p_size;
     void'(BasicArrayListS__init_1(this_, l_size));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImmutableBasicArrayList__initFields(this_));
@@ -44,26 +44,26 @@ static function longint ImmutableBasicArrayList__new_2(longint p_name, longint p
     begin
         longint this_ = jnew(jcid_ImmutableBasicArrayList, jsize_ImmutableBasicArrayList);
         void'(ImmutableBasicArrayList__init_2(this_, p_name, p_size));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ImmutableBasicArrayList__m_add_1__pO(longint this_, longint p_e);
+static function longint ImmutableBasicArrayList__m_add_1__pO__xAny(longint this_, longint p_e);
     longint l_e = p_e;
     void'(ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 1;
     return 0;
 endfunction
-static function longint ImmutableBasicArrayList__m_addAt_2__pIO(longint this_, longint p_index, longint p_element);
+static function longint ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(longint this_, longint p_index, longint p_element);
     longint l_index = p_index;
     longint l_element = p_element;
     void'(ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

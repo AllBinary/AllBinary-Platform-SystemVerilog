@@ -18,7 +18,7 @@
 // jabstract RTSLayerFormFactoryInterface getInstance_1
 static longint RTSLayerFormFactoryInterface__sinit = 0; // jglobal
 static function longint RTSLayerFormFactoryInterface__clinit();
-    if ((RTSLayerFormFactoryInterface__sinit != 0)) begin
+    if (RTSLayerFormFactoryInterface__sinit != 0) begin
         return 0;
     end
     RTSLayerFormFactoryInterface__sinit = 1;

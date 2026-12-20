@@ -27,7 +27,7 @@ static function longint RemoteHighScoresSubmissionProcessorFactory__sset_SINGLET
     return v;
 endfunction
 static function longint RemoteHighScoresSubmissionProcessorFactory__clinit();
-    if ((RemoteHighScoresSubmissionProcessorFactory__sinit != 0)) begin
+    if (RemoteHighScoresSubmissionProcessorFactory__sinit != 0) begin
         return 0;
     end
     RemoteHighScoresSubmissionProcessorFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RemoteHighScoresSubmissionProcessorFactory__initFields(l
 endfunction
 static function longint RemoteHighScoresSubmissionProcessorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RemoteHighScoresSubmissionProcessorFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint RemoteHighScoresSubmissionProcessorFactory__new_0();
     begin
         longint this_ = jnew(jcid_RemoteHighScoresSubmissionProcessorFactory, jsize_RemoteHighScoresSubmissionProcessorFactory);
         void'(RemoteHighScoresSubmissionProcessorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

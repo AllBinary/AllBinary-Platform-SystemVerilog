@@ -27,7 +27,7 @@ static function longint GenericProfileActionScriptConditionData__sset_NAME(longi
     return v;
 endfunction
 static function longint GenericProfileActionScriptConditionData__clinit();
-    if ((GenericProfileActionScriptConditionData__sinit != 0)) begin
+    if (GenericProfileActionScriptConditionData__sinit != 0) begin
         return 0;
     end
     GenericProfileActionScriptConditionData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GenericProfileActionScriptConditionData__initFields(long
 endfunction
 static function longint GenericProfileActionScriptConditionData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericProfileActionScriptConditionData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GenericProfileActionScriptConditionData__new_0();
     begin
         longint this_ = jnew(jcid_GenericProfileActionScriptConditionData, jsize_GenericProfileActionScriptConditionData);
         void'(GenericProfileActionScriptConditionData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -27,7 +27,7 @@ static function longint PlatformKeyFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PlatformKeyFactory__clinit();
-    if ((PlatformKeyFactory__sinit != 0)) begin
+    if (PlatformKeyFactory__sinit != 0) begin
         return 0;
     end
     PlatformKeyFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PlatformKeyFactory__initFields(longint this_);
 endfunction
 static function longint PlatformKeyFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformKeyFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PlatformKeyFactory__new_0();
     begin
         longint this_ = jnew(jcid_PlatformKeyFactory, jsize_PlatformKeyFactory);
         void'(PlatformKeyFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,9 +58,9 @@ static function longint PlatformKeyFactory__new_0();
 endfunction
 static function longint PlatformKeyFactory__s_getInstance_0();
     void'(PlatformKeyFactory__clinit());
-    if (jt(jb((PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(PlatformKeyFactory__sset_instance(PlatformKeyFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -72,44 +72,44 @@ static function longint PlatformKeyFactory__m_getString_1__pI(longint this_, lon
     return PCGameKey__s_getString_1__hI(l_keyCode);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isSubmission_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isSubmission_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isSubmission_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isSubmission_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isDelete_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isDelete_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isDelete_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isDelete_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isBackSpace_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isBackSpace_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isBackSpace_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isBackSpace_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isUp_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isUp_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isUp_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isUp_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isDown_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isDown_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isDown_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isDown_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isEnter_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isEnter_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isEnter_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isEnter_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isLeft_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isLeft_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isLeft_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isLeft_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
-static function longint PlatformKeyFactory__m_isRight_1__pO(longint this_, longint p_input);
+static function longint PlatformKeyFactory__m_isRight_1__pO__xInput(longint this_, longint p_input);
     longint l_input = p_input;
-    return jm_isRight_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+    return jm_isRight_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 endfunction
 

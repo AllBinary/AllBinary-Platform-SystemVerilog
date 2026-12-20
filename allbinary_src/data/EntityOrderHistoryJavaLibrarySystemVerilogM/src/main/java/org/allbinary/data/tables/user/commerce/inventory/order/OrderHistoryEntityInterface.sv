@@ -25,7 +25,7 @@
 // jabstract OrderHistoryEntityInterface update_2
 static longint OrderHistoryEntityInterface__sinit = 0; // jglobal
 static function longint OrderHistoryEntityInterface__clinit();
-    if ((OrderHistoryEntityInterface__sinit != 0)) begin
+    if (OrderHistoryEntityInterface__sinit != 0) begin
         return 0;
     end
     OrderHistoryEntityInterface__sinit = 1;

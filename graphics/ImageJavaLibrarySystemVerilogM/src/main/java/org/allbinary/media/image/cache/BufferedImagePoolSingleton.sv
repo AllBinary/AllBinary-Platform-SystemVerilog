@@ -27,7 +27,7 @@ static function longint BufferedImagePoolSingleton__sset_poolInterface(longint v
     return v;
 endfunction
 static function longint BufferedImagePoolSingleton__clinit();
-    if ((BufferedImagePoolSingleton__sinit != 0)) begin
+    if (BufferedImagePoolSingleton__sinit != 0) begin
         return 0;
     end
     BufferedImagePoolSingleton__sinit = 1;
@@ -35,12 +35,12 @@ static function longint BufferedImagePoolSingleton__clinit();
     BufferedImagePoolSingleton__sv_poolInterface = 0;
     begin
         longint l_logUtil = LogUtil__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
@@ -48,28 +48,28 @@ static function longint BufferedImagePoolSingleton__clinit();
                 longint l_instance = jr_str("BufferedImagePoolSingleton");
                 while (1) begin
                     void'(jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(BufferedImagePoolSingleton__sset_poolInterface(PoolInterfaceFactory__s_getInstance_3__hOUU(BufferedImageCacheableFactory__new_0(), jgetf_VECTOR_POOL(PoolTypeFactory__s_getInstance_0()), jgetf_MAX_TIME_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0()))));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     break;
                 end
-                if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+                if (jexc != 0 && (jr_catch(jcid_Exception))) begin
                     longint l_e = jexc;
                     jexc = 0;
                     void'(jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return 0;
@@ -82,7 +82,7 @@ static function longint BufferedImagePoolSingleton__initFields(longint this_);
 endfunction
 static function longint BufferedImagePoolSingleton__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BufferedImagePoolSingleton__initFields(this_));
@@ -93,7 +93,7 @@ static function longint BufferedImagePoolSingleton__new_0();
     begin
         longint this_ = jnew(jcid_BufferedImagePoolSingleton, jsize_BufferedImagePoolSingleton);
         void'(BufferedImagePoolSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

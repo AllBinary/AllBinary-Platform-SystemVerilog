@@ -17,7 +17,7 @@
 // jclass ResourceInitialization extends Init
 static longint ResourceInitialization__sinit = 0; // jglobal
 static function longint ResourceInitialization__clinit();
-    if ((ResourceInitialization__sinit != 0)) begin
+    if (ResourceInitialization__sinit != 0) begin
         return 0;
     end
     ResourceInitialization__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ResourceInitialization__initFields(longint this_);
 endfunction
 static function longint ResourceInitialization__init_0(longint this_);
     void'(Init__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ResourceInitialization__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ResourceInitialization__new_0();
     begin
         longint this_ = jnew(jcid_ResourceInitialization, jsize_ResourceInitialization);
         void'(ResourceInitialization__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

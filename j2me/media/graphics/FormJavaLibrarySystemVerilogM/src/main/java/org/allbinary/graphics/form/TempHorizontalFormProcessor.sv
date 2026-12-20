@@ -18,7 +18,7 @@
 // jfield TempHorizontalFormProcessor scrollCurrentSelectionForm
 static longint TempHorizontalFormProcessor__sinit = 0; // jglobal
 static function longint TempHorizontalFormProcessor__clinit();
-    if ((TempHorizontalFormProcessor__sinit != 0)) begin
+    if (TempHorizontalFormProcessor__sinit != 0) begin
         return 0;
     end
     TempHorizontalFormProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint TempHorizontalFormProcessor__init_1(longint this_, longint p_scrollCurrentSelectionForm);
     longint l_scrollCurrentSelectionForm = p_scrollCurrentSelectionForm;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TempHorizontalFormProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint TempHorizontalFormProcessor__new_1(longint p_scrollCurre
     begin
         longint this_ = jnew(jcid_TempHorizontalFormProcessor, jsize_TempHorizontalFormProcessor);
         void'(TempHorizontalFormProcessor__init_1(this_, p_scrollCurrentSelectionForm));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,11 +51,11 @@ static function longint TempHorizontalFormProcessor__new_1(longint p_scrollCurre
 endfunction
 static function longint TempHorizontalFormProcessor__m_process_0(longint this_);
     void'(jm_processTempHorizontalForm_0(TempHorizontalFormProcessor__uget_scrollCurrentSelectionForm(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jsetf_processor(TempHorizontalFormProcessor__uget_scrollCurrentSelectionForm(this_), Processor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

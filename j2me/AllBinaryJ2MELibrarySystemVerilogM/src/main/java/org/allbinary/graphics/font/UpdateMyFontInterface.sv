@@ -18,7 +18,7 @@
 // jabstract UpdateMyFontInterface updateMeasurement_1
 static longint UpdateMyFontInterface__sinit = 0; // jglobal
 static function longint UpdateMyFontInterface__clinit();
-    if ((UpdateMyFontInterface__sinit != 0)) begin
+    if (UpdateMyFontInterface__sinit != 0) begin
         return 0;
     end
     UpdateMyFontInterface__sinit = 1;

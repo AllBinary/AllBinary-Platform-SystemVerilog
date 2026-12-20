@@ -27,7 +27,7 @@ static function longint LeftTouchInputToGameKeyEventAction__sset_instance(longin
     return v;
 endfunction
 static function longint LeftTouchInputToGameKeyEventAction__clinit();
-    if ((LeftTouchInputToGameKeyEventAction__sinit != 0)) begin
+    if (LeftTouchInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     LeftTouchInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint LeftTouchInputToGameKeyEventAction__initFields(longint t
 endfunction
 static function longint LeftTouchInputToGameKeyEventAction__s_getInstance_0();
     void'(LeftTouchInputToGameKeyEventAction__clinit());
-    if (jt(jb((LeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(LeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(LeftTouchInputToGameKeyEventAction__sset_instance(LeftTouchInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint LeftTouchInputToGameKeyEventAction__s_getInstance_0();
 endfunction
 static function longint LeftTouchInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Left Action"), jgetf_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LeftTouchInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint LeftTouchInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_LeftTouchInputToGameKeyEventAction, jsize_LeftTouchInputToGameKeyEventAction);
         void'(LeftTouchInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

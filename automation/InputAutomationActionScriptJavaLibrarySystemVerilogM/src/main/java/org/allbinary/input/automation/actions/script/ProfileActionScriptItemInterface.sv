@@ -18,7 +18,7 @@
 // jabstract ProfileActionScriptItemInterface process_1
 static longint ProfileActionScriptItemInterface__sinit = 0; // jglobal
 static function longint ProfileActionScriptItemInterface__clinit();
-    if ((ProfileActionScriptItemInterface__sinit != 0)) begin
+    if (ProfileActionScriptItemInterface__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptItemInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint RaceTrackGeographicMapCellTypeFactory__sset_instanceC(lo
     return v;
 endfunction
 static function longint RaceTrackGeographicMapCellTypeFactory__clinit();
-    if ((RaceTrackGeographicMapCellTypeFactory__sinit != 0)) begin
+    if (RaceTrackGeographicMapCellTypeFactory__sinit != 0) begin
         return 0;
     end
     RaceTrackGeographicMapCellTypeFactory__sinit = 1;
@@ -37,16 +37,16 @@ static function longint RaceTrackGeographicMapCellTypeFactory__clinit();
     return 0;
 endfunction
 static function longint RaceTrackGeographicMapCellTypeFactory__initFields(longint this_);
-    void'(RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this_, GeographicMapCellType__new_2(0, ((-1)))));
-    if ((jexc != 0)) begin
+    void'(RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this_, GeographicMapCellType__new_2(0, (-1))));
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this_, RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this_, GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,13 +58,13 @@ static function longint RaceTrackGeographicMapCellTypeFactory__s_getInstance_0()
 endfunction
 static function longint RaceTrackGeographicMapCellTypeFactory__init_0(longint this_);
     void'(GeographicMapCellTypeFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypeFactory__initFields(this_));
     begin
         longint l_raceTrackGeographicMapCellTypes = RaceTrackGeographicMapCellTypes__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this_, jgetf_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes)));
@@ -83,7 +83,7 @@ static function longint RaceTrackGeographicMapCellTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_RaceTrackGeographicMapCellTypeFactory, jsize_RaceTrackGeographicMapCellTypeFactory);
         void'(RaceTrackGeographicMapCellTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -101,9 +101,9 @@ static function longint RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(
     return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_));
     return 0;
 endfunction
-static function longint RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(longint this_, longint p_cellType);
+static function longint RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(longint this_, longint p_cellType);
     longint l_cellType = p_cellType;
-    if (jt(jb((jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_)))) && jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this_)))))))) begin
+    if (jt(jb(jt(jb(l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_))) && jt(jb(l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this_)))))) begin
         return 1;
     end
     return 0;

@@ -17,7 +17,7 @@
 // jinterface IndexedAnimationInterfaceCompositeInterface
 static longint IndexedAnimationInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint IndexedAnimationInterfaceCompositeInterface__clinit();
-    if ((IndexedAnimationInterfaceCompositeInterface__sinit != 0)) begin
+    if (IndexedAnimationInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     IndexedAnimationInterfaceCompositeInterface__sinit = 1;

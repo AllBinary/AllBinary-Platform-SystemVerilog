@@ -20,7 +20,7 @@
 // jabstract Renderer onDrawFrame_1
 static longint Renderer__sinit = 0; // jglobal
 static function longint Renderer__clinit();
-    if ((Renderer__sinit != 0)) begin
+    if (Renderer__sinit != 0) begin
         return 0;
     end
     Renderer__sinit = 1;

@@ -28,7 +28,7 @@ static function longint TrackballMotionGestureFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TrackballMotionGestureFactory__clinit();
-    if ((TrackballMotionGestureFactory__sinit != 0)) begin
+    if (TrackballMotionGestureFactory__sinit != 0) begin
         return 0;
     end
     TrackballMotionGestureFactory__sinit = 1;
@@ -41,9 +41,9 @@ static function longint TrackballMotionGestureFactory__initFields(longint this_)
 endfunction
 static function longint TrackballMotionGestureFactory__s_getInstance_0();
     void'(TrackballMotionGestureFactory__clinit());
-    if (jt(jb((TrackballMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(TrackballMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(TrackballMotionGestureFactory__sset_instance(TrackballMotionGestureFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -52,29 +52,29 @@ static function longint TrackballMotionGestureFactory__s_getInstance_0();
 endfunction
 static function longint TrackballMotionGestureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TrackballMotionGestureFactory__initFields(this_));
     begin
         longint l_MAX = jgetf_MAX(InputFactory__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(TrackballMotionGestureFactory__uset_LEFT(this_, MotionGestureInput__new_2(ji((l_MAX - 26)), jr_str("L Trackball"))));
-        if ((jexc != 0)) begin
+        void'(TrackballMotionGestureFactory__uset_LEFT(this_, MotionGestureInput__new_2(ji(l_MAX - 26), jr_str("L Trackball"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(TrackballMotionGestureFactory__uset_RIGHT(this_, MotionGestureInput__new_2(ji((l_MAX - 27)), jr_str("R Trackball"))));
-        if ((jexc != 0)) begin
+        void'(TrackballMotionGestureFactory__uset_RIGHT(this_, MotionGestureInput__new_2(ji(l_MAX - 27), jr_str("R Trackball"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(TrackballMotionGestureFactory__uset_UP(this_, MotionGestureInput__new_2(ji((l_MAX - 28)), jr_str("Up Trackball"))));
-        if ((jexc != 0)) begin
+        void'(TrackballMotionGestureFactory__uset_UP(this_, MotionGestureInput__new_2(ji(l_MAX - 28), jr_str("Up Trackball"))));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(TrackballMotionGestureFactory__uset_DOWN(this_, MotionGestureInput__new_2(ji((l_MAX - 29)), jr_str("D Trackball"))));
-        if ((jexc != 0)) begin
+        void'(TrackballMotionGestureFactory__uset_DOWN(this_, MotionGestureInput__new_2(ji(l_MAX - 29), jr_str("D Trackball"))));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -85,7 +85,7 @@ static function longint TrackballMotionGestureFactory__new_0();
     begin
         longint this_ = jnew(jcid_TrackballMotionGestureFactory, jsize_TrackballMotionGestureFactory);
         void'(TrackballMotionGestureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

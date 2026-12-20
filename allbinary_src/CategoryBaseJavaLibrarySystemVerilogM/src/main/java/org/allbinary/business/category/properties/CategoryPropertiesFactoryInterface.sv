@@ -18,7 +18,7 @@
 // jabstract CategoryPropertiesFactoryInterface getInstance_0
 static longint CategoryPropertiesFactoryInterface__sinit = 0; // jglobal
 static function longint CategoryPropertiesFactoryInterface__clinit();
-    if ((CategoryPropertiesFactoryInterface__sinit != 0)) begin
+    if (CategoryPropertiesFactoryInterface__sinit != 0) begin
         return 0;
     end
     CategoryPropertiesFactoryInterface__sinit = 1;

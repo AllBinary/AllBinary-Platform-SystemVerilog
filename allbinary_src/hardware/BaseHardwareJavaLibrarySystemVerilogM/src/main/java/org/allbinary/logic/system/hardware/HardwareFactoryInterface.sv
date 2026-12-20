@@ -17,7 +17,7 @@
 // jinterface HardwareFactoryInterface
 static longint HardwareFactoryInterface__sinit = 0; // jglobal
 static function longint HardwareFactoryInterface__clinit();
-    if ((HardwareFactoryInterface__sinit != 0)) begin
+    if (HardwareFactoryInterface__sinit != 0) begin
         return 0;
     end
     HardwareFactoryInterface__sinit = 1;

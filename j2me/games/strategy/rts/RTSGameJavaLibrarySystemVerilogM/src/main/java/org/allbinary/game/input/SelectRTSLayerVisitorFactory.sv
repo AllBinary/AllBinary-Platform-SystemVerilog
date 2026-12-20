@@ -27,7 +27,7 @@ static function longint SelectRTSLayerVisitorFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint SelectRTSLayerVisitorFactory__clinit();
-    if ((SelectRTSLayerVisitorFactory__sinit != 0)) begin
+    if (SelectRTSLayerVisitorFactory__sinit != 0) begin
         return 0;
     end
     SelectRTSLayerVisitorFactory__sinit = 1;
@@ -45,7 +45,7 @@ static function longint SelectRTSLayerVisitorFactory__s_getInstance_0();
 endfunction
 static function longint SelectRTSLayerVisitorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SelectRTSLayerVisitorFactory__initFields(this_));
@@ -56,13 +56,13 @@ static function longint SelectRTSLayerVisitorFactory__new_0();
     begin
         longint this_ = jnew(jcid_SelectRTSLayerVisitorFactory, jsize_SelectRTSLayerVisitorFactory);
         void'(SelectRTSLayerVisitorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SelectRTSLayerVisitorFactory__m_create_1__pO(longint this_, longint p_selectedRTSLayersPlayerGameInput);
+static function longint SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(longint this_, longint p_selectedRTSLayersPlayerGameInput);
     longint l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput;
     return SelectRTSLayerVisitor__new_0();
     return 0;

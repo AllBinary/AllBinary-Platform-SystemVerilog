@@ -17,7 +17,7 @@
 // jclass DemoSetup extends Object
 static longint DemoSetup__sinit = 0; // jglobal
 static function longint DemoSetup__clinit();
-    if ((DemoSetup__sinit != 0)) begin
+    if (DemoSetup__sinit != 0) begin
         return 0;
     end
     DemoSetup__sinit = 1;
@@ -29,7 +29,7 @@ static function longint DemoSetup__initFields(longint this_);
 endfunction
 static function longint DemoSetup__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DemoSetup__initFields(this_);
@@ -39,13 +39,13 @@ static function longint DemoSetup__new_0();
     begin
         longint this_ = jnew(jcid_DemoSetup, jsize_DemoSetup);
         void'(DemoSetup__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint DemoSetup__m_init_1__pO(longint this_, longint p_gameMidlet);
+static function longint DemoSetup__m_init_1__pO__xGameMidlet(longint this_, longint p_gameMidlet);
     longint l_gameMidlet = p_gameMidlet;
     return 0;
 endfunction

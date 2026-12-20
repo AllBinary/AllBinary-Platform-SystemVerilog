@@ -20,7 +20,7 @@
 // jabstract AlwaysActionScriptConditionInterface log_0
 static longint AlwaysActionScriptConditionInterface__sinit = 0; // jglobal
 static function longint AlwaysActionScriptConditionInterface__clinit();
-    if ((AlwaysActionScriptConditionInterface__sinit != 0)) begin
+    if (AlwaysActionScriptConditionInterface__sinit != 0) begin
         return 0;
     end
     AlwaysActionScriptConditionInterface__sinit = 1;

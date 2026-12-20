@@ -18,7 +18,7 @@
 // jabstract BoundsChangeEventListener onBoundsChangeEvent_1
 static longint BoundsChangeEventListener__sinit = 0; // jglobal
 static function longint BoundsChangeEventListener__clinit();
-    if ((BoundsChangeEventListener__sinit != 0)) begin
+    if (BoundsChangeEventListener__sinit != 0) begin
         return 0;
     end
     BoundsChangeEventListener__sinit = 1;

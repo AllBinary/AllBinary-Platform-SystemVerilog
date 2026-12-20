@@ -38,7 +38,7 @@ static function longint StartCanvas__sset_BOT_GAME_STATS(longint v);
     return v;
 endfunction
 static function longint StartCanvas__clinit();
-    if ((StartCanvas__sinit != 0)) begin
+    if (StartCanvas__sinit != 0) begin
         return 0;
     end
     StartCanvas__sinit = 1;
@@ -49,123 +49,123 @@ static function longint StartCanvas__clinit();
 endfunction
 static function longint StartCanvas__initFields(longint this_);
     void'(StartCanvas__uset_basicColorFactory(this_, BasicColorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_features(this_, Features__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_openGLFeatureFactory(this_, OpenGLFeatureFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_myCommandsFactory(this_, MyCommandsFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_gameAdStateFactory(this_, GameAdStateFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_gameStateFactory(this_, GameStateFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_gameInputStrings(this_, GameInputStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_formUtil(this_, FormUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_basicGameDemoPaintable(this_, StatePaintableFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_specialAnimationInterface(this_, SpecialAnimation__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_paintedSpecialAnimationInterface(this_, SpecialAnimation__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_fullScreenUtil(this_, FullScreenUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_highScoresHelper(this_, HighScoresHelper__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_realHighScoresPaintable(this_, HighScoresPaintable__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_highScoresPaintable(this_, NullPaintable__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_state(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_timeDelayHelper(this_, TimeDelayHelper__new_1(6000)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_menuInputProcessor(this_, NoMenuInputProcessor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_menuForm(this_, ScrollSelectionForm__s_getNullScrollSelectionForm_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_defaultPaintableInterface(this_, NullPaintable__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_paintableInterface(this_, NullPaintable__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_tempWait(this_, jgetf_WAIT(NullWaitGameRunnable__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_inputToGameKeyMapping(this_, jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_gameRunnable(this_, NullWaitGameRunnable__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_progressPaintable(this_, ProgressCanvasFactory__s_getLazyInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_isSingleKeyRepeatableProcessing(this_, jm_isFeature_1__hU(StartCanvas__uget_features(this_), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_NONE(this_, jgetf_NONE(GameKeyFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_gameKeyEventFactory(this_, GameKeyEventFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_SET_STATE(this_, jr_str("setState")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_baseGameStatistics(this_, GameStatisticsFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -179,47 +179,47 @@ static function longint StartCanvas__init_7(longint this_, longint p_abeClientIn
     longint l_gameInitializationInterfaceFactoryInterface = p_gameInitializationInterfaceFactoryInterface;
     longint l_isContinue = p_isContinue;
     void'(RunnableCanvas__init_3(this_, l_commandListener, jgetf_DEFAULT_CHILD_NAME_LIST(CurrentDisplayableFactory__s_getInstance_0()), 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__initFields(this_));
     void'(jm_setWait_1__hI(this_, jgetf_WAIT(NullWaitGameRunnable__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_gameInitializationInterfaceFactoryInterface(this_, l_gameInitializationInterfaceFactoryInterface));
     void'(jm_initDemo_3__hOOO(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this_, l_gameInitializationInterfaceFactoryInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_overlayPaintable(this_, l_overlayPaintable));
     void'(StartCanvas__uset_highScoresFactoryInterface(this_, l_highScoresFactoryInterface));
-    void'(jm_setDefaultPaintableInterface_1__hO(this_, l_paintable));
-    if ((jexc != 0)) begin
+    void'(jm_setDefaultPaintableInterface_1__hO__xPaintable(this_, l_paintable));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setPaintableInterface_1__hO(this_, jm_getDefaultPaintableInterface_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(l_isContinue)) begin
         void'(jm_addCommand_1__hU(this_, jgetf_CONTINUE_COMMAND(GameCommandsFactory__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     if (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())))) begin
         void'(jm_mediaInit_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -229,143 +229,143 @@ static function longint StartCanvas__new_7(longint p_abeClientInformation, longi
     begin
         longint this_ = jnew(jcid_StartCanvas, jsize_StartCanvas);
         void'(StartCanvas__init_7(this_, p_abeClientInformation, p_commandListener, p_highScoresFactoryInterface, p_paintable, p_overlayPaintable, p_gameInitializationInterfaceFactoryInterface, p_isContinue));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint StartCanvas__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint StartCanvas__m_onDisplayChangeEvent_1__pO(longint this_, longint p_displayChangeEvent);
+static function longint StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(longint this_, longint p_displayChangeEvent);
     longint l_displayChangeEvent = p_displayChangeEvent;
     while (1) begin
         longint l_scrollSelectionForm = jm_getMenuForm_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((l_scrollSelectionForm != 0)))) begin
+        if (jt(jb(l_scrollSelectionForm != 0))) begin
             longint l_formType = jm_getFormType_0(FormTypeFactory__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             begin
                 longint l_rectangle = jm_createFormRectangle_0(StartCanvas__uget_formUtil(this_));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-                void'(jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType));
-                if ((jexc != 0)) begin
+                void'(jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType));
+                if (jexc != 0) begin
                     break;
                 end
             end
         end
         void'(jm_init_0(StartCanvas__uget_overlayPaintable(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(StartCanvas__uget_logUtil(this_), jgetf_EXCEPTION(StartCanvas__uget_commonStrings(this_)), this_, jgetf_ON_DISPLAY_CHANGE_EVENT(StartCanvas__uget_canvasStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_getCustomCommands_0(longint this_);
     longint l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(J2MEUtil__s_isHTML_0())) begin
         longint l_commandArray = jr_ai4(jr_newArray(4), 0, jgetf_START_COMMAND(l_gameCommandsFactory), jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()), GameInputMappingCanvas__sget_DISPLAY(), jgetf_DISPLAY_ABOUT(l_gameCommandsFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_commandArray;
     end else begin
         longint l_commandList = BasicArrayListD__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(l_commandList, jgetf_START_COMMAND(l_gameCommandsFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_inApplicationPurchaseFactory = InApplicationPurchaseFactory__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_isEnabled_0(l_inApplicationPurchaseFactory))) begin
                 longint l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0());
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                if (jt(jb((jt(jb((jm_size_0(l_list) > 0))) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)))))))) begin
+                if (jt(jb(jt(jb(jm_size_0(l_list) > 0)) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) begin
                     void'(jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end
             end
             void'(jm_add_1__hU(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             while (1) begin
                 longint l_isOverScan = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 if (jt(SWTUtil__sget_isSWT())) begin
                     void'(jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end else if (jt(jnot(l_isOverScan))) begin
                     void'(jm_add_1__hU(l_commandList, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_add_1__hU(l_commandList, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory)));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                     void'(jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY()));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         break;
                     end
                 end
                 break;
             end
-            if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+            if (jexc != 0 && (jr_catch(jcid_Exception))) begin
                 longint l_e = jexc;
                 jexc = 0;
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_add_1__hU(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_commandArray = jm_toArray_0(l_commandList);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_commandArray;
@@ -374,45 +374,45 @@ static function longint StartCanvas__m_getCustomCommands_0(longint this_);
     end
     return 0;
 endfunction
-static function longint StartCanvas__m_initCommands_1__pO(longint this_, longint p_cmdListener);
+static function longint StartCanvas__m_initCommands_1__pO__xCommandListener(longint this_, longint p_cmdListener);
     longint l_cmdListener = p_cmdListener;
     void'(jm_removeAllCommands_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_commandArray = jm_getCustomCommands_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_size = jr_alen(l_commandArray);
             begin
                 longint l_index = 0;
-                bit jfirst_N100178 = 1'b1;
+                bit jfirst_N100746 = 1'b1;
                 while (1) begin
-                    if ((!jfirst_N100178)) begin
-                        l_index = ji((l_index + 1));
+                    if (!jfirst_N100746) begin
+                        l_index = ji(l_index + 1);
                     end
-                    jfirst_N100178 = 1'b0;
-                    if ((!jt(jb((l_index < l_size))))) begin
+                    jfirst_N100746 = 1'b0;
+                    if (!jt(jb(l_index < l_size))) begin
                         break;
                     end
-                    void'(jm_addCommand_1__hO(this_, jr_aget(l_commandArray, l_index)));
-                    if ((jexc != 0)) begin
+                    void'(jm_addCommand_1__hO__xCommand(this_, jr_aget(l_commandArray, l_index)));
+                    if (jexc != 0) begin
                         break;
                     end
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(CustomGameMenuUtil__s_add_1__hO(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_setCommandListener_1__hO(this_, l_cmdListener));
-            if ((jexc != 0)) begin
+            void'(jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
@@ -424,48 +424,48 @@ static function longint StartCanvas__m_initPostPaint_0(longint this_);
 endfunction
 static function longint StartCanvas__m_mediaInit_0(longint this_);
     void'(AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint StartCanvas__m_itemStateChanged_1__pO(longint this_, longint p_item);
+static function longint StartCanvas__m_itemStateChanged_1__pO__xLcduiItem(longint this_, longint p_item);
     longint l_item = p_item;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this_)), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_initMenu_0(longint this_);
     void'(jm_close_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_open_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_open_0(longint this_);
     void'(jm_addListenerInterface_1__hO(BasicMotionGesturesHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_close_0(longint this_);
     void'(jm_removeListener_1__hO(BasicMotionGesturesHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -477,7 +477,7 @@ endfunction
 static function longint StartCanvas__m_keyPressed_1__pI(longint this_, longint p_keyCode);
     longint l_keyCode = p_keyCode;
     void'(jm_keyPressedByDevice_2__hII(this_, l_keyCode, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -485,7 +485,7 @@ endfunction
 static function longint StartCanvas__m_keyReleased_1__pI(longint this_, longint p_keyCode);
     longint l_keyCode = p_keyCode;
     void'(jm_keyReleasedByDevice_2__hII(this_, l_keyCode, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -493,7 +493,7 @@ endfunction
 static function longint StartCanvas__m_keyRepeated_1__pI(longint this_, longint p_keyCode);
     longint l_keyCode = p_keyCode;
     void'(jm_keyRepeatedByDevice_2__hII(this_, l_keyCode, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -502,7 +502,7 @@ static function longint StartCanvas__m_keyPressedByDevice_2__pII(longint this_, 
     longint l_keyCode = p_keyCode;
     longint l_deviceId = p_deviceId;
     void'(jm_addGameKeyEvent_2__hIZ(this_, l_keyCode, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -511,7 +511,7 @@ static function longint StartCanvas__m_keyReleasedByDevice_2__pII(longint this_,
     longint l_keyCode = p_keyCode;
     longint l_deviceId = p_deviceId;
     void'(jm_removeGameKeyEvent_2__hIZ(this_, l_keyCode, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -521,7 +521,7 @@ static function longint StartCanvas__m_keyRepeatedByDevice_2__pII(longint this_,
     longint l_deviceId = p_deviceId;
     if (jt(StartCanvas__uget_isSingleKeyRepeatableProcessing(this_))) begin
         void'(jm_addGameKeyEvent_2__hIZ(this_, l_keyCode, 1));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -532,35 +532,35 @@ static function longint StartCanvas__m_addGameKeyEvent_2__pIZ(longint this_, lon
     longint l_repeated = p_repeated;
     while (1) begin
         longint l_gameKey = jm_getInstanceForCanvas_2__hOI(StartCanvas__uget_inputToGameKeyMapping(this_), this_, l_keyCode);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((l_gameKey != StartCanvas__uget_NONE(this_))))) begin
+        if (jt(jb(l_gameKey != StartCanvas__uget_NONE(this_)))) begin
             longint l_gameKeyEvent = jm_getInstanceForInput_2__hOO(StartCanvas__uget_gameKeyEventFactory(this_), this_, l_gameKey);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
-            void'(jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent));
-            if ((jexc != 0)) begin
+            void'(jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent));
+            if (jexc != 0) begin
                 break;
             end
         end else begin
             void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(StartCanvas__uget_gameInputStrings(this_))), l_keyCode)), this_, jgetf_ADD_KEY_EVENT(StartCanvas__uget_gameInputStrings(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(StartCanvas__uget_logUtil(this_), jr_str("Key Event Error"), this_, jgetf_ADD_KEY_EVENT(StartCanvas__uget_gameInputStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -570,63 +570,63 @@ static function longint StartCanvas__m_removeGameKeyEvent_2__pIZ(longint this_, 
     longint l_repeated = p_repeated;
     while (1) begin
         longint l_gameKey = jm_getInstanceForCanvas_2__hOI(StartCanvas__uget_inputToGameKeyMapping(this_), this_, l_keyCode);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((l_gameKey != StartCanvas__uget_NONE(this_))))) begin
+        if (jt(jb(l_gameKey != StartCanvas__uget_NONE(this_)))) begin
             longint l_gameKeyEvent = jm_getInstanceForInput_2__hOO(StartCanvas__uget_gameKeyEventFactory(this_), this_, l_gameKey);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
-            void'(jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent));
-            if ((jexc != 0)) begin
+            void'(jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent));
+            if (jexc != 0) begin
                 break;
             end
         end else begin
             void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(StartCanvas__uget_gameInputStrings(this_))), l_keyCode)), this_, jgetf_REMOVE_KEY_EVENT(StartCanvas__uget_gameInputStrings(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(StartCanvas__uget_logUtil(this_), jr_str("Key Event Error"), this_, jgetf_REMOVE_KEY_EVENT(StartCanvas__uget_gameInputStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_pause_0(longint this_);
     void'(jm_close_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setPaused_1__hZ(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_unPause_0(longint this_);
     void'(jm_open_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setPaused_1__hZ(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_isPausable_0(longint this_);
-    if (jt(jb((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) == NullWaitGameRunnable__s_getInstance_0())))) begin
+    if (jt(jb(jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) == NullWaitGameRunnable__s_getInstance_0()))) begin
         return 1;
     end else begin
         return 0;
@@ -635,23 +635,23 @@ static function longint StartCanvas__m_isPausable_0(longint this_);
 endfunction
 static function longint StartCanvas__m_isGameOver_0(longint this_);
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this_))), jr_str(" since not a game"))), this_, jr_str("isGameOver")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
     return 0;
 endfunction
-static function longint StartCanvas__m_setLoadStateHashtable_1__pO(longint this_, longint p_hashtable);
+static function longint StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(longint this_, longint p_hashtable);
     longint l_hashtable = p_hashtable;
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str("Trying to continue a demo lol - only continue a game canvas not the demo"), this_, jr_str("setLoadStateHashtable")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_getLoadStateHashtable_0(longint this_);
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str("Trying to continue a demo lol - only continue a game canvas not the demo"), this_, jr_str("getLoadStateHashtable")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jgetf_NULL_TABLE(StartCanvas__uget_stdUtil(this_));
@@ -659,7 +659,7 @@ static function longint StartCanvas__m_getLoadStateHashtable_0(longint this_);
 endfunction
 static function longint StartCanvas__m_getCurrentStateHashtable_0(longint this_);
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str("Trying to save the AI lol"), this_, jr_str("getCurrentStateHashtable")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jgetf_NULL_TABLE(StartCanvas__uget_stdUtil(this_));
@@ -669,125 +669,125 @@ static function longint StartCanvas__m_setHighScoreSubmitted_1__pZ(longint this_
     longint l_isNotUsed = p_isNotUsed;
     return 0;
 endfunction
-static function longint StartCanvas__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint StartCanvas__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(jm_paint_1__hO(StartCanvas__uget_paintableInterface(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0));
-    if ((jexc != 0)) begin
+    void'(jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paint_1__hO(StartCanvas__uget_overlayPaintable(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paint_1__hO(StartCanvas__uget_progressPaintable(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint StartCanvas__m_paintThreed_1__pO(longint this_, longint p_graphics);
+static function longint StartCanvas__m_paintThreed_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0, 0));
-    if ((jexc != 0)) begin
+    void'(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0, 0));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_processGameOver_0(longint this_);
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str("Not Implemented since not a game"), this_, jr_str("setGameOver")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_demoStateChange_0(longint this_);
-    longint l_newState = ji((StartCanvas__uget_state(this_) + 1));
-    if (jt(jb((l_newState > 2)))) begin
+    longint l_newState = ji(StartCanvas__uget_state(this_) + 1);
+    if (jt(jb(l_newState > 2))) begin
         l_newState = 0;
-    end else if (jt(jb((l_newState == 2)))) begin
+    end else if (jt(jb(l_newState == 2))) begin
         if (jt(jnot(jm_isAnyHighScores_0(StartCanvas__uget_highScoresHelper(this_))))) begin
             l_newState = 0;
         end else begin
             longint l_highScores = jm_getNextHighScores_0(StartCanvas__uget_highScoresHelper(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((l_highScores == NullHighScoresSingletonFactory__s_getInstance_0())))) begin
+            if (jt(jb(l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()))) begin
                 l_newState = 0;
             end else begin
-                void'(jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this_), l_highScores));
-                if ((jexc != 0)) begin
+                void'(jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this_), l_highScores));
+                if (jexc != 0) begin
                     return 0;
                 end
             end
         end
     end
     void'(jm_setState_1__hI(this_, l_newState));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_updateDemoState_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_updateDemoState_0(longint this_);
     void'(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_createInstance_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), StartCanvas__uget_state(this_))), this_, StartCanvas__uget_SET_STATE(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setState_1__hI(jm_getBasicGameDemoPaintable_0(this_), StartCanvas__uget_state(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((StartCanvas__uget_state(this_) == 0)))) begin
+    if (jt(jb(StartCanvas__uget_state(this_) == 0))) begin
         void'(StartCanvas__uset_highScoresPaintable(this_, NullPaintable__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(StartCanvas__uset_paintedSpecialAnimationInterface(this_, jm_getSpecialAnimationInterface_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_reset_0(jm_getSpecialAnimationInterface_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-    end else if (jt(jb((StartCanvas__uget_state(this_) == 1)))) begin
+    end else if (jt(jb(StartCanvas__uget_state(this_) == 1))) begin
         void'(StartCanvas__uset_paintedSpecialAnimationInterface(this_, SpecialAnimation__s_getInstance_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-    end else if (jt(jb((StartCanvas__uget_state(this_) == 2)))) begin
+    end else if (jt(jb(StartCanvas__uget_state(this_) == 2))) begin
         void'(StartCanvas__uset_highScoresPaintable(this_, jm_getRealHighScoresPaintable_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     begin
         longint l_gameAdState = jm_getCurrentInstance_0(StartCanvas__uget_gameAdStateFactory(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_processPageAdState_0(l_gameAdState));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -795,7 +795,7 @@ static function longint StartCanvas__m_updateDemoState_0(longint this_);
 endfunction
 static function longint StartCanvas__m_getNextRandom_0(longint this_);
     void'(jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -803,7 +803,7 @@ endfunction
 static function longint StartCanvas__m_createGameLayerManager_1__pI(longint this_, longint p_randomValue);
     longint l_randomValue = p_randomValue;
     void'(jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -811,19 +811,19 @@ endfunction
 static function longint StartCanvas__m_createRunnable_1__pI(longint this_, longint p_randomLevel);
     longint l_randomLevel = p_randomLevel;
     void'(jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_createCanvas_0(longint this_);
     void'(StartCanvas__uset_highScoresPaintable(this_, NullPaintable__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_randomLevel = jm_getNextRandom_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -834,34 +834,34 @@ static function longint StartCanvas__m_start_0(longint this_);
 endfunction
 static function longint StartCanvas__m_preDemoProcess_0(longint this_);
     void'(jm_update_0(StartCanvas__uget_overlayPaintable(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_process_0(longint this_);
     void'(jm_processInputList_0(jm_getMenuInputProcessor_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_preDemoProcess_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((StartCanvas__uget_state(this_) == 0)))) begin
+    if (jt(jb(StartCanvas__uget_state(this_) == 0))) begin
         longint l_indexedAnimationBehavior = jm_getAnimationBehavior_0(jm_getSpecialAnimationInterface_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < 1)))) begin
+        if (jt(jb(jgetf_loopIndex(l_indexedAnimationBehavior) < 1))) begin
             void'(jm_setStartTimeTNT_0(StartCanvas__uget_timeDelayHelper(this_)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         begin
             longint l_demoGameMidlet = jm_getCustomCommandListener_0(this_);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
@@ -873,113 +873,113 @@ static function longint StartCanvas__m_startDemoGame_0(longint this_);
 endfunction
 static function longint StartCanvas__m_processGame_0(longint this_);
     void'(jm_run_0(StartCanvas__uget_gameRunnable(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_nextFrame_0(StartCanvas__uget_specialAnimationInterface(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_process_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_run_0(longint this_);
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jgetf_START_RUNNABLE(StartCanvas__uget_commonStrings(this_)), this_, jgetf_RUN(StartCanvas__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     while (1) begin
         longint l_progressCanvas = ProgressCanvasFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Demo Thread")));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_setCurrentThread_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_setRunning_1__hZ(this_, 1));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         if (jt(jm_isFeature_1__hU(StartCanvas__uget_features(this_), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())))) begin
             void'(jm_end_0(l_progressCanvas));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end else begin
             void'(jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Demo Thread Running")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         void'(jm_initOnRun_2__hOU(StartCanvas__uget_fullScreenUtil(this_), this_, jm_getCustomCommandListener_0(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_initMenu_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_initPostPaint_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         void'(jm_updateDemoState_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         if (jt(jm_isDefault_1__hU(StartCanvas__uget_features(this_), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this_))))) begin
             void'(jm_onResume_0(OpenGLThreadUtil__s_getInstance_0()));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
-        if (jt(jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this_), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this_)))) || jt(J2MEUtil__s_isHTML_0()))))) begin
+        if (jt(jb(jt(jm_isDefault_1__hU(StartCanvas__uget_features(this_), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this_)))) || jt(J2MEUtil__s_isHTML_0())))) begin
         end else begin
             while (jt(jm_isRunning_0(this_))) begin
                 void'(jm_setStartTimeTNT_0(StartCanvas__uget_loopTimeHelper(this_)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_processGame_0(this_));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
                 void'(jm_processLoopSleep_0(this_));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             void'(jm_end_0(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(StartCanvas__uget_logUtil(this_), jgetf_EXCEPTION(StartCanvas__uget_commonStrings(this_)), this_, jgetf_RUN(StartCanvas__uget_commonStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jgetf_END_RUNNABLE(StartCanvas__uget_commonStrings(this_)), this_, jgetf_RUN(StartCanvas__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -987,73 +987,73 @@ endfunction
 static function longint StartCanvas__m_setRunning_1__pZ(longint this_, longint p_running);
     longint l_running = p_running;
     void'(RunnableCanvas__m_setRunning_1__hZ(this_, l_running));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     while (1) begin
-        if (jt(jb((jt((jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this_), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this_)))) || jt(J2MEUtil__s_isHTML_0()))))) && jt(jnot(l_running)))))) begin
+        if (jt(jb(jt((jb(jt(jm_isDefault_1__hU(StartCanvas__uget_features(this_), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this_)))) || jt(J2MEUtil__s_isHTML_0())))) && jt(jnot(l_running))))) begin
             longint l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             void'(jm_clearRunnable_0(l_currentDisplayableFactory));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             void'(jm_end_0(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOUU(StartCanvas__uget_logUtil(this_), jgetf_EXCEPTION(StartCanvas__uget_commonStrings(this_)), this_, StartCanvas__uget_SET_RUNNING(this_), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StartCanvas__m_end_0(longint this_);
     longint l_progressCanvas = ProgressCanvasFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_add_1__hS(StartCanvas__uget_baseGameStatistics(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), StartCanvas__sget_BOT_GAME_STATS()), jm_toString_0(StartCanvas__uget_baseGameStatistics(this_))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_init_0(StartCanvas__uget_baseGameStatistics(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isFeature_1__hU(StartCanvas__uget_features(this_), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())))) begin
         void'(jm_start_0(l_progressCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str("Demo End"), this_, jgetf_RUN(StartCanvas__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_close_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_removeListener_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint StartCanvas__m_setGameState_1__pO(longint this_, longint p_gameState);
+static function longint StartCanvas__m_setGameState_1__pO__xGameState(longint this_, longint p_gameState);
     longint l_gameState = p_gameState;
     return 0;
 endfunction
@@ -1072,7 +1072,7 @@ static function longint StartCanvas__m_setState_1__pI(longint this_, longint p_s
 endfunction
 static function longint StartCanvas__m_isHighScoreSubmitted_0(longint this_);
     void'(jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str("Wow the AI got a high score!"), this_, jr_str("isHighScoreSubmitted")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -1082,10 +1082,10 @@ static function longint StartCanvas__m_getRealHighScoresPaintable_0(longint this
     return StartCanvas__uget_realHighScoresPaintable(this_);
     return 0;
 endfunction
-static function longint StartCanvas__m_setSpecialAnimationInterface_1__pO(longint this_, longint p_specialAnimationInterface);
+static function longint StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(longint this_, longint p_specialAnimationInterface);
     longint l_specialAnimationInterface = p_specialAnimationInterface;
     void'(jm_setFrame_1__hI(l_specialAnimationInterface, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StartCanvas__uset_specialAnimationInterface(this_, l_specialAnimationInterface));
@@ -1095,7 +1095,7 @@ static function longint StartCanvas__m_getSpecialAnimationInterface_0(longint th
     return StartCanvas__uget_specialAnimationInterface(this_);
     return 0;
 endfunction
-static function longint StartCanvas__m_setPaintableInterface_1__pO(longint this_, longint p_paintableInterface);
+static function longint StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(longint this_, longint p_paintableInterface);
     longint l_paintableInterface = p_paintableInterface;
     void'(StartCanvas__uset_paintableInterface(this_, l_paintableInterface));
     return 0;
@@ -1104,7 +1104,7 @@ static function longint StartCanvas__m_getPaintableInterface_0(longint this_);
     return StartCanvas__uget_paintableInterface(this_);
     return 0;
 endfunction
-static function longint StartCanvas__m_setDefaultPaintableInterface_1__pO(longint this_, longint p_defaultPaintableInterface);
+static function longint StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(longint this_, longint p_defaultPaintableInterface);
     longint l_defaultPaintableInterface = p_defaultPaintableInterface;
     void'(StartCanvas__uset_defaultPaintableInterface(this_, l_defaultPaintableInterface));
     return 0;
@@ -1117,7 +1117,7 @@ static function longint StartCanvas__m_getHighScoresFactoryInterface_0(longint t
     return StartCanvas__uget_highScoresFactoryInterface(this_);
     return 0;
 endfunction
-static function longint StartCanvas__m_setMenuInputProcessor_1__pO(longint this_, longint p_menuInputProcessor);
+static function longint StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(longint this_, longint p_menuInputProcessor);
     longint l_menuInputProcessor = p_menuInputProcessor;
     void'(StartCanvas__uset_menuInputProcessor(this_, l_menuInputProcessor));
     return 0;
@@ -1130,7 +1130,7 @@ static function longint StartCanvas__m_getMenuForm_0(longint this_);
     return StartCanvas__uget_menuForm(this_);
     return 0;
 endfunction
-static function longint StartCanvas__m_setMenuForm_1__pO(longint this_, longint p_menuForm);
+static function longint StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(longint this_, longint p_menuForm);
     longint l_menuForm = p_menuForm;
     void'(StartCanvas__uset_menuForm(this_, l_menuForm));
     return 0;
@@ -1143,7 +1143,7 @@ static function longint StartCanvas__m_getOverlayPaintable_0(longint this_);
     return StartCanvas__uget_overlayPaintable(this_);
     return 0;
 endfunction
-static function longint StartCanvas__m_setBasicGameDemoPaintable_1__pO(longint this_, longint p_basicGameDemoPaintable);
+static function longint StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(longint this_, longint p_basicGameDemoPaintable);
     longint l_basicGameDemoPaintable = p_basicGameDemoPaintable;
     void'(StartCanvas__uset_basicGameDemoPaintable(this_, l_basicGameDemoPaintable));
     return 0;
@@ -1162,17 +1162,17 @@ static function longint StartCanvas__m_getTempWait_0(longint this_);
     return 0;
 endfunction
 static function longint StartCanvas__m_isSingleThread_0(longint this_);
-    return jb((jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) || jt(SWTUtil__sget_isSWT())));
+    return jb(jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) || jt(SWTUtil__sget_isSWT()));
     return 0;
 endfunction
 static function longint StartCanvas__m_isRunningInAnotherThread_0(longint this_);
     longint l_features = Features__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)))) begin

@@ -28,7 +28,7 @@ static function longint MouseStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint MouseStrings__clinit();
-    if ((MouseStrings__sinit != 0)) begin
+    if (MouseStrings__sinit != 0) begin
         return 0;
     end
     MouseStrings__sinit = 1;
@@ -38,50 +38,50 @@ static function longint MouseStrings__clinit();
 endfunction
 static function longint MouseStrings__initFields(longint this_);
     void'(MouseStrings__uset_MOUSE_PRESSED(this_, jr_str("mousePressed")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_RELEASED(this_, jr_str("mouseReleased")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_CLICKED(this_, jr_str("mouseClicked")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_DRAGGED(this_, jr_str("mouseDragged")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_MOVED(this_, jr_str("mouseMoved")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_PRESSED_LABEL(this_, jr_concat(jr_str("MousePressed"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_RELEASED_LABEL(this_, jr_concat(jr_str("MouseReleased"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_CLICKED_LABEL(this_, jr_concat(jr_str("MouseClicked"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_DRAGGED_LABEL(this_, jr_concat(jr_str("MouseDragged"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MouseStrings__uset_MOUSE_MOVED_LABEL(this_, jr_concat(jr_str("MouseMoved"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint MouseStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MouseStrings__initFields(this_);
@@ -91,7 +91,7 @@ static function longint MouseStrings__new_0();
     begin
         longint this_ = jnew(jcid_MouseStrings, jsize_MouseStrings);
         void'(MouseStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

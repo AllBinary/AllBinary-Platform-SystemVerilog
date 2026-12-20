@@ -27,7 +27,7 @@ static function longint FormUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint FormUtil__clinit();
-    if ((FormUtil__sinit != 0)) begin
+    if (FormUtil__sinit != 0) begin
         return 0;
     end
     FormUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint FormUtil__initFields(longint this_);
 endfunction
 static function longint FormUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return FormUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint FormUtil__new_0();
     begin
         longint this_ = jnew(jcid_FormUtil, jsize_FormUtil);
         void'(FormUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,17 +63,17 @@ static function longint FormUtil__s_getInstance_0();
 endfunction
 static function longint FormUtil__m_createFormRectangle_0(longint this_);
     longint l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_pointFactory = PointFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_rectangle = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), ji((jm_getLastWidth_0(l_displayInfo) - 30)), ji((jm_getLastHeight_0(l_displayInfo) - 35)));
-            if ((jexc != 0)) begin
+            longint l_rectangle = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), ji(jm_getLastWidth_0(l_displayInfo) - 30), ji(jm_getLastHeight_0(l_displayInfo) - 35));
+            if (jexc != 0) begin
                 return 0;
             end
             return l_rectangle;

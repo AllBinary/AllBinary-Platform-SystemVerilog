@@ -28,7 +28,7 @@ static function longint ImageCopyUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageCopyUtil__clinit();
-    if ((ImageCopyUtil__sinit != 0)) begin
+    if (ImageCopyUtil__sinit != 0) begin
         return 0;
     end
     ImageCopyUtil__sinit = 1;
@@ -38,15 +38,15 @@ static function longint ImageCopyUtil__clinit();
 endfunction
 static function longint ImageCopyUtil__initFields(longint this_);
     void'(ImageCopyUtil__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageCopyUtil__uset_imageCreationUtil(this_, ImageCreationUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageCopyUtil__uset_anchor(this_, Anchor__sget_TOP_LEFT()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint ImageCopyUtil__s_getInstance_0();
 endfunction
 static function longint ImageCopyUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageCopyUtil__initFields(this_));
@@ -69,80 +69,80 @@ static function longint ImageCopyUtil__new_0();
     begin
         longint this_ = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil);
         void'(ImageCopyUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ImageCopyUtil__m_createImageForRotation_1__pO(longint this_, longint p_originalImage);
+static function longint ImageCopyUtil__m_createImageForRotation_1__pO__xImage(longint this_, longint p_originalImage);
     longint l_originalImage = p_originalImage;
-    return jm_createImage_1__hO(this_, l_originalImage);
+    return jm_createImage_1__hO__xImage(this_, l_originalImage);
     return 0;
 endfunction
-static function longint ImageCopyUtil__m_createImage_1__pO(longint this_, longint p_originalImage);
+static function longint ImageCopyUtil__m_createImage_1__pO__xImage(longint this_, longint p_originalImage);
     longint l_originalImage = p_originalImage;
     longint l_image = jm_getInstance_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isMutable_0(l_image))) begin
-        void'(jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this_)));
-        if ((jexc != 0)) begin
+        void'(jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this_)));
+        if (jexc != 0) begin
             return 0;
         end
         return l_image;
     end else begin
         void'(jthrow(Exception__new_1(jr_str("Not Mutable"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint ImageCopyUtil__m_createImageScale_3__pODZ(longint this_, longint p_originalImage, longint p_canvasScale, longint p_resize);
+static function longint ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(longint this_, longint p_originalImage, longint p_canvasScale, longint p_resize);
     longint l_originalImage = p_originalImage;
     longint l_canvasScale = p_canvasScale;
     longint l_resize = p_resize;
-    longint l_newWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale))))));
-    if ((jexc != 0)) begin
+    longint l_newWidth = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale)))));
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_newHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale))))));
-        if ((jexc != 0)) begin
+        longint l_newHeight = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale)))));
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(l_resize)) begin
-            if (jt(jb((l_newWidth < l_newHeight)))) begin
+            if (jt(jb(l_newWidth < l_newHeight))) begin
                 l_newWidth = l_newHeight;
             end
-            if (jt(jb((l_newHeight < l_newWidth)))) begin
+            if (jt(jb(l_newHeight < l_newWidth))) begin
                 l_newHeight = l_newWidth;
             end
         end
         begin
             longint l_image = jm_getInstance_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_), l_newWidth, l_newHeight);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             if (jt(jm_isMutable_0(l_image))) begin
-                longint l_halfWidthDelta = jidiv((ji((l_newWidth - jm_getWidth_0(l_originalImage)))), 2);
-                if ((jexc != 0)) begin
+                longint l_halfWidthDelta = jidiv((ji(l_newWidth - jm_getWidth_0(l_originalImage))), 2);
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
-                    longint l_halfHeightDelta = jidiv((ji((l_newHeight - jm_getHeight_0(l_originalImage)))), 2);
-                    if ((jexc != 0)) begin
+                    longint l_halfHeightDelta = jidiv((ji(l_newHeight - jm_getHeight_0(l_originalImage))), 2);
+                    if (jexc != 0) begin
                         return 0;
                     end
                     begin
                         longint l_graphics = jm_getGraphics_0(l_image);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             return 0;
                         end
-                        void'(jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this_)));
-                        if ((jexc != 0)) begin
+                        void'(jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this_)));
+                        if (jexc != 0) begin
                             return 0;
                         end
                         return l_image;
@@ -150,7 +150,7 @@ static function longint ImageCopyUtil__m_createImageScale_3__pODZ(longint this_,
                 end
             end else begin
                 void'(jthrow(Exception__new_1(jr_str("Not Mutable"))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end

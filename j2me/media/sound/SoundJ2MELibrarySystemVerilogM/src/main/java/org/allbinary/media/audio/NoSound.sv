@@ -27,7 +27,7 @@ static function longint NoSound__sset_instance(longint v);
     return v;
 endfunction
 static function longint NoSound__clinit();
-    if ((NoSound__sinit != 0)) begin
+    if (NoSound__sinit != 0) begin
         return 0;
     end
     NoSound__sinit = 1;
@@ -45,12 +45,12 @@ static function longint NoSound__s_getInstance_0();
 endfunction
 static function longint NoSound__init_0(longint this_);
     void'(Sound__init_1(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoSound__initFields(this_));
     void'(jm_setPlayerP_1__hU(this_, NoPlayer__sget_NO_PLAYER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -60,7 +60,7 @@ static function longint NoSound__new_0();
     begin
         longint this_ = jnew(jcid_NoSound, jsize_NoSound);
         void'(NoSound__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

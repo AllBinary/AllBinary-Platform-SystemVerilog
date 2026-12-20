@@ -18,7 +18,7 @@
 // jfield GeologicalGeographicMapCellPosition geologicalResource
 static longint GeologicalGeographicMapCellPosition__sinit = 0; // jglobal
 static function longint GeologicalGeographicMapCellPosition__clinit();
-    if ((GeologicalGeographicMapCellPosition__sinit != 0)) begin
+    if (GeologicalGeographicMapCellPosition__sinit != 0) begin
         return 0;
     end
     GeologicalGeographicMapCellPosition__sinit = 1;
@@ -37,7 +37,7 @@ static function longint GeologicalGeographicMapCellPosition__init_7(longint this
     longint l_height = p_height;
     longint l_geologicalResource = p_geologicalResource;
     void'(GeographicMapCellPosition__init_6(this_, l_column, l_row, l_columns, l_rows, l_width, l_height));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GeologicalGeographicMapCellPosition__initFields(this_));
@@ -49,7 +49,7 @@ static function longint GeologicalGeographicMapCellPosition__new_7(longint p_col
     begin
         longint this_ = jnew(jcid_GeologicalGeographicMapCellPosition, jsize_GeologicalGeographicMapCellPosition);
         void'(GeologicalGeographicMapCellPosition__init_7(this_, p_column, p_row, p_columns, p_rows, p_width, p_height, p_geologicalResource));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

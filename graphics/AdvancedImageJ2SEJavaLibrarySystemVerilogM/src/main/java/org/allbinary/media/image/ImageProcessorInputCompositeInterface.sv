@@ -19,7 +19,7 @@
 // jabstract ImageProcessorInputCompositeInterface setImageProcessorInput_1
 static longint ImageProcessorInputCompositeInterface__sinit = 0; // jglobal
 static function longint ImageProcessorInputCompositeInterface__clinit();
-    if ((ImageProcessorInputCompositeInterface__sinit != 0)) begin
+    if (ImageProcessorInputCompositeInterface__sinit != 0) begin
         return 0;
     end
     ImageProcessorInputCompositeInterface__sinit = 1;

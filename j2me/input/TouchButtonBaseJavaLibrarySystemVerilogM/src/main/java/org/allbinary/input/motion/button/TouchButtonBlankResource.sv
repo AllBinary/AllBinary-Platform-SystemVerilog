@@ -27,7 +27,7 @@ static function longint TouchButtonBlankResource__sset_instance(longint v);
     return v;
 endfunction
 static function longint TouchButtonBlankResource__clinit();
-    if ((TouchButtonBlankResource__sinit != 0)) begin
+    if (TouchButtonBlankResource__sinit != 0) begin
         return 0;
     end
     TouchButtonBlankResource__sinit = 1;
@@ -45,7 +45,7 @@ static function longint TouchButtonBlankResource__s_getInstance_0();
 endfunction
 static function longint TouchButtonBlankResource__init_0(longint this_);
     void'(TouchButtonResource__init_2(this_, jr_str("/touch_button_64_by_64.png"), jr_str("/touch_button_hint_64_by_64.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchButtonBlankResource__initFields(this_));
@@ -56,7 +56,7 @@ static function longint TouchButtonBlankResource__new_0();
     begin
         longint this_ = jnew(jcid_TouchButtonBlankResource, jsize_TouchButtonBlankResource);
         void'(TouchButtonBlankResource__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

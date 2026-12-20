@@ -17,7 +17,7 @@
 // jinterface OSGIServiceInterface
 static longint OSGIServiceInterface__sinit = 0; // jglobal
 static function longint OSGIServiceInterface__clinit();
-    if ((OSGIServiceInterface__sinit != 0)) begin
+    if (OSGIServiceInterface__sinit != 0) begin
         return 0;
     end
     OSGIServiceInterface__sinit = 1;

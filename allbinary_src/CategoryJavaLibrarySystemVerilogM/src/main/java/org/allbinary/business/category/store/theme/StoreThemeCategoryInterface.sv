@@ -19,7 +19,7 @@
 // jabstract StoreThemeCategoryInterface getThemes_0
 static longint StoreThemeCategoryInterface__sinit = 0; // jglobal
 static function longint StoreThemeCategoryInterface__clinit();
-    if ((StoreThemeCategoryInterface__sinit != 0)) begin
+    if (StoreThemeCategoryInterface__sinit != 0) begin
         return 0;
     end
     StoreThemeCategoryInterface__sinit = 1;

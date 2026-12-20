@@ -17,7 +17,7 @@
 // jinterface CaptureWorkerInterface extends RunnableInterface BasicEventHandlerInterface
 static longint CaptureWorkerInterface__sinit = 0; // jglobal
 static function longint CaptureWorkerInterface__clinit();
-    if ((CaptureWorkerInterface__sinit != 0)) begin
+    if (CaptureWorkerInterface__sinit != 0) begin
         return 0;
     end
     CaptureWorkerInterface__sinit = 1;

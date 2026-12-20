@@ -27,7 +27,7 @@ static function longint ViewPositionBase__sset_NULL_VIEW_POSITION(longint v);
     return v;
 endfunction
 static function longint ViewPositionBase__clinit();
-    if ((ViewPositionBase__sinit != 0)) begin
+    if (ViewPositionBase__sinit != 0) begin
         return 0;
     end
     ViewPositionBase__sinit = 1;
@@ -43,7 +43,7 @@ static function longint ViewPositionBase__init_3(longint this_, longint p_x, lon
     longint l_y = p_y;
     longint l_z = p_z;
     void'(GPoint__init_3(this_, l_x, l_y, l_z));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ViewPositionBase__initFields(this_));
@@ -54,7 +54,7 @@ static function longint ViewPositionBase__new_3(longint p_x, longint p_y, longin
     begin
         longint this_ = jnew(jcid_ViewPositionBase, jsize_ViewPositionBase);
         void'(ViewPositionBase__init_3(this_, p_x, p_y, p_z));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,7 +72,7 @@ static function longint ViewPositionBase__m_getZ2_0(longint this_);
     return jm_getZ_0(this_);
     return 0;
 endfunction
-static function longint ViewPositionBase__m_setAllbinaryLayer_1__pO(longint this_, longint p_allbinaryLayer);
+static function longint ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(longint this_, longint p_allbinaryLayer);
     longint l_allbinaryLayer = p_allbinaryLayer;
     return 0;
 endfunction

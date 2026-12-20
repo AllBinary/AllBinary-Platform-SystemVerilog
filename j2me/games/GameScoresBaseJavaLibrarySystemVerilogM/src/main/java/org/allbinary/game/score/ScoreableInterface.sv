@@ -20,7 +20,7 @@
 // jabstract ScoreableInterface removePoints_1
 static longint ScoreableInterface__sinit = 0; // jglobal
 static function longint ScoreableInterface__clinit();
-    if ((ScoreableInterface__sinit != 0)) begin
+    if (ScoreableInterface__sinit != 0) begin
         return 0;
     end
     ScoreableInterface__sinit = 1;

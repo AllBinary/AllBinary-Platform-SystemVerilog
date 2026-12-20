@@ -18,7 +18,7 @@
 // jfield IndexedAnimationBehavior frameDelayTime loopTotal elapsedTime loopIndex
 static longint IndexedAnimationBehavior__sinit = 0; // jglobal
 static function longint IndexedAnimationBehavior__clinit();
-    if ((IndexedAnimationBehavior__sinit != 0)) begin
+    if (IndexedAnimationBehavior__sinit != 0) begin
         return 0;
     end
     IndexedAnimationBehavior__sinit = 1;
@@ -32,7 +32,7 @@ static function longint IndexedAnimationBehavior__init_2(longint this_, longint 
     longint l_loopTotal = p_loopTotal;
     longint l_frameDelayTime = p_frameDelayTime;
     void'(AnimationBehavior__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(IndexedAnimationBehavior__initFields(this_));
@@ -45,7 +45,7 @@ static function longint IndexedAnimationBehavior__new_2(longint p_loopTotal, lon
     begin
         longint this_ = jnew(jcid_IndexedAnimationBehavior, jsize_IndexedAnimationBehavior);
         void'(IndexedAnimationBehavior__init_2(this_, p_loopTotal, p_frameDelayTime));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

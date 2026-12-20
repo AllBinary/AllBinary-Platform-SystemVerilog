@@ -27,7 +27,7 @@ static function longint HighScoreCommandsFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint HighScoreCommandsFactory__clinit();
-    if ((HighScoreCommandsFactory__sinit != 0)) begin
+    if (HighScoreCommandsFactory__sinit != 0) begin
         return 0;
     end
     HighScoreCommandsFactory__sinit = 1;
@@ -45,7 +45,7 @@ static function longint HighScoreCommandsFactory__s_getInstance_0();
 endfunction
 static function longint HighScoreCommandsFactory__init_0(longint this_);
     void'(HighScoreCommandsBaseFactory__init_1(this_, jr_ai2(jr_newArray(2), 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()), jgetf_WORLD(HighScoreCommands__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HighScoreCommandsFactory__initFields(this_));
@@ -56,7 +56,7 @@ static function longint HighScoreCommandsFactory__new_0();
     begin
         longint this_ = jnew(jcid_HighScoreCommandsFactory, jsize_HighScoreCommandsFactory);
         void'(HighScoreCommandsFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

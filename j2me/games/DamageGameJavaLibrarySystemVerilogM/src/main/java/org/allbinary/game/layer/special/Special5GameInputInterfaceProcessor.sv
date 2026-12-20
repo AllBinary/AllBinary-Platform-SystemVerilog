@@ -17,7 +17,7 @@
 // jclass Special5GameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
 static longint Special5GameInputInterfaceProcessor__sinit = 0; // jglobal
 static function longint Special5GameInputInterfaceProcessor__clinit();
-    if ((Special5GameInputInterfaceProcessor__sinit != 0)) begin
+    if (Special5GameInputInterfaceProcessor__sinit != 0) begin
         return 0;
     end
     Special5GameInputInterfaceProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint Special5GameInputInterfaceProcessor__init_1(longint this_, longint p_collidableDestroyableDamageableLayer);
     longint l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
     void'(SpecialGameInputInterfaceProcessor__init_1(this_, l_collidableDestroyableDamageableLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Special5GameInputInterfaceProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint Special5GameInputInterfaceProcessor__new_1(longint p_col
     begin
         longint this_ = jnew(jcid_Special5GameInputInterfaceProcessor, jsize_Special5GameInputInterfaceProcessor);
         void'(Special5GameInputInterfaceProcessor__init_1(this_, p_collidableDestroyableDamageableLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint Special5GameInputInterfaceProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint Special5GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
-    void'(jm_special5_2__hOO(Special5GameInputInterfaceProcessor__uget_specialGameInputInterface(this_), l_allbinaryLayerManager, l_gameKeyEvent));
-    if ((jexc != 0)) begin
+    void'(jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputInterfaceProcessor__uget_specialGameInputInterface(this_), l_allbinaryLayerManager, l_gameKeyEvent));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

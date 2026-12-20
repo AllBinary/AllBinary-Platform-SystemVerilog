@@ -18,7 +18,7 @@
 // jfield TransactionType name
 static longint TransactionType__sinit = 0; // jglobal
 static function longint TransactionType__clinit();
-    if ((TransactionType__sinit != 0)) begin
+    if (TransactionType__sinit != 0) begin
         return 0;
     end
     TransactionType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint TransactionType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransactionType__initFields(this_));
@@ -43,15 +43,15 @@ static function longint TransactionType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_TransactionType, jsize_TransactionType);
         void'(TransactionType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TransactionType__m_isEqual_1__pO(longint this_, longint p_transactionType);
+static function longint TransactionType__m_isEqual_1__pO__xTransactionType(longint this_, longint p_transactionType);
     longint l_transactionType = p_transactionType;
-    if (jt(jb((jm_compareTo_1__hS(jm_toString_0(this_), jm_toString_0(l_transactionType)) == 0)))) begin
+    if (jt(jb(jm_compareTo_1__hS(jm_toString_0(this_), jm_toString_0(l_transactionType)) == 0))) begin
         return 1;
     end else begin
         return 0;

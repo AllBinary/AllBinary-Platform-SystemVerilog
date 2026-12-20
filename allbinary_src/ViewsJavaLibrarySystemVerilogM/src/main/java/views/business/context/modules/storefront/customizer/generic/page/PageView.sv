@@ -18,7 +18,7 @@
 // jfield PageView logUtil
 static longint PageView__sinit = 0; // jglobal
 static function longint PageView__clinit();
-    if ((PageView__sinit != 0)) begin
+    if (PageView__sinit != 0) begin
         return 0;
     end
     PageView__sinit = 1;
@@ -27,7 +27,7 @@ static function longint PageView__clinit();
 endfunction
 static function longint PageView__initFields(longint this_);
     void'(PageView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,13 +35,13 @@ endfunction
 static function longint PageView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(HttpStoreComponentView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PageView__initFields(this_));
     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) begin
         void'(jm_putF_3__hSOS(PageView__uget_logUtil(this_), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this_, jgetf_CONSTRUCTOR(PageView__uget_commonStrings(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -52,7 +52,7 @@ static function longint PageView__new_1(longint p_transformInfoInterface);
     begin
         longint this_ = jnew(jcid_PageView, jsize_PageView);
         void'(PageView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,21 +63,21 @@ static function longint PageView__m_view_0(longint this_);
         return HttpStoreComponentView__m_view_0(this_);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(PageView__uget_logUtil(this_), jgetf_EXCEPTION(PageView__uget_commonStrings(this_)), this_, jr_str("view()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         void'(jthrow(l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

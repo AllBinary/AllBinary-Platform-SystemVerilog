@@ -17,7 +17,7 @@
 // jclass ABPriorityQueue extends PriorityQueue
 static longint ABPriorityQueue__sinit = 0; // jglobal
 static function longint ABPriorityQueue__clinit();
-    if ((ABPriorityQueue__sinit != 0)) begin
+    if (ABPriorityQueue__sinit != 0) begin
         return 0;
     end
     ABPriorityQueue__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ABPriorityQueue__initFields(longint this_);
 endfunction
 static function longint ABPriorityQueue__init_0(longint this_);
     void'(PriorityQueue__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABPriorityQueue__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ABPriorityQueue__new_0();
     begin
         longint this_ = jnew(jcid_ABPriorityQueue, jsize_ABPriorityQueue);
         void'(ABPriorityQueue__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

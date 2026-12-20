@@ -18,7 +18,7 @@
 // jabstract StateControlledInterface setState_1
 static longint StateControlledInterface__sinit = 0; // jglobal
 static function longint StateControlledInterface__clinit();
-    if ((StateControlledInterface__sinit != 0)) begin
+    if (StateControlledInterface__sinit != 0) begin
         return 0;
     end
     StateControlledInterface__sinit = 1;

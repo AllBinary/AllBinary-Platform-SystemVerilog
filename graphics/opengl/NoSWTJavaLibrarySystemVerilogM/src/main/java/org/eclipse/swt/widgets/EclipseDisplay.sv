@@ -17,7 +17,7 @@
 // jclass EclipseDisplay extends Object
 static longint EclipseDisplay__sinit = 0; // jglobal
 static function longint EclipseDisplay__clinit();
-    if ((EclipseDisplay__sinit != 0)) begin
+    if (EclipseDisplay__sinit != 0) begin
         return 0;
     end
     EclipseDisplay__sinit = 1;
@@ -29,7 +29,7 @@ static function longint EclipseDisplay__initFields(longint this_);
 endfunction
 static function longint EclipseDisplay__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return EclipseDisplay__initFields(this_);
@@ -39,7 +39,7 @@ static function longint EclipseDisplay__new_0();
     begin
         longint this_ = jnew(jcid_EclipseDisplay, jsize_EclipseDisplay);
         void'(EclipseDisplay__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield StoreFrontUsersStatisticsView storeFrontUsersStatisticsInterface
 static longint StoreFrontUsersStatisticsView__sinit = 0; // jglobal
 static function longint StoreFrontUsersStatisticsView__clinit();
-    if ((StoreFrontUsersStatisticsView__sinit != 0)) begin
+    if (StoreFrontUsersStatisticsView__sinit != 0) begin
         return 0;
     end
     StoreFrontUsersStatisticsView__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint StoreFrontUsersStatisticsView__init_1(longint this_, longint p_storeFrontUsersStatisticsInterface);
     longint l_storeFrontUsersStatisticsInterface = p_storeFrontUsersStatisticsInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontUsersStatisticsView__initFields(this_));
@@ -43,21 +43,21 @@ static function longint StoreFrontUsersStatisticsView__new_1(longint p_storeFron
     begin
         longint this_ = jnew(jcid_StoreFrontUsersStatisticsView, jsize_StoreFrontUsersStatisticsView);
         void'(StoreFrontUsersStatisticsView__init_1(this_, p_storeFrontUsersStatisticsInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint StoreFrontUsersStatisticsView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint StoreFrontUsersStatisticsView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     longint l_hashMap = jm_toHashMap_0(StoreFrontUsersStatisticsView__uget_storeFrontUsersStatisticsInterface(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontUsersStatisticsData__s_getInstance_0()), l_hashMap);
-        if ((jexc != 0)) begin
+        longint l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontUsersStatisticsData__s_getInstance_0()), l_hashMap);
+        if (jexc != 0) begin
             return 0;
         end
         return l_node;

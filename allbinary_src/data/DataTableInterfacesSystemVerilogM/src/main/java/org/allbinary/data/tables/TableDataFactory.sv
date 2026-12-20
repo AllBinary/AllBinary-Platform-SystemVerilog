@@ -28,7 +28,7 @@ static function longint TableDataFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TableDataFactory__clinit();
-    if ((TableDataFactory__sinit != 0)) begin
+    if (TableDataFactory__sinit != 0) begin
         return 0;
     end
     TableDataFactory__sinit = 1;
@@ -38,18 +38,18 @@ static function longint TableDataFactory__clinit();
 endfunction
 static function longint TableDataFactory__initFields(longint this_);
     void'(TableDataFactory__uset_INTEGER_MAX_VALUE_STRING(this_, jr_strOfLong(Integer__sget_MAX_VALUE())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TableDataFactory__uset_ZERO_STRING(this_, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint TableDataFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TableDataFactory__initFields(this_);
@@ -59,7 +59,7 @@ static function longint TableDataFactory__new_0();
     begin
         longint this_ = jnew(jcid_TableDataFactory, jsize_TableDataFactory);
         void'(TableDataFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

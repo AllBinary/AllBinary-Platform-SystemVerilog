@@ -17,7 +17,7 @@
 // jclass NullPriorityRunnable extends Object implements PriorityRunnable
 static longint NullPriorityRunnable__sinit = 0; // jglobal
 static function longint NullPriorityRunnable__clinit();
-    if ((NullPriorityRunnable__sinit != 0)) begin
+    if (NullPriorityRunnable__sinit != 0) begin
         return 0;
     end
     NullPriorityRunnable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NullPriorityRunnable__initFields(longint this_);
 endfunction
 static function longint NullPriorityRunnable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullPriorityRunnable__initFields(this_);
@@ -39,7 +39,7 @@ static function longint NullPriorityRunnable__new_0();
     begin
         longint this_ = jnew(jcid_NullPriorityRunnable, jsize_NullPriorityRunnable);
         void'(NullPriorityRunnable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

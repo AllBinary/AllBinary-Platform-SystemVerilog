@@ -17,7 +17,7 @@
 // jclass AndroidUtil extends Object
 static longint AndroidUtil__sinit = 0; // jglobal
 static function longint AndroidUtil__clinit();
-    if ((AndroidUtil__sinit != 0)) begin
+    if (AndroidUtil__sinit != 0) begin
         return 0;
     end
     AndroidUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AndroidUtil__initFields(longint this_);
 endfunction
 static function longint AndroidUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidUtil__initFields(this_));
@@ -40,7 +40,7 @@ static function longint AndroidUtil__new_0();
     begin
         longint this_ = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
         void'(AndroidUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

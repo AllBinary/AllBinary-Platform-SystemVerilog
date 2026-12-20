@@ -23,7 +23,7 @@
 // jabstract StreetAddressesEntityInterface setDefault_1
 static longint StreetAddressesEntityInterface__sinit = 0; // jglobal
 static function longint StreetAddressesEntityInterface__clinit();
-    if ((StreetAddressesEntityInterface__sinit != 0)) begin
+    if (StreetAddressesEntityInterface__sinit != 0) begin
         return 0;
     end
     StreetAddressesEntityInterface__sinit = 1;

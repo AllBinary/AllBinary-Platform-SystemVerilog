@@ -28,7 +28,7 @@ static function longint CategoryData__sset_instance(longint v);
     return v;
 endfunction
 static function longint CategoryData__clinit();
-    if ((CategoryData__sinit != 0)) begin
+    if (CategoryData__sinit != 0) begin
         return 0;
     end
     CategoryData__sinit = 1;
@@ -38,43 +38,43 @@ static function longint CategoryData__clinit();
 endfunction
 static function longint CategoryData__initFields(longint this_);
     void'(CategoryData__uset_PARENT(this_, jr_str("CATEGORY_PARENT")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_NAME(this_, jr_str("CATEGORY_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_PATH(this_, jr_str("CATEGORY_PATH")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_LABEL(this_, jr_str("CATEGORY_LABEL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_VIEW(this_, jr_str("CATEGORY_VIEW_CATEGORY")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_LEVEL(this_, jr_str("CATEGORY_LEVEL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_REQUEST(this_, jr_str("request")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_ROOTCATEGORY(this_, jr_str("Category")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_UNCRYPTED_EXTENSION(this_, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__uset_ENCRYPTED_EXTENSION(this_, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -86,7 +86,7 @@ static function longint CategoryData__s_getInstance_0();
 endfunction
 static function longint CategoryData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryData__initFields(this_));
@@ -97,7 +97,7 @@ static function longint CategoryData__new_0();
     begin
         longint this_ = jnew(jcid_CategoryData, jsize_CategoryData);
         void'(CategoryData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

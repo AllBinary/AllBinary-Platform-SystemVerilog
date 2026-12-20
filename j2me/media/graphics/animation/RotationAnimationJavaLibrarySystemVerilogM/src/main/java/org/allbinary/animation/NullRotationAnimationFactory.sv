@@ -28,7 +28,7 @@ static function longint NullRotationAnimationFactory__sset_NULL_ROTATION_ANIMATI
     return v;
 endfunction
 static function longint NullRotationAnimationFactory__clinit();
-    if ((NullRotationAnimationFactory__sinit != 0)) begin
+    if (NullRotationAnimationFactory__sinit != 0) begin
         return 0;
     end
     NullRotationAnimationFactory__sinit = 1;
@@ -38,18 +38,18 @@ static function longint NullRotationAnimationFactory__clinit();
 endfunction
 static function longint NullRotationAnimationFactory__initFields(longint this_);
     void'(NullRotationAnimationFactory__uset_NULL_ROTATION_ANIMATION_ARRAY(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullRotationAnimationFactory__uset_NULL_ANIMATION(this_, NullRotationAnimation2__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullRotationAnimationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullRotationAnimationFactory__initFields(this_));
@@ -60,7 +60,7 @@ static function longint NullRotationAnimationFactory__new_0();
     begin
         longint this_ = jnew(jcid_NullRotationAnimationFactory, jsize_NullRotationAnimationFactory);
         void'(NullRotationAnimationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -76,12 +76,12 @@ static function longint NullRotationAnimationFactory__m_getInstance_1__pI(longin
     return NullRotationAnimationFactory__uget_NULL_ANIMATION(this_);
     return 0;
 endfunction
-static function longint NullRotationAnimationFactory__m_getInstanceAnimation_1__pO(longint this_, longint p_animationInterface);
+static function longint NullRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     return NullRotationAnimationFactory__uget_NULL_ANIMATION(this_);
     return 0;
 endfunction
-static function longint NullRotationAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint NullRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

@@ -2467,7 +2467,7 @@ static function longint GL10__sset_GL_ZERO(longint v);
     return v;
 endfunction
 static function longint GL10__clinit();
-    if ((GL10__sinit != 0)) begin
+    if (GL10__sinit != 0) begin
         return 0;
     end
     GL10__sinit = 1;

@@ -22,7 +22,7 @@
 // jabstract BasicEventHandlerInterface removeListener_1
 static longint BasicEventHandlerInterface__sinit = 0; // jglobal
 static function longint BasicEventHandlerInterface__clinit();
-    if ((BasicEventHandlerInterface__sinit != 0)) begin
+    if (BasicEventHandlerInterface__sinit != 0) begin
         return 0;
     end
     BasicEventHandlerInterface__sinit = 1;

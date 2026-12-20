@@ -28,7 +28,7 @@ static function longint GameTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameTypeFactory__clinit();
-    if ((GameTypeFactory__sinit != 0)) begin
+    if (GameTypeFactory__sinit != 0) begin
         return 0;
     end
     GameTypeFactory__sinit = 1;
@@ -38,30 +38,30 @@ static function longint GameTypeFactory__clinit();
 endfunction
 static function longint GameTypeFactory__initFields(longint this_);
     void'(GameTypeFactory__uset_NULL_GAME_TYPE_ARRAY(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTypeFactory__uset_NONE(this_, GameType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTypeFactory__uset_SINGLE_PLAYER(this_, GameType__new_1(jr_str("Single Player"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTypeFactory__uset_MULTI_PLAYER(this_, GameType__new_1(jr_str("Multi Player"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameTypeFactory__uset_BOT(this_, GameType__new_1(jr_str("Artificial Player"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameTypeFactory__initFields(this_);
@@ -71,7 +71,7 @@ static function longint GameTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameTypeFactory, jsize_GameTypeFactory);
         void'(GameTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

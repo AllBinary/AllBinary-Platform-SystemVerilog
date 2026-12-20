@@ -17,7 +17,7 @@
 // jclass TouchButtonsPaintableCompositeFactory extends Object
 static longint TouchButtonsPaintableCompositeFactory__sinit = 0; // jglobal
 static function longint TouchButtonsPaintableCompositeFactory__clinit();
-    if ((TouchButtonsPaintableCompositeFactory__sinit != 0)) begin
+    if (TouchButtonsPaintableCompositeFactory__sinit != 0) begin
         return 0;
     end
     TouchButtonsPaintableCompositeFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TouchButtonsPaintableCompositeFactory__initFields(longin
 endfunction
 static function longint TouchButtonsPaintableCompositeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TouchButtonsPaintableCompositeFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint TouchButtonsPaintableCompositeFactory__new_0();
     begin
         longint this_ = jnew(jcid_TouchButtonsPaintableCompositeFactory, jsize_TouchButtonsPaintableCompositeFactory);
         void'(TouchButtonsPaintableCompositeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

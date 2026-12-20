@@ -17,7 +17,7 @@
 // jclass MyGraphicItemEvent extends EventObject
 static longint MyGraphicItemEvent__sinit = 0; // jglobal
 static function longint MyGraphicItemEvent__clinit();
-    if ((MyGraphicItemEvent__sinit != 0)) begin
+    if (MyGraphicItemEvent__sinit != 0) begin
         return 0;
     end
     MyGraphicItemEvent__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint MyGraphicItemEvent__init_1(longint this_, longint p_source);
     longint l_source = p_source;
     void'(EventObject__init_1(this_, l_source));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MyGraphicItemEvent__initFields(this_));
@@ -41,7 +41,7 @@ static function longint MyGraphicItemEvent__new_1(longint p_source);
     begin
         longint this_ = jnew(jcid_MyGraphicItemEvent, jsize_MyGraphicItemEvent);
         void'(MyGraphicItemEvent__init_1(this_, p_source));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -57,7 +57,7 @@ static function longint MyGraphicItemEvent__m_toString_0(longint this_);
 endfunction
 static function longint MyGraphicItemEvent__m_getCommand_0(longint this_);
     longint l_myEventSource = jm_getSource_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_getCommand_0(l_myEventSource);
@@ -65,7 +65,7 @@ static function longint MyGraphicItemEvent__m_getCommand_0(longint this_);
 endfunction
 static function longint MyGraphicItemEvent__m_getTreeNode_0(longint this_);
     longint l_myEventSource = jm_getSource_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_getTreeNode_0(l_myEventSource);
@@ -73,7 +73,7 @@ static function longint MyGraphicItemEvent__m_getTreeNode_0(longint this_);
 endfunction
 static function longint MyGraphicItemEvent__m_getAngle_0(longint this_);
     longint l_myEventSource = jm_getSource_0(this_);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jm_getAngle_0(l_myEventSource);

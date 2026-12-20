@@ -38,7 +38,7 @@ static function longint InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsM
     return v;
 endfunction
 static function longint InGameFeatureChoiceGroups__clinit();
-    if ((InGameFeatureChoiceGroups__sinit != 0)) begin
+    if (InGameFeatureChoiceGroups__sinit != 0) begin
         return 0;
     end
     InGameFeatureChoiceGroups__sinit = 1;
@@ -49,14 +49,14 @@ static function longint InGameFeatureChoiceGroups__clinit();
 endfunction
 static function longint InGameFeatureChoiceGroups__initFields(longint this_);
     void'(InGameFeatureChoiceGroups__uset_hashtable(this_, jm_createHashtable_0(StdUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InGameFeatureChoiceGroups__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InGameFeatureChoiceGroups__initFields(this_));
@@ -67,7 +67,7 @@ static function longint InGameFeatureChoiceGroups__new_0();
     begin
         longint this_ = jnew(jcid_InGameFeatureChoiceGroups, jsize_InGameFeatureChoiceGroups);
         void'(InGameFeatureChoiceGroups__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,11 +87,11 @@ static function longint InGameFeatureChoiceGroups__m_get_0(longint this_);
     return InGameFeatureChoiceGroups__uget_hashtable(this_);
     return 0;
 endfunction
-static function longint InGameFeatureChoiceGroups__m_add_2__pSO(longint this_, longint p_name, longint p_list);
+static function longint InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(longint this_, longint p_name, longint p_list);
     longint l_name = p_name;
     longint l_list = p_list;
-    void'(jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this_), l_name, l_list));
-    if ((jexc != 0)) begin
+    void'(jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this_), l_name, l_list));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

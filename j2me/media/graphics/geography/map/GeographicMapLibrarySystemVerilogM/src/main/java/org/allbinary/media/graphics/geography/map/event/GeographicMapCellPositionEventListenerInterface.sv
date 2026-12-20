@@ -19,7 +19,7 @@
 // jabstract GeographicMapCellPositionEventListenerInterface onRemoveGeographicMapCellPositionEvent_1
 static longint GeographicMapCellPositionEventListenerInterface__sinit = 0; // jglobal
 static function longint GeographicMapCellPositionEventListenerInterface__clinit();
-    if ((GeographicMapCellPositionEventListenerInterface__sinit != 0)) begin
+    if (GeographicMapCellPositionEventListenerInterface__sinit != 0) begin
         return 0;
     end
     GeographicMapCellPositionEventListenerInterface__sinit = 1;

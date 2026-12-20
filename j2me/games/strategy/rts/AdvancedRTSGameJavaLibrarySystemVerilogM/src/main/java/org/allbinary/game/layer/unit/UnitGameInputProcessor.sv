@@ -18,7 +18,7 @@
 // jfield UnitGameInputProcessor unitLayer
 static longint UnitGameInputProcessor__sinit = 0; // jglobal
 static function longint UnitGameInputProcessor__clinit();
-    if ((UnitGameInputProcessor__sinit != 0)) begin
+    if (UnitGameInputProcessor__sinit != 0) begin
         return 0;
     end
     UnitGameInputProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint UnitGameInputProcessor__init_1(longint this_, longint p_unitLayer);
     longint l_unitLayer = p_unitLayer;
     void'(GameInputProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UnitGameInputProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint UnitGameInputProcessor__new_1(longint p_unitLayer);
     begin
         longint this_ = jnew(jcid_UnitGameInputProcessor, jsize_UnitGameInputProcessor);
         void'(UnitGameInputProcessor__init_1(this_, p_unitLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

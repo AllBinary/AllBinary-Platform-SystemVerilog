@@ -18,7 +18,7 @@
 // jabstract MultiPlayerGameLayerInterface getMultiplayerBehavior_0
 static longint MultiPlayerGameLayerInterface__sinit = 0; // jglobal
 static function longint MultiPlayerGameLayerInterface__clinit();
-    if ((MultiPlayerGameLayerInterface__sinit != 0)) begin
+    if (MultiPlayerGameLayerInterface__sinit != 0) begin
         return 0;
     end
     MultiPlayerGameLayerInterface__sinit = 1;

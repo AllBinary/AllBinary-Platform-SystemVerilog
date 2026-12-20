@@ -117,7 +117,7 @@ static function longint BasicGroupItemData__sset_ITEM_TEN(longint v);
     return v;
 endfunction
 static function longint BasicGroupItemData__clinit();
-    if ((BasicGroupItemData__sinit != 0)) begin
+    if (BasicGroupItemData__sinit != 0) begin
         return 0;
     end
     BasicGroupItemData__sinit = 1;
@@ -139,7 +139,7 @@ static function longint BasicGroupItemData__initFields(longint this_);
 endfunction
 static function longint BasicGroupItemData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicGroupItemData__initFields(this_);
@@ -149,7 +149,7 @@ static function longint BasicGroupItemData__new_0();
     begin
         longint this_ = jnew(jcid_BasicGroupItemData, jsize_BasicGroupItemData);
         void'(BasicGroupItemData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

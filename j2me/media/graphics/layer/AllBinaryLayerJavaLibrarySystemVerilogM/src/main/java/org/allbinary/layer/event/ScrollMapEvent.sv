@@ -18,7 +18,7 @@
 // jfield ScrollMapEvent dx dy
 static longint ScrollMapEvent__sinit = 0; // jglobal
 static function longint ScrollMapEvent__clinit();
-    if ((ScrollMapEvent__sinit != 0)) begin
+    if (ScrollMapEvent__sinit != 0) begin
         return 0;
     end
     ScrollMapEvent__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ScrollMapEvent__init_1(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     void'(AllBinaryEventObject__init_1(this_, l_anyType));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScrollMapEvent__initFields(this_));
@@ -42,7 +42,7 @@ static function longint ScrollMapEvent__new_1(longint p_anyType);
     begin
         longint this_ = jnew(jcid_ScrollMapEvent, jsize_ScrollMapEvent);
         void'(ScrollMapEvent__init_1(this_, p_anyType));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -29,7 +29,7 @@
 // jabstract OrderItemInterface getSpecial_0
 static longint OrderItemInterface__sinit = 0; // jglobal
 static function longint OrderItemInterface__clinit();
-    if ((OrderItemInterface__sinit != 0)) begin
+    if (OrderItemInterface__sinit != 0) begin
         return 0;
     end
     OrderItemInterface__sinit = 1;

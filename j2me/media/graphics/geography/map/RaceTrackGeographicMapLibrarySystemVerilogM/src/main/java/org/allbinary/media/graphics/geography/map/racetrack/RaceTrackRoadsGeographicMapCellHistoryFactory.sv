@@ -27,7 +27,7 @@ static function longint RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geog
     return v;
 endfunction
 static function longint RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
-    if ((RaceTrackRoadsGeographicMapCellHistoryFactory__sinit != 0)) begin
+    if (RaceTrackRoadsGeographicMapCellHistoryFactory__sinit != 0) begin
         return 0;
     end
     RaceTrackRoadsGeographicMapCellHistoryFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RaceTrackRoadsGeographicMapCellHistoryFactory__initField
 endfunction
 static function longint RaceTrackRoadsGeographicMapCellHistoryFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint RaceTrackRoadsGeographicMapCellHistoryFactory__new_0();
     begin
         longint this_ = jnew(jcid_RaceTrackRoadsGeographicMapCellHistoryFactory, jsize_RaceTrackRoadsGeographicMapCellHistoryFactory);
         void'(RaceTrackRoadsGeographicMapCellHistoryFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

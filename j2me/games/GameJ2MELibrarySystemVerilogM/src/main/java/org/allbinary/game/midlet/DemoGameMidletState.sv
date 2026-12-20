@@ -17,7 +17,7 @@
 // jclass DemoGameMidletState extends Object
 static longint DemoGameMidletState__sinit = 0; // jglobal
 static function longint DemoGameMidletState__clinit();
-    if ((DemoGameMidletState__sinit != 0)) begin
+    if (DemoGameMidletState__sinit != 0) begin
         return 0;
     end
     DemoGameMidletState__sinit = 1;
@@ -29,7 +29,7 @@ static function longint DemoGameMidletState__initFields(longint this_);
 endfunction
 static function longint DemoGameMidletState__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DemoGameMidletState__initFields(this_));
@@ -40,7 +40,7 @@ static function longint DemoGameMidletState__new_0();
     begin
         longint this_ = jnew(jcid_DemoGameMidletState, jsize_DemoGameMidletState);
         void'(DemoGameMidletState__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

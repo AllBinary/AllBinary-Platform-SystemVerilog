@@ -18,7 +18,7 @@
 // jabstract AccelerateableInterface accelerate_1
 static longint AccelerateableInterface__sinit = 0; // jglobal
 static function longint AccelerateableInterface__clinit();
-    if ((AccelerateableInterface__sinit != 0)) begin
+    if (AccelerateableInterface__sinit != 0) begin
         return 0;
     end
     AccelerateableInterface__sinit = 1;

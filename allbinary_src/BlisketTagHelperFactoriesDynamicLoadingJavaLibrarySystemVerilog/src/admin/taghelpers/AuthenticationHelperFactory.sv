@@ -37,7 +37,7 @@ static function longint AuthenticationHelperFactory__sset_FACTORYNAME(longint v)
     return v;
 endfunction
 static function longint AuthenticationHelperFactory__clinit();
-    if ((AuthenticationHelperFactory__sinit != 0)) begin
+    if (AuthenticationHelperFactory__sinit != 0) begin
         return 0;
     end
     AuthenticationHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint AuthenticationHelperFactory__initFields(longint this_);
 endfunction
 static function longint AuthenticationHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AuthenticationHelperFactory__initFields(this_));
@@ -62,22 +62,22 @@ static function longint AuthenticationHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_AuthenticationHelperFactory, jsize_AuthenticationHelperFactory);
         void'(AuthenticationHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AuthenticationHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_pageContext);
+static function longint AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(longint this_, longint p_hashMap, longint p_pageContext);
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
-    return HelperFactory__s_getInstance_4__hSSOO(AuthenticationHelperFactory__uget_FACTORYNAME(this_), AuthenticationHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
+    return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(AuthenticationHelperFactory__uget_FACTORYNAME(this_), AuthenticationHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
     return 0;
 endfunction
-static function longint AuthenticationHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_httpServletRequest);
+static function longint AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest(longint this_, longint p_hashMap, longint p_httpServletRequest);
     longint l_hashMap = p_hashMap;
     longint l_httpServletRequest = p_httpServletRequest;
-    return HelperFactory__s_getInstance_4__hSSOO(AuthenticationHelperFactory__uget_FACTORYNAME(this_), AuthenticationHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_httpServletRequest);
+    return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_HttpServletRequest(AuthenticationHelperFactory__uget_FACTORYNAME(this_), AuthenticationHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_httpServletRequest);
     return 0;
 endfunction
 

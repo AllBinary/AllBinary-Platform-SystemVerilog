@@ -18,7 +18,7 @@
 // jfield RaceTrackInfo id name raceTrackFrictionProperties foregroundBasicColor backgroundBasicColor qualifyTime worstContinuePosition totalLaps
 static longint RaceTrackInfo__sinit = 0; // jglobal
 static function longint RaceTrackInfo__clinit();
-    if ((RaceTrackInfo__sinit != 0)) begin
+    if (RaceTrackInfo__sinit != 0) begin
         return 0;
     end
     RaceTrackInfo__sinit = 1;
@@ -38,7 +38,7 @@ static function longint RaceTrackInfo__init_8(longint this_, longint p_id, longi
     longint l_worstContinuePosition = p_worstContinuePosition;
     longint l_totalLaps = p_totalLaps;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackInfo__initFields(this_));
@@ -57,7 +57,7 @@ static function longint RaceTrackInfo__new_8(longint p_id, longint p_name, longi
     begin
         longint this_ = jnew(jcid_RaceTrackInfo, jsize_RaceTrackInfo);
         void'(RaceTrackInfo__init_8(this_, p_id, p_name, p_raceTrackFrictionProperties, p_foregroundBasicColor, p_backgroundBasicColor, p_qualifyTime, p_worstContinuePosition, p_totalLaps));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,7 +67,7 @@ static function longint RaceTrackInfo__m_getId_0(longint this_);
     return RaceTrackInfo__uget_id(this_);
     return 0;
 endfunction
-static function longint RaceTrackInfo__m_setId_1__pO(longint this_, longint p_id);
+static function longint RaceTrackInfo__m_setId_1__pO__xInteger(longint this_, longint p_id);
     longint l_id = p_id;
     void'(RaceTrackInfo__uset_id(this_, l_id));
     return 0;
@@ -112,7 +112,7 @@ static function longint RaceTrackInfo__m_getForegroundBasicColor_0(longint this_
     return RaceTrackInfo__uget_foregroundBasicColor(this_);
     return 0;
 endfunction
-static function longint RaceTrackInfo__m_setForegroundBasicColor_1__pO(longint this_, longint p_foregroundBasicColor);
+static function longint RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(longint this_, longint p_foregroundBasicColor);
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(RaceTrackInfo__uset_foregroundBasicColor(this_, l_foregroundBasicColor));
     return 0;
@@ -121,7 +121,7 @@ static function longint RaceTrackInfo__m_getBackgroundBasicColor_0(longint this_
     return RaceTrackInfo__uget_backgroundBasicColor(this_);
     return 0;
 endfunction
-static function longint RaceTrackInfo__m_setBackgroundBasicColor_1__pO(longint this_, longint p_backgroundBasicColor);
+static function longint RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(longint this_, longint p_backgroundBasicColor);
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     void'(RaceTrackInfo__uset_backgroundBasicColor(this_, l_backgroundBasicColor));
     return 0;
@@ -130,7 +130,7 @@ static function longint RaceTrackInfo__m_getRaceTrackFrictionProperties_0(longin
     return RaceTrackInfo__uget_raceTrackFrictionProperties(this_);
     return 0;
 endfunction
-static function longint RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(longint this_, longint p_raceTrackFrictionProperties);
+static function longint RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(longint this_, longint p_raceTrackFrictionProperties);
     longint l_raceTrackFrictionProperties = p_raceTrackFrictionProperties;
     void'(RaceTrackInfo__uset_raceTrackFrictionProperties(this_, l_raceTrackFrictionProperties));
     return 0;

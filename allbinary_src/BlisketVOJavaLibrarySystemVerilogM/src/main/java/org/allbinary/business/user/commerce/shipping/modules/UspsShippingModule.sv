@@ -18,7 +18,7 @@
 // jfield UspsShippingModule name description
 static longint UspsShippingModule__sinit = 0; // jglobal
 static function longint UspsShippingModule__clinit();
-    if ((UspsShippingModule__sinit != 0)) begin
+    if (UspsShippingModule__sinit != 0) begin
         return 0;
     end
     UspsShippingModule__sinit = 1;
@@ -27,18 +27,18 @@ static function longint UspsShippingModule__clinit();
 endfunction
 static function longint UspsShippingModule__initFields(longint this_);
     void'(UspsShippingModule__uset_name(this_, jr_str("USPS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UspsShippingModule__uset_description(this_, jr_str("Snail Mail")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint UspsShippingModule__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UspsShippingModule__initFields(this_));
@@ -49,13 +49,13 @@ static function longint UspsShippingModule__new_0();
     begin
         longint this_ = jnew(jcid_UspsShippingModule, jsize_UspsShippingModule);
         void'(UspsShippingModule__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint UspsShippingModule__m_getCost_1__pO(longint this_, longint p_order);
+static function longint UspsShippingModule__m_getCost_1__pO__xOrderInterface(longint this_, longint p_order);
     longint l_order = p_order;
     return Money__new_0();
     return 0;

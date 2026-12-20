@@ -27,7 +27,7 @@ static function longint NoOperatingSystem__sset_NO_OPERATING_SYSTEM(longint v);
     return v;
 endfunction
 static function longint NoOperatingSystem__clinit();
-    if ((NoOperatingSystem__sinit != 0)) begin
+    if (NoOperatingSystem__sinit != 0) begin
         return 0;
     end
     NoOperatingSystem__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoOperatingSystem__initFields(longint this_);
 endfunction
 static function longint NoOperatingSystem__init_0(longint this_);
     void'(GenericOperatingSystem__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoOperatingSystem__initFields(this_));
@@ -51,7 +51,7 @@ static function longint NoOperatingSystem__new_0();
     begin
         longint this_ = jnew(jcid_NoOperatingSystem, jsize_NoOperatingSystem);
         void'(NoOperatingSystem__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

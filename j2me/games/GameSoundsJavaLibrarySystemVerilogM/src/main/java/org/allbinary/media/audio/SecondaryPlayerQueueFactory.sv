@@ -27,7 +27,7 @@ static function longint SecondaryPlayerQueueFactory__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint SecondaryPlayerQueueFactory__clinit();
-    if ((SecondaryPlayerQueueFactory__sinit != 0)) begin
+    if (SecondaryPlayerQueueFactory__sinit != 0) begin
         return 0;
     end
     SecondaryPlayerQueueFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SecondaryPlayerQueueFactory__initFields(longint this_);
 endfunction
 static function longint SecondaryPlayerQueueFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SecondaryPlayerQueueFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SecondaryPlayerQueueFactory__new_0();
     begin
         longint this_ = jnew(jcid_SecondaryPlayerQueueFactory, jsize_SecondaryPlayerQueueFactory);
         void'(SecondaryPlayerQueueFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

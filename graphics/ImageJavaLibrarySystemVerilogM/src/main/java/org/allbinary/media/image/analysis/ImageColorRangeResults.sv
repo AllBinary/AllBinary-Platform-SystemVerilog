@@ -18,7 +18,7 @@
 // jfield ImageColorRangeResults colorRangeInterface matchingPixelsChecked totalPixelsChecked
 static longint ImageColorRangeResults__sinit = 0; // jglobal
 static function longint ImageColorRangeResults__clinit();
-    if ((ImageColorRangeResults__sinit != 0)) begin
+    if (ImageColorRangeResults__sinit != 0) begin
         return 0;
     end
     ImageColorRangeResults__sinit = 1;
@@ -30,12 +30,12 @@ static function longint ImageColorRangeResults__initFields(longint this_);
 endfunction
 static function longint ImageColorRangeResults__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageColorRangeResults__initFields(this_));
-    void'(jm_setColorRangeInterface_1__hO(this_, ColorRange__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_setColorRangeInterface_1__hO__xColorRangeInterface(this_, ColorRange__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -45,7 +45,7 @@ static function longint ImageColorRangeResults__new_0();
     begin
         longint this_ = jnew(jcid_ImageColorRangeResults, jsize_ImageColorRangeResults);
         void'(ImageColorRangeResults__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint ImageColorRangeResults__m_getColorRangeInterface_0(longi
     return ImageColorRangeResults__uget_colorRangeInterface(this_);
     return 0;
 endfunction
-static function longint ImageColorRangeResults__m_setColorRangeInterface_1__pO(longint this_, longint p_colorRangeInterface);
+static function longint ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface(longint this_, longint p_colorRangeInterface);
     longint l_colorRangeInterface = p_colorRangeInterface;
     void'(ImageColorRangeResults__uset_colorRangeInterface(this_, l_colorRangeInterface));
     return 0;
@@ -87,7 +87,7 @@ static function longint ImageColorRangeResults__m_setTotalPixelsChecked_1__pL(lo
     return 0;
 endfunction
 static function longint ImageColorRangeResults__m_getPercent_0(longint this_);
-    return (jd2f(jd((jf(jd2f(jl2d(jm_getMatchingPixelsChecked_0(this_)))) / jf(jd2f(jl2d(jm_getTotalPixelsChecked_0(this_))))))));
+    return (jd2f(jd(jf(jd2f(jl2d(jm_getMatchingPixelsChecked_0(this_)))) / jf(jd2f(jl2d(jm_getTotalPixelsChecked_0(this_)))))));
     return 0;
 endfunction
 

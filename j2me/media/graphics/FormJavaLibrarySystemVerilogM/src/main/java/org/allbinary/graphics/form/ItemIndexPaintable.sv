@@ -27,7 +27,7 @@ static function longint ItemIndexPaintable__sset_instance(longint v);
     return v;
 endfunction
 static function longint ItemIndexPaintable__clinit();
-    if ((ItemIndexPaintable__sinit != 0)) begin
+    if (ItemIndexPaintable__sinit != 0) begin
         return 0;
     end
     ItemIndexPaintable__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ItemIndexPaintable__initFields(longint this_);
 endfunction
 static function longint ItemIndexPaintable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ItemIndexPaintable__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ItemIndexPaintable__new_0();
     begin
         longint this_ = jnew(jcid_ItemIndexPaintable, jsize_ItemIndexPaintable);
         void'(ItemIndexPaintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint ItemIndexPaintable__s_getInstance_0();
     return ItemIndexPaintable__sget_instance();
     return 0;
 endfunction
-static function longint ItemIndexPaintable__m_paint_5__pOIOII(longint this_, longint p_graphics, longint p_index, longint p_item, longint p_dx, longint p_dy);
+static function longint ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(longint this_, longint p_graphics, longint p_index, longint p_item, longint p_dx, longint p_dy);
     longint l_graphics = p_graphics;
     longint l_index = p_index;
     longint l_item = p_item;

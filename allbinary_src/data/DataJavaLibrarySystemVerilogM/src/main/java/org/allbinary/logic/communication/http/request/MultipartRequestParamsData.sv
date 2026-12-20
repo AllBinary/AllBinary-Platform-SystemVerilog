@@ -27,7 +27,7 @@ static function longint MultipartRequestParamsData__sset_HASHMAP(longint v);
     return v;
 endfunction
 static function longint MultipartRequestParamsData__clinit();
-    if ((MultipartRequestParamsData__sinit != 0)) begin
+    if (MultipartRequestParamsData__sinit != 0) begin
         return 0;
     end
     MultipartRequestParamsData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MultipartRequestParamsData__initFields(longint this_);
 endfunction
 static function longint MultipartRequestParamsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MultipartRequestParamsData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint MultipartRequestParamsData__new_0();
     begin
         longint this_ = jnew(jcid_MultipartRequestParamsData, jsize_MultipartRequestParamsData);
         void'(MultipartRequestParamsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

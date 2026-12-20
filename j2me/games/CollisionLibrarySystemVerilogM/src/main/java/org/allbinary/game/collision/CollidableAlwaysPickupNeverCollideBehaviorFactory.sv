@@ -28,7 +28,7 @@ static function longint CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_
     return v;
 endfunction
 static function longint CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
-    if ((CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit != 0)) begin
+    if (CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit != 0) begin
         return 0;
     end
     CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint CollidableAlwaysPickupNeverCollideBehaviorFactory__clini
 endfunction
 static function longint CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(longint this_);
     void'(CollidableAlwaysPickupNeverCollideBehaviorFactory__uset_instance(this_, CollidableAlwaysPickupNeverCollideBehavior__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(longint this_);
     void'(CollidableBaseBehaviorFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0
     begin
         longint this_ = jnew(jcid_CollidableAlwaysPickupNeverCollideBehaviorFactory, jsize_CollidableAlwaysPickupNeverCollideBehaviorFactory);
         void'(CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

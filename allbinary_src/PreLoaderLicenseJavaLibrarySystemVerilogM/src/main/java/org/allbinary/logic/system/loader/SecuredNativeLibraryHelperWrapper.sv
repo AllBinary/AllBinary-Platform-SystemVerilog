@@ -18,7 +18,7 @@
 // jfield SecuredNativeLibraryHelperWrapper securedNativeLibraryInterface
 static longint SecuredNativeLibraryHelperWrapper__sinit = 0; // jglobal
 static function longint SecuredNativeLibraryHelperWrapper__clinit();
-    if ((SecuredNativeLibraryHelperWrapper__sinit != 0)) begin
+    if (SecuredNativeLibraryHelperWrapper__sinit != 0) begin
         return 0;
     end
     SecuredNativeLibraryHelperWrapper__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint SecuredNativeLibraryHelperWrapper__init_1(longint this_, longint p_securedNativeLibraryInterface);
     longint l_securedNativeLibraryInterface = p_securedNativeLibraryInterface;
     void'(NativeLibraryHelperWrapper__init_1(this_, jm_getLibraryName_0(l_securedNativeLibraryInterface)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SecuredNativeLibraryHelperWrapper__initFields(this_));
@@ -43,15 +43,15 @@ static function longint SecuredNativeLibraryHelperWrapper__new_1(longint p_secur
     begin
         longint this_ = jnew(jcid_SecuredNativeLibraryHelperWrapper, jsize_SecuredNativeLibraryHelperWrapper);
         void'(SecuredNativeLibraryHelperWrapper__init_1(this_, p_securedNativeLibraryInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SecuredNativeLibraryHelperWrapper__m_unlock_1__pO(longint this_, longint p_abeClientInformation);
+static function longint SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface(longint this_, longint p_abeClientInformation);
     longint l_abeClientInformation = p_abeClientInformation;
-    return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this_), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this_))));
+    return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this_), jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this_))));
     return 0;
 endfunction
 

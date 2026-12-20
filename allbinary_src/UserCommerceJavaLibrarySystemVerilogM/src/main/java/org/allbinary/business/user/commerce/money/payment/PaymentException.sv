@@ -17,7 +17,7 @@
 // jclass PaymentException extends Exception
 static longint PaymentException__sinit = 0; // jglobal
 static function longint PaymentException__clinit();
-    if ((PaymentException__sinit != 0)) begin
+    if (PaymentException__sinit != 0) begin
         return 0;
     end
     PaymentException__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint PaymentException__init_1(longint this_, longint p_error);
     longint l_error = p_error;
     void'(Exception__init_1(this_, l_error));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentException__initFields(this_));
@@ -41,7 +41,7 @@ static function longint PaymentException__new_1(longint p_error);
     begin
         longint this_ = jnew(jcid_PaymentException, jsize_PaymentException);
         void'(PaymentException__init_1(this_, p_error));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

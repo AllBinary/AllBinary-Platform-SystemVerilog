@@ -18,7 +18,7 @@
 // jabstract CacheableInterfaceFactoryInterface getInstance_1
 static longint CacheableInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint CacheableInterfaceFactoryInterface__clinit();
-    if ((CacheableInterfaceFactoryInterface__sinit != 0)) begin
+    if (CacheableInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     CacheableInterfaceFactoryInterface__sinit = 1;

@@ -19,7 +19,7 @@
 // jabstract LockedUtilInterface isLockedFeature_1
 static longint LockedUtilInterface__sinit = 0; // jglobal
 static function longint LockedUtilInterface__clinit();
-    if ((LockedUtilInterface__sinit != 0)) begin
+    if (LockedUtilInterface__sinit != 0) begin
         return 0;
     end
     LockedUtilInterface__sinit = 1;

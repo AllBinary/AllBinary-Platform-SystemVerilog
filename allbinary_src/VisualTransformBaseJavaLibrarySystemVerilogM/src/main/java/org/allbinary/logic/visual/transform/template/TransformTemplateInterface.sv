@@ -18,7 +18,7 @@
 // jabstract TransformTemplateInterface getName_0
 static longint TransformTemplateInterface__sinit = 0; // jglobal
 static function longint TransformTemplateInterface__clinit();
-    if ((TransformTemplateInterface__sinit != 0)) begin
+    if (TransformTemplateInterface__sinit != 0) begin
         return 0;
     end
     TransformTemplateInterface__sinit = 1;

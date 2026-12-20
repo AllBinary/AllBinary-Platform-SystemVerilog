@@ -18,7 +18,7 @@
 // jfield LineAnimationFactory basicColor
 static longint LineAnimationFactory__sinit = 0; // jglobal
 static function longint LineAnimationFactory__clinit();
-    if ((LineAnimationFactory__sinit != 0)) begin
+    if (LineAnimationFactory__sinit != 0) begin
         return 0;
     end
     LineAnimationFactory__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint LineAnimationFactory__init_1(longint this_, longint p_basicColor);
     longint l_basicColor = p_basicColor;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LineAnimationFactory__initFields(this_));
@@ -43,7 +43,7 @@ static function longint LineAnimationFactory__new_1(longint p_basicColor);
     begin
         longint this_ = jnew(jcid_LineAnimationFactory, jsize_LineAnimationFactory);
         void'(LineAnimationFactory__init_1(this_, p_basicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,7 +54,7 @@ static function longint LineAnimationFactory__m_getInstance_1__pI(longint this_,
     return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this_));
     return 0;
 endfunction
-static function longint LineAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

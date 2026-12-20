@@ -207,7 +207,7 @@ static function longint DownloadItemData__sset_RETRIES(longint v);
     return v;
 endfunction
 static function longint DownloadItemData__clinit();
-    if ((DownloadItemData__sinit != 0)) begin
+    if (DownloadItemData__sinit != 0) begin
         return 0;
     end
     DownloadItemData__sinit = 1;
@@ -238,7 +238,7 @@ static function longint DownloadItemData__initFields(longint this_);
 endfunction
 static function longint DownloadItemData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DownloadItemData__initFields(this_);
@@ -248,7 +248,7 @@ static function longint DownloadItemData__new_0();
     begin
         longint this_ = jnew(jcid_DownloadItemData, jsize_DownloadItemData);
         void'(DownloadItemData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

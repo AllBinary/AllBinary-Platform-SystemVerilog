@@ -28,7 +28,7 @@ static function longint PathFindingNodeCostInfoData__sset_instance(longint v);
     return v;
 endfunction
 static function longint PathFindingNodeCostInfoData__clinit();
-    if ((PathFindingNodeCostInfoData__sinit != 0)) begin
+    if (PathFindingNodeCostInfoData__sinit != 0) begin
         return 0;
     end
     PathFindingNodeCostInfoData__sinit = 1;
@@ -38,11 +38,11 @@ static function longint PathFindingNodeCostInfoData__clinit();
 endfunction
 static function longint PathFindingNodeCostInfoData__initFields(longint this_);
     void'(PathFindingNodeCostInfoData__uset_MAX_TOTAL_COST(this_, Integer__sget_MAX_VALUE()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PathFindingNodeCostInfoData__uset_MAX_NODE_COST(this_, jidiv(Integer__sget_MAX_VALUE(), 10000)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint PathFindingNodeCostInfoData__s_getInstance_0();
 endfunction
 static function longint PathFindingNodeCostInfoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PathFindingNodeCostInfoData__initFields(this_));
@@ -65,7 +65,7 @@ static function longint PathFindingNodeCostInfoData__new_0();
     begin
         longint this_ = jnew(jcid_PathFindingNodeCostInfoData, jsize_PathFindingNodeCostInfoData);
         void'(PathFindingNodeCostInfoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

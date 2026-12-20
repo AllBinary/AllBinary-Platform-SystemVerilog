@@ -18,7 +18,7 @@
 // jfield Capital value
 static longint Capital__sinit = 0; // jglobal
 static function longint Capital__clinit();
-    if ((Capital__sinit != 0)) begin
+    if (Capital__sinit != 0) begin
         return 0;
     end
     Capital__sinit = 1;
@@ -30,7 +30,7 @@ static function longint Capital__initFields(longint this_);
 endfunction
 static function longint Capital__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Capital__initFields(this_));
@@ -41,7 +41,7 @@ static function longint Capital__new_0();
     begin
         longint this_ = jnew(jcid_Capital, jsize_Capital);
         void'(Capital__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,12 +53,12 @@ static function longint Capital__m_getTotalMoney_0(longint this_);
 endfunction
 static function longint Capital__m_removeMoney_1__pI(longint this_, longint p_points);
     longint l_points = p_points;
-    void'(Capital__uset_value(this_, ji((Capital__uget_value(this_) - l_points))));
+    void'(Capital__uset_value(this_, ji(Capital__uget_value(this_) - l_points)));
     return 0;
 endfunction
 static function longint Capital__m_addMoney_1__pI(longint this_, longint p_points);
     longint l_points = p_points;
-    void'(Capital__uset_value(this_, ji((Capital__uget_value(this_) + l_points))));
+    void'(Capital__uset_value(this_, ji(Capital__uget_value(this_) + l_points)));
     return 0;
 endfunction
 

@@ -17,7 +17,7 @@
 // jclass StoreThemeCategoryPathValidationView extends StoreThemeCategoryPathView implements ValidationInterface
 static longint StoreThemeCategoryPathValidationView__sinit = 0; // jglobal
 static function longint StoreThemeCategoryPathValidationView__clinit();
-    if ((StoreThemeCategoryPathValidationView__sinit != 0)) begin
+    if (StoreThemeCategoryPathValidationView__sinit != 0) begin
         return 0;
     end
     StoreThemeCategoryPathValidationView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint StoreThemeCategoryPathValidationView__init_1(longint this_, longint p_categoryInterface);
     longint l_categoryInterface = p_categoryInterface;
     void'(StoreThemeCategoryPathView__init_1(this_, l_categoryInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreThemeCategoryPathValidationView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint StoreThemeCategoryPathValidationView__new_1(longint p_ca
     begin
         longint this_ = jnew(jcid_StoreThemeCategoryPathValidationView, jsize_StoreThemeCategoryPathValidationView);
         void'(StoreThemeCategoryPathValidationView__init_1(this_, p_categoryInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint StoreThemeCategoryPathValidationView__m_toValidationInfo
     return 0;
     return 0;
 endfunction
-static function longint StoreThemeCategoryPathValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint StoreThemeCategoryPathValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

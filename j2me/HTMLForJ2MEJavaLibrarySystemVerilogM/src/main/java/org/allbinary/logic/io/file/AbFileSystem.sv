@@ -28,7 +28,7 @@ static function longint AbFileSystem__sset_instance(longint v);
     return v;
 endfunction
 static function longint AbFileSystem__clinit();
-    if ((AbFileSystem__sinit != 0)) begin
+    if (AbFileSystem__sinit != 0) begin
         return 0;
     end
     AbFileSystem__sinit = 1;
@@ -38,18 +38,18 @@ static function longint AbFileSystem__clinit();
 endfunction
 static function longint AbFileSystem__initFields(longint this_);
     void'(AbFileSystem__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileSystem__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AbFileSystem__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AbFileSystem__initFields(this_);
@@ -59,7 +59,7 @@ static function longint AbFileSystem__new_0();
     begin
         longint this_ = jnew(jcid_AbFileSystem, jsize_AbFileSystem);
         void'(AbFileSystem__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -88,41 +88,41 @@ endfunction
 static function longint AbFileSystem__m_readAsString_1__pS(longint this_, longint p_fileName);
     longint l_fileName = p_fileName;
     longint l_bytes = jr_newArray(1000000);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    return jm_readAsString_2__hSA(this_, l_fileName, l_bytes);
+    return jm_readAsString_2__hSA__xString_byteA(this_, l_fileName, l_bytes);
     return 0;
 endfunction
-static function longint AbFileSystem__m_readAsString_2__pSA(longint this_, longint p_fileName, longint p_bytes);
+static function longint AbFileSystem__m_readAsString_2__pSA__xString_byteA(longint this_, longint p_fileName, longint p_bytes);
     longint l_fileName = p_fileName;
     longint l_bytes = p_bytes;
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 endfunction
-static function longint AbFileSystem__m_close_1__pO(longint this_, longint p_closeable);
+static function longint AbFileSystem__m_close_1__pO__xAny(longint this_, longint p_closeable);
     longint l_closeable = p_closeable;
     while (1) begin
-        if (jt(jb((l_closeable != 0)))) begin
+        if (jt(jb(l_closeable != 0))) begin
             longint l_inputStream = (l_closeable);
             void'(jm_close_0(l_inputStream));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this_), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this_)), this_, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -127,7 +127,7 @@ static function longint BasketData__sset_ADJUST(longint v);
     return v;
 endfunction
 static function longint BasketData__clinit();
-    if ((BasketData__sinit != 0)) begin
+    if (BasketData__sinit != 0) begin
         return 0;
     end
     BasketData__sinit = 1;
@@ -150,7 +150,7 @@ static function longint BasketData__initFields(longint this_);
 endfunction
 static function longint BasketData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasketData__initFields(this_));
@@ -161,7 +161,7 @@ static function longint BasketData__new_0();
     begin
         longint this_ = jnew(jcid_BasketData, jsize_BasketData);
         void'(BasketData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jabstract DestroyableInterface isDestroyed_0
 static longint DestroyableInterface__sinit = 0; // jglobal
 static function longint DestroyableInterface__clinit();
-    if ((DestroyableInterface__sinit != 0)) begin
+    if (DestroyableInterface__sinit != 0) begin
         return 0;
     end
     DestroyableInterface__sinit = 1;

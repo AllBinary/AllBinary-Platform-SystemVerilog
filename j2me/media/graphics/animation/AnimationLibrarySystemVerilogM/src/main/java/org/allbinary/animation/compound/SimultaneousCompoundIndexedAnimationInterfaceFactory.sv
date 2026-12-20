@@ -17,7 +17,7 @@
 // jclass SimultaneousCompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 static longint SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint SimultaneousCompoundIndexedAnimationInterfaceFactory__clinit();
-    if ((SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit != 0)) begin
+    if (SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit = 1;
@@ -31,7 +31,7 @@ static function longint SimultaneousCompoundIndexedAnimationInterfaceFactory__in
     longint l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(CompoundAnimationInterfaceFactory__init_2(this_, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this_));
@@ -42,7 +42,7 @@ static function longint SimultaneousCompoundIndexedAnimationInterfaceFactory__ne
     begin
         longint this_ = jnew(jcid_SimultaneousCompoundIndexedAnimationInterfaceFactory, jsize_SimultaneousCompoundIndexedAnimationInterfaceFactory);
         void'(SimultaneousCompoundIndexedAnimationInterfaceFactory__init_2(this_, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ static function longint SimultaneousCompoundIndexedAnimationInterfaceFactory__m_
     return jr_newArray(l_size);
     return 0;
 endfunction
-static function longint SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(longint this_, longint p_animationArray);
+static function longint SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(longint this_, longint p_animationArray);
     longint l_animationArray = p_animationArray;
     return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)));
     return 0;

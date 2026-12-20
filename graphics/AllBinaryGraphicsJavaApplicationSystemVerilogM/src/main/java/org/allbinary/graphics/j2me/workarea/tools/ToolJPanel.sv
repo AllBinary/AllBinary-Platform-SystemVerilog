@@ -18,7 +18,7 @@
 // jfield ToolJPanel arcJButton charJButton colorJList colorJPanel dottedArcJButton dottedFillArcJButton dottedFillRectJButton dottedFillRountRectJButton dottedLineJButton dottedRectButton fillArcJButton fillRectJButton fillRoundRectJButton imageJButton lineJButton rectJButton roundRectJButton stringJButton
 static longint ToolJPanel__sinit = 0; // jglobal
 static function longint ToolJPanel__clinit();
-    if ((ToolJPanel__sinit != 0)) begin
+    if (ToolJPanel__sinit != 0) begin
         return 0;
     end
     ToolJPanel__sinit = 1;
@@ -30,12 +30,12 @@ static function longint ToolJPanel__initFields(longint this_);
 endfunction
 static function longint ToolJPanel__init_0(longint this_);
     void'(JPanel__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__initFields(this_));
     void'(jm_initComponents_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -45,7 +45,7 @@ static function longint ToolJPanel__new_0();
     begin
         longint this_ = jnew(jcid_ToolJPanel, jsize_ToolJPanel);
         void'(ToolJPanel__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,475 +53,475 @@ static function longint ToolJPanel__new_0();
 endfunction
 static function longint ToolJPanel__m_initComponents_0(longint this_);
     void'(ToolJPanel__uset_lineJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_rectJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_arcJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_stringJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_charJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_roundRectJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_imageJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_fillArcJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_fillRectJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_fillRoundRectJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_dottedLineJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_dottedRectButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_dottedArcJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_dottedFillRectJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_dottedFillArcJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_dottedFillRountRectJButton(this_, JButton__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_colorJPanel(this_, JPanel__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__uset_colorJList(this_, JList__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setLayout_1__hO(this_, GridLayout__new_2(17, 1)));
-    if ((jexc != 0)) begin
+    void'(jm_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(17, 1)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_lineJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_lineJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_lineJButton(this_), LinesGraphicItem__s_getStaticName_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_lineJButton(this_), ToolJPanel_1__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_lineJButton(this_), ToolJPanel_1__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_lineJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_rectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_rectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_rectJButton(this_), jr_str("Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_rectJButton(this_), ToolJPanel_2__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_rectJButton(this_), ToolJPanel_2__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_rectJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_arcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_arcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_arcJButton(this_), jr_str("Arc")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_arcJButton(this_), ToolJPanel_3__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_arcJButton(this_), ToolJPanel_3__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_arcJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_stringJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_stringJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_stringJButton(this_), jr_str("String")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_stringJButton(this_), ToolJPanel_4__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_stringJButton(this_), ToolJPanel_4__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_stringJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_charJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_charJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_charJButton(this_), jr_str("Char")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_charJButton(this_), ToolJPanel_5__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_charJButton(this_), ToolJPanel_5__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_charJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_roundRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_roundRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_roundRectJButton(this_), jr_str("Round Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_roundRectJButton(this_), ToolJPanel_6__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_roundRectJButton(this_), ToolJPanel_6__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_roundRectJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_imageJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_imageJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_imageJButton(this_), jr_str("Image")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_imageJButton(this_), ToolJPanel_7__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_imageJButton(this_), ToolJPanel_7__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_imageJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_fillArcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_fillArcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_fillArcJButton(this_), jr_str("Fill Arc")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_fillArcJButton(this_), ToolJPanel_8__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_fillArcJButton(this_), ToolJPanel_8__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_fillArcJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_fillRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_fillRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_fillRectJButton(this_), jr_str("Fill Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_fillRectJButton(this_), ToolJPanel_9__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_fillRectJButton(this_), ToolJPanel_9__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_fillRectJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_fillRoundRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_fillRoundRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_fillRoundRectJButton(this_), jr_str("Fill Rnd Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_fillRoundRectJButton(this_), ToolJPanel_10__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_fillRoundRectJButton(this_), ToolJPanel_10__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_fillRoundRectJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_dottedLineJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_dottedLineJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_dottedLineJButton(this_), jr_str("Dot Line")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_dottedLineJButton(this_), ToolJPanel_11__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_dottedLineJButton(this_), ToolJPanel_11__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_dottedLineJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_dottedRectButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_dottedRectButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_dottedRectButton(this_), jr_str("Dot Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_dottedRectButton(this_), ToolJPanel_12__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_dottedRectButton(this_), ToolJPanel_12__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_dottedRectButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_dottedArcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_dottedArcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_dottedArcJButton(this_), jr_str("Dot Arc")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_dottedArcJButton(this_), ToolJPanel_13__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_dottedArcJButton(this_), ToolJPanel_13__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_dottedArcJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_dottedFillRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_dottedFillRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_dottedFillRectJButton(this_), jr_str("Dot Fill Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_dottedFillRectJButton(this_), ToolJPanel_14__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_dottedFillRectJButton(this_), ToolJPanel_14__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_dottedFillRectJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_dottedFillArcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_dottedFillArcJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_dottedFillArcJButton(this_), jr_str("Dot Fill Arc")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_dottedFillArcJButton(this_), ToolJPanel_15__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_dottedFillArcJButton(this_), ToolJPanel_15__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_dottedFillArcJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setFont_1__hO(ToolJPanel__uget_dottedFillRountRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
-    if ((jexc != 0)) begin
+    void'(jm_setFont_1__hO__xFont(ToolJPanel__uget_dottedFillRountRectJButton(this_), Font__new_3(jr_str("Dialog"), 0, 10)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setText_1__hS(ToolJPanel__uget_dottedFillRountRectJButton(this_), jr_str("Dot Fill Rnd Rect")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_addMouseListener_1__hO(ToolJPanel__uget_dottedFillRountRectJButton(this_), ToolJPanel_16__new_1(this_)));
-    if ((jexc != 0)) begin
+    void'(jm_addMouseListener_1__hO__xMouseAdapter(ToolJPanel__uget_dottedFillRountRectJButton(this_), ToolJPanel_16__new_1(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_dottedFillRountRectJButton(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setLayout_1__hO(ToolJPanel__uget_colorJPanel(this_), GridLayout__new_2(1, 1)));
-    if ((jexc != 0)) begin
+    void'(jm_setLayout_1__hO__xGridLayout(ToolJPanel__uget_colorJPanel(this_), GridLayout__new_2(1, 1)));
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_add_1__hO(ToolJPanel__uget_colorJPanel(this_), ToolJPanel__uget_colorJList(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel__u_add_1__hO(this_, ToolJPanel__uget_colorJPanel(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_dottedFillRountRectJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_dottedFillArcJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_dottedFillRectJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_dottedArcJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_dottedArcJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_dottedArcJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_dottedRectButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_dottedRectButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_dottedRectButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_dottedLineJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_dottedLineJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_dottedLineJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_fillRoundRectJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_fillRectJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_fillRectJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_fillRectJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_fillArcJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_fillArcJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_fillArcJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_imageJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_imageJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_imageJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_roundRectJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_roundRectJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_roundRectJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_charJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_charJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_charJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_stringJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_stringJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_stringJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_arcJButtonMousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_arcJButtonMousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_arcJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_rectJButtonMouseClicked_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_rectJButtonMouseClicked_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_rectJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ToolJPanel__m_lineJButtonMouseClicked_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel__m_lineJButtonMouseClicked_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
     void'(jm_setSelectedTool_1__hS(ToolFactory__s_getInstance_0(), jm_getText_0(ToolJPanel__uget_lineJButton(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -539,19 +539,19 @@ static function longint ToolJPanel_1__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_1, jsize_ToolJPanel_1);
     void'(ToolJPanel_1__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_1__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_1__m_mouseClicked_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_1__m_mouseClicked_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_1__u_lineJButtonMouseClicked_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_1__u_lineJButtonMouseClicked_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -569,19 +569,19 @@ static function longint ToolJPanel_2__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_2, jsize_ToolJPanel_2);
     void'(ToolJPanel_2__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_2__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_2__m_mouseClicked_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_2__m_mouseClicked_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_2__u_rectJButtonMouseClicked_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_2__u_rectJButtonMouseClicked_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -599,19 +599,19 @@ static function longint ToolJPanel_3__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_3, jsize_ToolJPanel_3);
     void'(ToolJPanel_3__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_3__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_3__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_3__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_3__u_arcJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_3__u_arcJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -629,19 +629,19 @@ static function longint ToolJPanel_4__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_4, jsize_ToolJPanel_4);
     void'(ToolJPanel_4__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_4__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_4__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_4__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_4__u_stringJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_4__u_stringJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -659,19 +659,19 @@ static function longint ToolJPanel_5__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_5, jsize_ToolJPanel_5);
     void'(ToolJPanel_5__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_5__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_5__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_5__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_5__u_charJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_5__u_charJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -689,19 +689,19 @@ static function longint ToolJPanel_6__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_6, jsize_ToolJPanel_6);
     void'(ToolJPanel_6__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_6__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_6__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_6__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_6__u_roundRectJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_6__u_roundRectJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -719,19 +719,19 @@ static function longint ToolJPanel_7__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_7, jsize_ToolJPanel_7);
     void'(ToolJPanel_7__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_7__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_7__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_7__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_7__u_imageJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_7__u_imageJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -749,19 +749,19 @@ static function longint ToolJPanel_8__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_8, jsize_ToolJPanel_8);
     void'(ToolJPanel_8__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_8__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_8__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_8__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_8__u_fillArcJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_8__u_fillArcJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -779,19 +779,19 @@ static function longint ToolJPanel_9__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_9, jsize_ToolJPanel_9);
     void'(ToolJPanel_9__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_9__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_9__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_9__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_9__u_fillRectJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_9__u_fillRectJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -809,19 +809,19 @@ static function longint ToolJPanel_10__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_10, jsize_ToolJPanel_10);
     void'(ToolJPanel_10__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_10__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_10__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_10__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_10__u_fillRoundRectJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_10__u_fillRoundRectJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -839,19 +839,19 @@ static function longint ToolJPanel_11__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_11, jsize_ToolJPanel_11);
     void'(ToolJPanel_11__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_11__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_11__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_11__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_11__u_dottedLineJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_11__u_dottedLineJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -869,19 +869,19 @@ static function longint ToolJPanel_12__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_12, jsize_ToolJPanel_12);
     void'(ToolJPanel_12__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_12__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_12__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_12__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_12__u_dottedRectButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_12__u_dottedRectButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -899,19 +899,19 @@ static function longint ToolJPanel_13__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_13, jsize_ToolJPanel_13);
     void'(ToolJPanel_13__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_13__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_13__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_13__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_13__u_dottedArcJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_13__u_dottedArcJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -929,19 +929,19 @@ static function longint ToolJPanel_14__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_14, jsize_ToolJPanel_14);
     void'(ToolJPanel_14__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_14__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_14__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_14__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_14__u_dottedFillRectJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_14__u_dottedFillRectJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -959,19 +959,19 @@ static function longint ToolJPanel_15__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_15, jsize_ToolJPanel_15);
     void'(ToolJPanel_15__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_15__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_15__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_15__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_15__u_dottedFillArcJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_15__u_dottedFillArcJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -989,19 +989,19 @@ static function longint ToolJPanel_16__new_1(longint p_jouter);
     longint this_ = jnew(jcid_ToolJPanel_16, jsize_ToolJPanel_16);
     void'(ToolJPanel_16__uset_jouter(this_, p_jouter));
     void'(MouseAdapter__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ToolJPanel_16__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint ToolJPanel_16__m_mousePressed_1__pO(longint this_, longint p_evt);
+static function longint ToolJPanel_16__m_mousePressed_1__pO__xMouseEvent(longint this_, longint p_evt);
     longint l_evt = p_evt;
-    void'(ToolJPanel_16__u_dottedFillRountRectJButtonMousePressed_1__hU(this_, l_evt));
-    if ((jexc != 0)) begin
+    void'(ToolJPanel_16__u_dottedFillRountRectJButtonMousePressed_1__hU__xMouseEvent(this_, l_evt));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

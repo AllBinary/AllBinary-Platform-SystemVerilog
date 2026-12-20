@@ -17,7 +17,7 @@
 // jclass ShakeEvent extends Object
 static longint ShakeEvent__sinit = 0; // jglobal
 static function longint ShakeEvent__clinit();
-    if ((ShakeEvent__sinit != 0)) begin
+    if (ShakeEvent__sinit != 0) begin
         return 0;
     end
     ShakeEvent__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ShakeEvent__initFields(longint this_);
 endfunction
 static function longint ShakeEvent__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShakeEvent__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ShakeEvent__new_0();
     begin
         longint this_ = jnew(jcid_ShakeEvent, jsize_ShakeEvent);
         void'(ShakeEvent__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

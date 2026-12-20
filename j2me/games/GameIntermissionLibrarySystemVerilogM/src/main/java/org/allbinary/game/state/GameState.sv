@@ -18,7 +18,7 @@
 // jfield GameState name
 static longint GameState__sinit = 0; // jglobal
 static function longint GameState__clinit();
-    if ((GameState__sinit != 0)) begin
+    if (GameState__sinit != 0) begin
         return 0;
     end
     GameState__sinit = 1;
@@ -32,7 +32,7 @@ static function longint GameState__init_2(longint this_, longint p_name, longint
     longint l_name = p_name;
     longint l_state = p_state;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameState__initFields(this_));
@@ -44,7 +44,7 @@ static function longint GameState__new_2(longint p_name, longint p_state);
     begin
         longint this_ = jnew(jcid_GameState, jsize_GameState);
         void'(GameState__init_2(this_, p_name, p_state));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

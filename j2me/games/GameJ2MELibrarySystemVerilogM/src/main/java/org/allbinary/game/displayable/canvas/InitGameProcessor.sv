@@ -18,7 +18,7 @@
 // jfield InitGameProcessor gameCanvas
 static longint InitGameProcessor__sinit = 0; // jglobal
 static function longint InitGameProcessor__clinit();
-    if ((InitGameProcessor__sinit != 0)) begin
+    if (InitGameProcessor__sinit != 0) begin
         return 0;
     end
     InitGameProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint InitGameProcessor__init_1(longint this_, longint p_gameCanvas);
     longint l_gameCanvas = p_gameCanvas;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InitGameProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint InitGameProcessor__new_1(longint p_gameCanvas);
     begin
         longint this_ = jnew(jcid_InitGameProcessor, jsize_InitGameProcessor);
         void'(InitGameProcessor__init_1(this_, p_gameCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -52,7 +52,7 @@ endfunction
 static function longint InitGameProcessor__m_process_0(longint this_);
     if (jt(jm_isInGame_0(ProgressCanvasFactory__s_getInstance_0()))) begin
         void'(jm_setProcessGameProcessorInit_0(InitGameProcessor__uget_gameCanvas(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

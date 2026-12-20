@@ -27,7 +27,7 @@ static function longint NullLayer__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullLayer__clinit();
-    if ((NullLayer__sinit != 0)) begin
+    if (NullLayer__sinit != 0) begin
         return 0;
     end
     NullLayer__sinit = 1;
@@ -45,7 +45,7 @@ static function longint NullLayer__s_getInstance_0();
 endfunction
 static function longint NullLayer__init_0(longint this_);
     void'(Layer__init_2(this_, 0, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullLayer__initFields(this_));
@@ -56,13 +56,13 @@ static function longint NullLayer__new_0();
     begin
         longint this_ = jnew(jcid_NullLayer, jsize_NullLayer);
         void'(NullLayer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NullLayer__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint NullLayer__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

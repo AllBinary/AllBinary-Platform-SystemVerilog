@@ -18,7 +18,7 @@
 // jfield BasicColorArrayIndexer basicColorArray circularIndexUtil
 static longint BasicColorArrayIndexer__sinit = 0; // jglobal
 static function longint BasicColorArrayIndexer__clinit();
-    if ((BasicColorArrayIndexer__sinit != 0)) begin
+    if (BasicColorArrayIndexer__sinit != 0) begin
         return 0;
     end
     BasicColorArrayIndexer__sinit = 1;
@@ -31,13 +31,13 @@ endfunction
 static function longint BasicColorArrayIndexer__init_1(longint this_, longint p_basicColorArray);
     longint l_basicColorArray = p_basicColorArray;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicColorArrayIndexer__initFields(this_));
     void'(BasicColorArrayIndexer__uset_basicColorArray(this_, l_basicColorArray));
     void'(BasicColorArrayIndexer__uset_circularIndexUtil(this_, CircularIndexUtil__s_createInstance_1__hI(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,7 +47,7 @@ static function longint BasicColorArrayIndexer__new_1(longint p_basicColorArray)
     begin
         longint this_ = jnew(jcid_BasicColorArrayIndexer, jsize_BasicColorArrayIndexer);
         void'(BasicColorArrayIndexer__init_1(this_, p_basicColorArray));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint BasicColorArrayIndexer__new_1(longint p_basicColorArray)
 endfunction
 static function longint BasicColorArrayIndexer__m_next_0(longint this_);
     void'(jm_next_0(BasicColorArrayIndexer__uget_circularIndexUtil(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

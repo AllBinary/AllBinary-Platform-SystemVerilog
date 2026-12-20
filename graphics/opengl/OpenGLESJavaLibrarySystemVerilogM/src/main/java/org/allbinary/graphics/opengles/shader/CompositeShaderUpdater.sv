@@ -28,7 +28,7 @@ static function longint CompositeShaderUpdater__sset_instanceC(longint v);
     return v;
 endfunction
 static function longint CompositeShaderUpdater__clinit();
-    if ((CompositeShaderUpdater__sinit != 0)) begin
+    if (CompositeShaderUpdater__sinit != 0) begin
         return 0;
     end
     CompositeShaderUpdater__sinit = 1;
@@ -38,11 +38,11 @@ static function longint CompositeShaderUpdater__clinit();
 endfunction
 static function longint CompositeShaderUpdater__initFields(longint this_);
     void'(CompositeShaderUpdater__uset_commonSeps(this_, CommonSeps__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeShaderUpdater__uset_shaderStrings(this_, ShaderStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,18 +58,18 @@ static function longint CompositeShaderUpdater__init_4(longint this_, longint p_
     longint l_attributeArray = p_attributeArray;
     longint l_attributeHandleArray = p_attributeHandleArray;
     void'(ShaderUpdater__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeShaderUpdater__initFields(this_));
     void'(CompositeShaderUpdater__uset_uniformBlockArray(this_, l_uniformBlockArray));
     void'(CompositeShaderUpdater__uset_uniformBlockHandleArray(this_, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformBlockArray(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeShaderUpdater__uset_uniformArray(this_, l_uniformArray));
     void'(CompositeShaderUpdater__uset_uniformHandleArray(this_, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformArray(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CompositeShaderUpdater__uset_attributeArray(this_, l_attributeArray));
@@ -81,19 +81,19 @@ static function longint CompositeShaderUpdater__new_4(longint p_uniformBlockArra
     begin
         longint this_ = jnew(jcid_CompositeShaderUpdater, jsize_CompositeShaderUpdater);
         void'(CompositeShaderUpdater__init_4(this_, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(longint this_, longint p_gl, longint p_eglConfig, longint p_programHandle);
+static function longint CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(longint this_, longint p_gl, longint p_eglConfig, longint p_programHandle);
     longint l_gl = p_gl;
     longint l_eglConfig = p_eglConfig;
     longint l_programHandle = p_programHandle;
     return 0;
 endfunction
-static function longint CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(longint this_, longint p_gl);
+static function longint CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(longint this_, longint p_gl);
     longint l_gl = p_gl;
     return 0;
 endfunction

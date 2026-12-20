@@ -28,7 +28,7 @@ static function longint AppRendererShaderUpdaterFactory__sset_instanceC(longint 
     return v;
 endfunction
 static function longint AppRendererShaderUpdaterFactory__clinit();
-    if ((AppRendererShaderUpdaterFactory__sinit != 0)) begin
+    if (AppRendererShaderUpdaterFactory__sinit != 0) begin
         return 0;
     end
     AppRendererShaderUpdaterFactory__sinit = 1;
@@ -38,22 +38,22 @@ static function longint AppRendererShaderUpdaterFactory__clinit();
 endfunction
 static function longint AppRendererShaderUpdaterFactory__initFields(longint this_);
     void'(AppRendererShaderUpdaterFactory__uset_NULL_SHADER_COMPOSITE_ARRAY(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AppRendererShaderUpdaterFactory__uset_shaderCompositeArray(this_, AppRendererShaderUpdaterFactory__uget_NULL_SHADER_COMPOSITE_ARRAY(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AppRendererShaderUpdaterFactory__uset_shaderOpenGLProcessorArray(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AppRendererShaderUpdaterFactory__init_0(longint this_);
     void'(ShaderUpdater__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AppRendererShaderUpdaterFactory__initFields(this_);
@@ -63,7 +63,7 @@ static function longint AppRendererShaderUpdaterFactory__new_0();
     begin
         longint this_ = jnew(jcid_AppRendererShaderUpdaterFactory, jsize_AppRendererShaderUpdaterFactory);
         void'(AppRendererShaderUpdaterFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -78,7 +78,7 @@ static function longint AppRendererShaderUpdaterFactory__m_getTestShaders_0(long
     return AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this_);
     return 0;
 endfunction
-static function longint AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO(longint this_, longint p_object3d);
+static function longint AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny(longint this_, longint p_object3d);
     longint l_object3d = p_object3d;
     return 0;
 endfunction

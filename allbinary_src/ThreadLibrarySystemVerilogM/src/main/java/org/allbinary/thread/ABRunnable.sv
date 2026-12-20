@@ -18,7 +18,7 @@
 // jfield ABRunnable running
 static longint ABRunnable__sinit = 0; // jglobal
 static function longint ABRunnable__clinit();
-    if ((ABRunnable__sinit != 0)) begin
+    if (ABRunnable__sinit != 0) begin
         return 0;
     end
     ABRunnable__sinit = 1;
@@ -27,14 +27,14 @@ static function longint ABRunnable__clinit();
 endfunction
 static function longint ABRunnable__initFields(longint this_);
     void'(ABRunnable__uset_running(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ABRunnable__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ABRunnable__initFields(this_);
@@ -44,13 +44,13 @@ static function longint ABRunnable__new_0();
     begin
         longint this_ = jnew(jcid_ABRunnable, jsize_ABRunnable);
         void'(ABRunnable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ABRunnable__m_setThread_1__pO(longint this_, longint p_thread);
+static function longint ABRunnable__m_setThread_1__pO__xThread(longint this_, longint p_thread);
     longint l_thread = p_thread;
     return 0;
 endfunction
@@ -67,7 +67,7 @@ static function longint ABRunnable__m_run_0(longint this_);
     return 0;
 endfunction
 static function longint ABRunnable__m_getType_0(longint this_);
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 

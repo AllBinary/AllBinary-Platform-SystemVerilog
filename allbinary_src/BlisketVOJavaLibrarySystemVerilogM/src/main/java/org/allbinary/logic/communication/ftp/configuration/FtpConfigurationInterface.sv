@@ -25,7 +25,7 @@
 // jabstract FtpConfigurationInterface setPassword_1
 static longint FtpConfigurationInterface__sinit = 0; // jglobal
 static function longint FtpConfigurationInterface__clinit();
-    if ((FtpConfigurationInterface__sinit != 0)) begin
+    if (FtpConfigurationInterface__sinit != 0) begin
         return 0;
     end
     FtpConfigurationInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jinterface UsbInterface
 static longint UsbInterface__sinit = 0; // jglobal
 static function longint UsbInterface__clinit();
-    if ((UsbInterface__sinit != 0)) begin
+    if (UsbInterface__sinit != 0) begin
         return 0;
     end
     UsbInterface__sinit = 1;

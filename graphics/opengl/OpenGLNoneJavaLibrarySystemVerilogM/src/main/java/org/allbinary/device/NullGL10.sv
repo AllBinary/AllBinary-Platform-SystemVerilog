@@ -27,7 +27,7 @@ static function longint NullGL10__sset_NULL_GL10(longint v);
     return v;
 endfunction
 static function longint NullGL10__clinit();
-    if ((NullGL10__sinit != 0)) begin
+    if (NullGL10__sinit != 0) begin
         return 0;
     end
     NullGL10__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullGL10__initFields(longint this_);
 endfunction
 static function longint NullGL10__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullGL10__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullGL10__new_0();
     begin
         longint this_ = jnew(jcid_NullGL10, jsize_NullGL10);
         void'(NullGL10__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -123,7 +123,7 @@ static function longint NullGL10__m_glColorMask_4__pZZZZ(longint this_, longint 
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glColorPointer_4__pIIIO(longint this_, longint p_size, longint p_type, longint p_stride, longint p_pointer);
+static function longint NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(longint this_, longint p_size, longint p_type, longint p_stride, longint p_pointer);
     longint l_size = p_size;
     longint l_type = p_type;
     longint l_stride = p_stride;
@@ -131,7 +131,7 @@ static function longint NullGL10__m_glColorPointer_4__pIIIO(longint this_, longi
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(longint this_, longint p_target, longint p_level, longint p_internalformat, longint p_width, longint p_height, longint p_border, longint p_imageSize, longint p_data);
+static function longint NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(longint this_, longint p_target, longint p_level, longint p_internalformat, longint p_width, longint p_height, longint p_border, longint p_imageSize, longint p_data);
     longint l_target = p_target;
     longint l_level = p_level;
     longint l_internalformat = p_internalformat;
@@ -143,7 +143,7 @@ static function longint NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(longint 
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(longint this_, longint p_target, longint p_level, longint p_xoffset, longint p_yoffset, longint p_width, longint p_height, longint p_format, longint p_imageSize, longint p_data);
+static function longint NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(longint this_, longint p_target, longint p_level, longint p_xoffset, longint p_yoffset, longint p_width, longint p_height, longint p_format, longint p_imageSize, longint p_data);
     longint l_target = p_target;
     longint l_level = p_level;
     longint l_xoffset = p_xoffset;
@@ -185,14 +185,14 @@ static function longint NullGL10__m_glCullFace_1__pI(longint this_, longint p_mo
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glDeleteTextures_3__pIAI(longint this_, longint p_n, longint p_textures, longint p_offset);
+static function longint NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(longint this_, longint p_n, longint p_textures, longint p_offset);
     longint l_n = p_n;
     longint l_textures = p_textures;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glDeleteTextures_2__pIO(longint this_, longint p_n, longint p_textures);
+static function longint NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(longint this_, longint p_n, longint p_textures);
     longint l_n = p_n;
     longint l_textures = p_textures;
     return 0;
@@ -231,7 +231,7 @@ static function longint NullGL10__m_glDrawArrays_3__pIII(longint this_, longint 
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glDrawElements_4__pIIIO(longint this_, longint p_mode, longint p_count, longint p_type, longint p_indices);
+static function longint NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(longint this_, longint p_mode, longint p_count, longint p_type, longint p_indices);
     longint l_mode = p_mode;
     longint l_count = p_count;
     longint l_type = p_type;
@@ -263,14 +263,14 @@ static function longint NullGL10__m_glFogf_2__pID(longint this_, longint p_pname
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glFogfv_3__pIAI(longint this_, longint p_pname, longint p_params, longint p_offset);
+static function longint NullGL10__m_glFogfv_3__pIAI__xint_floatA_int(longint this_, longint p_pname, longint p_params, longint p_offset);
     longint l_pname = p_pname;
     longint l_params = p_params;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glFogfv_2__pIO(longint this_, longint p_pname, longint p_params);
+static function longint NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer(longint this_, longint p_pname, longint p_params);
     longint l_pname = p_pname;
     longint l_params = p_params;
     return 0;
@@ -291,14 +291,14 @@ static function longint NullGL10__m_glFrustumf_6__pDDDDDD(longint this_, longint
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glGenTextures_3__pIAI(longint this_, longint p_n, longint p_textures, longint p_offset);
+static function longint NullGL10__m_glGenTextures_3__pIAI__xint_intA_int(longint this_, longint p_n, longint p_textures, longint p_offset);
     longint l_n = p_n;
     longint l_textures = p_textures;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glGenTextures_2__pIO(longint this_, longint p_n, longint p_textures);
+static function longint NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer(longint this_, longint p_n, longint p_textures);
     longint l_n = p_n;
     longint l_textures = p_textures;
     return 0;
@@ -308,14 +308,14 @@ static function longint NullGL10__m_glGetError_0(longint this_);
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glGetIntegerv_3__pIAI(longint this_, longint p_pname, longint p_params, longint p_offset);
+static function longint NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(longint this_, longint p_pname, longint p_params, longint p_offset);
     longint l_pname = p_pname;
     longint l_params = p_params;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glGetIntegerv_2__pIO(longint this_, longint p_pname, longint p_params);
+static function longint NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(longint this_, longint p_pname, longint p_params);
     longint l_pname = p_pname;
     longint l_params = p_params;
     return 0;
@@ -338,14 +338,14 @@ static function longint NullGL10__m_glLightModelf_2__pID(longint this_, longint 
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glLightModelfv_3__pIAI(longint this_, longint p_pname, longint p_params, longint p_offset);
+static function longint NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(longint this_, longint p_pname, longint p_params, longint p_offset);
     longint l_pname = p_pname;
     longint l_params = p_params;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glLightModelfv_2__pIO(longint this_, longint p_pname, longint p_params);
+static function longint NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(longint this_, longint p_pname, longint p_params);
     longint l_pname = p_pname;
     longint l_params = p_params;
     return 0;
@@ -358,7 +358,7 @@ static function longint NullGL10__m_glLightf_3__pIID(longint this_, longint p_li
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glLightfv_4__pIIAI(longint this_, longint p_light, longint p_pname, longint p_params, longint p_offset);
+static function longint NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(longint this_, longint p_light, longint p_pname, longint p_params, longint p_offset);
     longint l_light = p_light;
     longint l_pname = p_pname;
     longint l_params = p_params;
@@ -366,7 +366,7 @@ static function longint NullGL10__m_glLightfv_4__pIIAI(longint this_, longint p_
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glLightfv_3__pIIO(longint this_, longint p_light, longint p_pname, longint p_params);
+static function longint NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(longint this_, longint p_light, longint p_pname, longint p_params);
     longint l_light = p_light;
     longint l_pname = p_pname;
     longint l_params = p_params;
@@ -382,13 +382,13 @@ static function longint NullGL10__m_glLoadIdentity_0(longint this_);
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glLoadMatrixf_2__pAI(longint this_, longint p_m, longint p_offset);
+static function longint NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(longint this_, longint p_m, longint p_offset);
     longint l_m = p_m;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glLoadMatrixf_1__pO(longint this_, longint p_m);
+static function longint NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(longint this_, longint p_m);
     longint l_m = p_m;
     return 0;
     return 0;
@@ -405,7 +405,7 @@ static function longint NullGL10__m_glMaterialf_3__pIID(longint this_, longint p
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glMaterialfv_4__pIIAI(longint this_, longint p_face, longint p_pname, longint p_params, longint p_offset);
+static function longint NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(longint this_, longint p_face, longint p_pname, longint p_params, longint p_offset);
     longint l_face = p_face;
     longint l_pname = p_pname;
     longint l_params = p_params;
@@ -413,7 +413,7 @@ static function longint NullGL10__m_glMaterialfv_4__pIIAI(longint this_, longint
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glMaterialfv_3__pIIO(longint this_, longint p_face, longint p_pname, longint p_params);
+static function longint NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(longint this_, longint p_face, longint p_pname, longint p_params);
     longint l_face = p_face;
     longint l_pname = p_pname;
     longint l_params = p_params;
@@ -425,13 +425,13 @@ static function longint NullGL10__m_glMatrixMode_1__pI(longint this_, longint p_
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glMultMatrixf_2__pAI(longint this_, longint p_m, longint p_offset);
+static function longint NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int(longint this_, longint p_m, longint p_offset);
     longint l_m = p_m;
     longint l_offset = p_offset;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glMultMatrixf_1__pO(longint this_, longint p_m);
+static function longint NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer(longint this_, longint p_m);
     longint l_m = p_m;
     return 0;
     return 0;
@@ -452,7 +452,7 @@ static function longint NullGL10__m_glNormal3f_3__pDDD(longint this_, longint p_
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glNormalPointer_3__pIIO(longint this_, longint p_type, longint p_stride, longint p_pointer);
+static function longint NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(longint this_, longint p_type, longint p_stride, longint p_pointer);
     longint l_type = p_type;
     longint l_stride = p_stride;
     longint l_pointer = p_pointer;
@@ -494,7 +494,7 @@ static function longint NullGL10__m_glPushMatrix_0(longint this_);
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glReadPixels_7__pIIIIIIO(longint this_, longint p_x, longint p_y, longint p_width, longint p_height, longint p_format, longint p_type, longint p_pixels);
+static function longint NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(longint this_, longint p_x, longint p_y, longint p_width, longint p_height, longint p_format, longint p_type, longint p_pixels);
     longint l_x = p_x;
     longint l_y = p_y;
     longint l_width = p_width;
@@ -573,7 +573,7 @@ static function longint NullGL10__m_glStencilOp_3__pIII(longint this_, longint p
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glTexCoordPointer_4__pIIIO(longint this_, longint p_size, longint p_type, longint p_stride, longint p_pointer);
+static function longint NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(longint this_, longint p_size, longint p_type, longint p_stride, longint p_pointer);
     longint l_size = p_size;
     longint l_type = p_type;
     longint l_stride = p_stride;
@@ -588,7 +588,7 @@ static function longint NullGL10__m_glTexEnvf_3__pIID(longint this_, longint p_t
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glTexEnvfv_4__pIIAI(longint this_, longint p_target, longint p_pname, longint p_params, longint p_offset);
+static function longint NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(longint this_, longint p_target, longint p_pname, longint p_params, longint p_offset);
     longint l_target = p_target;
     longint l_pname = p_pname;
     longint l_params = p_params;
@@ -596,14 +596,14 @@ static function longint NullGL10__m_glTexEnvfv_4__pIIAI(longint this_, longint p
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glTexEnvfv_3__pIIO(longint this_, longint p_target, longint p_pname, longint p_params);
+static function longint NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(longint this_, longint p_target, longint p_pname, longint p_params);
     longint l_target = p_target;
     longint l_pname = p_pname;
     longint l_params = p_params;
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glTexImage2D_9__pIIIIIIIIO(longint this_, longint p_target, longint p_level, longint p_internalformat, longint p_width, longint p_height, longint p_border, longint p_format, longint p_type, longint p_pixels);
+static function longint NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(longint this_, longint p_target, longint p_level, longint p_internalformat, longint p_width, longint p_height, longint p_border, longint p_format, longint p_type, longint p_pixels);
     longint l_target = p_target;
     longint l_level = p_level;
     longint l_internalformat = p_internalformat;
@@ -630,7 +630,7 @@ static function longint NullGL10__m_glTexParameteri_3__pIII(longint this_, longi
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(longint this_, longint p_target, longint p_level, longint p_xoffset, longint p_yoffset, longint p_width, longint p_height, longint p_format, longint p_type, longint p_pixels);
+static function longint NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(longint this_, longint p_target, longint p_level, longint p_xoffset, longint p_yoffset, longint p_width, longint p_height, longint p_format, longint p_type, longint p_pixels);
     longint l_target = p_target;
     longint l_level = p_level;
     longint l_xoffset = p_xoffset;
@@ -650,7 +650,7 @@ static function longint NullGL10__m_glTranslatef_3__pDDD(longint this_, longint 
     return 0;
     return 0;
 endfunction
-static function longint NullGL10__m_glVertexPointer_4__pIIIO(longint this_, longint p_size, longint p_type, longint p_stride, longint p_pointer);
+static function longint NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(longint this_, longint p_size, longint p_type, longint p_stride, longint p_pointer);
     longint l_size = p_size;
     longint l_type = p_type;
     longint l_stride = p_stride;

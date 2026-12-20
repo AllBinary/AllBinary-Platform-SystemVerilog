@@ -27,7 +27,7 @@ static function longint VirtualKeyboardFactory__sset_virtualKeyboard(longint v);
     return v;
 endfunction
 static function longint VirtualKeyboardFactory__clinit();
-    if ((VirtualKeyboardFactory__sinit != 0)) begin
+    if (VirtualKeyboardFactory__sinit != 0) begin
         return 0;
     end
     VirtualKeyboardFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint VirtualKeyboardFactory__initFields(longint this_);
 endfunction
 static function longint VirtualKeyboardFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return VirtualKeyboardFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint VirtualKeyboardFactory__new_0();
     begin
         longint this_ = jnew(jcid_VirtualKeyboardFactory, jsize_VirtualKeyboardFactory);
         void'(VirtualKeyboardFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,17 +61,17 @@ static function longint VirtualKeyboardFactory__s_init_1__pO(longint p_activity)
     begin
         longint l_activity = p_activity;
         longint l_SDK_VERSION = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_SDK_VERSION <= 2)))) begin
+        if (jt(jb(l_SDK_VERSION <= 2))) begin
             void'(VirtualKeyboardFactory__sset_virtualKeyboard(VirtualKeyboardAPI1__new_1(l_activity)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             void'(VirtualKeyboardFactory__sset_virtualKeyboard(VirtualKeyboardAPI3__new_1(l_activity)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

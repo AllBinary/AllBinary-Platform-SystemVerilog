@@ -28,7 +28,7 @@ static function longint PrimaryWaypointHelper__sset_instance(longint v);
     return v;
 endfunction
 static function longint PrimaryWaypointHelper__clinit();
-    if ((PrimaryWaypointHelper__sinit != 0)) begin
+    if (PrimaryWaypointHelper__sinit != 0) begin
         return 0;
     end
     PrimaryWaypointHelper__sinit = 1;
@@ -38,7 +38,7 @@ static function longint PrimaryWaypointHelper__clinit();
 endfunction
 static function longint PrimaryWaypointHelper__initFields(longint this_);
     void'(PrimaryWaypointHelper__uset_waypointLayer(this_, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint PrimaryWaypointHelper__s_getInstance_0();
 endfunction
 static function longint PrimaryWaypointHelper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PrimaryWaypointHelper__initFields(this_));
@@ -61,7 +61,7 @@ static function longint PrimaryWaypointHelper__new_0();
     begin
         longint this_ = jnew(jcid_PrimaryWaypointHelper, jsize_PrimaryWaypointHelper);
         void'(PrimaryWaypointHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,7 +71,7 @@ static function longint PrimaryWaypointHelper__m_getWaypointLayer_0(longint this
     return PrimaryWaypointHelper__uget_waypointLayer(this_);
     return 0;
 endfunction
-static function longint PrimaryWaypointHelper__m_setWaypointLayer_1__pO(longint this_, longint p_waypointLayer);
+static function longint PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer(longint this_, longint p_waypointLayer);
     longint l_waypointLayer = p_waypointLayer;
     void'(PrimaryWaypointHelper__uset_waypointLayer(this_, l_waypointLayer));
     return 0;

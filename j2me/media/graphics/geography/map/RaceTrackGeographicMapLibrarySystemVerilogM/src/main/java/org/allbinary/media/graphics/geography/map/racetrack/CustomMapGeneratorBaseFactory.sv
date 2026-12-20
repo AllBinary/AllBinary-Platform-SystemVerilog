@@ -27,7 +27,7 @@ static function longint CustomMapGeneratorBaseFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint CustomMapGeneratorBaseFactory__clinit();
-    if ((CustomMapGeneratorBaseFactory__sinit != 0)) begin
+    if (CustomMapGeneratorBaseFactory__sinit != 0) begin
         return 0;
     end
     CustomMapGeneratorBaseFactory__sinit = 1;
@@ -45,7 +45,7 @@ static function longint CustomMapGeneratorBaseFactory__s_getInstance_0();
 endfunction
 static function longint CustomMapGeneratorBaseFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomMapGeneratorBaseFactory__initFields(this_));
@@ -56,13 +56,13 @@ static function longint CustomMapGeneratorBaseFactory__new_0();
     begin
         longint this_ = jnew(jcid_CustomMapGeneratorBaseFactory, jsize_CustomMapGeneratorBaseFactory);
         void'(CustomMapGeneratorBaseFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CustomMapGeneratorBaseFactory__m_create_1__pO(longint this_, longint p_raceTrackGeographicMap);
+static function longint CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap(longint this_, longint p_raceTrackGeographicMap);
     longint l_raceTrackGeographicMap = p_raceTrackGeographicMap;
     return CustomMapGeneratorBase__new_0();
     return 0;

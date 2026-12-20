@@ -137,7 +137,7 @@ static function longint JvmStatisticsData__sset_NUMBER_OF_THREADS(longint v);
     return v;
 endfunction
 static function longint JvmStatisticsData__clinit();
-    if ((JvmStatisticsData__sinit != 0)) begin
+    if (JvmStatisticsData__sinit != 0) begin
         return 0;
     end
     JvmStatisticsData__sinit = 1;
@@ -161,7 +161,7 @@ static function longint JvmStatisticsData__initFields(longint this_);
 endfunction
 static function longint JvmStatisticsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(JvmStatisticsData__initFields(this_));
@@ -172,7 +172,7 @@ static function longint JvmStatisticsData__new_0();
     begin
         longint this_ = jnew(jcid_JvmStatisticsData, jsize_JvmStatisticsData);
         void'(JvmStatisticsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield PickUpShippingModule commonStrings name description
 static longint PickUpShippingModule__sinit = 0; // jglobal
 static function longint PickUpShippingModule__clinit();
-    if ((PickUpShippingModule__sinit != 0)) begin
+    if (PickUpShippingModule__sinit != 0) begin
         return 0;
     end
     PickUpShippingModule__sinit = 1;
@@ -27,22 +27,22 @@ static function longint PickUpShippingModule__clinit();
 endfunction
 static function longint PickUpShippingModule__initFields(longint this_);
     void'(PickUpShippingModule__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickUpShippingModule__uset_name(this_, jr_str("No Shipping (For Pickup Orders Only)")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickUpShippingModule__uset_description(this_, jr_str("This shipping method is for pickup orders only.")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PickUpShippingModule__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickUpShippingModule__initFields(this_));
@@ -53,13 +53,13 @@ static function longint PickUpShippingModule__new_0();
     begin
         longint this_ = jnew(jcid_PickUpShippingModule, jsize_PickUpShippingModule);
         void'(PickUpShippingModule__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PickUpShippingModule__m_getCost_1__pO(longint this_, longint p_order);
+static function longint PickUpShippingModule__m_getCost_1__pO__xOrderInterface(longint this_, longint p_order);
     longint l_order = p_order;
     return Money__new_0();
     return 0;

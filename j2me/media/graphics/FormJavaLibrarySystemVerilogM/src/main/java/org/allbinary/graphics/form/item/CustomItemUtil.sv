@@ -28,7 +28,7 @@ static function longint CustomItemUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint CustomItemUtil__clinit();
-    if ((CustomItemUtil__sinit != 0)) begin
+    if (CustomItemUtil__sinit != 0) begin
         return 0;
     end
     CustomItemUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint CustomItemUtil__clinit();
 endfunction
 static function longint CustomItemUtil__initFields(longint this_);
     void'(CustomItemUtil__uset_CUSTOM_ITEM_ARRAY(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CustomItemUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CustomItemUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint CustomItemUtil__new_0();
     begin
         longint this_ = jnew(jcid_CustomItemUtil, jsize_CustomItemUtil);
         void'(CustomItemUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

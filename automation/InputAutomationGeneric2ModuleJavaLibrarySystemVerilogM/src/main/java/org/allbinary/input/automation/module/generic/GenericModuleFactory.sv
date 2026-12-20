@@ -27,7 +27,7 @@ static function longint GenericModuleFactory__sset_NAME(longint v);
     return v;
 endfunction
 static function longint GenericModuleFactory__clinit();
-    if ((GenericModuleFactory__sinit != 0)) begin
+    if (GenericModuleFactory__sinit != 0) begin
         return 0;
     end
     GenericModuleFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GenericModuleFactory__initFields(longint this_);
 endfunction
 static function longint GenericModuleFactory__init_0(longint this_);
     void'(AbstractInputAutomationFactory__init_2(this_, GenericModuleFactory__uget_NAME(this_), GenericModuleConfigurationJPanel__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericModuleFactory__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GenericModuleFactory__new_0();
     begin
         longint this_ = jnew(jcid_GenericModuleFactory, jsize_GenericModuleFactory);
         void'(GenericModuleFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,12 +59,12 @@ static function longint GenericModuleFactory__new_0();
 endfunction
 static function longint GenericModuleFactory__m_getInstance_0(longint this_);
     longint l_genericProfile = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_inputAutomationActionInterface = GenericInputAutomationAction__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0());

@@ -19,7 +19,7 @@
 // jabstract RestGameObjectInterface isAGoodTimeToRest_0
 static longint RestGameObjectInterface__sinit = 0; // jglobal
 static function longint RestGameObjectInterface__clinit();
-    if ((RestGameObjectInterface__sinit != 0)) begin
+    if (RestGameObjectInterface__sinit != 0) begin
         return 0;
     end
     RestGameObjectInterface__sinit = 1;

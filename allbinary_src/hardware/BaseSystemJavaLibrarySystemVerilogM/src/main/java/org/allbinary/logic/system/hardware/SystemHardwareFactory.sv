@@ -28,7 +28,7 @@ static function longint SystemHardwareFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint SystemHardwareFactory__clinit();
-    if ((SystemHardwareFactory__sinit != 0)) begin
+    if (SystemHardwareFactory__sinit != 0) begin
         return 0;
     end
     SystemHardwareFactory__sinit = 1;
@@ -38,15 +38,15 @@ static function longint SystemHardwareFactory__clinit();
 endfunction
 static function longint SystemHardwareFactory__initFields(longint this_);
     void'(SystemHardwareFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SystemHardwareFactory__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SystemHardwareFactory__uset_hardwareInterface(this_, NoHardware__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint SystemHardwareFactory__s_getInstance_0();
 endfunction
 static function longint SystemHardwareFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SystemHardwareFactory__initFields(this_));
@@ -69,36 +69,36 @@ static function longint SystemHardwareFactory__new_0();
     begin
         longint this_ = jnew(jcid_SystemHardwareFactory, jsize_SystemHardwareFactory);
         void'(SystemHardwareFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SystemHardwareFactory__m_getInstance_1__pO(longint this_, longint p_operatingSystemInterface);
+static function longint SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(longint this_, longint p_operatingSystemInterface);
     longint l_operatingSystemInterface = p_operatingSystemInterface;
     while (1) begin
-        if (jt(jb((SystemHardwareFactory__uget_hardwareInterface(this_) == NoHardware__s_getInstance_0())))) begin
-            void'(SystemHardwareFactory__uset_hardwareInterface(this_, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface)));
-            if ((jexc != 0)) begin
+        if (jt(jb(SystemHardwareFactory__uget_hardwareInterface(this_) == NoHardware__s_getInstance_0()))) begin
+            void'(SystemHardwareFactory__uset_hardwareInterface(this_, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface)));
+            if (jexc != 0) begin
                 break;
             end
         end
         void'(jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this_), jr_str("Found Hardware"), this_, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(SystemHardwareFactory__uget_logUtil(this_), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this_)), this_, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SystemHardwareFactory__uget_hardwareInterface(this_);
@@ -108,26 +108,26 @@ static function longint SystemHardwareFactory__s_static_toString_0();
     void'(SystemHardwareFactory__clinit());
     begin
         longint l_systemHardwareFactory = SystemHardwareFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_osBuffer = StringMaker__new_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_osBuffer, jr_str("Hardware Info: \n")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((jgetf_hardwareInterface(l_systemHardwareFactory) != 0)))) begin
+            if (jt(jb(jgetf_hardwareInterface(l_systemHardwareFactory) != 0))) begin
                 void'(jm_append_1__hS(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end else begin
                 void'(jm_append_1__hS(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end

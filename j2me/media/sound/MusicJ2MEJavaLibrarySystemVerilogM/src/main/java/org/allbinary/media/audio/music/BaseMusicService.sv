@@ -17,7 +17,7 @@
 // jclass BaseMusicService extends Object
 static longint BaseMusicService__sinit = 0; // jglobal
 static function longint BaseMusicService__clinit();
-    if ((BaseMusicService__sinit != 0)) begin
+    if (BaseMusicService__sinit != 0) begin
         return 0;
     end
     BaseMusicService__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BaseMusicService__initFields(longint this_);
 endfunction
 static function longint BaseMusicService__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BaseMusicService__initFields(this_);
@@ -39,7 +39,7 @@ static function longint BaseMusicService__new_0();
     begin
         longint this_ = jnew(jcid_BaseMusicService, jsize_BaseMusicService);
         void'(BaseMusicService__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

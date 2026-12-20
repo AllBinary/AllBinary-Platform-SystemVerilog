@@ -27,7 +27,7 @@ static function longint LastDisplayChangeEventHandler__sset_SINGLETON(longint v)
     return v;
 endfunction
 static function longint LastDisplayChangeEventHandler__clinit();
-    if ((LastDisplayChangeEventHandler__sinit != 0)) begin
+    if (LastDisplayChangeEventHandler__sinit != 0) begin
         return 0;
     end
     LastDisplayChangeEventHandler__sinit = 1;
@@ -45,7 +45,7 @@ static function longint LastDisplayChangeEventHandler__s_getInstance_0();
 endfunction
 static function longint LastDisplayChangeEventHandler__init_0(longint this_);
     void'(BasicEventHandler__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LastDisplayChangeEventHandler__initFields(this_));
@@ -56,18 +56,18 @@ static function longint LastDisplayChangeEventHandler__new_0();
     begin
         longint this_ = jnew(jcid_LastDisplayChangeEventHandler, jsize_LastDisplayChangeEventHandler);
         void'(LastDisplayChangeEventHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint LastDisplayChangeEventHandler__m_process_2__pOO(longint this_, longint p_eventObject, longint p_eventListenerInterface);
+static function longint LastDisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(longint this_, longint p_eventObject, longint p_eventListenerInterface);
     longint l_eventObject = p_eventObject;
     longint l_eventListenerInterface = p_eventListenerInterface;
     longint l_displayChangeEventListener = (l_eventListenerInterface);
-    void'(jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject));
-    if ((jexc != 0)) begin
+    void'(jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

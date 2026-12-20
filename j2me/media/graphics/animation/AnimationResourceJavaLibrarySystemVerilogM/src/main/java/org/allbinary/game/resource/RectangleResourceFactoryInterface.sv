@@ -19,7 +19,7 @@
 // jabstract RectangleResourceFactoryInterface getRectangleArrayOfArrays_1
 static longint RectangleResourceFactoryInterface__sinit = 0; // jglobal
 static function longint RectangleResourceFactoryInterface__clinit();
-    if ((RectangleResourceFactoryInterface__sinit != 0)) begin
+    if (RectangleResourceFactoryInterface__sinit != 0) begin
         return 0;
     end
     RectangleResourceFactoryInterface__sinit = 1;

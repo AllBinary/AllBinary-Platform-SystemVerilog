@@ -18,7 +18,7 @@
 // jabstract TagHelperFactoryInterface getInstance_2
 static longint TagHelperFactoryInterface__sinit = 0; // jglobal
 static function longint TagHelperFactoryInterface__clinit();
-    if ((TagHelperFactoryInterface__sinit != 0)) begin
+    if (TagHelperFactoryInterface__sinit != 0) begin
         return 0;
     end
     TagHelperFactoryInterface__sinit = 1;

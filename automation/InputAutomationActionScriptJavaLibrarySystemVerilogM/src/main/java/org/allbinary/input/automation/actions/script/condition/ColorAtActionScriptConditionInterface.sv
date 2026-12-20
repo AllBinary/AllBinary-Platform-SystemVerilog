@@ -22,7 +22,7 @@
 // jabstract ColorAtActionScriptConditionInterface log_0
 static longint ColorAtActionScriptConditionInterface__sinit = 0; // jglobal
 static function longint ColorAtActionScriptConditionInterface__clinit();
-    if ((ColorAtActionScriptConditionInterface__sinit != 0)) begin
+    if (ColorAtActionScriptConditionInterface__sinit != 0) begin
         return 0;
     end
     ColorAtActionScriptConditionInterface__sinit = 1;

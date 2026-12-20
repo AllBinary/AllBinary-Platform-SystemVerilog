@@ -17,7 +17,7 @@
 // jclass AbCrypt extends Object
 static longint AbCrypt__sinit = 0; // jglobal
 static function longint AbCrypt__clinit();
-    if ((AbCrypt__sinit != 0)) begin
+    if (AbCrypt__sinit != 0) begin
         return 0;
     end
     AbCrypt__sinit = 1;
@@ -31,7 +31,7 @@ static function longint AbCrypt__init_2(longint this_, longint p_algorithm, long
     longint l_algorithm = p_algorithm;
     longint l_key = p_key;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbCrypt__initFields(this_));
@@ -42,23 +42,23 @@ static function longint AbCrypt__new_2(longint p_algorithm, longint p_key);
     begin
         longint this_ = jnew(jcid_AbCrypt, jsize_AbCrypt);
         void'(AbCrypt__init_2(this_, p_algorithm, p_key));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint AbCrypt__m_encrypt_1__pA(longint this_, longint p_array);
+static function longint AbCrypt__m_encrypt_1__pA__xbyteA(longint this_, longint p_array);
     longint l_array = p_array;
     return 0;
     return 0;
 endfunction
-static function longint AbCrypt__m_decrypt_1__pA(longint this_, longint p_array);
+static function longint AbCrypt__m_decrypt_1__pA__xbyteA(longint this_, longint p_array);
     longint l_array = p_array;
     return 0;
     return 0;
 endfunction
-static function longint AbCrypt__m_mutilate_1__pA(longint this_, longint p_array);
+static function longint AbCrypt__m_mutilate_1__pA__xbyteA(longint this_, longint p_array);
     longint l_array = p_array;
     return 0;
     return 0;

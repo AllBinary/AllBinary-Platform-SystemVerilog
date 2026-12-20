@@ -28,7 +28,7 @@ static function longint HtmlNameMathData__sset_instance(longint v);
     return v;
 endfunction
 static function longint HtmlNameMathData__clinit();
-    if ((HtmlNameMathData__sinit != 0)) begin
+    if (HtmlNameMathData__sinit != 0) begin
         return 0;
     end
     HtmlNameMathData__sinit = 1;
@@ -38,23 +38,23 @@ static function longint HtmlNameMathData__clinit();
 endfunction
 static function longint HtmlNameMathData__initFields(longint this_);
     void'(HtmlNameMathData__uset_EQUALS(this_, jr_str("_EQUALS_")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlNameMathData__uset_PLUS(this_, jr_str("_PLUS_")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlNameMathData__uset_MINUS(this_, jr_str("_MINUS_")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlNameMathData__uset_DIVIDE(this_, jr_str("_DIVIDE_")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlNameMathData__uset_MULTIPLY(this_, jr_str("_MULTIPLY_")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -66,7 +66,7 @@ static function longint HtmlNameMathData__s_getInstance_0();
 endfunction
 static function longint HtmlNameMathData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlNameMathData__initFields(this_));
@@ -77,7 +77,7 @@ static function longint HtmlNameMathData__new_0();
     begin
         longint this_ = jnew(jcid_HtmlNameMathData, jsize_HtmlNameMathData);
         void'(HtmlNameMathData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

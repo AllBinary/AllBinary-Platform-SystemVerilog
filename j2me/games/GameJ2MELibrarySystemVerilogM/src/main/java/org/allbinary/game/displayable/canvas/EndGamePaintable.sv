@@ -18,7 +18,7 @@
 // jfield EndGamePaintable gameCanvas
 static longint EndGamePaintable__sinit = 0; // jglobal
 static function longint EndGamePaintable__clinit();
-    if ((EndGamePaintable__sinit != 0)) begin
+    if (EndGamePaintable__sinit != 0) begin
         return 0;
     end
     EndGamePaintable__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint EndGamePaintable__init_1(longint this_, longint p_gameCanvas);
     longint l_gameCanvas = p_gameCanvas;
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EndGamePaintable__initFields(this_));
@@ -43,16 +43,16 @@ static function longint EndGamePaintable__new_1(longint p_gameCanvas);
     begin
         longint this_ = jnew(jcid_EndGamePaintable, jsize_EndGamePaintable);
         void'(EndGamePaintable__init_1(this_, p_gameCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint EndGamePaintable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint EndGamePaintable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

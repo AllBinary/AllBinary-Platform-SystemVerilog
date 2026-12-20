@@ -23,7 +23,7 @@
 // jabstract ImageComparatorConstraintsInterface isFrameAllowed_1
 static longint ImageComparatorConstraintsInterface__sinit = 0; // jglobal
 static function longint ImageComparatorConstraintsInterface__clinit();
-    if ((ImageComparatorConstraintsInterface__sinit != 0)) begin
+    if (ImageComparatorConstraintsInterface__sinit != 0) begin
         return 0;
     end
     ImageComparatorConstraintsInterface__sinit = 1;

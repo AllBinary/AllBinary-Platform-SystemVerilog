@@ -27,7 +27,7 @@ static function longint UserRoleData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint UserRoleData__clinit();
-    if ((UserRoleData__sinit != 0)) begin
+    if (UserRoleData__sinit != 0) begin
         return 0;
     end
     UserRoleData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint UserRoleData__initFields(longint this_);
 endfunction
 static function longint UserRoleData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserRoleData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint UserRoleData__new_0();
     begin
         longint this_ = jnew(jcid_UserRoleData, jsize_UserRoleData);
         void'(UserRoleData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

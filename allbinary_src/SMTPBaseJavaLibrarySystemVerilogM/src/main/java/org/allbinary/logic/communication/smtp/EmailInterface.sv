@@ -20,7 +20,7 @@
 // jabstract EmailInterface log_0
 static longint EmailInterface__sinit = 0; // jglobal
 static function longint EmailInterface__clinit();
-    if ((EmailInterface__sinit != 0)) begin
+    if (EmailInterface__sinit != 0) begin
         return 0;
     end
     EmailInterface__sinit = 1;

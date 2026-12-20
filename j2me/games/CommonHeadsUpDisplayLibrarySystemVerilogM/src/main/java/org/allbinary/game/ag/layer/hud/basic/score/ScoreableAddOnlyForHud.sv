@@ -18,7 +18,7 @@
 // jfield ScoreableAddOnlyForHud scoreHudWidget
 static longint ScoreableAddOnlyForHud__sinit = 0; // jglobal
 static function longint ScoreableAddOnlyForHud__clinit();
-    if ((ScoreableAddOnlyForHud__sinit != 0)) begin
+    if (ScoreableAddOnlyForHud__sinit != 0) begin
         return 0;
     end
     ScoreableAddOnlyForHud__sinit = 1;
@@ -31,13 +31,13 @@ endfunction
 static function longint ScoreableAddOnlyForHud__init_1(longint this_, longint p_scoreVectorGraphic);
     longint l_scoreVectorGraphic = p_scoreVectorGraphic;
     void'(Scoreable__init_1(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScoreableAddOnlyForHud__initFields(this_));
     void'(ScoreableAddOnlyForHud__uset_scoreHudWidget(this_, l_scoreVectorGraphic));
     void'(jm_set_1__hI(jm_getScoreHudWidget_0(this_), 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,7 +47,7 @@ static function longint ScoreableAddOnlyForHud__new_1(longint p_scoreVectorGraph
     begin
         longint this_ = jnew(jcid_ScoreableAddOnlyForHud, jsize_ScoreableAddOnlyForHud);
         void'(ScoreableAddOnlyForHud__init_1(this_, p_scoreVectorGraphic));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,11 +60,11 @@ endfunction
 static function longint ScoreableAddOnlyForHud__m_addPoints_1__pI(longint this_, longint p_points);
     longint l_points = p_points;
     void'(Scoreable__m_addPoints_1__hI(this_, l_points));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_add_1__hI(jm_getScoreHudWidget_0(this_), l_points));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

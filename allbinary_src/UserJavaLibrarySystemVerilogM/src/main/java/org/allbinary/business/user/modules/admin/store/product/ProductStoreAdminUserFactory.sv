@@ -17,7 +17,7 @@
 // jclass ProductStoreAdminUserFactory extends Object implements UserFactoryInterface
 static longint ProductStoreAdminUserFactory__sinit = 0; // jglobal
 static function longint ProductStoreAdminUserFactory__clinit();
-    if ((ProductStoreAdminUserFactory__sinit != 0)) begin
+    if (ProductStoreAdminUserFactory__sinit != 0) begin
         return 0;
     end
     ProductStoreAdminUserFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ProductStoreAdminUserFactory__initFields(longint this_);
 endfunction
 static function longint ProductStoreAdminUserFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProductStoreAdminUserFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ProductStoreAdminUserFactory__new_0();
     begin
         longint this_ = jnew(jcid_ProductStoreAdminUserFactory, jsize_ProductStoreAdminUserFactory);
         void'(ProductStoreAdminUserFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,7 +50,7 @@ static function longint ProductStoreAdminUserFactory__m_getInstance_0(longint th
     return ProductStoreAdminUser__new_0();
     return 0;
 endfunction
-static function longint ProductStoreAdminUserFactory__m_getInstance_1__pO(longint this_, longint p_hashMap);
+static function longint ProductStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     return ProductStoreAdminUser__new_1(l_hashMap);
     return 0;

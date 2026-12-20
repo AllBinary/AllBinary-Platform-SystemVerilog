@@ -18,7 +18,7 @@
 // jfield GameAdStateBase adConfigurationP advertisementsP okayToShowAdsP
 static longint GameAdStateBase__sinit = 0; // jglobal
 static function longint GameAdStateBase__clinit();
-    if ((GameAdStateBase__sinit != 0)) begin
+    if (GameAdStateBase__sinit != 0) begin
         return 0;
     end
     GameAdStateBase__sinit = 1;
@@ -27,7 +27,7 @@ static function longint GameAdStateBase__clinit();
 endfunction
 static function longint GameAdStateBase__initFields(longint this_);
     void'(GameAdStateBase__uset_advertisementsP(this_, Advertisements__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,7 +35,7 @@ endfunction
 static function longint GameAdStateBase__init_1(longint this_, longint p_adConfiguration);
     longint l_adConfiguration = p_adConfiguration;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameAdStateBase__initFields(this_));
@@ -47,20 +47,20 @@ static function longint GameAdStateBase__new_1(longint p_adConfiguration);
     begin
         longint this_ = jnew(jcid_GameAdStateBase, jsize_GameAdStateBase);
         void'(GameAdStateBase__init_1(this_, p_adConfiguration));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint GameAdStateBase__m_initViewArray_1__pA(longint this_, longint p_viewArray);
+static function longint GameAdStateBase__m_initViewArray_1__pA__xAnyA(longint this_, longint p_viewArray);
     longint l_viewArray = p_viewArray;
     return 0;
 endfunction
-static function longint GameAdStateBase__m_onStart_1__pO(longint this_, longint p_anyType);
+static function longint GameAdStateBase__m_onStart_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     void'(jm_init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -83,15 +83,15 @@ endfunction
 static function longint GameAdStateBase__m_hide_0(longint this_);
     return 0;
 endfunction
-static function longint GameAdStateBase__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint GameAdStateBase__m_processAdState_2__pOO(longint this_, longint p_gameState, longint p_gameType);
+static function longint GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(longint this_, longint p_gameState, longint p_gameType);
     longint l_gameState = p_gameState;
     longint l_gameType = p_gameType;
     return 0;

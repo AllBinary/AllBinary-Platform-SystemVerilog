@@ -18,7 +18,7 @@
 // jabstract AutomaticCacheInterface get_1
 static longint AutomaticCacheInterface__sinit = 0; // jglobal
 static function longint AutomaticCacheInterface__clinit();
-    if ((AutomaticCacheInterface__sinit != 0)) begin
+    if (AutomaticCacheInterface__sinit != 0) begin
         return 0;
     end
     AutomaticCacheInterface__sinit = 1;

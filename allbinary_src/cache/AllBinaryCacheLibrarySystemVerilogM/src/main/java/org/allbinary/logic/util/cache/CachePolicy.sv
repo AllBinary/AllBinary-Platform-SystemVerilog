@@ -18,7 +18,7 @@
 // jfield CachePolicy name maxTime maxSize
 static longint CachePolicy__sinit = 0; // jglobal
 static function longint CachePolicy__clinit();
-    if ((CachePolicy__sinit != 0)) begin
+    if (CachePolicy__sinit != 0) begin
         return 0;
     end
     CachePolicy__sinit = 1;
@@ -33,17 +33,17 @@ static function longint CachePolicy__init_3(longint this_, longint p_name, longi
     longint l_maxTime = p_maxTime;
     longint l_maxSize = p_maxSize;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CachePolicy__initFields(this_));
     void'(CachePolicy__uset_name(this_, l_name));
     void'(jm_setMaxTime_1__hL(this_, l_maxTime));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_setMaxSize_1__hL(this_, l_maxSize));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -53,7 +53,7 @@ static function longint CachePolicy__new_3(longint p_name, longint p_maxTime, lo
     begin
         longint this_ = jnew(jcid_CachePolicy, jsize_CachePolicy);
         void'(CachePolicy__init_3(this_, p_name, p_maxTime, p_maxSize));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

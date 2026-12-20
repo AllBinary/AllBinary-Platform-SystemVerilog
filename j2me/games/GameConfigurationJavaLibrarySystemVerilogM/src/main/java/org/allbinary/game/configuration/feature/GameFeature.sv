@@ -17,7 +17,7 @@
 // jclass GameFeature extends Feature
 static longint GameFeature__sinit = 0; // jglobal
 static function longint GameFeature__clinit();
-    if ((GameFeature__sinit != 0)) begin
+    if (GameFeature__sinit != 0) begin
         return 0;
     end
     GameFeature__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint GameFeature__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Feature__init_1(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameFeature__initFields(this_));
@@ -41,7 +41,7 @@ static function longint GameFeature__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_GameFeature, jsize_GameFeature);
         void'(GameFeature__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

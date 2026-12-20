@@ -38,7 +38,7 @@ static function longint NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION
     return v;
 endfunction
 static function longint NullIndexedAnimationFactory__clinit();
-    if ((NullIndexedAnimationFactory__sinit != 0)) begin
+    if (NullIndexedAnimationFactory__sinit != 0) begin
         return 0;
     end
     NullIndexedAnimationFactory__sinit = 1;
@@ -49,14 +49,14 @@ static function longint NullIndexedAnimationFactory__clinit();
 endfunction
 static function longint NullIndexedAnimationFactory__initFields(longint this_);
     void'(NullIndexedAnimationFactory__uset_NULL_ANIMATION(this_, NullIndexedAnimationInner__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullIndexedAnimationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullIndexedAnimationFactory__initFields(this_));
@@ -67,7 +67,7 @@ static function longint NullIndexedAnimationFactory__new_0();
     begin
         longint this_ = jnew(jcid_NullIndexedAnimationFactory, jsize_NullIndexedAnimationFactory);
         void'(NullIndexedAnimationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -83,12 +83,12 @@ static function longint NullIndexedAnimationFactory__m_getInstance_1__pI(longint
     return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this_);
     return 0;
 endfunction
-static function longint NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO(longint this_, longint p_animationInterface);
+static function longint NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this_);
     return 0;
 endfunction
-static function longint NullIndexedAnimationFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

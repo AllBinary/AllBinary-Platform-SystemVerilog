@@ -17,7 +17,7 @@
 // jclass NoCrypt extends Object implements CryptInterface
 static longint NoCrypt__sinit = 0; // jglobal
 static function longint NoCrypt__clinit();
-    if ((NoCrypt__sinit != 0)) begin
+    if (NoCrypt__sinit != 0) begin
         return 0;
     end
     NoCrypt__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoCrypt__initFields(longint this_);
 endfunction
 static function longint NoCrypt__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoCrypt__initFields(this_);
@@ -39,18 +39,18 @@ static function longint NoCrypt__new_0();
     begin
         longint this_ = jnew(jcid_NoCrypt, jsize_NoCrypt);
         void'(NoCrypt__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NoCrypt__m_encrypt_1__pA(longint this_, longint p_array);
+static function longint NoCrypt__m_encrypt_1__pA__xbyteA(longint this_, longint p_array);
     longint l_array = p_array;
     return l_array;
     return 0;
 endfunction
-static function longint NoCrypt__m_decrypt_1__pA(longint this_, longint p_array);
+static function longint NoCrypt__m_decrypt_1__pA__xbyteA(longint this_, longint p_array);
     longint l_array = p_array;
     return l_array;
     return 0;

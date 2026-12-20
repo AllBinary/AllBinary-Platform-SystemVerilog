@@ -28,7 +28,7 @@ static function longint GameLimitedCommandTextItemArrayFactory__sset_instance(lo
     return v;
 endfunction
 static function longint GameLimitedCommandTextItemArrayFactory__clinit();
-    if ((GameLimitedCommandTextItemArrayFactory__sinit != 0)) begin
+    if (GameLimitedCommandTextItemArrayFactory__sinit != 0) begin
         return 0;
     end
     GameLimitedCommandTextItemArrayFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint GameLimitedCommandTextItemArrayFactory__clinit();
 endfunction
 static function longint GameLimitedCommandTextItemArrayFactory__initFields(longint this_);
     void'(GameLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory(this_, CommandTextItemArrayFactory__new_1(LimitCommandsVisitor__new_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameLimitedCommandTextItemArrayFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameLimitedCommandTextItemArrayFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint GameLimitedCommandTextItemArrayFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameLimitedCommandTextItemArrayFactory, jsize_GameLimitedCommandTextItemArrayFactory);
         void'(GameLimitedCommandTextItemArrayFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield OnlyTouchButtonRecognizer touchButtonRecognizer touchButtonProcessing
 static longint OnlyTouchButtonRecognizer__sinit = 0; // jglobal
 static function longint OnlyTouchButtonRecognizer__clinit();
-    if ((OnlyTouchButtonRecognizer__sinit != 0)) begin
+    if (OnlyTouchButtonRecognizer__sinit != 0) begin
         return 0;
     end
     OnlyTouchButtonRecognizer__sinit = 1;
@@ -27,19 +27,19 @@ static function longint OnlyTouchButtonRecognizer__clinit();
 endfunction
 static function longint OnlyTouchButtonRecognizer__initFields(longint this_);
     void'(OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OnlyTouchButtonRecognizer__init_0(longint this_);
     void'(MotionRecognizer__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OnlyTouchButtonRecognizer__initFields(this_));
     void'(OnlyTouchButtonRecognizer__uset_touchButtonRecognizer(this_, TouchButtonRecognizer__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -49,7 +49,7 @@ static function longint OnlyTouchButtonRecognizer__new_0();
     begin
         longint this_ = jnew(jcid_OnlyTouchButtonRecognizer, jsize_OnlyTouchButtonRecognizer);
         void'(OnlyTouchButtonRecognizer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -85,7 +85,7 @@ static function longint OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4
     longint l_modifiers = p_modifiers;
     if (jt(OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this_))) begin
         void'(jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_), l_x, l_y, l_deviceId));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

@@ -3,7 +3,7 @@
 // jinterface ABCustomItemStateListener
 static longint ABCustomItemStateListener__sinit = 0; // jglobal
 static function longint ABCustomItemStateListener__clinit();
-    if ((ABCustomItemStateListener__sinit != 0)) begin
+    if (ABCustomItemStateListener__sinit != 0) begin
         return 0;
     end
     ABCustomItemStateListener__sinit = 1;

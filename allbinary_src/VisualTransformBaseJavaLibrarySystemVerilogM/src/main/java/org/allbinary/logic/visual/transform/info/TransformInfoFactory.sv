@@ -17,7 +17,7 @@
 // jclass TransformInfoFactory extends Object
 static longint TransformInfoFactory__sinit = 0; // jglobal
 static function longint TransformInfoFactory__clinit();
-    if ((TransformInfoFactory__sinit != 0)) begin
+    if (TransformInfoFactory__sinit != 0) begin
         return 0;
     end
     TransformInfoFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TransformInfoFactory__initFields(longint this_);
 endfunction
 static function longint TransformInfoFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint TransformInfoFactory__new_0();
     begin
         longint this_ = jnew(jcid_TransformInfoFactory, jsize_TransformInfoFactory);
         void'(TransformInfoFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

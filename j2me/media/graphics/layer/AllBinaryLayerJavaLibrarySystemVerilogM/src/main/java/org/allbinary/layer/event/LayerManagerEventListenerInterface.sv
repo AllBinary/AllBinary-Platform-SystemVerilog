@@ -19,7 +19,7 @@
 // jabstract LayerManagerEventListenerInterface onDeleteLayerManagerEvent_1
 static longint LayerManagerEventListenerInterface__sinit = 0; // jglobal
 static function longint LayerManagerEventListenerInterface__clinit();
-    if ((LayerManagerEventListenerInterface__sinit != 0)) begin
+    if (LayerManagerEventListenerInterface__sinit != 0) begin
         return 0;
     end
     LayerManagerEventListenerInterface__sinit = 1;

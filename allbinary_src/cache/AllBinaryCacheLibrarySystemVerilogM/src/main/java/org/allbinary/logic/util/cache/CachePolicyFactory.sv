@@ -28,7 +28,7 @@ static function longint CachePolicyFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint CachePolicyFactory__clinit();
-    if ((CachePolicyFactory__sinit != 0)) begin
+    if (CachePolicyFactory__sinit != 0) begin
         return 0;
     end
     CachePolicyFactory__sinit = 1;
@@ -38,38 +38,38 @@ static function longint CachePolicyFactory__clinit();
 endfunction
 static function longint CachePolicyFactory__initFields(longint this_);
     void'(CachePolicyFactory__uset_NAME(this_, jr_str("lru")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CachePolicyFactory__uset_MAX_TIME_THOUSAND_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), Long__sget_MAX_VALUE(), 1000)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CachePolicyFactory__uset_THIRTY_MINUTES_TEN_THOUSAND_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji((ji((1000 * 60)) * 30)), 10000)));
-    if ((jexc != 0)) begin
+    void'(CachePolicyFactory__uset_THIRTY_MINUTES_TEN_THOUSAND_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji(ji(1000 * 60) * 30), 10000)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CachePolicyFactory__uset_THIRTY_MINUTES_FIFTY_THOUSAND_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji((ji((1000 * 60)) * 30)), 100000)));
-    if ((jexc != 0)) begin
+    void'(CachePolicyFactory__uset_THIRTY_MINUTES_FIFTY_THOUSAND_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji(ji(1000 * 60) * 30), 100000)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CachePolicyFactory__uset_ONE_MINUTE_FIVE_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji((ji((1000 * 60)) * 1)), 5)));
-    if ((jexc != 0)) begin
+    void'(CachePolicyFactory__uset_ONE_MINUTE_FIVE_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji(ji(1000 * 60) * 1), 5)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CachePolicyFactory__uset_ONE_MINUTE_TEN_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji((ji((1000 * 60)) * 1)), 10)));
-    if ((jexc != 0)) begin
+    void'(CachePolicyFactory__uset_ONE_MINUTE_TEN_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji(ji(1000 * 60) * 1), 10)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(CachePolicyFactory__uset_ONE_MINUTE_ONE_HUNDRED_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji((ji((1000 * 60)) * 1)), 100)));
-    if ((jexc != 0)) begin
+    void'(CachePolicyFactory__uset_ONE_MINUTE_ONE_HUNDRED_MAX(this_, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this_), ji(ji(1000 * 60) * 1), 100)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CachePolicyFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CachePolicyFactory__initFields(this_);
@@ -79,7 +79,7 @@ static function longint CachePolicyFactory__new_0();
     begin
         longint this_ = jnew(jcid_CachePolicyFactory, jsize_CachePolicyFactory);
         void'(CachePolicyFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

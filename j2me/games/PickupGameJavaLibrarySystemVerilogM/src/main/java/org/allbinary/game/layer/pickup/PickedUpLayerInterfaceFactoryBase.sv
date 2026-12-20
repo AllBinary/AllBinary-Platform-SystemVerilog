@@ -27,7 +27,7 @@ static function longint PickedUpLayerInterfaceFactoryBase__sset_NULL_PICKED_UP_L
     return v;
 endfunction
 static function longint PickedUpLayerInterfaceFactoryBase__clinit();
-    if ((PickedUpLayerInterfaceFactoryBase__sinit != 0)) begin
+    if (PickedUpLayerInterfaceFactoryBase__sinit != 0) begin
         return 0;
     end
     PickedUpLayerInterfaceFactoryBase__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PickedUpLayerInterfaceFactoryBase__initFields(longint th
 endfunction
 static function longint PickedUpLayerInterfaceFactoryBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PickedUpLayerInterfaceFactoryBase__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PickedUpLayerInterfaceFactoryBase__new_0();
     begin
         longint this_ = jnew(jcid_PickedUpLayerInterfaceFactoryBase, jsize_PickedUpLayerInterfaceFactoryBase);
         void'(PickedUpLayerInterfaceFactoryBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,21 +58,21 @@ static function longint PickedUpLayerInterfaceFactoryBase__new_0();
 endfunction
 static function longint PickedUpLayerInterfaceFactoryBase__m_getIconLayer_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PickedUpLayerInterfaceFactoryBase__m_getAnimationInterface_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PickedUpLayerInterfaceFactoryBase__m_getPickedUpLayerType_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

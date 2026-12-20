@@ -18,7 +18,7 @@
 // jfield InputProcessor gameInputStrings
 static longint InputProcessor__sinit = 0; // jglobal
 static function longint InputProcessor__clinit();
-    if ((InputProcessor__sinit != 0)) begin
+    if (InputProcessor__sinit != 0) begin
         return 0;
     end
     InputProcessor__sinit = 1;
@@ -27,14 +27,14 @@ static function longint InputProcessor__clinit();
 endfunction
 static function longint InputProcessor__initFields(longint this_);
     void'(InputProcessor__uset_gameInputStrings(this_, GameInputStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InputProcessor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return InputProcessor__initFields(this_);
@@ -44,7 +44,7 @@ static function longint InputProcessor__new_0();
     begin
         longint this_ = jnew(jcid_InputProcessor, jsize_InputProcessor);
         void'(InputProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint InputProcessor__m_keyPressedByDevice_2__pII(longint this
     longint l_deviceId = p_deviceId;
     return 0;
 endfunction
-static function longint InputProcessor__m_keyReleasedByDevice_3__pOII(longint this_, longint p_canvas, longint p_keyCode, longint p_deviceId);
+static function longint InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(longint this_, longint p_canvas, longint p_keyCode, longint p_deviceId);
     longint l_canvas = p_canvas;
     longint l_keyCode = p_keyCode;
     longint l_deviceId = p_deviceId;

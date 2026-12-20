@@ -23,7 +23,7 @@
 // jabstract BasicTransformerInterface translate_1
 static longint BasicTransformerInterface__sinit = 0; // jglobal
 static function longint BasicTransformerInterface__clinit();
-    if ((BasicTransformerInterface__sinit != 0)) begin
+    if (BasicTransformerInterface__sinit != 0) begin
         return 0;
     end
     BasicTransformerInterface__sinit = 1;

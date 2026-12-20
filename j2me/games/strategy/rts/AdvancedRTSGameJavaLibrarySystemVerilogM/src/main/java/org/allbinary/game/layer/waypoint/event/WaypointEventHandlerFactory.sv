@@ -27,7 +27,7 @@ static function longint WaypointEventHandlerFactory__sset_eventHandlerArray(long
     return v;
 endfunction
 static function longint WaypointEventHandlerFactory__clinit();
-    if ((WaypointEventHandlerFactory__sinit != 0)) begin
+    if (WaypointEventHandlerFactory__sinit != 0) begin
         return 0;
     end
     WaypointEventHandlerFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint WaypointEventHandlerFactory__initFields(longint this_);
 endfunction
 static function longint WaypointEventHandlerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return WaypointEventHandlerFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint WaypointEventHandlerFactory__new_0();
     begin
         longint this_ = jnew(jcid_WaypointEventHandlerFactory, jsize_WaypointEventHandlerFactory);
         void'(WaypointEventHandlerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint WaypointEventHandlerFactory__s_getInstance_1__pO(longint
     begin
         longint l_groupInterface = p_groupInterface;
         longint l_groupId = jm_getGroupId_0(l_groupInterface);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId);
@@ -71,23 +71,23 @@ endfunction
 static function longint WaypointEventHandlerFactory__s_removeAll_0();
     void'(WaypointEventHandlerFactory__clinit());
     begin
-        longint l_index = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1));
-        bit jfirst_N67895 = 1'b1;
+        longint l_index = ji(jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1);
+        bit jfirst_N69105 = 1'b1;
         while (1) begin
-            if ((!jfirst_N67895)) begin
-                l_index = ji((l_index - 1));
+            if (!jfirst_N69105) begin
+                l_index = ji(l_index - 1);
             end
-            jfirst_N67895 = 1'b0;
-            if ((!jt(jb((l_index >= 0))))) begin
+            jfirst_N69105 = 1'b0;
+            if (!jt(jb(l_index >= 0))) begin
                 break;
             end
             void'(jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

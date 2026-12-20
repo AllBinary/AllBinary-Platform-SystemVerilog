@@ -18,7 +18,7 @@
 // jabstract DriverCompositeInterface getDriver_0
 static longint DriverCompositeInterface__sinit = 0; // jglobal
 static function longint DriverCompositeInterface__clinit();
-    if ((DriverCompositeInterface__sinit != 0)) begin
+    if (DriverCompositeInterface__sinit != 0) begin
         return 0;
     end
     DriverCompositeInterface__sinit = 1;

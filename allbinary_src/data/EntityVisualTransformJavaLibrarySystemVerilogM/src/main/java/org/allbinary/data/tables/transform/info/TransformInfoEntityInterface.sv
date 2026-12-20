@@ -23,7 +23,7 @@
 // jabstract TransformInfoEntityInterface update_1
 static longint TransformInfoEntityInterface__sinit = 0; // jglobal
 static function longint TransformInfoEntityInterface__clinit();
-    if ((TransformInfoEntityInterface__sinit != 0)) begin
+    if (TransformInfoEntityInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoEntityInterface__sinit = 1;

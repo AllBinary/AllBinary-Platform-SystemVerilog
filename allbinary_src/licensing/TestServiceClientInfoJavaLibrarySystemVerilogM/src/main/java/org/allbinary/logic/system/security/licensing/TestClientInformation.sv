@@ -17,7 +17,7 @@
 // jclass TestClientInformation extends AbeClientInformation
 static longint TestClientInformation__sinit = 0; // jglobal
 static function longint TestClientInformation__clinit();
-    if ((TestClientInformation__sinit != 0)) begin
+    if (TestClientInformation__sinit != 0) begin
         return 0;
     end
     TestClientInformation__sinit = 1;
@@ -29,7 +29,7 @@ static function longint TestClientInformation__initFields(longint this_);
 endfunction
 static function longint TestClientInformation__init_0(longint this_);
     void'(AbeClientInformation__init_4(this_, jr_str("Test App Name"), jr_str("0.0.1"), jr_str("Test App Name 0.0.1"), jr_str("TA")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TestClientInformation__initFields(this_));
@@ -40,7 +40,7 @@ static function longint TestClientInformation__new_0();
     begin
         longint this_ = jnew(jcid_TestClientInformation, jsize_TestClientInformation);
         void'(TestClientInformation__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

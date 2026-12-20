@@ -14,7 +14,7 @@ static function longint AnalogLocationInputFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AnalogLocationInputFactory__clinit();
-    if ((AnalogLocationInputFactory__sinit != 0)) begin
+    if (AnalogLocationInputFactory__sinit != 0) begin
         return 0;
     end
     AnalogLocationInputFactory__sinit = 1;
@@ -24,7 +24,7 @@ static function longint AnalogLocationInputFactory__clinit();
 endfunction
 static function longint AnalogLocationInputFactory__initFields(longint this_);
     void'(AnalogLocationInputFactory__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,7 +36,7 @@ static function longint AnalogLocationInputFactory__s_getInstance_0();
 endfunction
 static function longint AnalogLocationInputFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AnalogLocationInputFactory__initFields(this_));
@@ -47,7 +47,7 @@ static function longint AnalogLocationInputFactory__new_0();
     begin
         longint this_ = jnew(jcid_AnalogLocationInputFactory, jsize_AnalogLocationInputFactory);
         void'(AnalogLocationInputFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -56,19 +56,19 @@ endfunction
 static function longint AnalogLocationInputFactory__m_addPlayer_1__pI(longint this_, longint p_playerInputId);
     longint l_playerInputId = p_playerInputId;
     longint l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT();
-    if (jt(jb((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this_)))))) begin
+    if (jt(jb(l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this_))))) begin
         l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this_), l_playerInputId);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if (jt(jb((l_analogLocationInput == AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT())))) begin
+    if (jt(jb(l_analogLocationInput == AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()))) begin
         l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_add_1__hO(AnalogLocationInputFactory__uget_list(this_), l_analogLocationInput));
-        if ((jexc != 0)) begin
+        void'(jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this_), l_analogLocationInput));
+        if (jexc != 0) begin
             return 0;
         end
     end

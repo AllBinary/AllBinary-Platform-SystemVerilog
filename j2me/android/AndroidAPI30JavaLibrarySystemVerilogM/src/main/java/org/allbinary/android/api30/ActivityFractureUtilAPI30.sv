@@ -27,7 +27,7 @@ static function longint ActivityFractureUtilAPI30__sset_instance30(longint v);
     return v;
 endfunction
 static function longint ActivityFractureUtilAPI30__clinit();
-    if ((ActivityFractureUtilAPI30__sinit != 0)) begin
+    if (ActivityFractureUtilAPI30__sinit != 0) begin
         return 0;
     end
     ActivityFractureUtilAPI30__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ActivityFractureUtilAPI30__initFields(longint this_);
 endfunction
 static function longint ActivityFractureUtilAPI30__init_0(longint this_);
     void'(ActivityFractureUtilAPI5__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ActivityFractureUtilAPI30__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ActivityFractureUtilAPI30__new_0();
     begin
         longint this_ = jnew(jcid_ActivityFractureUtilAPI30, jsize_ActivityFractureUtilAPI30);
         void'(ActivityFractureUtilAPI30__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,23 +61,23 @@ static function longint ActivityFractureUtilAPI30__s_getInstance_0();
     return ActivityFractureUtilAPI30__sget_instance30();
     return 0;
 endfunction
-static function longint ActivityFractureUtilAPI30__m_setFullScreen_1__pO(longint this_, longint p_activity);
+static function longint ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity(longint this_, longint p_activity);
     longint l_activity = p_activity;
     longint l_window = jm_getWindow_0(l_activity);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_windowInsetsController = WindowCompat__s_getInsetsController_2__hOU(l_window, jm_getDecorView_0(l_window));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_hide_1__hU(l_windowInsetsController, jm_systemBars_0(WindowInsetsCompat__sget_Type())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setSystemBarsBehavior_1__hU(l_windowInsetsController, WindowInsetsControllerCompat__sget_BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

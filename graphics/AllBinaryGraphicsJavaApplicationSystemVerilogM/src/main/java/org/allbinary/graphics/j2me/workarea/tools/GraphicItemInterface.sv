@@ -48,7 +48,7 @@
 // jabstract GraphicItemInterface duplicate_0
 static longint GraphicItemInterface__sinit = 0; // jglobal
 static function longint GraphicItemInterface__clinit();
-    if ((GraphicItemInterface__sinit != 0)) begin
+    if (GraphicItemInterface__sinit != 0) begin
         return 0;
     end
     GraphicItemInterface__sinit = 1;

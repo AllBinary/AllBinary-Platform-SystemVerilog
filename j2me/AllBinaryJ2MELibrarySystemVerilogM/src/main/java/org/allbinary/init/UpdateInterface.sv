@@ -18,7 +18,7 @@
 // jabstract UpdateInterface update_0
 static longint UpdateInterface__sinit = 0; // jglobal
 static function longint UpdateInterface__clinit();
-    if ((UpdateInterface__sinit != 0)) begin
+    if (UpdateInterface__sinit != 0) begin
         return 0;
     end
     UpdateInterface__sinit = 1;

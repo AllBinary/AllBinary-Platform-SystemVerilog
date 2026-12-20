@@ -19,7 +19,7 @@
 // jabstract TransformInfoHttpStoreInterface getStoreName_0
 static longint TransformInfoHttpStoreInterface__sinit = 0; // jglobal
 static function longint TransformInfoHttpStoreInterface__clinit();
-    if ((TransformInfoHttpStoreInterface__sinit != 0)) begin
+    if (TransformInfoHttpStoreInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoHttpStoreInterface__sinit = 1;

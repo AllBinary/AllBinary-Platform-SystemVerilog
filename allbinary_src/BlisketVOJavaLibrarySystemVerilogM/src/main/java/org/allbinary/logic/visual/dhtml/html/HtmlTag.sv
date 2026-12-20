@@ -18,7 +18,7 @@
 // jfield HtmlTag otherAttributes
 static longint HtmlTag__sinit = 0; // jglobal
 static function longint HtmlTag__clinit();
-    if ((HtmlTag__sinit != 0)) begin
+    if (HtmlTag__sinit != 0) begin
         return 0;
     end
     HtmlTag__sinit = 1;
@@ -30,12 +30,12 @@ static function longint HtmlTag__initFields(longint this_);
 endfunction
 static function longint HtmlTag__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlTag__initFields(this_));
     void'(HtmlTag__uset_otherAttributes(this_, jm_createHashMap_0(StdUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -45,7 +45,7 @@ static function longint HtmlTag__new_0();
     begin
         longint this_ = jnew(jcid_HtmlTag, jsize_HtmlTag);
         void'(HtmlTag__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint HtmlTag__m_addAttribute_2__pSS(longint this_, longint p_
     longint l_key = p_key;
     longint l_value = p_value;
     void'(jm_put_2__hSS(HtmlTag__uget_otherAttributes(this_), l_key, l_value));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

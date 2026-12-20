@@ -237,7 +237,7 @@ static function longint UserData__sset_CONFIGURATION(longint v);
     return v;
 endfunction
 static function longint UserData__clinit();
-    if ((UserData__sinit != 0)) begin
+    if (UserData__sinit != 0) begin
         return 0;
     end
     UserData__sinit = 1;
@@ -271,7 +271,7 @@ static function longint UserData__initFields(longint this_);
 endfunction
 static function longint UserData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(UserData__initFields(this_));
@@ -282,7 +282,7 @@ static function longint UserData__new_0();
     begin
         longint this_ = jnew(jcid_UserData, jsize_UserData);
         void'(UserData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

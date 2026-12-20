@@ -27,7 +27,7 @@ static function longint GameConfigurationPersistanceSingleton__sset_GAME_PERSIST
     return v;
 endfunction
 static function longint GameConfigurationPersistanceSingleton__clinit();
-    if ((GameConfigurationPersistanceSingleton__sinit != 0)) begin
+    if (GameConfigurationPersistanceSingleton__sinit != 0) begin
         return 0;
     end
     GameConfigurationPersistanceSingleton__sinit = 1;
@@ -45,7 +45,7 @@ static function longint GameConfigurationPersistanceSingleton__s_getInstance_0()
 endfunction
 static function longint GameConfigurationPersistanceSingleton__init_0(longint this_);
     void'(KeyValuePersistance__init_1(this_, jgetf_SAVED_GAME_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameConfigurationPersistanceSingleton__initFields(this_));
@@ -56,7 +56,7 @@ static function longint GameConfigurationPersistanceSingleton__new_0();
     begin
         longint this_ = jnew(jcid_GameConfigurationPersistanceSingleton, jsize_GameConfigurationPersistanceSingleton);
         void'(GameConfigurationPersistanceSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

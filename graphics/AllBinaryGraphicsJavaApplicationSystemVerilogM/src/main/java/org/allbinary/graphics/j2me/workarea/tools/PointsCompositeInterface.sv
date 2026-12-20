@@ -18,7 +18,7 @@
 // jabstract PointsCompositeInterface getPointsInterface_0
 static longint PointsCompositeInterface__sinit = 0; // jglobal
 static function longint PointsCompositeInterface__clinit();
-    if ((PointsCompositeInterface__sinit != 0)) begin
+    if (PointsCompositeInterface__sinit != 0) begin
         return 0;
     end
     PointsCompositeInterface__sinit = 1;

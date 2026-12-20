@@ -19,7 +19,7 @@
 // jabstract BasicCompositeEventHandlerInterface setEventHandler_1
 static longint BasicCompositeEventHandlerInterface__sinit = 0; // jglobal
 static function longint BasicCompositeEventHandlerInterface__clinit();
-    if ((BasicCompositeEventHandlerInterface__sinit != 0)) begin
+    if (BasicCompositeEventHandlerInterface__sinit != 0) begin
         return 0;
     end
     BasicCompositeEventHandlerInterface__sinit = 1;

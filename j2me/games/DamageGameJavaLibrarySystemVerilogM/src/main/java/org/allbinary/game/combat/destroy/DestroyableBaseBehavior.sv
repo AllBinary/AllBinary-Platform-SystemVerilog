@@ -27,7 +27,7 @@ static function longint DestroyableBaseBehavior__sset_instance(longint v);
     return v;
 endfunction
 static function longint DestroyableBaseBehavior__clinit();
-    if ((DestroyableBaseBehavior__sinit != 0)) begin
+    if (DestroyableBaseBehavior__sinit != 0) begin
         return 0;
     end
     DestroyableBaseBehavior__sinit = 1;
@@ -40,7 +40,7 @@ static function longint DestroyableBaseBehavior__initFields(longint this_);
 endfunction
 static function longint DestroyableBaseBehavior__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DestroyableBaseBehavior__initFields(this_);
@@ -50,7 +50,7 @@ static function longint DestroyableBaseBehavior__new_0();
     begin
         longint this_ = jnew(jcid_DestroyableBaseBehavior, jsize_DestroyableBaseBehavior);
         void'(DestroyableBaseBehavior__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,7 +67,7 @@ static function longint DestroyableBaseBehavior__m_getName_0(longint this_);
 endfunction
 static function longint DestroyableBaseBehavior__m_isDestroyed_0(longint this_);
     void'(jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

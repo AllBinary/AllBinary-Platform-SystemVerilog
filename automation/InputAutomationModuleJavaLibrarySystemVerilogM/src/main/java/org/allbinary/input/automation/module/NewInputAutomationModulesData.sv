@@ -27,7 +27,7 @@ static function longint NewInputAutomationModulesData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint NewInputAutomationModulesData__clinit();
-    if ((NewInputAutomationModulesData__sinit != 0)) begin
+    if (NewInputAutomationModulesData__sinit != 0) begin
         return 0;
     end
     NewInputAutomationModulesData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NewInputAutomationModulesData__initFields(longint this_)
 endfunction
 static function longint NewInputAutomationModulesData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NewInputAutomationModulesData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint NewInputAutomationModulesData__new_0();
     begin
         longint this_ = jnew(jcid_NewInputAutomationModulesData, jsize_NewInputAutomationModulesData);
         void'(NewInputAutomationModulesData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

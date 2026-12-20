@@ -6,7 +6,7 @@
 // jabstract Bundle start_1
 static longint Bundle__sinit = 0; // jglobal
 static function longint Bundle__clinit();
-    if ((Bundle__sinit != 0)) begin
+    if (Bundle__sinit != 0) begin
         return 0;
     end
     Bundle__sinit = 1;

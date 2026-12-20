@@ -21,7 +21,7 @@
 // jabstract RaceTrackGeographicMapInterface setRaceTrackData_1
 static longint RaceTrackGeographicMapInterface__sinit = 0; // jglobal
 static function longint RaceTrackGeographicMapInterface__clinit();
-    if ((RaceTrackGeographicMapInterface__sinit != 0)) begin
+    if (RaceTrackGeographicMapInterface__sinit != 0) begin
         return 0;
     end
     RaceTrackGeographicMapInterface__sinit = 1;

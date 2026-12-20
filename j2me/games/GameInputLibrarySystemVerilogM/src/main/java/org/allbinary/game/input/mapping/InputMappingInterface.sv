@@ -18,7 +18,7 @@
 // jabstract InputMappingInterface processInputMapping_2
 static longint InputMappingInterface__sinit = 0; // jglobal
 static function longint InputMappingInterface__clinit();
-    if ((InputMappingInterface__sinit != 0)) begin
+    if (InputMappingInterface__sinit != 0) begin
         return 0;
     end
     InputMappingInterface__sinit = 1;

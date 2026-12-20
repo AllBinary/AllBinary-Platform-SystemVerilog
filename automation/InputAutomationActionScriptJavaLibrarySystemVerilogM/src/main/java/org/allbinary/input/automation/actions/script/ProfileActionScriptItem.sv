@@ -138,7 +138,7 @@ static function longint ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT(longint v
     return v;
 endfunction
 static function longint ProfileActionScriptItem__clinit();
-    if ((ProfileActionScriptItem__sinit != 0)) begin
+    if (ProfileActionScriptItem__sinit != 0) begin
         return 0;
     end
     ProfileActionScriptItem__sinit = 1;
@@ -159,11 +159,11 @@ static function longint ProfileActionScriptItem__clinit();
 endfunction
 static function longint ProfileActionScriptItem__initFields(longint this_);
     void'(ProfileActionScriptItem__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProfileActionScriptItem__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -172,16 +172,16 @@ static function longint ProfileActionScriptItem__init_2(longint this_, longint p
     longint l_label = p_label;
     longint l_node = p_node;
     void'(DefaultMutableTreeNode__init_1(this_, l_label));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProfileActionScriptItem__initFields(this_));
     void'(jm_init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this_), jr_concat(jr_str("Label: "), l_label), this_, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -191,7 +191,7 @@ static function longint ProfileActionScriptItem__new_2(longint p_label, longint 
     begin
         longint this_ = jnew(jcid_ProfileActionScriptItem, jsize_ProfileActionScriptItem);
         void'(ProfileActionScriptItem__init_2(this_, p_label, p_node));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -200,16 +200,16 @@ endfunction
 static function longint ProfileActionScriptItem__init_1(longint this_, longint p_label);
     longint l_label = p_label;
     void'(DefaultMutableTreeNode__init_1(this_, l_label));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ProfileActionScriptItem__initFields(this_));
     void'(jm_init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this_), jr_concat(jr_str("Label: "), l_label), this_, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -219,51 +219,51 @@ static function longint ProfileActionScriptItem__new_1(longint p_label);
     begin
         longint this_ = jnew(jcid_ProfileActionScriptItem, jsize_ProfileActionScriptItem);
         void'(ProfileActionScriptItem__init_1(this_, p_label));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
 static function longint ProfileActionScriptItem__m_init_0(longint this_);
-    void'(jm_setJPopupMenu_1__hO(this_, JPopupMenu__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_setJPopupMenu_1__hO__xJPopupMenu(this_, JPopupMenu__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_jMenuItemEdit = JMenuItem__new_1(ProfileActionScriptItem__uget_EDIT(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_jMenuItemDelete = JMenuItem__new_1(ProfileActionScriptItem__uget_DELETE(this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_addActionListener_1__hO(l_jMenuItemEdit, this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_addActionListener_1__hO(l_jMenuItemDelete, this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_add_1__hO(jm_getJPopupMenu_0(this_), l_jMenuItemEdit));
-            if ((jexc != 0)) begin
+            void'(jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this_), l_jMenuItemEdit));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_add_1__hO(jm_getJPopupMenu_0(this_), l_jMenuItemDelete));
-            if ((jexc != 0)) begin
+            void'(jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this_), l_jMenuItemDelete));
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
         end
     end
 endfunction
-static function longint ProfileActionScriptItem__m_process_1__pO(longint this_, longint p_frame);
+static function longint ProfileActionScriptItem__m_process_1__pO__xLong(longint this_, longint p_frame);
     longint l_frame = p_frame;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -274,22 +274,22 @@ static function longint ProfileActionScriptItem__m_getJPopupMenu_0(longint this_
 endfunction
 static function longint ProfileActionScriptItem__m_showDialog_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint ProfileActionScriptItem__m_actionPerformed_1__pO(longint this_, longint p_actionEvent);
+static function longint ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent(longint this_, longint p_actionEvent);
     longint l_actionEvent = p_actionEvent;
-    if (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0)))) begin
+    if (jt(jb(jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0))) begin
         void'(jm_showDialog_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint ProfileActionScriptItem__m_setJPopupMenu_1__pO(longint this_, longint p_jPopupMenu);
+static function longint ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu(longint this_, longint p_jPopupMenu);
     longint l_jPopupMenu = p_jPopupMenu;
     void'(ProfileActionScriptItem__uset_jPopupMenu(this_, l_jPopupMenu));
     return 0;

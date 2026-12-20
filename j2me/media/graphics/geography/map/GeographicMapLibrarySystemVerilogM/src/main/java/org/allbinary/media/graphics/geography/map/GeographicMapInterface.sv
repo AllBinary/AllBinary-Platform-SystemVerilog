@@ -31,7 +31,7 @@
 // jabstract GeographicMapInterface getBackgroundBasicColor_0
 static longint GeographicMapInterface__sinit = 0; // jglobal
 static function longint GeographicMapInterface__clinit();
-    if ((GeographicMapInterface__sinit != 0)) begin
+    if (GeographicMapInterface__sinit != 0) begin
         return 0;
     end
     GeographicMapInterface__sinit = 1;

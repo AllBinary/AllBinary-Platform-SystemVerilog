@@ -18,7 +18,7 @@
 // jfield SimpleTransform xsltFilePath dataFilePath
 static longint SimpleTransform__sinit = 0; // jglobal
 static function longint SimpleTransform__clinit();
-    if ((SimpleTransform__sinit != 0)) begin
+    if (SimpleTransform__sinit != 0) begin
         return 0;
     end
     SimpleTransform__sinit = 1;
@@ -32,7 +32,7 @@ static function longint SimpleTransform__init_2(longint this_, longint p_xsltFil
     longint l_xsltFilePath = p_xsltFilePath;
     longint l_dataFilePath = p_dataFilePath;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SimpleTransform__initFields(this_));
@@ -45,7 +45,7 @@ static function longint SimpleTransform__new_2(longint p_xsltFilePath, longint p
     begin
         longint this_ = jnew(jcid_SimpleTransform, jsize_SimpleTransform);
         void'(SimpleTransform__init_2(this_, p_xsltFilePath, p_dataFilePath));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,17 +53,17 @@ static function longint SimpleTransform__new_2(longint p_xsltFilePath, longint p
 endfunction
 static function longint SimpleTransform__m_transform_0(longint this_);
     longint l_inputStream = AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_xsltFilePath(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_document = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_dataFilePath(this_))));
-        if ((jexc != 0)) begin
+        longint l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_dataFilePath(this_))));
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_result = jm_translate_2__hOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_inputStream), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_document))));
-            if ((jexc != 0)) begin
+            longint l_result = jm_translate_2__hOO__xStreamSource_StreamSource(XslHelper__s_getInstance_0(), StreamSource__new_1(l_inputStream), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_document))));
+            if (jexc != 0) begin
                 return 0;
             end
             return l_result;

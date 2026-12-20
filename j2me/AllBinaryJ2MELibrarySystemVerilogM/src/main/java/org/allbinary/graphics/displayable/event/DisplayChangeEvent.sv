@@ -17,7 +17,7 @@
 // jclass DisplayChangeEvent extends AllBinaryEventObject
 static longint DisplayChangeEvent__sinit = 0; // jglobal
 static function longint DisplayChangeEvent__clinit();
-    if ((DisplayChangeEvent__sinit != 0)) begin
+    if (DisplayChangeEvent__sinit != 0) begin
         return 0;
     end
     DisplayChangeEvent__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint DisplayChangeEvent__init_1(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     void'(AllBinaryEventObject__init_1(this_, l_anyType));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DisplayChangeEvent__initFields(this_));
@@ -41,7 +41,7 @@ static function longint DisplayChangeEvent__new_1(longint p_anyType);
     begin
         longint this_ = jnew(jcid_DisplayChangeEvent, jsize_DisplayChangeEvent);
         void'(DisplayChangeEvent__init_1(this_, p_anyType));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

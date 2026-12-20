@@ -20,7 +20,7 @@
 // jabstract SpecialItemsEntityInterface update_1
 static longint SpecialItemsEntityInterface__sinit = 0; // jglobal
 static function longint SpecialItemsEntityInterface__clinit();
-    if ((SpecialItemsEntityInterface__sinit != 0)) begin
+    if (SpecialItemsEntityInterface__sinit != 0) begin
         return 0;
     end
     SpecialItemsEntityInterface__sinit = 1;

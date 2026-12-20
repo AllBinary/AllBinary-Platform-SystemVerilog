@@ -27,7 +27,7 @@ static function longint ServiceClientInformationInterfaceFactory__sset_instance(
     return v;
 endfunction
 static function longint ServiceClientInformationInterfaceFactory__clinit();
-    if ((ServiceClientInformationInterfaceFactory__sinit != 0)) begin
+    if (ServiceClientInformationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     ServiceClientInformationInterfaceFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ServiceClientInformationInterfaceFactory__initFields(lon
 endfunction
 static function longint ServiceClientInformationInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ServiceClientInformationInterfaceFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ServiceClientInformationInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_ServiceClientInformationInterfaceFactory, jsize_ServiceClientInformationInterfaceFactory);
         void'(ServiceClientInformationInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

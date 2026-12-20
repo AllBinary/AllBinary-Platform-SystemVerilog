@@ -28,7 +28,7 @@ static function longint AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTAT
     return v;
 endfunction
 static function longint AllBinaryOrientationSensor__clinit();
-    if ((AllBinaryOrientationSensor__sinit != 0)) begin
+    if (AllBinaryOrientationSensor__sinit != 0) begin
         return 0;
     end
     AllBinaryOrientationSensor__sinit = 1;
@@ -38,23 +38,23 @@ static function longint AllBinaryOrientationSensor__clinit();
 endfunction
 static function longint AllBinaryOrientationSensor__initFields(longint this_);
     void'(AllBinaryOrientationSensor__uset_sensorDataFloatArray(this_, PrimitiveFloatUtil__s_getArrayInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryOrientationSensor__uset_listener(this_, NoCompleteMotionGestureInputEventListener__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO(longint this_, longint p_completeMotionGestureInputEventListenerInterface);
+static function longint AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(longint this_, longint p_completeMotionGestureInputEventListenerInterface);
     longint l_completeMotionGestureInputEventListenerInterface = p_completeMotionGestureInputEventListenerInterface;
     void'(AllBinaryOrientationSensor__uset_listener(this_, l_completeMotionGestureInputEventListenerInterface));
     return 0;
 endfunction
 static function longint AllBinaryOrientationSensor__init_0(longint this_);
     void'(AllBinarySensor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryOrientationSensor__initFields(this_));
@@ -65,7 +65,7 @@ static function longint AllBinaryOrientationSensor__new_0();
     begin
         longint this_ = jnew(jcid_AllBinaryOrientationSensor, jsize_AllBinaryOrientationSensor);
         void'(AllBinaryOrientationSensor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -73,7 +73,7 @@ static function longint AllBinaryOrientationSensor__new_0();
 endfunction
 static function longint AllBinaryOrientationSensor__m_getOrientation_0(longint this_);
     void'(jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(this_)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

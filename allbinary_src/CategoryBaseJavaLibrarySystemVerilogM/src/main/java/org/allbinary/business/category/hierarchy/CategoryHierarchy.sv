@@ -18,7 +18,7 @@
 // jfield CategoryHierarchy rootCategoryInterface parentCategoryInterface level
 static longint CategoryHierarchy__sinit = 0; // jglobal
 static function longint CategoryHierarchy__clinit();
-    if ((CategoryHierarchy__sinit != 0)) begin
+    if (CategoryHierarchy__sinit != 0) begin
         return 0;
     end
     CategoryHierarchy__sinit = 1;
@@ -32,17 +32,17 @@ static function longint CategoryHierarchy__init_2(longint this_, longint p_rootC
     longint l_rootCategoryInterface = p_rootCategoryInterface;
     longint l_parentCategoryInterface = p_parentCategoryInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryHierarchy__initFields(this_));
     void'(CategoryHierarchy__uset_level(this_, 0));
-    void'(jm_setRoot_1__hO(this_, l_rootCategoryInterface));
-    if ((jexc != 0)) begin
+    void'(jm_setRoot_1__hO__xCategoryInterface(this_, l_rootCategoryInterface));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setParent_1__hO(this_, l_parentCategoryInterface));
-    if ((jexc != 0)) begin
+    void'(jm_setParent_1__hO__xCategoryInterface(this_, l_parentCategoryInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -52,7 +52,7 @@ static function longint CategoryHierarchy__new_2(longint p_rootCategoryInterface
     begin
         longint this_ = jnew(jcid_CategoryHierarchy, jsize_CategoryHierarchy);
         void'(CategoryHierarchy__init_2(this_, p_rootCategoryInterface, p_parentCategoryInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,17 +63,17 @@ static function longint CategoryHierarchy__init_3(longint this_, longint p_rootC
     longint l_parentCategoryInterface = p_parentCategoryInterface;
     longint l_level = p_level;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryHierarchy__initFields(this_));
     void'(CategoryHierarchy__uset_level(this_, l_level));
-    void'(jm_setRoot_1__hO(this_, l_rootCategoryInterface));
-    if ((jexc != 0)) begin
+    void'(jm_setRoot_1__hO__xCategoryInterface(this_, l_rootCategoryInterface));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setParent_1__hO(this_, l_parentCategoryInterface));
-    if ((jexc != 0)) begin
+    void'(jm_setParent_1__hO__xCategoryInterface(this_, l_parentCategoryInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -83,7 +83,7 @@ static function longint CategoryHierarchy__new_3(longint p_rootCategoryInterface
     begin
         longint this_ = jnew(jcid_CategoryHierarchy, jsize_CategoryHierarchy);
         void'(CategoryHierarchy__init_3(this_, p_rootCategoryInterface, p_parentCategoryInterface, p_level));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -94,25 +94,25 @@ static function longint CategoryHierarchy__init_b_3(longint this_, longint p_roo
     longint l_parentCategoryInterface = p_parentCategoryInterface;
     longint l_categoryPropertiesHashMap = p_categoryPropertiesHashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CategoryHierarchy__initFields(this_));
     begin
-        longint l_levelString = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        longint l_levelString = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())));
+        if (jexc != 0) begin
             return 0;
         end
         void'(CategoryHierarchy__uset_level(this_, jm_intValue_0(Integer__s_valueOfString_1(l_levelString))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_setRoot_1__hO(this_, l_rootCategoryInterface));
-        if ((jexc != 0)) begin
+        void'(jm_setRoot_1__hO__xCategoryInterface(this_, l_rootCategoryInterface));
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_setParent_1__hO(this_, l_parentCategoryInterface));
-        if ((jexc != 0)) begin
+        void'(jm_setParent_1__hO__xCategoryInterface(this_, l_parentCategoryInterface));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -123,7 +123,7 @@ static function longint CategoryHierarchy__new_b_3(longint p_rootCategoryInterfa
     begin
         longint this_ = jnew(jcid_CategoryHierarchy, jsize_CategoryHierarchy);
         void'(CategoryHierarchy__init_b_3(this_, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesHashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -142,12 +142,12 @@ static function longint CategoryHierarchy__m_setLevel_1__pI(longint this_, longi
     void'(CategoryHierarchy__uset_level(this_, l_level));
     return 0;
 endfunction
-static function longint CategoryHierarchy__m_setParent_1__pO(longint this_, longint p_categoryInterface);
+static function longint CategoryHierarchy__m_setParent_1__pO__xCategoryInterface(longint this_, longint p_categoryInterface);
     longint l_categoryInterface = p_categoryInterface;
     void'(CategoryHierarchy__uset_parentCategoryInterface(this_, l_categoryInterface));
     return 0;
 endfunction
-static function longint CategoryHierarchy__m_setRoot_1__pO(longint this_, longint p_categoryInterface);
+static function longint CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface(longint this_, longint p_categoryInterface);
     longint l_categoryInterface = p_categoryInterface;
     void'(CategoryHierarchy__uset_rootCategoryInterface(this_, l_categoryInterface));
     return 0;

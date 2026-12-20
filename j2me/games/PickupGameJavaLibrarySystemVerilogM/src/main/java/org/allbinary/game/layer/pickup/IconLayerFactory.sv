@@ -17,7 +17,7 @@
 // jclass IconLayerFactory extends Object
 static longint IconLayerFactory__sinit = 0; // jglobal
 static function longint IconLayerFactory__clinit();
-    if ((IconLayerFactory__sinit != 0)) begin
+    if (IconLayerFactory__sinit != 0) begin
         return 0;
     end
     IconLayerFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint IconLayerFactory__initFields(longint this_);
 endfunction
 static function longint IconLayerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return IconLayerFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint IconLayerFactory__new_0();
     begin
         longint this_ = jnew(jcid_IconLayerFactory, jsize_IconLayerFactory);
         void'(IconLayerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

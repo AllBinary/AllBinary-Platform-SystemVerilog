@@ -28,7 +28,7 @@ static function longint RendererStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint RendererStrings__clinit();
-    if ((RendererStrings__sinit != 0)) begin
+    if (RendererStrings__sinit != 0) begin
         return 0;
     end
     RendererStrings__sinit = 1;
@@ -38,30 +38,30 @@ static function longint RendererStrings__clinit();
 endfunction
 static function longint RendererStrings__initFields(longint this_);
     void'(RendererStrings__uset_ON_SURFACE_CREATED(this_, jr_str("onSurfaceCreated")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RendererStrings__uset_ON_SURFACE_CHANGED(this_, jr_str("onSurfaceChanged")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RendererStrings__uset_ON_DRAW_FRAME(this_, jr_str("onDrawFrame")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RendererStrings__uset_ON_DRAW_FRAME_THREED(this_, jr_str("onDrawFrameThreed")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RendererStrings__uset_ON_DRAW_FRAME_2D(this_, jr_str("onDrawFrame2d")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RendererStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RendererStrings__initFields(this_);
@@ -71,7 +71,7 @@ static function longint RendererStrings__new_0();
     begin
         longint this_ = jnew(jcid_RendererStrings, jsize_RendererStrings);
         void'(RendererStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

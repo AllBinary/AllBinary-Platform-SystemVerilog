@@ -18,7 +18,7 @@
 // jfield AbFileOutputStream fileOutputStream
 static longint AbFileOutputStream__sinit = 0; // jglobal
 static function longint AbFileOutputStream__clinit();
-    if ((AbFileOutputStream__sinit != 0)) begin
+    if (AbFileOutputStream__sinit != 0) begin
         return 0;
     end
     AbFileOutputStream__sinit = 1;
@@ -32,7 +32,7 @@ static function longint AbFileOutputStream__s_createFromAbFile_1__pO(longint p_f
     void'(AbFileOutputStream__clinit());
     begin
         longint l_file = p_file;
-        return AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO(l_file)));
+        return AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
         return 0;
     end
 endfunction
@@ -65,7 +65,7 @@ endfunction
 static function longint AbFileOutputStream__init_1(longint this_, longint p_fileOutputStream);
     longint l_fileOutputStream = p_fileOutputStream;
     void'(OutputStream__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AbFileOutputStream__initFields(this_));
@@ -77,7 +77,7 @@ static function longint AbFileOutputStream__new_1(longint p_fileOutputStream);
     begin
         longint this_ = jnew(jcid_AbFileOutputStream, jsize_AbFileOutputStream);
         void'(AbFileOutputStream__init_1(this_, p_fileOutputStream));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -85,7 +85,7 @@ static function longint AbFileOutputStream__new_1(longint p_fileOutputStream);
 endfunction
 static function longint AbFileOutputStream__m_close_0(longint this_);
     void'(jm_close_0(AbFileOutputStream__uget_fileOutputStream(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -94,20 +94,20 @@ static function longint AbFileOutputStream__m_getChannel_0(longint this_);
     return jm_getChannel_0(AbFileOutputStream__uget_fileOutputStream(this_));
     return 0;
 endfunction
-static function longint AbFileOutputStream__m_write_1__pA(longint this_, longint p_buffer);
+static function longint AbFileOutputStream__m_write_1__pA__xbyteA(longint this_, longint p_buffer);
     longint l_buffer = p_buffer;
-    void'(jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer));
-    if ((jexc != 0)) begin
+    void'(jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint AbFileOutputStream__m_write_3__pAII(longint this_, longint p_buffer, longint p_offset, longint p_count);
+static function longint AbFileOutputStream__m_write_3__pAII__xbyteA_int_int(longint this_, longint p_buffer, longint p_offset, longint p_count);
     longint l_buffer = p_buffer;
     longint l_offset = p_offset;
     longint l_count = p_count;
-    void'(jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer, l_offset, l_count));
-    if ((jexc != 0)) begin
+    void'(jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer, l_offset, l_count));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -115,7 +115,7 @@ endfunction
 static function longint AbFileOutputStream__m_write_1__pI(longint this_, longint p_b);
     longint l_b = p_b;
     void'(jm_write_1__hI(AbFileOutputStream__uget_fileOutputStream(this_), l_b));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

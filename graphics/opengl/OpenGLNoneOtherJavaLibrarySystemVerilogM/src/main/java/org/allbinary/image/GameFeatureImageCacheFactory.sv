@@ -17,7 +17,7 @@
 // jclass GameFeatureImageCacheFactory extends Object
 static longint GameFeatureImageCacheFactory__sinit = 0; // jglobal
 static function longint GameFeatureImageCacheFactory__clinit();
-    if ((GameFeatureImageCacheFactory__sinit != 0)) begin
+    if (GameFeatureImageCacheFactory__sinit != 0) begin
         return 0;
     end
     GameFeatureImageCacheFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GameFeatureImageCacheFactory__initFields(longint this_);
 endfunction
 static function longint GameFeatureImageCacheFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameFeatureImageCacheFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint GameFeatureImageCacheFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameFeatureImageCacheFactory, jsize_GameFeatureImageCacheFactory);
         void'(GameFeatureImageCacheFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ endfunction
 static function longint GameFeatureImageCacheFactory__s_init_0();
     void'(GameFeatureImageCacheFactory__clinit());
     void'(ImageCacheFactory__s_init_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -61,7 +61,7 @@ endfunction
 static function longint GameFeatureImageCacheFactory__s_releaseAll_0();
     void'(GameFeatureImageCacheFactory__clinit());
     void'(jm_releaseAll_0(ImageCacheFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

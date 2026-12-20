@@ -17,7 +17,7 @@
 // jclass MotionInputMappingEventListener extends Object implements InputMappingEventListenerInterface
 static longint MotionInputMappingEventListener__sinit = 0; // jglobal
 static function longint MotionInputMappingEventListener__clinit();
-    if ((MotionInputMappingEventListener__sinit != 0)) begin
+    if (MotionInputMappingEventListener__sinit != 0) begin
         return 0;
     end
     MotionInputMappingEventListener__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MotionInputMappingEventListener__initFields(longint this
 endfunction
 static function longint MotionInputMappingEventListener__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MotionInputMappingEventListener__initFields(this_);
@@ -39,21 +39,21 @@ static function longint MotionInputMappingEventListener__new_0();
     begin
         longint this_ = jnew(jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener);
         void'(MotionInputMappingEventListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint MotionInputMappingEventListener__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(longint this_, longint p_inputMappingEvent);
+static function longint MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(longint this_, longint p_inputMappingEvent);
     longint l_inputMappingEvent = p_inputMappingEvent;
     return 0;
 endfunction

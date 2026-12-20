@@ -28,7 +28,7 @@ static function longint GDResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint GDResources__clinit();
-    if ((GDResources__sinit != 0)) begin
+    if (GDResources__sinit != 0) begin
         return 0;
     end
     GDResources__sinit = 1;
@@ -38,14 +38,14 @@ static function longint GDResources__clinit();
 endfunction
 static function longint GDResources__initFields(longint this_);
     void'(GDResources__uset_resourceStringArray(this_, jr_newArray(0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GDResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GDResources__initFields(this_);
@@ -55,7 +55,7 @@ static function longint GDResources__new_0();
     begin
         longint this_ = jnew(jcid_GDResources, jsize_GDResources);
         void'(GDResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

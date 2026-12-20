@@ -18,7 +18,7 @@
 // jfield RTSLayerCompositePaintable upgradeCost downGradeCost UPGRADE DOWNGRADE upgradableRTSLayerHudPaintable
 static longint RTSLayerCompositePaintable__sinit = 0; // jglobal
 static function longint RTSLayerCompositePaintable__clinit();
-    if ((RTSLayerCompositePaintable__sinit != 0)) begin
+    if (RTSLayerCompositePaintable__sinit != 0) begin
         return 0;
     end
     RTSLayerCompositePaintable__sinit = 1;
@@ -27,19 +27,19 @@ static function longint RTSLayerCompositePaintable__clinit();
 endfunction
 static function longint RTSLayerCompositePaintable__initFields(longint this_);
     void'(RTSLayerCompositePaintable__uset_upgradeCost(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSLayerCompositePaintable__uset_downGradeCost(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSLayerCompositePaintable__uset_UPGRADE(this_, jr_str("Up: $")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSLayerCompositePaintable__uset_DOWNGRADE(this_, jr_str("Down: $-")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,7 +47,7 @@ endfunction
 static function longint RTSLayerCompositePaintable__init_1(longint this_, longint p_upgradableRTSLayerHudPaintable);
     longint l_upgradableRTSLayerHudPaintable = p_upgradableRTSLayerHudPaintable;
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSLayerCompositePaintable__initFields(this_));
@@ -59,46 +59,46 @@ static function longint RTSLayerCompositePaintable__new_1(longint p_upgradableRT
     begin
         longint this_ = jnew(jcid_RTSLayerCompositePaintable, jsize_RTSLayerCompositePaintable);
         void'(RTSLayerCompositePaintable__init_1(this_, p_upgradableRTSLayerHudPaintable));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint RTSLayerCompositePaintable__m_update_1__pO(longint this_, longint p_rtsLayer);
+static function longint RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer(longint this_, longint p_rtsLayer);
     longint l_rtsLayer = p_rtsLayer;
     if (jt(jm_isUpgradeable_0(l_rtsLayer))) begin
         void'(jm_setUpgradeCost_1__hS(this_, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this_)), ji(jm_getUpgradeCost_0(l_rtsLayer))))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end else begin
         void'(jm_setUpgradeCost_1__hS(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     if (jt(jm_isDowngradeable_0(l_rtsLayer))) begin
         void'(jm_setDownGradeCost_1__hS(this_, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_DOWNGRADE(this_)), jm_getDowngradeCost_0(l_rtsLayer)))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end else begin
         void'(jm_setDownGradeCost_1__hS(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint RTSLayerCompositePaintable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint RTSLayerCompositePaintable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     void'(jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this_), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_)), 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_drawString_4__hOIII(l_graphics, jm_getUpgradeCost_0(this_), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_)), 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

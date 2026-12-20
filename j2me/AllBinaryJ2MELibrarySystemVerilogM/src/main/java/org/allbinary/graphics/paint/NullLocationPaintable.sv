@@ -27,7 +27,7 @@ static function longint NullLocationPaintable__sset_instanceC(longint v);
     return v;
 endfunction
 static function longint NullLocationPaintable__clinit();
-    if ((NullLocationPaintable__sinit != 0)) begin
+    if (NullLocationPaintable__sinit != 0) begin
         return 0;
     end
     NullLocationPaintable__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullLocationPaintable__initFields(longint this_);
 endfunction
 static function longint NullLocationPaintable__init_0(longint this_);
     void'(LocationPaintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullLocationPaintable__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullLocationPaintable__new_0();
     begin
         longint this_ = jnew(jcid_NullLocationPaintable, jsize_NullLocationPaintable);
         void'(NullLocationPaintable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

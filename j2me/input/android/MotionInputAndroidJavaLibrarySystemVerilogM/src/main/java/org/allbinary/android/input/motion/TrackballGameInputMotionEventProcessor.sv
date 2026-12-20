@@ -28,7 +28,7 @@ static function longint TrackballGameInputMotionEventProcessor__sset_PROCESSOR(l
     return v;
 endfunction
 static function longint TrackballGameInputMotionEventProcessor__clinit();
-    if ((TrackballGameInputMotionEventProcessor__sinit != 0)) begin
+    if (TrackballGameInputMotionEventProcessor__sinit != 0) begin
         return 0;
     end
     TrackballGameInputMotionEventProcessor__sinit = 1;
@@ -38,15 +38,15 @@ static function longint TrackballGameInputMotionEventProcessor__clinit();
 endfunction
 static function longint TrackballGameInputMotionEventProcessor__initFields(longint this_);
     void'(TrackballGameInputMotionEventProcessor__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TrackballGameInputMotionEventProcessor__uset_listener(this_, SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TrackballGameInputMotionEventProcessor__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -58,7 +58,7 @@ static function longint TrackballGameInputMotionEventProcessor__s_getInstance_0(
 endfunction
 static function longint TrackballGameInputMotionEventProcessor__init_0(longint this_);
     void'(MotionEventProcessor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TrackballGameInputMotionEventProcessor__initFields(this_));
@@ -69,58 +69,58 @@ static function longint TrackballGameInputMotionEventProcessor__new_0();
     begin
         longint this_ = jnew(jcid_TrackballGameInputMotionEventProcessor, jsize_TrackballGameInputMotionEventProcessor);
         void'(TrackballGameInputMotionEventProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint TrackballGameInputMotionEventProcessor__m_process_1__pO(longint this_, longint p_motionEvent);
+static function longint TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(longint this_, longint p_motionEvent);
     longint l_motionEvent = p_motionEvent;
     while (1) begin
         longint l_x = jm_getX_0(l_motionEvent);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         begin
             longint l_y = jm_getY_0(l_motionEvent);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
-            if (jt(jb((jf(l_x) < jf(jd(0.0)))))) begin
+            if (jt(jb(jf(l_x) < jf(jd(0.0))))) begin
                 void'(jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this_), LeftTrackballInputToGameKeyEventAction__s_getInstance_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-            end else if (jt(jb((jf(l_x) > jf(jd(0.0)))))) begin
+            end else if (jt(jb(jf(l_x) > jf(jd(0.0))))) begin
                 void'(jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this_), RightTrackballInputToGameKeyEventAction__s_getInstance_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
-            if (jt(jb((jf(l_y) < jf(jd(0.0)))))) begin
+            if (jt(jb(jf(l_y) < jf(jd(0.0))))) begin
                 void'(jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this_), UpTrackballInputToGameKeyEventAction__s_getInstance_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
-            end else if (jt(jb((jf(l_y) > jf(jd(0.0)))))) begin
+            end else if (jt(jb(jf(l_y) > jf(jd(0.0))))) begin
                 void'(jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this_), DownTrackballInputToGameKeyEventAction__s_getInstance_0()));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             break;
         end
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(jm_put_4__hSOSU(TrackballGameInputMotionEventProcessor__uget_logUtil(this_), jgetf_EXCEPTION(TrackballGameInputMotionEventProcessor__uget_commonStrings(this_)), this_, jgetf_PROCESS(TrackballGameInputMotionEventProcessor__uget_commonStrings(this_)), l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

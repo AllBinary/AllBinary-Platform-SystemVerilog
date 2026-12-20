@@ -18,7 +18,7 @@
 // jfield VectorAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
 static longint VectorAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint VectorAnimationInterfaceFactory__clinit();
-    if ((VectorAnimationInterfaceFactory__sinit != 0)) begin
+    if (VectorAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     VectorAnimationInterfaceFactory__sinit = 1;
@@ -27,7 +27,7 @@ static function longint VectorAnimationInterfaceFactory__clinit();
 endfunction
 static function longint VectorAnimationInterfaceFactory__initFields(longint this_);
     void'(VectorAnimationInterfaceFactory__uset_basicColor(this_, jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -37,13 +37,13 @@ static function longint VectorAnimationInterfaceFactory__init_3(longint this_, l
     longint l_basicColor = p_basicColor;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VectorAnimationInterfaceFactory__initFields(this_));
     void'(VectorAnimationInterfaceFactory__uset_currentPoints(this_, l_currentPoints));
-    void'(jm_setBasicColorP_1__hO(this_, l_basicColor));
-    if ((jexc != 0)) begin
+    void'(jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor));
+    if (jexc != 0) begin
         return 0;
     end
     void'(VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this_, l_animationBehaviorFactory));
@@ -54,7 +54,7 @@ static function longint VectorAnimationInterfaceFactory__new_3(longint p_current
     begin
         longint this_ = jnew(jcid_VectorAnimationInterfaceFactory, jsize_VectorAnimationInterfaceFactory);
         void'(VectorAnimationInterfaceFactory__init_3(this_, p_currentPoints, p_basicColor, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,7 +65,7 @@ static function longint VectorAnimationInterfaceFactory__m_getInstance_1__pI(lon
     return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this_), jm_getBasicColorP_0(this_), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)));
     return 0;
 endfunction
-static function longint VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(longint this_, longint p_basicColor);
+static function longint VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(longint this_, longint p_basicColor);
     longint l_basicColor = p_basicColor;
     void'(VectorAnimationInterfaceFactory__uset_basicColor(this_, l_basicColor));
     return 0;
@@ -74,7 +74,7 @@ static function longint VectorAnimationInterfaceFactory__m_getBasicColorP_0(long
     return VectorAnimationInterfaceFactory__uget_basicColor(this_);
     return 0;
 endfunction
-static function longint VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

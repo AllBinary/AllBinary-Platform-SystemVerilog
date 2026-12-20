@@ -27,7 +27,7 @@ static function longint ColorUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ColorUtil__clinit();
-    if ((ColorUtil__sinit != 0)) begin
+    if (ColorUtil__sinit != 0) begin
         return 0;
     end
     ColorUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ColorUtil__initFields(longint this_);
 endfunction
 static function longint ColorUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ColorUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ColorUtil__new_0();
     begin
         longint this_ = jnew(jcid_ColorUtil, jsize_ColorUtil);
         void'(ColorUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,17 +61,17 @@ static function longint ColorUtil__s_getInstance_0();
     return ColorUtil__sget_instance();
     return 0;
 endfunction
-static function longint ColorUtil__m_isGreyishOrWhiteLike_1__pO(longint this_, longint p_color);
+static function longint ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor(longint this_, longint p_color);
     longint l_color = p_color;
-    if (jt(jb((jt(jb((jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20))) || jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) || jt(jb((jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getGreen_0(l_color))) > 20)) || jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getBlue_0(l_color))) > 20)))) || jt(jb(jr_iabs(ji(jm_getGreen_0(l_color) - jm_getBlue_0(l_color))) > 20))))) begin
         return 0;
     end
     return 1;
     return 0;
 endfunction
-static function longint ColorUtil__m_isDark_1__pO(longint this_, longint p_color);
+static function longint ColorUtil__m_isDark_1__pO__xColor(longint this_, longint p_color);
     longint l_color = p_color;
-    if (jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < 64'sh77))) && jt(jb((jm_getRed_0(l_color) < 64'sh77)))))) && jt(jb((jm_getRed_0(l_color) < 64'sh77))))))) begin
+    if (jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) < 64'sh77)) && jt(jb(jm_getRed_0(l_color) < 64'sh77)))) && jt(jb(jm_getRed_0(l_color) < 64'sh77))))) begin
         return 1;
     end
     return 0;

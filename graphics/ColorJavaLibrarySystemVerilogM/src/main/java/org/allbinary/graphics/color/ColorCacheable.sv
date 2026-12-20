@@ -18,7 +18,7 @@
 // jfield ColorCacheable key color
 static longint ColorCacheable__sinit = 0; // jglobal
 static function longint ColorCacheable__clinit();
-    if ((ColorCacheable__sinit != 0)) begin
+    if (ColorCacheable__sinit != 0) begin
         return 0;
     end
     ColorCacheable__sinit = 1;
@@ -31,13 +31,13 @@ endfunction
 static function longint ColorCacheable__init_1(longint this_, longint p_key);
     longint l_key = p_key;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ColorCacheable__initFields(this_));
     void'(ColorCacheable__uset_key(this_, l_key));
     void'(ColorCacheable__uset_color(this_, Color__new_1(jm_intValue_0((l_key)))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,7 +47,7 @@ static function longint ColorCacheable__new_1(longint p_key);
     begin
         longint this_ = jnew(jcid_ColorCacheable, jsize_ColorCacheable);
         void'(ColorCacheable__init_1(this_, p_key));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint ColorCacheable__m_getColor_0(longint this_);
     return ColorCacheable__uget_color(this_);
     return 0;
 endfunction
-static function longint ColorCacheable__m_setColor_1__pO(longint this_, longint p_color);
+static function longint ColorCacheable__m_setColor_1__pO__xColor(longint this_, longint p_color);
     longint l_color = p_color;
     void'(ColorCacheable__uset_color(this_, l_color));
     return 0;

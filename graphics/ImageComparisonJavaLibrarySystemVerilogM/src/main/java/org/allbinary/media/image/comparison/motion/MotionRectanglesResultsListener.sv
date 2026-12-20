@@ -18,7 +18,7 @@
 // jabstract MotionRectanglesResultsListener onMotionRectanglesImageComparisonResultsEvent_1
 static longint MotionRectanglesResultsListener__sinit = 0; // jglobal
 static function longint MotionRectanglesResultsListener__clinit();
-    if ((MotionRectanglesResultsListener__sinit != 0)) begin
+    if (MotionRectanglesResultsListener__sinit != 0) begin
         return 0;
     end
     MotionRectanglesResultsListener__sinit = 1;

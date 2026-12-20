@@ -18,7 +18,7 @@
 // jfield DestroyableSimpleBehavior ownerLayer destroyed
 static longint DestroyableSimpleBehavior__sinit = 0; // jglobal
 static function longint DestroyableSimpleBehavior__clinit();
-    if ((DestroyableSimpleBehavior__sinit != 0)) begin
+    if (DestroyableSimpleBehavior__sinit != 0) begin
         return 0;
     end
     DestroyableSimpleBehavior__sinit = 1;
@@ -27,7 +27,7 @@ static function longint DestroyableSimpleBehavior__clinit();
 endfunction
 static function longint DestroyableSimpleBehavior__initFields(longint this_);
     void'(DestroyableSimpleBehavior__uset_destroyed(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,7 +35,7 @@ endfunction
 static function longint DestroyableSimpleBehavior__init_1(longint this_, longint p_ownerLayer);
     longint l_ownerLayer = p_ownerLayer;
     void'(DestroyableBaseBehavior__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DestroyableSimpleBehavior__initFields(this_));
@@ -47,7 +47,7 @@ static function longint DestroyableSimpleBehavior__new_1(longint p_ownerLayer);
     begin
         longint this_ = jnew(jcid_DestroyableSimpleBehavior, jsize_DestroyableSimpleBehavior);
         void'(DestroyableSimpleBehavior__init_1(this_, p_ownerLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,7 +62,7 @@ static function longint DestroyableSimpleBehavior__m_setDestroyed_1__pZ(longint 
     void'(DestroyableSimpleBehavior__uset_destroyed(this_, l_destroyed));
     if (jt(jm_isDestroyed_0(this_))) begin
         void'(jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this_)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

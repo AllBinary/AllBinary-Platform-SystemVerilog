@@ -18,7 +18,7 @@
 // jfield MainGameDemoStatePaintable ownershipPaintableInterface menuPaintableInterface
 static longint MainGameDemoStatePaintable__sinit = 0; // jglobal
 static function longint MainGameDemoStatePaintable__clinit();
-    if ((MainGameDemoStatePaintable__sinit != 0)) begin
+    if (MainGameDemoStatePaintable__sinit != 0) begin
         return 0;
     end
     MainGameDemoStatePaintable__sinit = 1;
@@ -32,7 +32,7 @@ static function longint MainGameDemoStatePaintable__init_2(longint this_, longin
     longint l_ownershipPaintableInterface = p_ownershipPaintableInterface;
     longint l_menuPaintableInterface = p_menuPaintableInterface;
     void'(Paintable__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MainGameDemoStatePaintable__initFields(this_));
@@ -45,20 +45,20 @@ static function longint MainGameDemoStatePaintable__new_2(longint p_ownershipPai
     begin
         longint this_ = jnew(jcid_MainGameDemoStatePaintable, jsize_MainGameDemoStatePaintable);
         void'(MainGameDemoStatePaintable__init_2(this_, p_ownershipPaintableInterface, p_menuPaintableInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint MainGameDemoStatePaintable__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint MainGameDemoStatePaintable__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this_), l_graphics));
-    if ((jexc != 0)) begin
+    void'(jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this_), l_graphics));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -17,7 +17,7 @@
 // jclass OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer extends LayerProcessor
 static longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 0; // jglobal
 static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__clinit();
-    if ((OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit != 0)) begin
+    if (OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit != 0) begin
         return 0;
     end
     OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 1;
@@ -29,7 +29,7 @@ static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLa
 endfunction
 static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0(longint this_);
     void'(LayerProcessor__init_1(this_, OptimizedAllBinaryCollisionLayerManager__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this_));
@@ -40,66 +40,66 @@ static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLa
     begin
         longint this_ = jnew(jcid_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer, jsize_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer);
         void'(OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(longint this_, longint p_allBinaryLayerManager, longint p_layerInterface, longint p_startIndex);
+static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(longint this_, longint p_allBinaryLayerManager, longint p_layerInterface, longint p_startIndex);
     longint l_allBinaryLayerManager = p_allBinaryLayerManager;
     longint l_layerInterface = p_layerInterface;
     longint l_startIndex = p_startIndex;
     longint l_collidableInterfaceCompositeInterface = l_layerInterface;
     longint l_collidableBase = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface))) begin
+    if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface))) begin
         longint l_layerManager = jm_getLayerManager_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_size = jm_getSize_0(l_layerManager);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_collidableInterfaceCompositeInterface2 = 0;
                 longint l_collidableBase2 = 0;
                 begin
-                    longint l_index = ji((l_startIndex + 1));
-                    bit jfirst_N70569 = 1'b1;
+                    longint l_index = ji(l_startIndex + 1);
+                    bit jfirst_N70584 = 1'b1;
                     while (1) begin
-                        if ((!jfirst_N70569)) begin
-                            l_index = ji((l_index + 1));
+                        if (!jfirst_N70584) begin
+                            l_index = ji(l_index + 1);
                         end
-                        jfirst_N70569 = 1'b0;
-                        if ((!jt(jb((l_index < l_size))))) begin
+                        jfirst_N70584 = 1'b0;
+                        if (!jt(jb(l_index < l_size))) begin
                             break;
                         end
                         l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
                         l_collidableBase2 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2);
-                        if ((jexc != 0)) begin
+                        if (jexc != 0) begin
                             break;
                         end
-                        if (jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)))))) begin
-                            void'(jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2));
-                            if ((jexc != 0)) begin
+                        if (jt(jb(jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))))) begin
+                            void'(jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2));
+                            if (jexc != 0) begin
                                 break;
                             end
-                            void'(jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface));
-                            if ((jexc != 0)) begin
+                            void'(jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface));
+                            if (jexc != 0) begin
                                 break;
                             end
                         end
                     end
                 end
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
@@ -107,7 +107,7 @@ static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLa
     end
     return 0;
 endfunction
-static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(longint this_, longint p_layerInterface);
+static function longint OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(longint this_, longint p_layerInterface);
     longint l_layerInterface = p_layerInterface;
     if (jt(jm_implmentsCollidableInterface_0(l_layerInterface))) begin
         return 1;

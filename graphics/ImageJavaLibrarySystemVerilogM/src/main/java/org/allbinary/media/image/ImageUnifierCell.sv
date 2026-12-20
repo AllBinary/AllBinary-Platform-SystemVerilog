@@ -18,7 +18,7 @@
 // jfield ImageUnifierCell width height
 static longint ImageUnifierCell__sinit = 0; // jglobal
 static function longint ImageUnifierCell__clinit();
-    if ((ImageUnifierCell__sinit != 0)) begin
+    if (ImageUnifierCell__sinit != 0) begin
         return 0;
     end
     ImageUnifierCell__sinit = 1;
@@ -32,16 +32,16 @@ static function longint ImageUnifierCell__init_2(longint this_, longint p_width,
     longint l_width = p_width;
     longint l_height = p_height;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageUnifierCell__initFields(this_));
-    void'(jm_setWidth_1__hO(this_, l_width));
-    if ((jexc != 0)) begin
+    void'(jm_setWidth_1__hO__xInteger(this_, l_width));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setHeight_1__hO(this_, l_height));
-    if ((jexc != 0)) begin
+    void'(jm_setHeight_1__hO__xInteger(this_, l_height));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -51,7 +51,7 @@ static function longint ImageUnifierCell__new_2(longint p_width, longint p_heigh
     begin
         longint this_ = jnew(jcid_ImageUnifierCell, jsize_ImageUnifierCell);
         void'(ImageUnifierCell__init_2(this_, p_width, p_height));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint ImageUnifierCell__m_getWidth_0(longint this_);
     return ImageUnifierCell__uget_width(this_);
     return 0;
 endfunction
-static function longint ImageUnifierCell__m_setWidth_1__pO(longint this_, longint p_width);
+static function longint ImageUnifierCell__m_setWidth_1__pO__xInteger(longint this_, longint p_width);
     longint l_width = p_width;
     void'(ImageUnifierCell__uset_width(this_, l_width));
     return 0;
@@ -70,7 +70,7 @@ static function longint ImageUnifierCell__m_getHeight_0(longint this_);
     return ImageUnifierCell__uget_height(this_);
     return 0;
 endfunction
-static function longint ImageUnifierCell__m_setHeight_1__pO(longint this_, longint p_height);
+static function longint ImageUnifierCell__m_setHeight_1__pO__xInteger(longint this_, longint p_height);
     longint l_height = p_height;
     void'(ImageUnifierCell__uset_height(this_, l_height));
     return 0;

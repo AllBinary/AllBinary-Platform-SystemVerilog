@@ -17,7 +17,7 @@
 // jclass PoolInterfaceFactory extends Object
 static longint PoolInterfaceFactory__sinit = 0; // jglobal
 static function longint PoolInterfaceFactory__clinit();
-    if ((PoolInterfaceFactory__sinit != 0)) begin
+    if (PoolInterfaceFactory__sinit != 0) begin
         return 0;
     end
     PoolInterfaceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint PoolInterfaceFactory__initFields(longint this_);
 endfunction
 static function longint PoolInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PoolInterfaceFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint PoolInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_PoolInterfaceFactory, jsize_PoolInterfaceFactory);
         void'(PoolInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ static function longint PoolInterfaceFactory__s_getInstance_3__pOOO(longint p_ca
         longint l_poolType = p_poolType;
         longint l_cachePolicy = p_cachePolicy;
         void'(jthrow(Exception__new_1(jr_concat(jr_str("No Such PoolType: "), jm_toString_0(l_poolType)))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

@@ -19,7 +19,7 @@
 // jabstract MagicCharacterGameObjectInterface getMagicGameObjectInterface_0
 static longint MagicCharacterGameObjectInterface__sinit = 0; // jglobal
 static function longint MagicCharacterGameObjectInterface__clinit();
-    if ((MagicCharacterGameObjectInterface__sinit != 0)) begin
+    if (MagicCharacterGameObjectInterface__sinit != 0) begin
         return 0;
     end
     MagicCharacterGameObjectInterface__sinit = 1;

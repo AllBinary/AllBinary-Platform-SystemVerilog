@@ -28,7 +28,7 @@ static function longint CamelCaseUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint CamelCaseUtil__clinit();
-    if ((CamelCaseUtil__sinit != 0)) begin
+    if (CamelCaseUtil__sinit != 0) begin
         return 0;
     end
     CamelCaseUtil__sinit = 1;
@@ -38,14 +38,14 @@ static function longint CamelCaseUtil__clinit();
 endfunction
 static function longint CamelCaseUtil__initFields(longint this_);
     void'(CamelCaseUtil__uset_commonSeps(this_, CommonSeps__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint CamelCaseUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return CamelCaseUtil__initFields(this_);
@@ -55,7 +55,7 @@ static function longint CamelCaseUtil__new_0();
     begin
         longint this_ = jnew(jcid_CamelCaseUtil, jsize_CamelCaseUtil);
         void'(CamelCaseUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,64 +66,64 @@ static function longint CamelCaseUtil__s_getInstance_0();
     return CamelCaseUtil__sget_instance();
     return 0;
 endfunction
-static function longint CamelCaseUtil__m_getAsCamelCase_2__pSO(longint this_, longint p_string, longint p_stringBuilder);
+static function longint CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(longint this_, longint p_string, longint p_stringBuilder);
     longint l_string = p_string;
     longint l_stringBuilder = p_stringBuilder;
     longint l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_tokenizer = Tokenizer__new_1(jgetf_UNDERSCORE(CamelCaseUtil__uget_commonSeps(this_)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list));
-            if ((jexc != 0)) begin
+            void'(jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list));
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_size = jm_size_0(l_list);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 begin
                     longint l_word = 0;
                     begin
                         longint l_i = 0;
-                        bit jfirst_N68086 = 1'b1;
+                        bit jfirst_N69269 = 1'b1;
                         while (1) begin
-                            if ((!jfirst_N68086)) begin
-                                l_i = ji((l_i + 1));
+                            if (!jfirst_N69269) begin
+                                l_i = ji(l_i + 1);
                             end
-                            jfirst_N68086 = 1'b0;
-                            if ((!jt(jb((l_i < l_size))))) begin
+                            jfirst_N69269 = 1'b0;
+                            if (!jt(jb(l_i < l_size))) begin
                                 break;
                             end
                             l_word = jm_get_1__hI(l_list, l_i);
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                             void'(jm_append_1__hS(l_stringBuilder, l_word));
-                            if ((jexc != 0)) begin
+                            if (jexc != 0) begin
                                 break;
                             end
                         end
                     end
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                     return jm_toString_0(l_stringBuilder);

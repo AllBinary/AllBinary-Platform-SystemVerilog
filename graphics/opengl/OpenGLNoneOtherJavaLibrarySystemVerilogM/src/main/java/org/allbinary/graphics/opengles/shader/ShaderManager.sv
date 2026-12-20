@@ -28,21 +28,21 @@ static function longint ShaderManager__sset_instance(longint v);
     return v;
 endfunction
 static function longint ShaderManager__clinit();
-    if ((ShaderManager__sinit != 0)) begin
+    if (ShaderManager__sinit != 0) begin
         return 0;
     end
     ShaderManager__sinit = 1;
     void'(Object__clinit());
-    ShaderManager__sv_instance = ShaderManager__new_2(((-1)), ((-1)));
+    ShaderManager__sv_instance = ShaderManager__new_2((-1), (-1));
     return 0;
 endfunction
 static function longint ShaderManager__initFields(longint this_);
     void'(ShaderManager__uset_LOAD_SHADER(this_, jr_str("loadShader")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderManager__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -56,7 +56,7 @@ static function longint ShaderManager__init_2(longint this_, longint p_GL_VERTEX
     longint l_GL_VERTEX_SHADER = p_GL_VERTEX_SHADER;
     longint l_GL_FRAGMENT_SHADER = p_GL_FRAGMENT_SHADER;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShaderManager__initFields(this_));
@@ -69,26 +69,26 @@ static function longint ShaderManager__new_2(longint p_GL_VERTEX_SHADER, longint
     begin
         longint this_ = jnew(jcid_ShaderManager, jsize_ShaderManager);
         void'(ShaderManager__init_2(this_, p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ShaderManager__m_load_4__pOSAI(longint this_, longint p_gl, longint p_resource, longint p_shaderAsStringArray, longint p_shaderType);
+static function longint ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(longint this_, longint p_gl, longint p_resource, longint p_shaderAsStringArray, longint p_shaderType);
     longint l_gl = p_gl;
     longint l_resource = p_resource;
     longint l_shaderAsStringArray = p_shaderAsStringArray;
     longint l_shaderType = p_shaderType;
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
-static function longint ShaderManager__m_loadShader_4__pOSOI(longint this_, longint p_gl, longint p_resource, longint p_stringList, longint p_shaderType);
+static function longint ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(longint this_, longint p_gl, longint p_resource, longint p_stringList, longint p_shaderType);
     longint l_gl = p_gl;
     longint l_resource = p_resource;
     longint l_stringList = p_stringList;
     longint l_shaderType = p_shaderType;
-    return ((-1));
+    return (-1);
     return 0;
 endfunction
 

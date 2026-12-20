@@ -20,7 +20,7 @@
 // jabstract MathVectorInterface getResult_0
 static longint MathVectorInterface__sinit = 0; // jglobal
 static function longint MathVectorInterface__clinit();
-    if ((MathVectorInterface__sinit != 0)) begin
+    if (MathVectorInterface__sinit != 0) begin
         return 0;
     end
     MathVectorInterface__sinit = 1;

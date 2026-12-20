@@ -18,7 +18,7 @@
 // jabstract AdvertisementCategoryInterface toString_0
 static longint AdvertisementCategoryInterface__sinit = 0; // jglobal
 static function longint AdvertisementCategoryInterface__clinit();
-    if ((AdvertisementCategoryInterface__sinit != 0)) begin
+    if (AdvertisementCategoryInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementCategoryInterface__sinit = 1;

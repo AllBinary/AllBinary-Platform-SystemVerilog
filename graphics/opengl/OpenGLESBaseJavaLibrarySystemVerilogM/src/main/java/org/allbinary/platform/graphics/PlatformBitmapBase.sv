@@ -28,7 +28,7 @@ static function longint PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE(longi
     return v;
 endfunction
 static function longint PlatformBitmapBase__clinit();
-    if ((PlatformBitmapBase__sinit != 0)) begin
+    if (PlatformBitmapBase__sinit != 0) begin
         return 0;
     end
     PlatformBitmapBase__sinit = 1;
@@ -38,18 +38,18 @@ static function longint PlatformBitmapBase__clinit();
 endfunction
 static function longint PlatformBitmapBase__initFields(longint this_);
     void'(PlatformBitmapBase__uset_alpha(this_, 255));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlatformBitmapBase__uset_basicColor(this_, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlatformBitmapBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformBitmapBase__initFields(this_);
@@ -59,7 +59,7 @@ static function longint PlatformBitmapBase__new_0();
     begin
         longint this_ = jnew(jcid_PlatformBitmapBase, jsize_PlatformBitmapBase);
         void'(PlatformBitmapBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

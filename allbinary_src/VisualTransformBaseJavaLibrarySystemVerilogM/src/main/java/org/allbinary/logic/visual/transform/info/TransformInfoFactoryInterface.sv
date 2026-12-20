@@ -18,7 +18,7 @@
 // jabstract TransformInfoFactoryInterface getInstance_3
 static longint TransformInfoFactoryInterface__sinit = 0; // jglobal
 static function longint TransformInfoFactoryInterface__clinit();
-    if ((TransformInfoFactoryInterface__sinit != 0)) begin
+    if (TransformInfoFactoryInterface__sinit != 0) begin
         return 0;
     end
     TransformInfoFactoryInterface__sinit = 1;

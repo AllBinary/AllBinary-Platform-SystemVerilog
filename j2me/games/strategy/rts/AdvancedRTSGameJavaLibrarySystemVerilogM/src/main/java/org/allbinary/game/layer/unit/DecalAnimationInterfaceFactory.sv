@@ -27,7 +27,7 @@ static function longint DecalAnimationInterfaceFactory__sset_instance(longint v)
     return v;
 endfunction
 static function longint DecalAnimationInterfaceFactory__clinit();
-    if ((DecalAnimationInterfaceFactory__sinit != 0)) begin
+    if (DecalAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     DecalAnimationInterfaceFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint DecalAnimationInterfaceFactory__initFields(longint this_
 endfunction
 static function longint DecalAnimationInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DecalAnimationInterfaceFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint DecalAnimationInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_DecalAnimationInterfaceFactory, jsize_DecalAnimationInterfaceFactory);
         void'(DecalAnimationInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,18 +61,18 @@ static function longint DecalAnimationInterfaceFactory__s_getInstance_0();
     return DecalAnimationInterfaceFactory__sget_instance();
     return 0;
 endfunction
-static function longint DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(longint this_, longint p_basicGameResources, longint p_basicColor);
+static function longint DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(longint this_, longint p_basicGameResources, longint p_basicColor);
     longint l_basicGameResources = p_basicGameResources;
     longint l_basicColor = p_basicColor;
     longint l_animationInterfaceFactoryInterface = 0;
-    if (jt(jb((l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0()))))) begin
+    if (jt(jb(l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0())))) begin
         l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end else begin
         l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

@@ -17,7 +17,7 @@
 // jclass OpenGLOptions extends Object
 static longint OpenGLOptions__sinit = 0; // jglobal
 static function longint OpenGLOptions__clinit();
-    if ((OpenGLOptions__sinit != 0)) begin
+    if (OpenGLOptions__sinit != 0) begin
         return 0;
     end
     OpenGLOptions__sinit = 1;
@@ -29,7 +29,7 @@ static function longint OpenGLOptions__initFields(longint this_);
 endfunction
 static function longint OpenGLOptions__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLOptions__initFields(this_);
@@ -39,7 +39,7 @@ static function longint OpenGLOptions__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLOptions, jsize_OpenGLOptions);
         void'(OpenGLOptions__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -47,54 +47,54 @@ static function longint OpenGLOptions__new_0();
 endfunction
 static function longint OpenGLOptions__m_init_0(longint this_);
     longint l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory)))) begin
         longint l_openGLMultipleList = BasicArrayListD__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str("OpenGL (Complete Restart)"), l_openGLMultipleList));
-        if ((jexc != 0)) begin
+        void'(jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str("OpenGL (Complete Restart)"), l_openGLMultipleList));
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_openGLVersionSelectorMultipleList = BasicArrayListD__new_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Version Selector"), l_openGLVersionSelectorMultipleList));
-            if ((jexc != 0)) begin
+            void'(jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Version Selector"), l_openGLVersionSelectorMultipleList));
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_openGLImageColorMultipleList = BasicArrayListD__new_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Image Color RGBA"), l_openGLImageColorMultipleList));
-                if ((jexc != 0)) begin
+                void'(jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Image Color RGBA"), l_openGLImageColorMultipleList));
+                if (jexc != 0) begin
                     return 0;
                 end
             end

@@ -23,7 +23,7 @@
 // jabstract CategoryFactoryInterface getInstance_3
 static longint CategoryFactoryInterface__sinit = 0; // jglobal
 static function longint CategoryFactoryInterface__clinit();
-    if ((CategoryFactoryInterface__sinit != 0)) begin
+    if (CategoryFactoryInterface__sinit != 0) begin
         return 0;
     end
     CategoryFactoryInterface__sinit = 1;

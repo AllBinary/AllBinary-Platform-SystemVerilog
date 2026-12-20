@@ -27,7 +27,7 @@ static function longint InputAutomationClientInformationFactory__sset_instance(l
     return v;
 endfunction
 static function longint InputAutomationClientInformationFactory__clinit();
-    if ((InputAutomationClientInformationFactory__sinit != 0)) begin
+    if (InputAutomationClientInformationFactory__sinit != 0) begin
         return 0;
     end
     InputAutomationClientInformationFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint InputAutomationClientInformationFactory__initFields(long
 endfunction
 static function longint InputAutomationClientInformationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return InputAutomationClientInformationFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint InputAutomationClientInformationFactory__new_0();
     begin
         longint this_ = jnew(jcid_InputAutomationClientInformationFactory, jsize_InputAutomationClientInformationFactory);
         void'(InputAutomationClientInformationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

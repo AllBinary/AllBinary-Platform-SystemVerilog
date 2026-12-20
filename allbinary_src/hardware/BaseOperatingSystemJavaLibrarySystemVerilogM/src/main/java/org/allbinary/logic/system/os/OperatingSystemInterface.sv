@@ -27,7 +27,7 @@
 // jabstract OperatingSystemInterface toString_0
 static longint OperatingSystemInterface__sinit = 0; // jglobal
 static function longint OperatingSystemInterface__clinit();
-    if ((OperatingSystemInterface__sinit != 0)) begin
+    if (OperatingSystemInterface__sinit != 0) begin
         return 0;
     end
     OperatingSystemInterface__sinit = 1;

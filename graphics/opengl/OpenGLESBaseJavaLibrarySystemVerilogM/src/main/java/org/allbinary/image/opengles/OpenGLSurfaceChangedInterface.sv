@@ -4,7 +4,7 @@
 // jabstract OpenGLSurfaceChangedInterface set_1
 static longint OpenGLSurfaceChangedInterface__sinit = 0; // jglobal
 static function longint OpenGLSurfaceChangedInterface__clinit();
-    if ((OpenGLSurfaceChangedInterface__sinit != 0)) begin
+    if (OpenGLSurfaceChangedInterface__sinit != 0) begin
         return 0;
     end
     OpenGLSurfaceChangedInterface__sinit = 1;

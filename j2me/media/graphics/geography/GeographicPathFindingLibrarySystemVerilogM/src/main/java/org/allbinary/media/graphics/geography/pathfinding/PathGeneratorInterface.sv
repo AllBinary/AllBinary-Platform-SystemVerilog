@@ -18,7 +18,7 @@
 // jabstract PathGeneratorInterface createList_4
 static longint PathGeneratorInterface__sinit = 0; // jglobal
 static function longint PathGeneratorInterface__clinit();
-    if ((PathGeneratorInterface__sinit != 0)) begin
+    if (PathGeneratorInterface__sinit != 0) begin
         return 0;
     end
     PathGeneratorInterface__sinit = 1;

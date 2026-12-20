@@ -4,7 +4,7 @@
 // jfield CustomCustomItem updateMyFontProcessor myFontProcessor
 static longint CustomCustomItem__sinit = 0; // jglobal
 static function longint CustomCustomItem__clinit();
-    if ((CustomCustomItem__sinit != 0)) begin
+    if (CustomCustomItem__sinit != 0) begin
         return 0;
     end
     CustomCustomItem__sinit = 1;
@@ -13,11 +13,11 @@ static function longint CustomCustomItem__clinit();
 endfunction
 static function longint CustomCustomItem__initFields(longint this_);
     void'(CustomCustomItem__uset_updateMyFontProcessor(this_, UpdateMyFontProcessor__new_1(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomCustomItem__uset_myFontProcessor(this_, CustomCustomItem__uget_updateMyFontProcessor(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -27,7 +27,7 @@ static function longint CustomCustomItem__init_3(longint this_, longint p_label,
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(ABCustomItem__init_3(this_, l_label, l_backgroundBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomCustomItem__initFields(this_));
@@ -38,13 +38,13 @@ static function longint CustomCustomItem__new_3(longint p_label, longint p_backg
     begin
         longint this_ = jnew(jcid_CustomCustomItem, jsize_CustomCustomItem);
         void'(CustomCustomItem__init_3(this_, p_label, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint CustomCustomItem__m_updateMeasurement_1__pO(longint this_, longint p_graphics);
+static function longint CustomCustomItem__m_updateMeasurement_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
     return 0;
 endfunction

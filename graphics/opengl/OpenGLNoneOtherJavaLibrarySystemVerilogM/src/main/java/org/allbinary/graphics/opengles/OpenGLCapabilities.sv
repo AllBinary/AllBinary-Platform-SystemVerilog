@@ -28,7 +28,7 @@ static function longint OpenGLCapabilities__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLCapabilities__clinit();
-    if ((OpenGLCapabilities__sinit != 0)) begin
+    if (OpenGLCapabilities__sinit != 0) begin
         return 0;
     end
     OpenGLCapabilities__sinit = 1;
@@ -38,51 +38,51 @@ static function longint OpenGLCapabilities__clinit();
 endfunction
 static function longint OpenGLCapabilities__initFields(longint this_);
     void'(OpenGLCapabilities__uset_CUSTOM_GL_SURFACE_VIEW(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_1_0(this_, jr_str("1.0")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_1_1(this_, jr_str("1.1")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_2_0(this_, jr_str("2.0")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_3_0(this_, jr_str("3.0")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_3_1(this_, jr_str("3.1")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_3_2(this_, jr_str("3.2")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_VERSION_HIGHER_THAN_EXISTS(this_, jr_str("999.999")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_glVersion(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_shaderVersion(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_glInstanceVersion(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__uset_maxTextureSize(this_, 64));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -94,7 +94,7 @@ static function longint OpenGLCapabilities__s_getInstance_0();
 endfunction
 static function longint OpenGLCapabilities__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OpenGLCapabilities__initFields(this_));
@@ -105,7 +105,7 @@ static function longint OpenGLCapabilities__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities);
         void'(OpenGLCapabilities__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -115,7 +115,7 @@ static function longint OpenGLCapabilities__m_isInitialized_0(longint this_);
     return 1;
     return 0;
 endfunction
-static function longint OpenGLCapabilities__m_initCapabilities_1__pO(longint this_, longint p_gl);
+static function longint OpenGLCapabilities__m_initCapabilities_1__pO__xAny(longint this_, longint p_gl);
     longint l_gl = p_gl;
     return 0;
 endfunction

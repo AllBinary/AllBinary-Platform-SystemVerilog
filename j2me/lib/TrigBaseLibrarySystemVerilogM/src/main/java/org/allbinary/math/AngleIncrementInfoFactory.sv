@@ -28,7 +28,7 @@ static function longint AngleIncrementInfoFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AngleIncrementInfoFactory__clinit();
-    if ((AngleIncrementInfoFactory__sinit != 0)) begin
+    if (AngleIncrementInfoFactory__sinit != 0) begin
         return 0;
     end
     AngleIncrementInfoFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint AngleIncrementInfoFactory__clinit();
 endfunction
 static function longint AngleIncrementInfoFactory__initFields(longint this_);
     void'(AngleIncrementInfoFactory__uset_angleIncrementInfo(this_, jr_newArray(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint AngleIncrementInfoFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AngleIncrementInfoFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint AngleIncrementInfoFactory__new_0();
     begin
         longint this_ = jnew(jcid_AngleIncrementInfoFactory, jsize_AngleIncrementInfoFactory);
         void'(AngleIncrementInfoFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,16 +71,16 @@ static function longint AngleIncrementInfoFactory__m_getAt_1__pI(longint this_, 
     longint l_halfAngleIncrement = (jishr(l_angleIncrement, 1));
     longint l_angleIncrementInfo = 0;
     longint l_angleIncrementInfoCanBeNull = jr_aget(AngleIncrementInfoFactory__uget_angleIncrementInfo(this_), l_halfAngleIncrement);
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
-    if (jt(jb((l_angleIncrementInfoCanBeNull == 0)))) begin
+    if (jt(jb(l_angleIncrementInfoCanBeNull == 0))) begin
         l_angleIncrementInfo = AngleIncrementInfo__new_1(l_angleIncrement);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jr_aset(AngleIncrementInfoFactory__uget_angleIncrementInfo(this_), l_halfAngleIncrement, l_angleIncrementInfo));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_angleIncrementInfo;

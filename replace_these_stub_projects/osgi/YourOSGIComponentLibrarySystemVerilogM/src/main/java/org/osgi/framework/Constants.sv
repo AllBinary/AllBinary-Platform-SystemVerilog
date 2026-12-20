@@ -13,7 +13,7 @@ static function longint Constants__sset_BUNDLE_SYMBOLICNAME(longint v);
     return v;
 endfunction
 static function longint Constants__clinit();
-    if ((Constants__sinit != 0)) begin
+    if (Constants__sinit != 0) begin
         return 0;
     end
     Constants__sinit = 1;

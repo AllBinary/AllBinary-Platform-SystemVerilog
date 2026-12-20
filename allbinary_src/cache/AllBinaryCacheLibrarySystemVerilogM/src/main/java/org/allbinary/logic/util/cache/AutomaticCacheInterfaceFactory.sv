@@ -17,7 +17,7 @@
 // jclass AutomaticCacheInterfaceFactory extends Object
 static longint AutomaticCacheInterfaceFactory__sinit = 0; // jglobal
 static function longint AutomaticCacheInterfaceFactory__clinit();
-    if ((AutomaticCacheInterfaceFactory__sinit != 0)) begin
+    if (AutomaticCacheInterfaceFactory__sinit != 0) begin
         return 0;
     end
     AutomaticCacheInterfaceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AutomaticCacheInterfaceFactory__initFields(longint this_
 endfunction
 static function longint AutomaticCacheInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AutomaticCacheInterfaceFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint AutomaticCacheInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_AutomaticCacheInterfaceFactory, jsize_AutomaticCacheInterfaceFactory);
         void'(AutomaticCacheInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ static function longint AutomaticCacheInterfaceFactory__s_getInstance_3__pOOO(lo
         longint l_cacheType = p_cacheType;
         longint l_cachePolicy = p_cachePolicy;
         void'(jthrow(Exception__new_1(jr_concat(jr_str("No such "), jm_toString_0(l_cacheType)))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

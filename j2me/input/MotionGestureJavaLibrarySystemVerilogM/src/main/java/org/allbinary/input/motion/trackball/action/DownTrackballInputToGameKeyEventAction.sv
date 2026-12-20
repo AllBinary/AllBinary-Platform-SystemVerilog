@@ -27,7 +27,7 @@ static function longint DownTrackballInputToGameKeyEventAction__sset_instance(lo
     return v;
 endfunction
 static function longint DownTrackballInputToGameKeyEventAction__clinit();
-    if ((DownTrackballInputToGameKeyEventAction__sinit != 0)) begin
+    if (DownTrackballInputToGameKeyEventAction__sinit != 0) begin
         return 0;
     end
     DownTrackballInputToGameKeyEventAction__sinit = 1;
@@ -40,9 +40,9 @@ static function longint DownTrackballInputToGameKeyEventAction__initFields(longi
 endfunction
 static function longint DownTrackballInputToGameKeyEventAction__s_getInstance_0();
     void'(DownTrackballInputToGameKeyEventAction__clinit());
-    if (jt(jb((DownTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(DownTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(DownTrackballInputToGameKeyEventAction__sset_instance(DownTrackballInputToGameKeyEventAction__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -51,7 +51,7 @@ static function longint DownTrackballInputToGameKeyEventAction__s_getInstance_0(
 endfunction
 static function longint DownTrackballInputToGameKeyEventAction__init_0(longint this_);
     void'(GameKeyCompleteMotionGestureInputEvent__init_3(this_, jr_str("Down Action"), jgetf_DOWN(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DownTrackballInputToGameKeyEventAction__initFields(this_));
@@ -62,7 +62,7 @@ static function longint DownTrackballInputToGameKeyEventAction__new_0();
     begin
         longint this_ = jnew(jcid_DownTrackballInputToGameKeyEventAction, jsize_DownTrackballInputToGameKeyEventAction);
         void'(DownTrackballInputToGameKeyEventAction__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

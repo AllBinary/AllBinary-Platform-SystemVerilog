@@ -27,7 +27,7 @@ static function longint ImageScaleUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageScaleUtil__clinit();
-    if ((ImageScaleUtil__sinit != 0)) begin
+    if (ImageScaleUtil__sinit != 0) begin
         return 0;
     end
     ImageScaleUtil__sinit = 1;
@@ -45,7 +45,7 @@ static function longint ImageScaleUtil__s_getInstance_0();
 endfunction
 static function longint ImageScaleUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageScaleUtil__initFields(this_));
@@ -56,13 +56,13 @@ static function longint ImageScaleUtil__new_0();
     begin
         longint this_ = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil);
         void'(ImageScaleUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ImageScaleUtil__m_createImage2_7__pOODDDDZ(longint this_, longint p_imageCache, longint p_originalImage, longint p_scaleNominatorX, longint p_scaleDenominatorX, longint p_scaleNominatorY, longint p_scaleDenominatorY, longint p_cached);
+static function longint ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(longint this_, longint p_imageCache, longint p_originalImage, longint p_scaleNominatorX, longint p_scaleDenominatorX, longint p_scaleNominatorY, longint p_scaleDenominatorY, longint p_cached);
     longint l_imageCache = p_imageCache;
     longint l_originalImage = p_originalImage;
     longint l_scaleNominatorX = p_scaleNominatorX;
@@ -70,10 +70,10 @@ static function longint ImageScaleUtil__m_createImage2_7__pOODDDDZ(longint this_
     longint l_scaleNominatorY = p_scaleNominatorY;
     longint l_scaleDenominatorY = p_scaleDenominatorY;
     longint l_cached = p_cached;
-    return jm_createImage3_8__hOODDDDZZ(this_, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this_, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
     return 0;
 endfunction
-static function longint ImageScaleUtil__m_createImage3_8__pOODDDDZZ(longint this_, longint p_imageCache, longint p_originalImage, longint p_scaleNominatorX, longint p_scaleDenominatorX, longint p_scaleNominatorY, longint p_scaleDenominatorY, longint p_cached, longint p_mutable);
+static function longint ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(longint this_, longint p_imageCache, longint p_originalImage, longint p_scaleNominatorX, longint p_scaleDenominatorX, longint p_scaleNominatorY, longint p_scaleDenominatorY, longint p_cached, longint p_mutable);
     longint l_imageCache = p_imageCache;
     longint l_originalImage = p_originalImage;
     longint l_scaleNominatorX = p_scaleNominatorX;
@@ -82,26 +82,26 @@ static function longint ImageScaleUtil__m_createImage3_8__pOODDDDZZ(longint this
     longint l_scaleDenominatorY = p_scaleDenominatorY;
     longint l_cached = p_cached;
     longint l_mutable = p_mutable;
-    longint l_scaleX = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX))));
-    longint l_scaleY = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY))));
-    return jm_createImage_5__hOODDZ(this_, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
+    longint l_scaleX = jd2f(jd(jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)));
+    longint l_scaleY = jd2f(jd(jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)));
+    return jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this_, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
     return 0;
 endfunction
-static function longint ImageScaleUtil__m_createImage_5__pOODDZ(longint this_, longint p_imageCache, longint p_originalImage, longint p_scaleX, longint p_scaleY, longint p_cached);
+static function longint ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean(longint this_, longint p_imageCache, longint p_originalImage, longint p_scaleX, longint p_scaleY, longint p_cached);
     longint l_imageCache = p_imageCache;
     longint l_originalImage = p_originalImage;
     longint l_scaleX = p_scaleX;
     longint l_scaleY = p_scaleY;
     longint l_cached = p_cached;
-    return jm_createImageInternal_3__hODD(this_, l_originalImage, l_scaleX, l_scaleY);
+    return jm_createImageInternal_3__hODD__xImage_float_float(this_, l_originalImage, l_scaleX, l_scaleY);
     return 0;
 endfunction
-static function longint ImageScaleUtil__m_createImageInternal_3__pODD(longint this_, longint p_originalImage, longint p_scaleX, longint p_scaleY);
+static function longint ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float(longint this_, longint p_originalImage, longint p_scaleX, longint p_scaleY);
     longint l_originalImage = p_originalImage;
     longint l_scaleX = p_scaleX;
     longint l_scaleY = p_scaleY;
-    longint l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_scaleY)))))));
-    if ((jexc != 0)) begin
+    longint l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_scaleX))))), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_scaleY))))));
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isMutable_0(l_image))) begin
@@ -109,29 +109,29 @@ static function longint ImageScaleUtil__m_createImageInternal_3__pODD(longint th
         if (jt(jm_isMutable_0(l_originalImage))) begin
             longint l_originalHTMLImage = l_originalImage;
             l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             longint l_originalHTMLImage = l_originalImage;
             l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         begin
             longint l_htmlImage = l_image;
             longint l_canvasImage = jm_getImage_0(l_htmlImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
-                longint l_canvasSurface = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
-                if ((jexc != 0)) begin
+                longint l_canvasSurface = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage);
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(jm_drawImage_9__hOIIIIIIII(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)));
-                if ((jexc != 0)) begin
+                void'(jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)));
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_image;
@@ -139,7 +139,7 @@ static function longint ImageScaleUtil__m_createImageInternal_3__pODD(longint th
         end
     end else begin
         void'(jthrow(Exception__new_1(jr_str("Not Mutable"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

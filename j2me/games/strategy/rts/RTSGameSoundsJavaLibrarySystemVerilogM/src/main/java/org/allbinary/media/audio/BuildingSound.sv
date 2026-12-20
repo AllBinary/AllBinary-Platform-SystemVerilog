@@ -26,7 +26,7 @@ static function longint BuildingSound__sset_soundInterface(longint v);
     return v;
 endfunction
 static function longint BuildingSound__clinit();
-    if ((BuildingSound__sinit != 0)) begin
+    if (BuildingSound__sinit != 0) begin
         return 0;
     end
     BuildingSound__sinit = 1;
@@ -39,7 +39,7 @@ static function longint BuildingSound__initFields(longint this_);
 endfunction
 static function longint BuildingSound__init_0(longint this_);
     void'(CompositeSound__init_1(this_, jr_str("resource:/wav/building.wav")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BuildingSound__initFields(this_));
@@ -50,7 +50,7 @@ static function longint BuildingSound__new_0();
     begin
         longint this_ = jnew(jcid_BuildingSound, jsize_BuildingSound);
         void'(BuildingSound__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

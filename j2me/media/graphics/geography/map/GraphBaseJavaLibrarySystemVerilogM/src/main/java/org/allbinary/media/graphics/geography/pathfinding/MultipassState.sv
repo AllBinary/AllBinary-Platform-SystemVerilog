@@ -18,7 +18,7 @@
 // jfield MultipassState step iteration iteration2
 static longint MultipassState__sinit = 0; // jglobal
 static function longint MultipassState__clinit();
-    if ((MultipassState__sinit != 0)) begin
+    if (MultipassState__sinit != 0) begin
         return 0;
     end
     MultipassState__sinit = 1;
@@ -30,7 +30,7 @@ static function longint MultipassState__initFields(longint this_);
 endfunction
 static function longint MultipassState__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MultipassState__initFields(this_);
@@ -40,7 +40,7 @@ static function longint MultipassState__new_0();
     begin
         longint this_ = jnew(jcid_MultipassState, jsize_MultipassState);
         void'(MultipassState__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

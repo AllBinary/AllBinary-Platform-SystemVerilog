@@ -18,7 +18,7 @@
 // jfield VerticalFormProcessor scrollCurrentSelectionForm
 static longint VerticalFormProcessor__sinit = 0; // jglobal
 static function longint VerticalFormProcessor__clinit();
-    if ((VerticalFormProcessor__sinit != 0)) begin
+    if (VerticalFormProcessor__sinit != 0) begin
         return 0;
     end
     VerticalFormProcessor__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint VerticalFormProcessor__init_1(longint this_, longint p_scrollCurrentSelectionForm);
     longint l_scrollCurrentSelectionForm = p_scrollCurrentSelectionForm;
     void'(Processor__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(VerticalFormProcessor__initFields(this_));
@@ -43,7 +43,7 @@ static function longint VerticalFormProcessor__new_1(longint p_scrollCurrentSele
     begin
         longint this_ = jnew(jcid_VerticalFormProcessor, jsize_VerticalFormProcessor);
         void'(VerticalFormProcessor__init_1(this_, p_scrollCurrentSelectionForm));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,11 +51,11 @@ static function longint VerticalFormProcessor__new_1(longint p_scrollCurrentSele
 endfunction
 static function longint VerticalFormProcessor__m_process_0(longint this_);
     void'(jm_processVerticalForm_0(VerticalFormProcessor__uget_scrollCurrentSelectionForm(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jsetf_processor(VerticalFormProcessor__uget_scrollCurrentSelectionForm(this_), Processor__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

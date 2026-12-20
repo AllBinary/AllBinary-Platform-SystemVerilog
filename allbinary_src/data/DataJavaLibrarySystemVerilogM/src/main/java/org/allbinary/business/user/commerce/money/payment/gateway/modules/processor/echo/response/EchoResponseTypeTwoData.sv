@@ -27,7 +27,7 @@ static function longint EchoResponseTypeTwoData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint EchoResponseTypeTwoData__clinit();
-    if ((EchoResponseTypeTwoData__sinit != 0)) begin
+    if (EchoResponseTypeTwoData__sinit != 0) begin
         return 0;
     end
     EchoResponseTypeTwoData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint EchoResponseTypeTwoData__initFields(longint this_);
 endfunction
 static function longint EchoResponseTypeTwoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(EchoResponseTypeTwoData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint EchoResponseTypeTwoData__new_0();
     begin
         longint this_ = jnew(jcid_EchoResponseTypeTwoData, jsize_EchoResponseTypeTwoData);
         void'(EchoResponseTypeTwoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

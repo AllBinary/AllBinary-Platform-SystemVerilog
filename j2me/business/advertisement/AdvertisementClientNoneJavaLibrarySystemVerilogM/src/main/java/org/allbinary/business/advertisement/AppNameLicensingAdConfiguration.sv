@@ -3,7 +3,7 @@
 // jclass AppNameLicensingAdConfiguration extends AdConfiguration
 static longint AppNameLicensingAdConfiguration__sinit = 0; // jglobal
 static function longint AppNameLicensingAdConfiguration__clinit();
-    if ((AppNameLicensingAdConfiguration__sinit != 0)) begin
+    if (AppNameLicensingAdConfiguration__sinit != 0) begin
         return 0;
     end
     AppNameLicensingAdConfiguration__sinit = 1;
@@ -15,7 +15,7 @@ static function longint AppNameLicensingAdConfiguration__initFields(longint this
 endfunction
 static function longint AppNameLicensingAdConfiguration__init_0(longint this_);
     void'(AdConfiguration__init_1(this_, jr_ai3(jr_newArray(3), 0, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AppNameLicensingAdConfiguration__initFields(this_));
@@ -26,7 +26,7 @@ static function longint AppNameLicensingAdConfiguration__new_0();
     begin
         longint this_ = jnew(jcid_AppNameLicensingAdConfiguration, jsize_AppNameLicensingAdConfiguration);
         void'(AppNameLicensingAdConfiguration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

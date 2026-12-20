@@ -18,7 +18,7 @@
 // jfield AddValidationView logUtil abeClientInformation
 static longint AddValidationView__sinit = 0; // jglobal
 static function longint AddValidationView__clinit();
-    if ((AddValidationView__sinit != 0)) begin
+    if (AddValidationView__sinit != 0) begin
         return 0;
     end
     AddValidationView__sinit = 1;
@@ -27,11 +27,11 @@ static function longint AddValidationView__clinit();
 endfunction
 static function longint AddValidationView__initFields(longint this_);
     void'(AddValidationView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AddValidationView__uset_abeClientInformation(this_, ServiceClientInformationInterfaceFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -39,12 +39,12 @@ endfunction
 static function longint AddValidationView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(WorkFlowView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AddValidationView__initFields(this_));
     void'(AddValidationView__uset_workFlowInterface(this_, jm_getInstance_3__hOUU(NewWorkFlowFactory__s_getInstance_0(), AddValidationView__uget_abeClientInformation(this_), jm_getPropertiesHashMap_0(this_), jm_getPageContext_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -54,7 +54,7 @@ static function longint AddValidationView__new_1(longint p_transformInfoInterfac
     begin
         longint this_ = jnew(jcid_AddValidationView, jsize_AddValidationView);
         void'(AddValidationView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,18 +65,18 @@ static function longint AddValidationView__m_isValid_0(longint this_);
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(AddValidationView__uget_logUtil(this_), jr_str("Failed to validate"), this_, jgetf_IS_VALID(AddValidationView__uget_commonStrings(this_)), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -84,36 +84,36 @@ endfunction
 static function longint AddValidationView__m_validationInfo_0(longint this_);
     while (1) begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(AddValidationView__uget_workFlowInterface(this_)), jm_getStoreName_0(jm_getTransformInfoInterface_0(this_))) != 0)))) begin
+        if (jt(jb(jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(AddValidationView__uget_workFlowInterface(this_)), jm_getStoreName_0(jm_getTransformInfoInterface_0(this_))) != 0))) begin
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) begin
                 void'(jm_putF_3__hSOS(AddValidationView__uget_logUtil(this_), jr_str("Workflow already exist"), this_, jr_str("validationInfo()")));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             void'(jm_append_1__hS(l_stringBuffer, jr_str("The WorkFlow name you selected is already in use.<br/>  Please select another Name.<br />")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         return jm_toString_0(l_stringBuffer);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(AddValidationView__uget_logUtil(this_), jr_str("Failed to generate validation error info"), this_, jr_str("validationInfo()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return jr_str("Error Getting Validation Info");
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -122,7 +122,7 @@ static function longint AddValidationView__m_toValidationInfoDoc_0(longint this_
     return 0;
     return 0;
 endfunction
-static function longint AddValidationView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint AddValidationView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

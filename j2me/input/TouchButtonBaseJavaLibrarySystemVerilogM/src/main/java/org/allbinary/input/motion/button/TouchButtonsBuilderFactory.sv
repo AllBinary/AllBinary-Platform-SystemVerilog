@@ -27,7 +27,7 @@ static function longint TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER
     return v;
 endfunction
 static function longint TouchButtonsBuilderFactory__clinit();
-    if ((TouchButtonsBuilderFactory__sinit != 0)) begin
+    if (TouchButtonsBuilderFactory__sinit != 0) begin
         return 0;
     end
     TouchButtonsBuilderFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint TouchButtonsBuilderFactory__initFields(longint this_);
 endfunction
 static function longint TouchButtonsBuilderFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return TouchButtonsBuilderFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint TouchButtonsBuilderFactory__new_0();
     begin
         longint this_ = jnew(jcid_TouchButtonsBuilderFactory, jsize_TouchButtonsBuilderFactory);
         void'(TouchButtonsBuilderFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -27,7 +27,7 @@ static function longint NullInputMappingEventListener__sset_NULL_INPUT_MAPPING_E
     return v;
 endfunction
 static function longint NullInputMappingEventListener__clinit();
-    if ((NullInputMappingEventListener__sinit != 0)) begin
+    if (NullInputMappingEventListener__sinit != 0) begin
         return 0;
     end
     NullInputMappingEventListener__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullInputMappingEventListener__initFields(longint this_)
 endfunction
 static function longint NullInputMappingEventListener__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullInputMappingEventListener__initFields(this_);
@@ -50,17 +50,17 @@ static function longint NullInputMappingEventListener__new_0();
     begin
         longint this_ = jnew(jcid_NullInputMappingEventListener, jsize_NullInputMappingEventListener);
         void'(NullInputMappingEventListener__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NullInputMappingEventListener__m_onInputMappingEvent_1__pO(longint this_, longint p_inputMappingEvent);
+static function longint NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(longint this_, longint p_inputMappingEvent);
     longint l_inputMappingEvent = p_inputMappingEvent;
     return 0;
 endfunction
-static function longint NullInputMappingEventListener__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     return 0;
 endfunction

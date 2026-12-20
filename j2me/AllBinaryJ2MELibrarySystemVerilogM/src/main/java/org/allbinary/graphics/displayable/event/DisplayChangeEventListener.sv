@@ -18,7 +18,7 @@
 // jabstract DisplayChangeEventListener onDisplayChangeEvent_1
 static longint DisplayChangeEventListener__sinit = 0; // jglobal
 static function longint DisplayChangeEventListener__clinit();
-    if ((DisplayChangeEventListener__sinit != 0)) begin
+    if (DisplayChangeEventListener__sinit != 0) begin
         return 0;
     end
     DisplayChangeEventListener__sinit = 1;

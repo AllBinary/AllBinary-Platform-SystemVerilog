@@ -18,7 +18,7 @@
 // jfield CollisionType name
 static longint CollisionType__sinit = 0; // jglobal
 static function longint CollisionType__clinit();
-    if ((CollisionType__sinit != 0)) begin
+    if (CollisionType__sinit != 0) begin
         return 0;
     end
     CollisionType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint CollisionType__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CollisionType__initFields(this_));
@@ -43,7 +43,7 @@ static function longint CollisionType__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_CollisionType, jsize_CollisionType);
         void'(CollisionType__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

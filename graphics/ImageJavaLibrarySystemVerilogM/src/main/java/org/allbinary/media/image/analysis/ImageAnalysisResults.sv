@@ -18,7 +18,7 @@
 // jfield ImageAnalysisResults imageColorRangeResults imageColorResults averageAmbientLevel
 static longint ImageAnalysisResults__sinit = 0; // jglobal
 static function longint ImageAnalysisResults__clinit();
-    if ((ImageAnalysisResults__sinit != 0)) begin
+    if (ImageAnalysisResults__sinit != 0) begin
         return 0;
     end
     ImageAnalysisResults__sinit = 1;
@@ -30,16 +30,16 @@ static function longint ImageAnalysisResults__initFields(longint this_);
 endfunction
 static function longint ImageAnalysisResults__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageAnalysisResults__initFields(this_));
     void'(ImageAnalysisResults__uset_imageColorRangeResults(this_, ImageColorRangeResults__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageAnalysisResults__uset_imageColorResults(this_, ImageColorResults__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -49,7 +49,7 @@ static function longint ImageAnalysisResults__new_0();
     begin
         longint this_ = jnew(jcid_ImageAnalysisResults, jsize_ImageAnalysisResults);
         void'(ImageAnalysisResults__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -59,7 +59,7 @@ static function longint ImageAnalysisResults__m_getImageColorRangeResults_0(long
     return ImageAnalysisResults__uget_imageColorRangeResults(this_);
     return 0;
 endfunction
-static function longint ImageAnalysisResults__m_setImageColorRangeResults_1__pO(longint this_, longint p_imageColorRangeResults);
+static function longint ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults(longint this_, longint p_imageColorRangeResults);
     longint l_imageColorRangeResults = p_imageColorRangeResults;
     void'(ImageAnalysisResults__uset_imageColorRangeResults(this_, l_imageColorRangeResults));
     return 0;
@@ -77,7 +77,7 @@ static function longint ImageAnalysisResults__m_getImageColorResults_0(longint t
     return ImageAnalysisResults__uget_imageColorResults(this_);
     return 0;
 endfunction
-static function longint ImageAnalysisResults__m_setImageColorResults_1__pO(longint this_, longint p_imageColorResults);
+static function longint ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults(longint this_, longint p_imageColorResults);
     longint l_imageColorResults = p_imageColorResults;
     void'(ImageAnalysisResults__uset_imageColorResults(this_, l_imageColorResults));
     return 0;

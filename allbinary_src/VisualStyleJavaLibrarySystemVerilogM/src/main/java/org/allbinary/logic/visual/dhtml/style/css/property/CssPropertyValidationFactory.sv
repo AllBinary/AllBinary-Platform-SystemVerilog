@@ -17,7 +17,7 @@
 // jclass CssPropertyValidationFactory extends Object
 static longint CssPropertyValidationFactory__sinit = 0; // jglobal
 static function longint CssPropertyValidationFactory__clinit();
-    if ((CssPropertyValidationFactory__sinit != 0)) begin
+    if (CssPropertyValidationFactory__sinit != 0) begin
         return 0;
     end
     CssPropertyValidationFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CssPropertyValidationFactory__initFields(longint this_);
 endfunction
 static function longint CssPropertyValidationFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CssPropertyValidationFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint CssPropertyValidationFactory__new_0();
     begin
         longint this_ = jnew(jcid_CssPropertyValidationFactory, jsize_CssPropertyValidationFactory);
         void'(CssPropertyValidationFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

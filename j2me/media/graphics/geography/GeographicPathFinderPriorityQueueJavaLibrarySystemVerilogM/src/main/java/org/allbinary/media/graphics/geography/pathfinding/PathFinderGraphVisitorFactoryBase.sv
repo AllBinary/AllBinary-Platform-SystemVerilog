@@ -17,7 +17,7 @@
 // jclass PathFinderGraphVisitorFactoryBase extends Object
 static longint PathFinderGraphVisitorFactoryBase__sinit = 0; // jglobal
 static function longint PathFinderGraphVisitorFactoryBase__clinit();
-    if ((PathFinderGraphVisitorFactoryBase__sinit != 0)) begin
+    if (PathFinderGraphVisitorFactoryBase__sinit != 0) begin
         return 0;
     end
     PathFinderGraphVisitorFactoryBase__sinit = 1;
@@ -29,7 +29,7 @@ static function longint PathFinderGraphVisitorFactoryBase__initFields(longint th
 endfunction
 static function longint PathFinderGraphVisitorFactoryBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PathFinderGraphVisitorFactoryBase__initFields(this_);
@@ -39,16 +39,16 @@ static function longint PathFinderGraphVisitorFactoryBase__new_0();
     begin
         longint this_ = jnew(jcid_PathFinderGraphVisitorFactoryBase, jsize_PathFinderGraphVisitorFactoryBase);
         void'(PathFinderGraphVisitorFactoryBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO(longint this_, longint p_geographicMapInterface);
+static function longint PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap(longint this_, longint p_geographicMapInterface);
     longint l_geographicMapInterface = p_geographicMapInterface;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -27,7 +27,7 @@ static function longint NullProgressActivity__sset_NULL_PROGRESS_ACTIVITY(longin
     return v;
 endfunction
 static function longint NullProgressActivity__clinit();
-    if ((NullProgressActivity__sinit != 0)) begin
+    if (NullProgressActivity__sinit != 0) begin
         return 0;
     end
     NullProgressActivity__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullProgressActivity__initFields(longint this_);
 endfunction
 static function longint NullProgressActivity__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullProgressActivity__initFields(this_);
@@ -50,13 +50,13 @@ static function longint NullProgressActivity__new_0();
     begin
         longint this_ = jnew(jcid_NullProgressActivity, jsize_NullProgressActivity);
         void'(NullProgressActivity__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NullProgressActivity__m_runOnUiThread_1__pO(longint this_, longint p_action);
+static function longint NullProgressActivity__m_runOnUiThread_1__pO__xRunnable(longint this_, longint p_action);
     longint l_action = p_action;
     return 0;
 endfunction

@@ -87,7 +87,7 @@ static function longint OrderData__sset_STORECANCELCOMMENT(longint v);
     return v;
 endfunction
 static function longint OrderData__clinit();
-    if ((OrderData__sinit != 0)) begin
+    if (OrderData__sinit != 0) begin
         return 0;
     end
     OrderData__sinit = 1;
@@ -106,7 +106,7 @@ static function longint OrderData__initFields(longint this_);
 endfunction
 static function longint OrderData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OrderData__initFields(this_);
@@ -116,7 +116,7 @@ static function longint OrderData__new_0();
     begin
         longint this_ = jnew(jcid_OrderData, jsize_OrderData);
         void'(OrderData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

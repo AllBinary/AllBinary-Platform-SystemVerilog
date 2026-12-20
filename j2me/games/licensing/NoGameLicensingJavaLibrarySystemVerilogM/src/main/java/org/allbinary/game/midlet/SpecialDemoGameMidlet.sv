@@ -17,7 +17,7 @@
 // jclass SpecialDemoGameMidlet extends DemoGameMidlet
 static longint SpecialDemoGameMidlet__sinit = 0; // jglobal
 static function longint SpecialDemoGameMidlet__clinit();
-    if ((SpecialDemoGameMidlet__sinit != 0)) begin
+    if (SpecialDemoGameMidlet__sinit != 0) begin
         return 0;
     end
     SpecialDemoGameMidlet__sinit = 1;
@@ -33,7 +33,7 @@ static function longint SpecialDemoGameMidlet__init_4(longint this_, longint p_c
     longint l_demoSetupFactory = p_demoSetupFactory;
     longint l_licenseCheckRunnableFactory = p_licenseCheckRunnableFactory;
     void'(DemoGameMidlet__init_1(this_, l_clientInformationFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialDemoGameMidlet__initFields(this_));
@@ -44,7 +44,7 @@ static function longint SpecialDemoGameMidlet__new_4(longint p_clientInformation
     begin
         longint this_ = jnew(jcid_SpecialDemoGameMidlet, jsize_SpecialDemoGameMidlet);
         void'(SpecialDemoGameMidlet__init_4(this_, p_clientInformationFactory, p_licenseLoadingType, p_demoSetupFactory, p_licenseCheckRunnableFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint SpecialDemoGameMidlet__m_initView_0(longint this_);
 endfunction
 static function longint SpecialDemoGameMidlet__m_preInit_0(longint this_);
     void'(jm_init_0(LicenseServerInitFileUtil__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

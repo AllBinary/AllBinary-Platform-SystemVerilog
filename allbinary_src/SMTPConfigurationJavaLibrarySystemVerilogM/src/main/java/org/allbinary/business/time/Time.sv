@@ -18,7 +18,7 @@
 // jfield Time timeLong
 static longint Time__sinit = 0; // jglobal
 static function longint Time__clinit();
-    if ((Time__sinit != 0)) begin
+    if (Time__sinit != 0) begin
         return 0;
     end
     Time__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint Time__init_1(longint this_, longint p_time);
     longint l_time = p_time;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Time__initFields(this_));
     void'(Time__uset_timeLong(this_, Long__new_1(l_time)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint Time__new_1(longint p_time);
     begin
         longint this_ = jnew(jcid_Time, jsize_Time);
         void'(Time__init_1(this_, p_time));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,12 +55,12 @@ endfunction
 static function longint Time__init_b_1(longint this_, longint p_time);
     longint l_time = p_time;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Time__initFields(this_));
     void'(Time__uset_timeLong(this_, Long__new_1(l_time)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint Time__new_b_1(longint p_time);
     begin
         longint this_ = jnew(jcid_Time, jsize_Time);
         void'(Time__init_b_1(this_, p_time));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

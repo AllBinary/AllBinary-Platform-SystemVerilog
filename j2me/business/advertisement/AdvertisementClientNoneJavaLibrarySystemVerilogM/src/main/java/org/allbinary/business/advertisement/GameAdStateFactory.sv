@@ -14,7 +14,7 @@ static function longint GameAdStateFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameAdStateFactory__clinit();
-    if ((GameAdStateFactory__sinit != 0)) begin
+    if (GameAdStateFactory__sinit != 0) begin
         return 0;
     end
     GameAdStateFactory__sinit = 1;
@@ -24,18 +24,18 @@ static function longint GameAdStateFactory__clinit();
 endfunction
 static function longint GameAdStateFactory__initFields(longint this_);
     void'(GameAdStateFactory__uset_gameAdStateArray(this_, jr_ai1(jr_newArray(1), 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameAdStateFactory__uset_gameAdState(this_, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameAdStateFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameAdStateFactory__initFields(this_);
@@ -45,7 +45,7 @@ static function longint GameAdStateFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameAdStateFactory, jsize_GameAdStateFactory);
         void'(GameAdStateFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -60,10 +60,10 @@ static function longint GameAdStateFactory__m_getCurrentInstance_0(longint this_
     return GameAdStateFactory__uget_gameAdState(this_);
     return 0;
 endfunction
-static function longint GameAdStateFactory__m_getInstanceForApp_1__pO(longint this_, longint p_softwareInformation);
+static function longint GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(longint this_, longint p_softwareInformation);
     longint l_softwareInformation = p_softwareInformation;
     void'(GameAdStateFactory__uset_gameAdState(this_, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_), 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_), 0);

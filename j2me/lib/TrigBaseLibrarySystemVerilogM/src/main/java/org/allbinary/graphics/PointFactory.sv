@@ -28,7 +28,7 @@ static function longint PointFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint PointFactory__clinit();
-    if ((PointFactory__sinit != 0)) begin
+    if (PointFactory__sinit != 0) begin
         return 0;
     end
     PointFactory__sinit = 1;
@@ -38,7 +38,7 @@ static function longint PointFactory__clinit();
 endfunction
 static function longint PointFactory__initFields(longint this_);
     void'(PointFactory__uset_ZERO_ZERO(this_, jm_createXYZ_3__hIII(this_, 0, 0, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -53,7 +53,7 @@ static function longint PointFactory__m_init_0(longint this_);
 endfunction
 static function longint PointFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointFactory__initFields(this_));
@@ -64,7 +64,7 @@ static function longint PointFactory__new_0();
     begin
         longint this_ = jnew(jcid_PointFactory, jsize_PointFactory);
         void'(PointFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -18,7 +18,7 @@
 // jfield PoolType cacheType
 static longint PoolType__sinit = 0; // jglobal
 static function longint PoolType__clinit();
-    if ((PoolType__sinit != 0)) begin
+    if (PoolType__sinit != 0) begin
         return 0;
     end
     PoolType__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint PoolType__init_1(longint this_, longint p_cacheType);
     longint l_cacheType = p_cacheType;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PoolType__initFields(this_));
@@ -43,7 +43,7 @@ static function longint PoolType__new_1(longint p_cacheType);
     begin
         longint this_ = jnew(jcid_PoolType, jsize_PoolType);
         void'(PoolType__init_1(this_, p_cacheType));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

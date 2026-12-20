@@ -21,7 +21,7 @@
 // jabstract ValidatorBaseInterface toList_0
 static longint ValidatorBaseInterface__sinit = 0; // jglobal
 static function longint ValidatorBaseInterface__clinit();
-    if ((ValidatorBaseInterface__sinit != 0)) begin
+    if (ValidatorBaseInterface__sinit != 0) begin
         return 0;
     end
     ValidatorBaseInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint GameOptionsFormFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameOptionsFormFactory__clinit();
-    if ((GameOptionsFormFactory__sinit != 0)) begin
+    if (GameOptionsFormFactory__sinit != 0) begin
         return 0;
     end
     GameOptionsFormFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint GameOptionsFormFactory__clinit();
 endfunction
 static function longint GameOptionsFormFactory__initFields(longint this_);
     void'(GameOptionsFormFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GameOptionsFormFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameOptionsFormFactory__initFields(this_));
@@ -56,7 +56,7 @@ static function longint GameOptionsFormFactory__new_0();
     begin
         longint this_ = jnew(jcid_GameOptionsFormFactory, jsize_GameOptionsFormFactory);
         void'(GameOptionsFormFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,7 +67,7 @@ static function longint GameOptionsFormFactory__s_getInstance_0();
     return GameOptionsFormFactory__sget_instance();
     return 0;
 endfunction
-static function longint GameOptionsFormFactory__m_init_4__pOSOO(longint this_, longint p_commandListener, longint p_title, longint p_backgrounBasicColor, longint p_foregroundBasicColor);
+static function longint GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(longint this_, longint p_commandListener, longint p_title, longint p_backgrounBasicColor, longint p_foregroundBasicColor);
     longint l_commandListener = p_commandListener;
     longint l_title = p_title;
     longint l_backgrounBasicColor = p_backgrounBasicColor;
@@ -76,22 +76,22 @@ static function longint GameOptionsFormFactory__m_init_4__pOSOO(longint this_, l
         return GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         begin
             longint l_commonStrings = CommonStrings__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_put_4__hSOSU(GameOptionsFormFactory__uget_logUtil(this_), jgetf_EXCEPTION(l_commonStrings), this_, jgetf_INIT(l_commonStrings), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return CommandForm__s_getNullCommandForm_0();
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

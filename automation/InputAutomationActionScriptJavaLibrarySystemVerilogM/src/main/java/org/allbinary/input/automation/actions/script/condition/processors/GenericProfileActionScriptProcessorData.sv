@@ -27,7 +27,7 @@ static function longint GenericProfileActionScriptProcessorData__sset_NAME(longi
     return v;
 endfunction
 static function longint GenericProfileActionScriptProcessorData__clinit();
-    if ((GenericProfileActionScriptProcessorData__sinit != 0)) begin
+    if (GenericProfileActionScriptProcessorData__sinit != 0) begin
         return 0;
     end
     GenericProfileActionScriptProcessorData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GenericProfileActionScriptProcessorData__initFields(long
 endfunction
 static function longint GenericProfileActionScriptProcessorData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GenericProfileActionScriptProcessorData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GenericProfileActionScriptProcessorData__new_0();
     begin
         longint this_ = jnew(jcid_GenericProfileActionScriptProcessorData, jsize_GenericProfileActionScriptProcessorData);
         void'(GenericProfileActionScriptProcessorData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

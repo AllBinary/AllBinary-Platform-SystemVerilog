@@ -17,7 +17,7 @@
 // jclass AvianUtil extends Object
 static longint AvianUtil__sinit = 0; // jglobal
 static function longint AvianUtil__clinit();
-    if ((AvianUtil__sinit != 0)) begin
+    if (AvianUtil__sinit != 0) begin
         return 0;
     end
     AvianUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint AvianUtil__initFields(longint this_);
 endfunction
 static function longint AvianUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AvianUtil__initFields(this_);
@@ -39,7 +39,7 @@ static function longint AvianUtil__new_0();
     begin
         longint this_ = jnew(jcid_AvianUtil, jsize_AvianUtil);
         void'(AvianUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -17,7 +17,7 @@
 // jclass DesktopGameInputMapping extends PCGameInputMapping
 static longint DesktopGameInputMapping__sinit = 0; // jglobal
 static function longint DesktopGameInputMapping__clinit();
-    if ((DesktopGameInputMapping__sinit != 0)) begin
+    if (DesktopGameInputMapping__sinit != 0) begin
         return 0;
     end
     DesktopGameInputMapping__sinit = 1;
@@ -29,7 +29,7 @@ static function longint DesktopGameInputMapping__initFields(longint this_);
 endfunction
 static function longint DesktopGameInputMapping__init_0(longint this_);
     void'(PCGameInputMapping__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return DesktopGameInputMapping__initFields(this_);
@@ -39,7 +39,7 @@ static function longint DesktopGameInputMapping__new_0();
     begin
         longint this_ = jnew(jcid_DesktopGameInputMapping, jsize_DesktopGameInputMapping);
         void'(DesktopGameInputMapping__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

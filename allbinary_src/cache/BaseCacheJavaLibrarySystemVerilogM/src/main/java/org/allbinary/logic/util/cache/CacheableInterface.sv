@@ -18,7 +18,7 @@
 // jabstract CacheableInterface getKey_0
 static longint CacheableInterface__sinit = 0; // jglobal
 static function longint CacheableInterface__clinit();
-    if ((CacheableInterface__sinit != 0)) begin
+    if (CacheableInterface__sinit != 0) begin
         return 0;
     end
     CacheableInterface__sinit = 1;

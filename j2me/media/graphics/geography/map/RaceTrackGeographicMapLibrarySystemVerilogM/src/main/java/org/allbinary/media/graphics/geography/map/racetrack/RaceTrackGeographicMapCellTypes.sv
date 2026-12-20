@@ -28,7 +28,7 @@ static function longint RaceTrackGeographicMapCellTypes__sset_instance(longint v
     return v;
 endfunction
 static function longint RaceTrackGeographicMapCellTypes__clinit();
-    if ((RaceTrackGeographicMapCellTypes__sinit != 0)) begin
+    if (RaceTrackGeographicMapCellTypes__sinit != 0) begin
         return 0;
     end
     RaceTrackGeographicMapCellTypes__sinit = 1;
@@ -46,40 +46,40 @@ static function longint RaceTrackGeographicMapCellTypes__s_getInstance_0();
 endfunction
 static function longint RaceTrackGeographicMapCellTypes__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__initFields(this_));
     void'(RaceTrackGeographicMapCellTypes__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Bottom Left Turn"), 1, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Bottom Right Turn"), 2, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_TOP_LEFT_TURN_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Top Left Turn"), 3, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_TOP_RIGHT_TURN_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Top Right Turne"), 4, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Horizontal Straight"), 5, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Vertical Straight"), 6, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_START_LINE_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Start Line"), 7, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceTrackGeographicMapCellTypes__uset_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this_, RaceTrackGeographicMapCellType__new_4(jr_str("Finish Line"), 8, 1, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -89,7 +89,7 @@ static function longint RaceTrackGeographicMapCellTypes__new_0();
     begin
         longint this_ = jnew(jcid_RaceTrackGeographicMapCellTypes, jsize_RaceTrackGeographicMapCellTypes);
         void'(RaceTrackGeographicMapCellTypes__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

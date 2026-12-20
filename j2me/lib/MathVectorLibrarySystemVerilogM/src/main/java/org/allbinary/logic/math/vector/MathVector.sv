@@ -18,7 +18,7 @@
 // jfield MathVector magnitudeBasicDecimal direction resultBasicDecimal
 static longint MathVector__sinit = 0; // jglobal
 static function longint MathVector__clinit();
-    if ((MathVector__sinit != 0)) begin
+    if (MathVector__sinit != 0) begin
         return 0;
     end
     MathVector__sinit = 1;
@@ -32,7 +32,7 @@ static function longint MathVector__init_2(longint this_, longint p_magnitudeBas
     longint l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
     longint l_direction = p_direction;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MathVector__initFields(this_));
@@ -45,7 +45,7 @@ static function longint MathVector__new_2(longint p_magnitudeBasicDecimal, longi
     begin
         longint this_ = jnew(jcid_MathVector, jsize_MathVector);
         void'(MathVector__init_2(this_, p_magnitudeBasicDecimal, p_direction));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

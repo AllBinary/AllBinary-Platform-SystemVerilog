@@ -184,7 +184,7 @@ static function longint GL11Ext__sset_GL_WEIGHT_ARRAY_TYPE_OES(longint v);
     return v;
 endfunction
 static function longint GL11Ext__clinit();
-    if ((GL11Ext__sinit != 0)) begin
+    if (GL11Ext__sinit != 0) begin
         return 0;
     end
     GL11Ext__sinit = 1;

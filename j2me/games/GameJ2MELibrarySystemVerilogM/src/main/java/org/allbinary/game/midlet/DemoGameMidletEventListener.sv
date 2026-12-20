@@ -20,7 +20,7 @@
 // jabstract DemoGameMidletEventListener onDemoGameMidletEvent_1
 static longint DemoGameMidletEventListener__sinit = 0; // jglobal
 static function longint DemoGameMidletEventListener__clinit();
-    if ((DemoGameMidletEventListener__sinit != 0)) begin
+    if (DemoGameMidletEventListener__sinit != 0) begin
         return 0;
     end
     DemoGameMidletEventListener__sinit = 1;

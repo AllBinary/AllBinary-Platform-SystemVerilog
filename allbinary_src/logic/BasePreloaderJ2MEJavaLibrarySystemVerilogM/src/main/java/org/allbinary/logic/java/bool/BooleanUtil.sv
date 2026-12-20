@@ -28,7 +28,7 @@ static function longint BooleanUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint BooleanUtil__clinit();
-    if ((BooleanUtil__sinit != 0)) begin
+    if (BooleanUtil__sinit != 0) begin
         return 0;
     end
     BooleanUtil__sinit = 1;
@@ -38,7 +38,7 @@ static function longint BooleanUtil__clinit();
 endfunction
 static function longint BooleanUtil__initFields(longint this_);
     void'(BooleanUtil__uset_tsUtil(this_, TsUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint BooleanUtil__s_getInstance_0();
 endfunction
 static function longint BooleanUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BooleanUtil__initFields(this_));
@@ -61,7 +61,7 @@ static function longint BooleanUtil__new_0();
     begin
         longint this_ = jnew(jcid_BooleanUtil, jsize_BooleanUtil);
         void'(BooleanUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -70,12 +70,12 @@ endfunction
 static function longint BooleanUtil__m_getFromString_1__pS(longint this_, longint p_booleanString);
     longint l_booleanString = p_booleanString;
     longint l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_booleanFactory = BooleanFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_booleanString))) begin
@@ -83,16 +83,16 @@ static function longint BooleanUtil__m_getFromString_1__pS(longint this_, longin
         end
         begin
             longint l_booleanStringLowerCase = jm_toLowerCase_0(l_booleanString);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)))) begin
+            if (jt(jb(jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0))) begin
                 return 1;
-            end else if (jt(jb((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)))) begin
+            end else if (jt(jb(jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0))) begin
                 return 0;
             end else begin
                 void'(jthrow(Exception__new_1(jr_str("Invalid booleanString - Must be true or false"))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
@@ -103,25 +103,25 @@ endfunction
 static function longint BooleanUtil__m_isStringBoolean_1__pS(longint this_, longint p_booleanString);
     longint l_booleanString = p_booleanString;
     longint l_booleanFactory = BooleanFactory__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_booleanStringLowerCase = jm_toLowerCase_0(l_booleanString);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((jt(jb((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0))) || jt(jb((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0))))))) begin
+        if (jt(jb(jt(jb(jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) || jt(jb(jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0))))) begin
             return 1;
         end
         return 0;
         return 0;
     end
 endfunction
-static function longint BooleanUtil__m_toStringFromBooleanArray_1__pA(longint this_, longint p_booleanArray);
+static function longint BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(longint this_, longint p_booleanArray);
     longint l_booleanArray = p_booleanArray;
     longint l_stringMaker = StringMaker__new_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
@@ -130,20 +130,20 @@ static function longint BooleanUtil__m_toStringFromBooleanArray_1__pA(longint th
             longint l_index = 0;
             bit jfirst_N67537 = 1'b1;
             while (1) begin
-                if ((!jfirst_N67537)) begin
-                    l_index = ji((l_index + 1));
+                if (!jfirst_N67537) begin
+                    l_index = ji(l_index + 1);
                 end
                 jfirst_N67537 = 1'b0;
-                if ((!jt(jb((l_index < l_size))))) begin
+                if (!jt(jb(l_index < l_size))) begin
                     break;
                 end
                 void'(jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
         end
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return jm_toString_0(l_stringMaker);

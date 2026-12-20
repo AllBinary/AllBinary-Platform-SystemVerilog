@@ -18,7 +18,7 @@
 // jfield AllBinaryHTMLImageRotationAnimationFactory angleIncrement
 static longint AllBinaryHTMLImageRotationAnimationFactory__sinit = 0; // jglobal
 static function longint AllBinaryHTMLImageRotationAnimationFactory__clinit();
-    if ((AllBinaryHTMLImageRotationAnimationFactory__sinit != 0)) begin
+    if (AllBinaryHTMLImageRotationAnimationFactory__sinit != 0) begin
         return 0;
     end
     AllBinaryHTMLImageRotationAnimationFactory__sinit = 1;
@@ -39,11 +39,11 @@ static function longint AllBinaryHTMLImageRotationAnimationFactory__s_createFact
         longint l_angleIncrement = p_angleIncrement;
         longint l_animationBehaviorFactory = p_animationBehaviorFactory;
         longint l_htmlImageRotationAnimationFactory = AllBinaryHTMLImageRotationAnimationFactory__new_5(l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_init_2__hII(l_htmlImageRotationAnimationFactory, l_dx, l_dy));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return l_htmlImageRotationAnimationFactory;
@@ -57,7 +57,7 @@ static function longint AllBinaryHTMLImageRotationAnimationFactory__init_5(longi
     longint l_angleIncrement = p_angleIncrement;
     longint l_animationBehaviorFactory = p_animationBehaviorFactory;
     void'(BaseImageAnimationFactory__init_7(this_, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AllBinaryHTMLImageRotationAnimationFactory__initFields(this_));
@@ -69,7 +69,7 @@ static function longint AllBinaryHTMLImageRotationAnimationFactory__new_5(longin
     begin
         longint this_ = jnew(jcid_AllBinaryHTMLImageRotationAnimationFactory, jsize_AllBinaryHTMLImageRotationAnimationFactory);
         void'(AllBinaryHTMLImageRotationAnimationFactory__init_5(this_, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,17 +87,17 @@ endfunction
 static function longint AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI(longint this_, longint p_instanceId);
     longint l_instanceId = p_instanceId;
     longint l_scaledImage = jm_createImage_5__hUIIII(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), jm_getImage_0(this_), jgetf_width(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_height(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_scaleWidth(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties(this_)), jgetf_scaleHeight(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_copyOfScaledImage = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage);
-        if ((jexc != 0)) begin
+        longint l_copyOfScaledImage = jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_scaledImage);
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((jt(jb((jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0))) || jt(jb((jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0))))))) begin
+        if (jt(jb(jt(jb(jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0)) || jt(jb(jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)) != 0))))) begin
             void'(jm_processAdjust_1__hO(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), this_));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return AllBinaryAdjustedHTMLImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(jm_getAngleIncrement_0(this_)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jm_getOrCreateInstance_0(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory(this_)));

@@ -27,7 +27,7 @@ static function longint NullShaderComposite__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullShaderComposite__clinit();
-    if ((NullShaderComposite__sinit != 0)) begin
+    if (NullShaderComposite__sinit != 0) begin
         return 0;
     end
     NullShaderComposite__sinit = 1;
@@ -53,12 +53,12 @@ static function longint NullShaderComposite__init_8(longint this_, longint p_req
     longint l_vertexOpenGLProcessor = p_vertexOpenGLProcessor;
     longint l_disableProgramShaderOpenGLProcessor = p_disableProgramShaderOpenGLProcessor;
     void'(ShaderComposite__init_8(this_, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullShaderComposite__initFields(this_));
     void'(NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this_, NullOpenGLProcessorFactory__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -68,7 +68,7 @@ static function longint NullShaderComposite__new_8(longint p_requiresOpenGLVersi
     begin
         longint this_ = jnew(jcid_NullShaderComposite, jsize_NullShaderComposite);
         void'(NullShaderComposite__init_8(this_, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,16 +87,16 @@ static function longint NullShaderComposite_1__new_9(longint p_jouter, longint a
     longint this_ = jnew(jcid_NullShaderComposite_1, jsize_NullShaderComposite_1);
     void'(NullShaderComposite_1__uset_jouter(this_, p_jouter));
     void'(NullShaderComposite__init_8(this_, a1, a2, a3, a4, a5, a6, a7, a8));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NullShaderComposite_1__initFields(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return this_;
 endfunction
-static function longint NullShaderComposite_1__m_init_1__pO(longint this_, longint p_gl);
+static function longint NullShaderComposite_1__m_init_1__pO__xGL10(longint this_, longint p_gl);
     longint l_gl = p_gl;
     return 0;
 endfunction

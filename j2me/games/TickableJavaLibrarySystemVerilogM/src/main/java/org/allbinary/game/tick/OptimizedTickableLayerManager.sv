@@ -17,7 +17,7 @@
 // jclass OptimizedTickableLayerManager extends LayerManager
 static longint OptimizedTickableLayerManager__sinit = 0; // jglobal
 static function longint OptimizedTickableLayerManager__clinit();
-    if ((OptimizedTickableLayerManager__sinit != 0)) begin
+    if (OptimizedTickableLayerManager__sinit != 0) begin
         return 0;
     end
     OptimizedTickableLayerManager__sinit = 1;
@@ -29,7 +29,7 @@ static function longint OptimizedTickableLayerManager__initFields(longint this_)
 endfunction
 static function longint OptimizedTickableLayerManager__init_0(longint this_);
     void'(LayerManager__init_1(this_, LayerManagerNoDebug__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OptimizedTickableLayerManager__initFields(this_));
@@ -40,7 +40,7 @@ static function longint OptimizedTickableLayerManager__new_0();
     begin
         longint this_ = jnew(jcid_OptimizedTickableLayerManager, jsize_OptimizedTickableLayerManager);
         void'(OptimizedTickableLayerManager__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

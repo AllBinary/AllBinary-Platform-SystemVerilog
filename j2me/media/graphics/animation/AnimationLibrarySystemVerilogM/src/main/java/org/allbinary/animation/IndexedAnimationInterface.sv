@@ -20,7 +20,7 @@
 // jabstract IndexedAnimationInterface getFrame_0
 static longint IndexedAnimationInterface__sinit = 0; // jglobal
 static function longint IndexedAnimationInterface__clinit();
-    if ((IndexedAnimationInterface__sinit != 0)) begin
+    if (IndexedAnimationInterface__sinit != 0) begin
         return 0;
     end
     IndexedAnimationInterface__sinit = 1;

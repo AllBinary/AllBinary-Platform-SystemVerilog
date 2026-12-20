@@ -19,7 +19,7 @@
 // jabstract AdvertisementAreaConstraintsInterface getTwoDimensionContraints_0
 static longint AdvertisementAreaConstraintsInterface__sinit = 0; // jglobal
 static function longint AdvertisementAreaConstraintsInterface__clinit();
-    if ((AdvertisementAreaConstraintsInterface__sinit != 0)) begin
+    if (AdvertisementAreaConstraintsInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementAreaConstraintsInterface__sinit = 1;

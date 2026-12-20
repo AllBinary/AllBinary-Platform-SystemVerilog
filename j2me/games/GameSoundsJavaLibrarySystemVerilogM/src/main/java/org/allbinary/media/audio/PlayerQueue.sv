@@ -28,7 +28,7 @@ static function longint PlayerQueue__sset_TOTAL(longint v);
     return v;
 endfunction
 static function longint PlayerQueue__clinit();
-    if ((PlayerQueue__sinit != 0)) begin
+    if (PlayerQueue__sinit != 0) begin
         return 0;
     end
     PlayerQueue__sinit = 1;
@@ -38,11 +38,11 @@ static function longint PlayerQueue__clinit();
 endfunction
 static function longint PlayerQueue__initFields(longint this_);
     void'(PlayerQueue__uset_commonStrings(this_, CommonStrings__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerQueue__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ endfunction
 static function longint PlayerQueue__init_1(longint this_, longint p_max);
     longint l_max = p_max;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PlayerQueue__initFields(this_));
@@ -62,61 +62,61 @@ static function longint PlayerQueue__new_1(longint p_max);
     begin
         longint this_ = jnew(jcid_PlayerQueue, jsize_PlayerQueue);
         void'(PlayerQueue__init_1(this_, p_max));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PlayerQueue__m_add_1__pO(longint this_, longint p_sound);
+static function longint PlayerQueue__m_add_1__pO__xSound(longint this_, longint p_sound);
     longint l_sound = p_sound;
     while (1) begin
-        if (jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this_), l_sound)))) begin
-            void'(jm_add_1__hO(PlayerQueue__uget_list(this_), l_sound));
-            if ((jexc != 0)) begin
+        if (jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this_), l_sound)))) begin
+            void'(jm_add_1__hO__xSound(PlayerQueue__uget_list(this_), l_sound));
+            if (jexc != 0) begin
                 break;
             end
         end
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         void'(PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this_)), this_, jgetf_ADD(PlayerQueue__uget_commonStrings(this_))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlayerQueue__m_process_0(longint this_);
     longint l_sound = NoSound__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     while (1) begin
         longint l_played = 0;
-        if (jt(jb((jm_size_0(PlayerQueue__uget_list(this_)) > 0)))) begin
+        if (jt(jb(jm_size_0(PlayerQueue__uget_list(this_)) > 0))) begin
             l_sound = jm_removeAt_1__hI(PlayerQueue__uget_list(this_), 0);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
-            if (jt(jb((l_sound != 0)))) begin
+            if (jt(jb(l_sound != 0))) begin
                 void'(jm_start_0(jm_getPlayerP_0(l_sound)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
-            while (jt(jb((jm_size_0(PlayerQueue__uget_list(this_)) > PlayerQueue__uget_max(this_))))) begin
+            while (jt(jb(jm_size_0(PlayerQueue__uget_list(this_)) > PlayerQueue__uget_max(this_)))) begin
                 void'(jm_removeAt_1__hI(PlayerQueue__uget_list(this_), 0));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
             l_played = 1;
@@ -124,35 +124,35 @@ static function longint PlayerQueue__m_process_0(longint this_);
         return l_played;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         begin
             longint l_resource = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            if (jt(jb((l_sound != 0)))) begin
+            if (jt(jb(l_sound != 0))) begin
                 l_resource = jm_getResource_0(l_sound);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
             void'(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this_))), l_resource)), this_, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PlayerQueue__m_clear_0(longint this_);
     void'(jm_clear_0(PlayerQueue__uget_list(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

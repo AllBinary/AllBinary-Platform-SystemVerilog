@@ -27,7 +27,7 @@ static function longint AllBinaryNoVibration__sset_NO_VIBRATION(longint v);
     return v;
 endfunction
 static function longint AllBinaryNoVibration__clinit();
-    if ((AllBinaryNoVibration__sinit != 0)) begin
+    if (AllBinaryNoVibration__sinit != 0) begin
         return 0;
     end
     AllBinaryNoVibration__sinit = 1;
@@ -40,7 +40,7 @@ static function longint AllBinaryNoVibration__initFields(longint this_);
 endfunction
 static function longint AllBinaryNoVibration__init_0(longint this_);
     void'(AllBinaryVibrationME__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return AllBinaryNoVibration__initFields(this_);
@@ -50,7 +50,7 @@ static function longint AllBinaryNoVibration__new_0();
     begin
         longint this_ = jnew(jcid_AllBinaryNoVibration, jsize_AllBinaryNoVibration);
         void'(AllBinaryNoVibration__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

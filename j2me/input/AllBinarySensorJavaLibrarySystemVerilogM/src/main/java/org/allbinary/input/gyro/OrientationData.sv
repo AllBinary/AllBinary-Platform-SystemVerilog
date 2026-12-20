@@ -28,7 +28,7 @@ static function longint OrientationData__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint OrientationData__clinit();
-    if ((OrientationData__sinit != 0)) begin
+    if (OrientationData__sinit != 0) begin
         return 0;
     end
     OrientationData__sinit = 1;
@@ -38,18 +38,18 @@ static function longint OrientationData__clinit();
 endfunction
 static function longint OrientationData__initFields(longint this_);
     void'(OrientationData__uset_ORIENTATION_SENSOR_INPUT(this_, jr_str("Orientation Sensor Input")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OrientationData__uset_ORIENTATION_TYPE(this_, jr_str("Orientation Type")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OrientationData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OrientationData__initFields(this_));
@@ -60,7 +60,7 @@ static function longint OrientationData__new_0();
     begin
         longint this_ = jnew(jcid_OrientationData, jsize_OrientationData);
         void'(OrientationData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

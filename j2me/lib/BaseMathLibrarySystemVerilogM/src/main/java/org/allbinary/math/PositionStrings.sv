@@ -28,7 +28,7 @@ static function longint PositionStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint PositionStrings__clinit();
-    if ((PositionStrings__sinit != 0)) begin
+    if (PositionStrings__sinit != 0) begin
         return 0;
     end
     PositionStrings__sinit = 1;
@@ -38,42 +38,42 @@ static function longint PositionStrings__clinit();
 endfunction
 static function longint PositionStrings__initFields(longint this_);
     void'(PositionStrings__uset_X(this_, jr_str("x")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_Y(this_, jr_str("y")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_X_LABEL(this_, jr_str("x: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_Y_LABEL(this_, jr_str("y: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_Z_LABEL(this_, jr_str("z: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_DX_LABEL(this_, jr_str("dx: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_DY_LABEL(this_, jr_str("dy: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionStrings__uset_DZ_LABEL(this_, jr_str("dz: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint PositionStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PositionStrings__initFields(this_);
@@ -83,7 +83,7 @@ static function longint PositionStrings__new_0();
     begin
         longint this_ = jnew(jcid_PositionStrings, jsize_PositionStrings);
         void'(PositionStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

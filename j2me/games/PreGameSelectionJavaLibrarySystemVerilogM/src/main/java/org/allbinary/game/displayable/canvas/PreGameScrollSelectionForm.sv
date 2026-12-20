@@ -17,7 +17,7 @@
 // jclass PreGameScrollSelectionForm extends ScrollCurrentSelectionForm
 static longint PreGameScrollSelectionForm__sinit = 0; // jglobal
 static function longint PreGameScrollSelectionForm__clinit();
-    if ((PreGameScrollSelectionForm__sinit != 0)) begin
+    if (PreGameScrollSelectionForm__sinit != 0) begin
         return 0;
     end
     PreGameScrollSelectionForm__sinit = 1;
@@ -34,7 +34,7 @@ static function longint PreGameScrollSelectionForm__init_5(longint this_, longin
     longint l_backgroundBasicColor = p_backgroundBasicColor;
     longint l_foregroundBasicColor = p_foregroundBasicColor;
     void'(ScrollCurrentSelectionForm__init_8(this_, l_title, l_items, l_formPaintableFactory, 0, 3, 0, l_backgroundBasicColor, l_foregroundBasicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PreGameScrollSelectionForm__initFields(this_));
@@ -45,16 +45,16 @@ static function longint PreGameScrollSelectionForm__new_5(longint p_title, longi
     begin
         longint this_ = jnew(jcid_PreGameScrollSelectionForm, jsize_PreGameScrollSelectionForm);
         void'(PreGameScrollSelectionForm__init_5(this_, p_title, p_items, p_formPaintableFactory, p_backgroundBasicColor, p_foregroundBasicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PreGameScrollSelectionForm__m_init_1__pO(longint this_, longint p_rectangle);
+static function longint PreGameScrollSelectionForm__m_init_1__pO__xRectangle(longint this_, longint p_rectangle);
     longint l_rectangle = p_rectangle;
     void'(ScrollCurrentSelectionForm__m_init_2__hOU(this_, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

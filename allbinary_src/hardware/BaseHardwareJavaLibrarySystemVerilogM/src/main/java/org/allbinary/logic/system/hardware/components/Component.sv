@@ -18,7 +18,7 @@
 // jfield Component name
 static longint Component__sinit = 0; // jglobal
 static function longint Component__clinit();
-    if ((Component__sinit != 0)) begin
+    if (Component__sinit != 0) begin
         return 0;
     end
     Component__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint Component__init_1(longint this_, longint p_componentName);
     longint l_componentName = p_componentName;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Component__initFields(this_));
@@ -43,7 +43,7 @@ static function longint Component__new_1(longint p_componentName);
     begin
         longint this_ = jnew(jcid_Component, jsize_Component);
         void'(Component__init_1(this_, p_componentName));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint TransformTemplateCustomizerUtil__sset_instance(longint v
     return v;
 endfunction
 static function longint TransformTemplateCustomizerUtil__clinit();
-    if ((TransformTemplateCustomizerUtil__sinit != 0)) begin
+    if (TransformTemplateCustomizerUtil__sinit != 0) begin
         return 0;
     end
     TransformTemplateCustomizerUtil__sinit = 1;
@@ -38,7 +38,7 @@ static function longint TransformTemplateCustomizerUtil__clinit();
 endfunction
 static function longint TransformTemplateCustomizerUtil__initFields(longint this_);
     void'(TransformTemplateCustomizerUtil__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,27 +50,27 @@ static function longint TransformTemplateCustomizerUtil__s_getInstance_0();
 endfunction
 static function longint TransformTemplateCustomizerUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformTemplateCustomizerUtil__initFields(this_));
     begin
         longint l_commonStrings = CommonStrings__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_SPACE = jgetf_SPACE(CommonSeps__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(TransformTemplateCustomizerUtil__uset_CUSTOMIZER_NAME(this_, jr_concat(l_SPACE, CustomizerTransformInfoData__sget_NAME())));
             void'(TransformTemplateCustomizerUtil__uset_BODY_VIEWNAMEKEY(this_, jr_concat(l_SPACE, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0()))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(TransformTemplateCustomizerUtil__uset_TITLE_VIEWNAMEKEY(this_, jr_concat(l_SPACE, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0()))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(TransformTemplateCustomizerUtil__uset_GLOBALS_NEW(this_, jr_concat(GLOBALS2__sget_NEW(), l_SPACE)));
@@ -87,7 +87,7 @@ static function longint TransformTemplateCustomizerUtil__new_0();
     begin
         longint this_ = jnew(jcid_TransformTemplateCustomizerUtil, jsize_TransformTemplateCustomizerUtil);
         void'(TransformTemplateCustomizerUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -97,68 +97,68 @@ static function longint TransformTemplateCustomizerUtil__m_getPageNameHack_2__pS
     longint l_viewName = p_viewName;
     longint l_storeName = p_storeName;
     longint l_SPACE = jgetf_SPACE(CommonSeps__s_getInstance_0());
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_ONE_EMPTY_STRING_ARRAY = jgetf_ONE_EMPTY_STRING_ARRAY(StringUtil__s_getInstance_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, jr_concat(l_viewName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, jr_concat(l_viewName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, jr_concat(l_storeName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, jr_concat(l_storeName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this_)), l_ONE_EMPTY_STRING_ARRAY));
-            if ((jexc != 0)) begin
+            void'(jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this_)), l_ONE_EMPTY_STRING_ARRAY));
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_replace = 0;
                 longint l_rootViewName = jm_all_1__hS(l_replace, l_viewName);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) begin
                     void'(jm_putF_3__hSOS(TransformTemplateCustomizerUtil__uget_logUtil(this_), jr_concat(jr_str("RootViewName for ObjectConfig: "), l_rootViewName), this_, jr_str("getPageNameHack")));
-                    if ((jexc != 0)) begin
+                    if (jexc != 0) begin
                         return 0;
                     end
                 end

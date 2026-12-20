@@ -28,7 +28,7 @@ static function longint Visitor__sset_instance(longint v);
     return v;
 endfunction
 static function longint Visitor__clinit();
-    if ((Visitor__sinit != 0)) begin
+    if (Visitor__sinit != 0) begin
         return 0;
     end
     Visitor__sinit = 1;
@@ -38,14 +38,14 @@ static function longint Visitor__clinit();
 endfunction
 static function longint Visitor__initFields(longint this_);
     void'(Visitor__uset_nullUtil(this_, NullUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint Visitor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return Visitor__initFields(this_);
@@ -55,13 +55,13 @@ static function longint Visitor__new_0();
     begin
         longint this_ = jnew(jcid_Visitor, jsize_Visitor);
         void'(Visitor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint Visitor__m_visit_1__pO(longint this_, longint p_anyType);
+static function longint Visitor__m_visit_1__pO__xAny(longint this_, longint p_anyType);
     longint l_anyType = p_anyType;
     return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this_));
     return 0;

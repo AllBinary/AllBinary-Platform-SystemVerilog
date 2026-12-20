@@ -17,7 +17,7 @@
 // jclass GraphicsFeature extends Feature
 static longint GraphicsFeature__sinit = 0; // jglobal
 static function longint GraphicsFeature__clinit();
-    if ((GraphicsFeature__sinit != 0)) begin
+    if (GraphicsFeature__sinit != 0) begin
         return 0;
     end
     GraphicsFeature__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint GraphicsFeature__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Feature__init_1(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GraphicsFeature__initFields(this_));
@@ -41,7 +41,7 @@ static function longint GraphicsFeature__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_GraphicsFeature, jsize_GraphicsFeature);
         void'(GraphicsFeature__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -21,7 +21,7 @@
 // jabstract ScalableListener scale_1
 static longint ScalableListener__sinit = 0; // jglobal
 static function longint ScalableListener__clinit();
-    if ((ScalableListener__sinit != 0)) begin
+    if (ScalableListener__sinit != 0) begin
         return 0;
     end
     ScalableListener__sinit = 1;

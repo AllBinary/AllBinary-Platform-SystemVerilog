@@ -17,7 +17,7 @@
 // jclass BasicArrayListCacheableInterfaceFactory extends Object implements CacheableInterfaceFactoryInterface
 static longint BasicArrayListCacheableInterfaceFactory__sinit = 0; // jglobal
 static function longint BasicArrayListCacheableInterfaceFactory__clinit();
-    if ((BasicArrayListCacheableInterfaceFactory__sinit != 0)) begin
+    if (BasicArrayListCacheableInterfaceFactory__sinit != 0) begin
         return 0;
     end
     BasicArrayListCacheableInterfaceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BasicArrayListCacheableInterfaceFactory__initFields(long
 endfunction
 static function longint BasicArrayListCacheableInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicArrayListCacheableInterfaceFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint BasicArrayListCacheableInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_BasicArrayListCacheableInterfaceFactory, jsize_BasicArrayListCacheableInterfaceFactory);
         void'(BasicArrayListCacheableInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO(longint this_, longint p_key);
+static function longint BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO__xAny(longint this_, longint p_key);
     longint l_key = p_key;
     return BasicArrayListCacheable__new_0();
     return 0;

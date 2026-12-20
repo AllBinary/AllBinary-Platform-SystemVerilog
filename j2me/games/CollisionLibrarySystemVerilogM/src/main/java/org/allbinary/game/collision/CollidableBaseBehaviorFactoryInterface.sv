@@ -18,7 +18,7 @@
 // jabstract CollidableBaseBehaviorFactoryInterface createBehavior_0
 static longint CollidableBaseBehaviorFactoryInterface__sinit = 0; // jglobal
 static function longint CollidableBaseBehaviorFactoryInterface__clinit();
-    if ((CollidableBaseBehaviorFactoryInterface__sinit != 0)) begin
+    if (CollidableBaseBehaviorFactoryInterface__sinit != 0) begin
         return 0;
     end
     CollidableBaseBehaviorFactoryInterface__sinit = 1;

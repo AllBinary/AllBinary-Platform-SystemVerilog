@@ -13,7 +13,7 @@ static function longint NullOpenGLProcessorFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullOpenGLProcessorFactory__clinit();
-    if ((NullOpenGLProcessorFactory__sinit != 0)) begin
+    if (NullOpenGLProcessorFactory__sinit != 0) begin
         return 0;
     end
     NullOpenGLProcessorFactory__sinit = 1;
@@ -26,7 +26,7 @@ static function longint NullOpenGLProcessorFactory__initFields(longint this_);
 endfunction
 static function longint NullOpenGLProcessorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullOpenGLProcessorFactory__initFields(this_);
@@ -36,7 +36,7 @@ static function longint NullOpenGLProcessorFactory__new_0();
     begin
         longint this_ = jnew(jcid_NullOpenGLProcessorFactory, jsize_NullOpenGLProcessorFactory);
         void'(NullOpenGLProcessorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

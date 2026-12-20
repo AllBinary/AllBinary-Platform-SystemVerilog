@@ -27,7 +27,7 @@ static function longint MidletIcon__sset_RESOURCE(longint v);
     return v;
 endfunction
 static function longint MidletIcon__clinit();
-    if ((MidletIcon__sinit != 0)) begin
+    if (MidletIcon__sinit != 0) begin
         return 0;
     end
     MidletIcon__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MidletIcon__initFields(longint this_);
 endfunction
 static function longint MidletIcon__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MidletIcon__initFields(this_);
@@ -50,7 +50,7 @@ static function longint MidletIcon__new_0();
     begin
         longint this_ = jnew(jcid_MidletIcon, jsize_MidletIcon);
         void'(MidletIcon__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

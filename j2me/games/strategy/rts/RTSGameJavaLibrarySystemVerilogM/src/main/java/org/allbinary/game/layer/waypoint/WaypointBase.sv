@@ -28,7 +28,7 @@ static function longint WaypointBase__sset_NULL_WAYPOINT_BASE(longint v);
     return v;
 endfunction
 static function longint WaypointBase__clinit();
-    if ((WaypointBase__sinit != 0)) begin
+    if (WaypointBase__sinit != 0) begin
         return 0;
     end
     WaypointBase__sinit = 1;
@@ -38,11 +38,11 @@ static function longint WaypointBase__clinit();
 endfunction
 static function longint WaypointBase__initFields(longint this_);
     void'(WaypointBase__uset_connectedWaypointList(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WaypointBase__uset_allBinaryGameLayerManagerP(this_, AllBinaryGameLayerManager__s_getNullInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ endfunction
 static function longint WaypointBase__init_1(longint this_, longint p_sound);
     longint l_sound = p_sound;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WaypointBase__initFields(this_));
@@ -62,7 +62,7 @@ static function longint WaypointBase__new_1(longint p_sound);
     begin
         longint this_ = jnew(jcid_WaypointBase, jsize_WaypointBase);
         void'(WaypointBase__init_1(this_, p_sound));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,7 +72,7 @@ static function longint WaypointBase__m_getSound_0(longint this_);
     return WaypointBase__uget_sound(this_);
     return 0;
 endfunction
-static function longint WaypointBase__m_setAllBinaryGameLayerManager_1__pO(longint this_, longint p_allBinaryGameLayerManager);
+static function longint WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(longint this_, longint p_allBinaryGameLayerManager);
     longint l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
     void'(WaypointBase__uset_allBinaryGameLayerManagerP(this_, l_allBinaryGameLayerManager));
     return 0;
@@ -81,49 +81,49 @@ static function longint WaypointBase__m_getConnectedWaypointList_0(longint this_
     return WaypointBase__uget_connectedWaypointList(this_);
     return 0;
 endfunction
-static function longint WaypointBase__m_onEvent_1__pO(longint this_, longint p_eventObject);
+static function longint WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject(longint this_, longint p_eventObject);
     longint l_eventObject = p_eventObject;
     void'(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint WaypointBase__m_getPathFindingInfo_1__pO(longint this_, longint p_geographicMapCellPosition);
+static function longint WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition(longint this_, longint p_geographicMapCellPosition);
     longint l_geographicMapCellPosition = p_geographicMapCellPosition;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint WaypointBase__m_getPathsList_3__pOOO(longint this_, longint p_geographicMapCellPosition, longint p_pathFindingInfo, longint p_multipassState);
+static function longint WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(longint this_, longint p_geographicMapCellPosition, longint p_pathFindingInfo, longint p_multipassState);
     longint l_geographicMapCellPosition = p_geographicMapCellPosition;
     longint l_pathFindingInfo = p_pathFindingInfo;
     longint l_multipassState = p_multipassState;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint WaypointBase__m_getPathsListRunnable_1__pO(longint this_, longint p_geographicMapCellPosition);
+static function longint WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(longint this_, longint p_geographicMapCellPosition);
     longint l_geographicMapCellPosition = p_geographicMapCellPosition;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint WaypointBase__m_getPathsListFromCacheOnly_1__pO(longint this_, longint p_geographicMapCellPosition);
+static function longint WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(longint this_, longint p_geographicMapCellPosition);
     longint l_geographicMapCellPosition = p_geographicMapCellPosition;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint WaypointBase__m_visit_1__pO(longint this_, longint p_unitLayer);
+static function longint WaypointBase__m_visit_1__pO__xPathFindingLayerInterface(longint this_, longint p_unitLayer);
     longint l_unitLayer = p_unitLayer;
     return 0;
 endfunction

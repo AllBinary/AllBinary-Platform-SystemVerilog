@@ -27,7 +27,7 @@ static function longint OpenGLESImageProcessor__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLESImageProcessor__clinit();
-    if ((OpenGLESImageProcessor__sinit != 0)) begin
+    if (OpenGLESImageProcessor__sinit != 0) begin
         return 0;
     end
     OpenGLESImageProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint OpenGLESImageProcessor__initFields(longint this_);
 endfunction
 static function longint OpenGLESImageProcessor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLESImageProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint OpenGLESImageProcessor__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLESImageProcessor, jsize_OpenGLESImageProcessor);
         void'(OpenGLESImageProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,24 +61,24 @@ static function longint OpenGLESImageProcessor__s_getInstance_0();
     return OpenGLESImageProcessor__sget_instance();
     return 0;
 endfunction
-static function longint OpenGLESImageProcessor__m_translate_3__pODD(longint this_, longint p_gl, longint p_translateX, longint p_translateY);
+static function longint OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(longint this_, longint p_gl, longint p_translateX, longint p_translateY);
     longint l_gl = p_gl;
     longint l_translateX = p_translateX;
     longint l_translateY = p_translateY;
     return 0;
 endfunction
-static function longint OpenGLESImageProcessor__m_rotate_2__pOD(longint this_, longint p_gl, longint p_angle);
+static function longint OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(longint this_, longint p_gl, longint p_angle);
     longint l_gl = p_gl;
     longint l_angle = p_angle;
     return 0;
 endfunction
-static function longint OpenGLESImageProcessor__m_scale_3__pODD(longint this_, longint p_gl, longint p_scaleX, longint p_scaleY);
+static function longint OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(longint this_, longint p_gl, longint p_scaleX, longint p_scaleY);
     longint l_gl = p_gl;
     longint l_scaleX = p_scaleX;
     longint l_scaleY = p_scaleY;
     return 0;
 endfunction
-static function longint OpenGLESImageProcessor__m_colorMask_5__pODDDD(longint this_, longint p_gl, longint p_red, longint p_green, longint p_blue, longint p_alpha);
+static function longint OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(longint this_, longint p_gl, longint p_red, longint p_green, longint p_blue, longint p_alpha);
     longint l_gl = p_gl;
     longint l_red = p_red;
     longint l_green = p_green;

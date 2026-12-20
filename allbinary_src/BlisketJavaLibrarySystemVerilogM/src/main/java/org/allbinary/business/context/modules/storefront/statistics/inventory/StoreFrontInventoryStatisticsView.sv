@@ -18,7 +18,7 @@
 // jfield StoreFrontInventoryStatisticsView storeFrontInventoryStatisticsInterface
 static longint StoreFrontInventoryStatisticsView__sinit = 0; // jglobal
 static function longint StoreFrontInventoryStatisticsView__clinit();
-    if ((StoreFrontInventoryStatisticsView__sinit != 0)) begin
+    if (StoreFrontInventoryStatisticsView__sinit != 0) begin
         return 0;
     end
     StoreFrontInventoryStatisticsView__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint StoreFrontInventoryStatisticsView__init_1(longint this_, longint p_storeFrontInventoryStatisticsInterface);
     longint l_storeFrontInventoryStatisticsInterface = p_storeFrontInventoryStatisticsInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontInventoryStatisticsView__initFields(this_));
@@ -43,21 +43,21 @@ static function longint StoreFrontInventoryStatisticsView__new_1(longint p_store
     begin
         longint this_ = jnew(jcid_StoreFrontInventoryStatisticsView, jsize_StoreFrontInventoryStatisticsView);
         void'(StoreFrontInventoryStatisticsView__init_1(this_, p_storeFrontInventoryStatisticsInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO(longint this_, longint p_document);
+static function longint StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     longint l_hashMap = jm_toHashMap_0(StoreFrontInventoryStatisticsView__uget_storeFrontInventoryStatisticsInterface(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap);
-        if ((jexc != 0)) begin
+        longint l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap);
+        if (jexc != 0) begin
             return 0;
         end
         return l_node;

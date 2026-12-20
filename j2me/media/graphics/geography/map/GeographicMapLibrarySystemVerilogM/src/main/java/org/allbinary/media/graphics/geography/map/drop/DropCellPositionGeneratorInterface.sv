@@ -21,7 +21,7 @@
 // jabstract DropCellPositionGeneratorInterface isDropAllowedAt_1
 static longint DropCellPositionGeneratorInterface__sinit = 0; // jglobal
 static function longint DropCellPositionGeneratorInterface__clinit();
-    if ((DropCellPositionGeneratorInterface__sinit != 0)) begin
+    if (DropCellPositionGeneratorInterface__sinit != 0) begin
         return 0;
     end
     DropCellPositionGeneratorInterface__sinit = 1;

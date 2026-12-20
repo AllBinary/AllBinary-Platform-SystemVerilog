@@ -17,7 +17,7 @@
 // jclass GeographicMapCellPositionBaseFactory extends Object
 static longint GeographicMapCellPositionBaseFactory__sinit = 0; // jglobal
 static function longint GeographicMapCellPositionBaseFactory__clinit();
-    if ((GeographicMapCellPositionBaseFactory__sinit != 0)) begin
+    if (GeographicMapCellPositionBaseFactory__sinit != 0) begin
         return 0;
     end
     GeographicMapCellPositionBaseFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GeographicMapCellPositionBaseFactory__initFields(longint
 endfunction
 static function longint GeographicMapCellPositionBaseFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GeographicMapCellPositionBaseFactory__initFields(this_);
@@ -39,13 +39,13 @@ static function longint GeographicMapCellPositionBaseFactory__new_0();
     begin
         longint this_ = jnew(jcid_GeographicMapCellPositionBaseFactory, jsize_GeographicMapCellPositionBaseFactory);
         void'(GeographicMapCellPositionBaseFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(longint this_, longint p_geographicMapInterface);
+static function longint GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap(longint this_, longint p_geographicMapInterface);
     longint l_geographicMapInterface = p_geographicMapInterface;
     return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface);
     return 0;

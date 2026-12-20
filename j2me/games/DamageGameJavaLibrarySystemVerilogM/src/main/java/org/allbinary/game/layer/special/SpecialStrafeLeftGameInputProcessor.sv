@@ -17,7 +17,7 @@
 // jclass SpecialStrafeLeftGameInputProcessor extends SpecialGameInputProcessor
 static longint SpecialStrafeLeftGameInputProcessor__sinit = 0; // jglobal
 static function longint SpecialStrafeLeftGameInputProcessor__clinit();
-    if ((SpecialStrafeLeftGameInputProcessor__sinit != 0)) begin
+    if (SpecialStrafeLeftGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SpecialStrafeLeftGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SpecialStrafeLeftGameInputProcessor__init_1(longint this_, longint p_collidableDestroyableDamageableLayer);
     longint l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
     void'(SpecialGameInputProcessor__init_1(this_, l_collidableDestroyableDamageableLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialStrafeLeftGameInputProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint SpecialStrafeLeftGameInputProcessor__new_1(longint p_col
     begin
         longint this_ = jnew(jcid_SpecialStrafeLeftGameInputProcessor, jsize_SpecialStrafeLeftGameInputProcessor);
         void'(SpecialStrafeLeftGameInputProcessor__init_1(this_, p_collidableDestroyableDamageableLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SpecialStrafeLeftGameInputProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint SpecialStrafeLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     void'(jm_strafeLeft_0(SpecialStrafeLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

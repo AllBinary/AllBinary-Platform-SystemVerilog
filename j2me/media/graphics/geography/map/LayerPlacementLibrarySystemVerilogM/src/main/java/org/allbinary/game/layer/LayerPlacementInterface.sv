@@ -21,7 +21,7 @@
 // jabstract LayerPlacementInterface getInstance_0
 static longint LayerPlacementInterface__sinit = 0; // jglobal
 static function longint LayerPlacementInterface__clinit();
-    if ((LayerPlacementInterface__sinit != 0)) begin
+    if (LayerPlacementInterface__sinit != 0) begin
         return 0;
     end
     LayerPlacementInterface__sinit = 1;

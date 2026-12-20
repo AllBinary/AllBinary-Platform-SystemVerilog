@@ -17,7 +17,7 @@
 // jclass SpecialStrafeRightGameInputProcessor extends SpecialGameInputProcessor
 static longint SpecialStrafeRightGameInputProcessor__sinit = 0; // jglobal
 static function longint SpecialStrafeRightGameInputProcessor__clinit();
-    if ((SpecialStrafeRightGameInputProcessor__sinit != 0)) begin
+    if (SpecialStrafeRightGameInputProcessor__sinit != 0) begin
         return 0;
     end
     SpecialStrafeRightGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint SpecialStrafeRightGameInputProcessor__init_1(longint this_, longint p_collidableDestroyableDamageableLayer);
     longint l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
     void'(SpecialGameInputProcessor__init_1(this_, l_collidableDestroyableDamageableLayer));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SpecialStrafeRightGameInputProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint SpecialStrafeRightGameInputProcessor__new_1(longint p_co
     begin
         longint this_ = jnew(jcid_SpecialStrafeRightGameInputProcessor, jsize_SpecialStrafeRightGameInputProcessor);
         void'(SpecialStrafeRightGameInputProcessor__init_1(this_, p_collidableDestroyableDamageableLayer));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SpecialStrafeRightGameInputProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint SpecialStrafeRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     void'(jm_strafeRight_0(SpecialStrafeRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

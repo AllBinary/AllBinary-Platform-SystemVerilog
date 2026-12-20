@@ -27,7 +27,7 @@ static function longint NormalRaceTrackGeographicMapCellTypeFactory__sset_instan
     return v;
 endfunction
 static function longint NormalRaceTrackGeographicMapCellTypeFactory__clinit();
-    if ((NormalRaceTrackGeographicMapCellTypeFactory__sinit != 0)) begin
+    if (NormalRaceTrackGeographicMapCellTypeFactory__sinit != 0) begin
         return 0;
     end
     NormalRaceTrackGeographicMapCellTypeFactory__sinit = 1;
@@ -45,12 +45,12 @@ static function longint NormalRaceTrackGeographicMapCellTypeFactory__s_getInstan
 endfunction
 static function longint NormalRaceTrackGeographicMapCellTypeFactory__init_0(longint this_);
     void'(RaceTrackGeographicMapCellTypeFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NormalRaceTrackGeographicMapCellTypeFactory__initFields(this_));
     void'(NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this_, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this_, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_)));
@@ -62,7 +62,7 @@ static function longint NormalRaceTrackGeographicMapCellTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_NormalRaceTrackGeographicMapCellTypeFactory, jsize_NormalRaceTrackGeographicMapCellTypeFactory);
         void'(NormalRaceTrackGeographicMapCellTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

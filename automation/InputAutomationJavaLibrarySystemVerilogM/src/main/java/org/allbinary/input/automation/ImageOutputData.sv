@@ -27,7 +27,7 @@ static function longint ImageOutputData__sset_SAVE_PATH(longint v);
     return v;
 endfunction
 static function longint ImageOutputData__clinit();
-    if ((ImageOutputData__sinit != 0)) begin
+    if (ImageOutputData__sinit != 0) begin
         return 0;
     end
     ImageOutputData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ImageOutputData__initFields(longint this_);
 endfunction
 static function longint ImageOutputData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageOutputData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint ImageOutputData__new_0();
     begin
         longint this_ = jnew(jcid_ImageOutputData, jsize_ImageOutputData);
         void'(ImageOutputData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

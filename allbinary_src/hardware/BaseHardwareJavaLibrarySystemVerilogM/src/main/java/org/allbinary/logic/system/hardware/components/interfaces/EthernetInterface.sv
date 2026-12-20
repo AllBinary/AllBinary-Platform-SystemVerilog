@@ -17,7 +17,7 @@
 // jinterface EthernetInterface
 static longint EthernetInterface__sinit = 0; // jglobal
 static function longint EthernetInterface__clinit();
-    if ((EthernetInterface__sinit != 0)) begin
+    if (EthernetInterface__sinit != 0) begin
         return 0;
     end
     EthernetInterface__sinit = 1;

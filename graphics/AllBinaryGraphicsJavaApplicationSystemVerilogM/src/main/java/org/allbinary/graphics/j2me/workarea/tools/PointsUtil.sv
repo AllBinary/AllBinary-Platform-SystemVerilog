@@ -27,7 +27,7 @@ static function longint PointsUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint PointsUtil__clinit();
-    if ((PointsUtil__sinit != 0)) begin
+    if (PointsUtil__sinit != 0) begin
         return 0;
     end
     PointsUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PointsUtil__initFields(longint this_);
 endfunction
 static function longint PointsUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PointsUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PointsUtil__new_0();
     begin
         longint this_ = jnew(jcid_PointsUtil, jsize_PointsUtil);
         void'(PointsUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint PointsUtil__s_getInstance_0();
     return PointsUtil__sget_instance();
     return 0;
 endfunction
-static function longint PointsUtil__m_doTransforms_3__pOOO(longint this_, longint p_pointVector, longint p_angle, longint p_fulcrumPoint);
+static function longint PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint(longint this_, longint p_pointVector, longint p_angle, longint p_fulcrumPoint);
     longint l_pointVector = p_pointVector;
     longint l_angle = p_angle;
     longint l_fulcrumPoint = p_fulcrumPoint;

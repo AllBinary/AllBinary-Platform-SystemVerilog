@@ -18,7 +18,7 @@
 // jabstract BasicLayerProcessorInterface process_1
 static longint BasicLayerProcessorInterface__sinit = 0; // jglobal
 static function longint BasicLayerProcessorInterface__clinit();
-    if ((BasicLayerProcessorInterface__sinit != 0)) begin
+    if (BasicLayerProcessorInterface__sinit != 0) begin
         return 0;
     end
     BasicLayerProcessorInterface__sinit = 1;

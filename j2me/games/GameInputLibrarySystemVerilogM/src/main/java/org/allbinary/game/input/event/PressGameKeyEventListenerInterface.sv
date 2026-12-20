@@ -18,7 +18,7 @@
 // jabstract PressGameKeyEventListenerInterface onPressGameKeyEvent_1
 static longint PressGameKeyEventListenerInterface__sinit = 0; // jglobal
 static function longint PressGameKeyEventListenerInterface__clinit();
-    if ((PressGameKeyEventListenerInterface__sinit != 0)) begin
+    if (PressGameKeyEventListenerInterface__sinit != 0) begin
         return 0;
     end
     PressGameKeyEventListenerInterface__sinit = 1;

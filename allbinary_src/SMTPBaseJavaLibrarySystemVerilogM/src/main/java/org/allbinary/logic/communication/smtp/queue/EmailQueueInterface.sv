@@ -19,7 +19,7 @@
 // jabstract EmailQueueInterface remove_0
 static longint EmailQueueInterface__sinit = 0; // jglobal
 static function longint EmailQueueInterface__clinit();
-    if ((EmailQueueInterface__sinit != 0)) begin
+    if (EmailQueueInterface__sinit != 0) begin
         return 0;
     end
     EmailQueueInterface__sinit = 1;

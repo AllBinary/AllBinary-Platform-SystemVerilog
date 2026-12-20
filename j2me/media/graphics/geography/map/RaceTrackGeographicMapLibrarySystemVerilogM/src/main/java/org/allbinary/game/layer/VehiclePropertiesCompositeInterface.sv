@@ -18,7 +18,7 @@
 // jabstract VehiclePropertiesCompositeInterface getVehicleProperties_0
 static longint VehiclePropertiesCompositeInterface__sinit = 0; // jglobal
 static function longint VehiclePropertiesCompositeInterface__clinit();
-    if ((VehiclePropertiesCompositeInterface__sinit != 0)) begin
+    if (VehiclePropertiesCompositeInterface__sinit != 0) begin
         return 0;
     end
     VehiclePropertiesCompositeInterface__sinit = 1;

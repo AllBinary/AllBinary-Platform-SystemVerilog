@@ -17,7 +17,7 @@
 // jclass SideScrollerAnimation extends Object
 static longint SideScrollerAnimation__sinit = 0; // jglobal
 static function longint SideScrollerAnimation__clinit();
-    if ((SideScrollerAnimation__sinit != 0)) begin
+    if (SideScrollerAnimation__sinit != 0) begin
         return 0;
     end
     SideScrollerAnimation__sinit = 1;
@@ -29,7 +29,7 @@ static function longint SideScrollerAnimation__initFields(longint this_);
 endfunction
 static function longint SideScrollerAnimation__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SideScrollerAnimation__initFields(this_));
@@ -40,7 +40,7 @@ static function longint SideScrollerAnimation__new_0();
     begin
         longint this_ = jnew(jcid_SideScrollerAnimation, jsize_SideScrollerAnimation);
         void'(SideScrollerAnimation__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

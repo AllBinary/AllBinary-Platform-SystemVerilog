@@ -27,7 +27,7 @@ static function longint NoHardware__sset_instance(longint v);
     return v;
 endfunction
 static function longint NoHardware__clinit();
-    if ((NoHardware__sinit != 0)) begin
+    if (NoHardware__sinit != 0) begin
         return 0;
     end
     NoHardware__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NoHardware__initFields(longint this_);
 endfunction
 static function longint NoHardware__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NoHardware__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NoHardware__new_0();
     begin
         longint this_ = jnew(jcid_NoHardware, jsize_NoHardware);
         void'(NoHardware__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -70,12 +70,12 @@ static function longint NoHardware__m_toString_0(longint this_);
     return jr_str("No Hardware");
     return 0;
 endfunction
-static function longint NoHardware__m_compareTo_1__pO(longint this_, longint p_hardwareInterface);
+static function longint NoHardware__m_compareTo_1__pO__xHardwareInterface(longint this_, longint p_hardwareInterface);
     longint l_hardwareInterface = p_hardwareInterface;
     return 1;
     return 0;
 endfunction
-static function longint NoHardware__m_difference_1__pO(longint this_, longint p_hardwareInterface);
+static function longint NoHardware__m_difference_1__pO__xHardwareInterface(longint this_, longint p_hardwareInterface);
     longint l_hardwareInterface = p_hardwareInterface;
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;

@@ -28,7 +28,7 @@ static function longint LicenseLoadingTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint LicenseLoadingTypeFactory__clinit();
-    if ((LicenseLoadingTypeFactory__sinit != 0)) begin
+    if (LicenseLoadingTypeFactory__sinit != 0) begin
         return 0;
     end
     LicenseLoadingTypeFactory__sinit = 1;
@@ -38,26 +38,26 @@ static function longint LicenseLoadingTypeFactory__clinit();
 endfunction
 static function longint LicenseLoadingTypeFactory__initFields(longint this_);
     void'(LicenseLoadingTypeFactory__uset_INITIAL_LOADING(this_, LicenseLoadingType__new_1(jr_str("Initial Loading"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseLoadingTypeFactory__uset_GAME_START(this_, LicenseLoadingType__new_1(jr_str("Game Start"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseLoadingTypeFactory__uset_LOGIN(this_, LicenseLoadingType__new_1(jr_str("Login"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LicenseLoadingTypeFactory__uset_OTHER(this_, LicenseLoadingType__new_1(jr_str("Other/Usually The First Non Demo Level"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LicenseLoadingTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LicenseLoadingTypeFactory__initFields(this_);
@@ -67,7 +67,7 @@ static function longint LicenseLoadingTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_LicenseLoadingTypeFactory, jsize_LicenseLoadingTypeFactory);
         void'(LicenseLoadingTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

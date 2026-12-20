@@ -17,7 +17,7 @@
 // jclass PlatformBitmapBase extends Object
 static longint PlatformBitmapBase__sinit = 0; // jglobal
 static function longint PlatformBitmapBase__clinit();
-    if ((PlatformBitmapBase__sinit != 0)) begin
+    if (PlatformBitmapBase__sinit != 0) begin
         return 0;
     end
     PlatformBitmapBase__sinit = 1;
@@ -29,7 +29,7 @@ static function longint PlatformBitmapBase__initFields(longint this_);
 endfunction
 static function longint PlatformBitmapBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PlatformBitmapBase__initFields(this_);
@@ -39,7 +39,7 @@ static function longint PlatformBitmapBase__new_0();
     begin
         longint this_ = jnew(jcid_PlatformBitmapBase, jsize_PlatformBitmapBase);
         void'(PlatformBitmapBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

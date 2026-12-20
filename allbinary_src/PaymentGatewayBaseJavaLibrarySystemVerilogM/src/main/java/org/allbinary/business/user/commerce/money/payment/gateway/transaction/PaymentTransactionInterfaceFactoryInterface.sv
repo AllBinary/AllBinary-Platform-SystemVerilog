@@ -24,7 +24,7 @@
 // jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
 static longint PaymentTransactionInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint PaymentTransactionInterfaceFactoryInterface__clinit();
-    if ((PaymentTransactionInterfaceFactoryInterface__sinit != 0)) begin
+    if (PaymentTransactionInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     PaymentTransactionInterfaceFactoryInterface__sinit = 1;

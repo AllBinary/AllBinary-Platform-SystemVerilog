@@ -18,7 +18,7 @@
 // jabstract ItemArraySingletonFactoryInterface getItems_0
 static longint ItemArraySingletonFactoryInterface__sinit = 0; // jglobal
 static function longint ItemArraySingletonFactoryInterface__clinit();
-    if ((ItemArraySingletonFactoryInterface__sinit != 0)) begin
+    if (ItemArraySingletonFactoryInterface__sinit != 0) begin
         return 0;
     end
     ItemArraySingletonFactoryInterface__sinit = 1;

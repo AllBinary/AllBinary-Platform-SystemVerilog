@@ -17,7 +17,7 @@
 // jclass LicensedDemoSetupFactory extends Object
 static longint LicensedDemoSetupFactory__sinit = 0; // jglobal
 static function longint LicensedDemoSetupFactory__clinit();
-    if ((LicensedDemoSetupFactory__sinit != 0)) begin
+    if (LicensedDemoSetupFactory__sinit != 0) begin
         return 0;
     end
     LicensedDemoSetupFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint LicensedDemoSetupFactory__initFields(longint this_);
 endfunction
 static function longint LicensedDemoSetupFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LicensedDemoSetupFactory__initFields(this_);
@@ -39,7 +39,7 @@ static function longint LicensedDemoSetupFactory__new_0();
     begin
         longint this_ = jnew(jcid_LicensedDemoSetupFactory, jsize_LicensedDemoSetupFactory);
         void'(LicensedDemoSetupFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

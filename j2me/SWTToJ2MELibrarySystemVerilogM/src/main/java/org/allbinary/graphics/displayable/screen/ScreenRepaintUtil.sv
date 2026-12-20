@@ -17,7 +17,7 @@
 // jclass ScreenRepaintUtil extends Object
 static longint ScreenRepaintUtil__sinit = 0; // jglobal
 static function longint ScreenRepaintUtil__clinit();
-    if ((ScreenRepaintUtil__sinit != 0)) begin
+    if (ScreenRepaintUtil__sinit != 0) begin
         return 0;
     end
     ScreenRepaintUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ScreenRepaintUtil__initFields(longint this_);
 endfunction
 static function longint ScreenRepaintUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ScreenRepaintUtil__initFields(this_);
@@ -39,7 +39,7 @@ static function longint ScreenRepaintUtil__new_0();
     begin
         longint this_ = jnew(jcid_ScreenRepaintUtil, jsize_ScreenRepaintUtil);
         void'(ScreenRepaintUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

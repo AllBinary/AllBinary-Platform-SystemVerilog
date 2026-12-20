@@ -18,7 +18,7 @@
 // jfield InputAutomationRobotInterfaceWrapper inputRobotInterface
 static longint InputAutomationRobotInterfaceWrapper__sinit = 0; // jglobal
 static function longint InputAutomationRobotInterfaceWrapper__clinit();
-    if ((InputAutomationRobotInterfaceWrapper__sinit != 0)) begin
+    if (InputAutomationRobotInterfaceWrapper__sinit != 0) begin
         return 0;
     end
     InputAutomationRobotInterfaceWrapper__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint InputAutomationRobotInterfaceWrapper__init_1(longint this_, longint p_inputRobotInterface);
     longint l_inputRobotInterface = p_inputRobotInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationRobotInterfaceWrapper__initFields(this_));
-    void'(jm_setInputRobotInterface_1__hO(this_, l_inputRobotInterface));
-    if ((jexc != 0)) begin
+    void'(jm_setInputRobotInterface_1__hO__xInputRobotInterface(this_, l_inputRobotInterface));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint InputAutomationRobotInterfaceWrapper__new_1(longint p_in
     begin
         longint this_ = jnew(jcid_InputAutomationRobotInterfaceWrapper, jsize_InputAutomationRobotInterfaceWrapper);
         void'(InputAutomationRobotInterfaceWrapper__init_1(this_, p_inputRobotInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -56,7 +56,7 @@ static function longint InputAutomationRobotInterfaceWrapper__m_getInputRobotInt
     return InputAutomationRobotInterfaceWrapper__uget_inputRobotInterface(this_);
     return 0;
 endfunction
-static function longint InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO(longint this_, longint p_inputRobotInterface);
+static function longint InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO__xInputRobotInterface(longint this_, longint p_inputRobotInterface);
     longint l_inputRobotInterface = p_inputRobotInterface;
     void'(InputAutomationRobotInterfaceWrapper__uset_inputRobotInterface(this_, l_inputRobotInterface));
     return 0;

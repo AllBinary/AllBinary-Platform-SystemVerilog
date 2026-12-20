@@ -37,7 +37,7 @@ static function longint StoreFrontsHelperFactory__sset_FACTORYNAME(longint v);
     return v;
 endfunction
 static function longint StoreFrontsHelperFactory__clinit();
-    if ((StoreFrontsHelperFactory__sinit != 0)) begin
+    if (StoreFrontsHelperFactory__sinit != 0) begin
         return 0;
     end
     StoreFrontsHelperFactory__sinit = 1;
@@ -51,7 +51,7 @@ static function longint StoreFrontsHelperFactory__initFields(longint this_);
 endfunction
 static function longint StoreFrontsHelperFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsHelperFactory__initFields(this_));
@@ -62,16 +62,16 @@ static function longint StoreFrontsHelperFactory__new_0();
     begin
         longint this_ = jnew(jcid_StoreFrontsHelperFactory, jsize_StoreFrontsHelperFactory);
         void'(StoreFrontsHelperFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint StoreFrontsHelperFactory__m_getInstance_2__pOO(longint this_, longint p_hashMap, longint p_pageContext);
+static function longint StoreFrontsHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(longint this_, longint p_hashMap, longint p_pageContext);
     longint l_hashMap = p_hashMap;
     longint l_pageContext = p_pageContext;
-    return HelperFactory__s_getInstance_4__hSSOO(StoreFrontsHelperFactory__uget_FACTORYNAME(this_), StoreFrontsHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
+    return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(StoreFrontsHelperFactory__uget_FACTORYNAME(this_), StoreFrontsHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext);
     return 0;
 endfunction
 

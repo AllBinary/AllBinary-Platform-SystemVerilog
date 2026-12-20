@@ -27,7 +27,7 @@ static function longint ModifierBaseProcessor__sset_instance(longint v);
     return v;
 endfunction
 static function longint ModifierBaseProcessor__clinit();
-    if ((ModifierBaseProcessor__sinit != 0)) begin
+    if (ModifierBaseProcessor__sinit != 0) begin
         return 0;
     end
     ModifierBaseProcessor__sinit = 1;
@@ -40,7 +40,7 @@ static function longint ModifierBaseProcessor__initFields(longint this_);
 endfunction
 static function longint ModifierBaseProcessor__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ModifierBaseProcessor__initFields(this_);
@@ -50,7 +50,7 @@ static function longint ModifierBaseProcessor__new_0();
     begin
         longint this_ = jnew(jcid_ModifierBaseProcessor, jsize_ModifierBaseProcessor);
         void'(ModifierBaseProcessor__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,7 +61,7 @@ static function longint ModifierBaseProcessor__s_getInstance_0();
     return ModifierBaseProcessor__sget_instance();
     return 0;
 endfunction
-static function longint ModifierBaseProcessor__m_updateColor_5__pOOOIO(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_index, longint p_basicColor);
+static function longint ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_index, longint p_basicColor);
     longint l_imageModifierUtil = p_imageModifierUtil;
     longint l_originalImage = p_originalImage;
     longint l_imageToShow = p_imageToShow;
@@ -69,7 +69,7 @@ static function longint ModifierBaseProcessor__m_updateColor_5__pOOOIO(longint t
     longint l_basicColor = p_basicColor;
     return 0;
 endfunction
-static function longint ModifierBaseProcessor__m_updateAlpha_5__pOOOII(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_index, longint p_alpha);
+static function longint ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(longint this_, longint p_imageModifierUtil, longint p_originalImage, longint p_imageToShow, longint p_index, longint p_alpha);
     longint l_imageModifierUtil = p_imageModifierUtil;
     longint l_originalImage = p_originalImage;
     longint l_imageToShow = p_imageToShow;

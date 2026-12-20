@@ -18,7 +18,7 @@
 // jfield Portion current total
 static longint Portion__sinit = 0; // jglobal
 static function longint Portion__clinit();
-    if ((Portion__sinit != 0)) begin
+    if (Portion__sinit != 0) begin
         return 0;
     end
     Portion__sinit = 1;
@@ -31,16 +31,16 @@ endfunction
 static function longint Portion__init_1(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Portion__initFields(this_));
     void'(Portion__uset_current(this_, jm_get_1__hS(l_hashMap, jr_str("current"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Portion__uset_total(this_, jm_get_1__hS(l_hashMap, jr_str("total"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint Portion__new_1(longint p_hashMap);
     begin
         longint this_ = jnew(jcid_Portion, jsize_Portion);
         void'(Portion__init_1(this_, p_hashMap));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

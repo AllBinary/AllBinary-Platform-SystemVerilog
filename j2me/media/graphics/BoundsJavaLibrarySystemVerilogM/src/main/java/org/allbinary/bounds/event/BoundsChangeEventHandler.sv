@@ -27,7 +27,7 @@ static function longint BoundsChangeEventHandler__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint BoundsChangeEventHandler__clinit();
-    if ((BoundsChangeEventHandler__sinit != 0)) begin
+    if (BoundsChangeEventHandler__sinit != 0) begin
         return 0;
     end
     BoundsChangeEventHandler__sinit = 1;
@@ -40,7 +40,7 @@ static function longint BoundsChangeEventHandler__initFields(longint this_);
 endfunction
 static function longint BoundsChangeEventHandler__init_0(longint this_);
     void'(BasicEventHandler__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BoundsChangeEventHandler__initFields(this_));
@@ -51,7 +51,7 @@ static function longint BoundsChangeEventHandler__new_0();
     begin
         longint this_ = jnew(jcid_BoundsChangeEventHandler, jsize_BoundsChangeEventHandler);
         void'(BoundsChangeEventHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,12 +62,12 @@ static function longint BoundsChangeEventHandler__s_getInstance_0();
     return BoundsChangeEventHandler__sget_SINGLETON();
     return 0;
 endfunction
-static function longint BoundsChangeEventHandler__m_process_2__pOO(longint this_, longint p_eventObject, longint p_eventListenerInterface);
+static function longint BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(longint this_, longint p_eventObject, longint p_eventListenerInterface);
     longint l_eventObject = p_eventObject;
     longint l_eventListenerInterface = p_eventListenerInterface;
     longint l_boundsChangeEventListener = l_eventListenerInterface;
-    void'(jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject));
-    if ((jexc != 0)) begin
+    void'(jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

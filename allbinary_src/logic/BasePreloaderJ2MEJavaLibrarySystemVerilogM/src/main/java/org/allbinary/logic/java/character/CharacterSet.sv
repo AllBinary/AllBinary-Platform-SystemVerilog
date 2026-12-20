@@ -17,7 +17,7 @@
 // jclass CharacterSet extends Object
 static longint CharacterSet__sinit = 0; // jglobal
 static function longint CharacterSet__clinit();
-    if ((CharacterSet__sinit != 0)) begin
+    if (CharacterSet__sinit != 0) begin
         return 0;
     end
     CharacterSet__sinit = 1;
@@ -29,7 +29,7 @@ static function longint CharacterSet__initFields(longint this_);
 endfunction
 static function longint CharacterSet__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CharacterSet__initFields(this_));
@@ -40,7 +40,7 @@ static function longint CharacterSet__new_0();
     begin
         longint this_ = jnew(jcid_CharacterSet, jsize_CharacterSet);
         void'(CharacterSet__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

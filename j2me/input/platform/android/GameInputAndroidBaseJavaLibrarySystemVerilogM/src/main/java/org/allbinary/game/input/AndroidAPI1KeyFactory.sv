@@ -13,7 +13,7 @@ static function longint AndroidAPI1KeyFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint AndroidAPI1KeyFactory__clinit();
-    if ((AndroidAPI1KeyFactory__sinit != 0)) begin
+    if (AndroidAPI1KeyFactory__sinit != 0) begin
         return 0;
     end
     AndroidAPI1KeyFactory__sinit = 1;
@@ -26,9 +26,9 @@ static function longint AndroidAPI1KeyFactory__initFields(longint this_);
 endfunction
 static function longint AndroidAPI1KeyFactory__s_getInstance_0();
     void'(AndroidAPI1KeyFactory__clinit());
-    if (jt(jb((AndroidAPI1KeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(AndroidAPI1KeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(AndroidAPI1KeyFactory__sset_instance(AndroidAPI1KeyFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
@@ -37,7 +37,7 @@ static function longint AndroidAPI1KeyFactory__s_getInstance_0();
 endfunction
 static function longint AndroidAPI1KeyFactory__init_0(longint this_);
     void'(AndroidKeyFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AndroidAPI1KeyFactory__initFields(this_));
@@ -48,7 +48,7 @@ static function longint AndroidAPI1KeyFactory__new_0();
     begin
         longint this_ = jnew(jcid_AndroidAPI1KeyFactory, jsize_AndroidAPI1KeyFactory);
         void'(AndroidAPI1KeyFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

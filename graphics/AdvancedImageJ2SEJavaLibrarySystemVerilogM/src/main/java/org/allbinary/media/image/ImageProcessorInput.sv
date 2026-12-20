@@ -18,7 +18,7 @@
 // jfield ImageProcessorInput bufferedImageArray files
 static longint ImageProcessorInput__sinit = 0; // jglobal
 static function longint ImageProcessorInput__clinit();
-    if ((ImageProcessorInput__sinit != 0)) begin
+    if (ImageProcessorInput__sinit != 0) begin
         return 0;
     end
     ImageProcessorInput__sinit = 1;
@@ -32,7 +32,7 @@ static function longint ImageProcessorInput__init_2(longint this_, longint p_fil
     longint l_files = p_files;
     longint l_bufferedImageArray = p_bufferedImageArray;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageProcessorInput__initFields(this_));
@@ -45,7 +45,7 @@ static function longint ImageProcessorInput__new_2(longint p_files, longint p_bu
     begin
         longint this_ = jnew(jcid_ImageProcessorInput, jsize_ImageProcessorInput);
         void'(ImageProcessorInput__init_2(this_, p_files, p_bufferedImageArray));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

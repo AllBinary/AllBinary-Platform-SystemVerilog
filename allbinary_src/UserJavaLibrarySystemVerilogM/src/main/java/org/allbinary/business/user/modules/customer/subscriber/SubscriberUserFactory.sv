@@ -17,7 +17,7 @@
 // jclass SubscriberUserFactory extends Object implements UserFactoryInterface
 static longint SubscriberUserFactory__sinit = 0; // jglobal
 static function longint SubscriberUserFactory__clinit();
-    if ((SubscriberUserFactory__sinit != 0)) begin
+    if (SubscriberUserFactory__sinit != 0) begin
         return 0;
     end
     SubscriberUserFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint SubscriberUserFactory__initFields(longint this_);
 endfunction
 static function longint SubscriberUserFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SubscriberUserFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint SubscriberUserFactory__new_0();
     begin
         longint this_ = jnew(jcid_SubscriberUserFactory, jsize_SubscriberUserFactory);
         void'(SubscriberUserFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,7 +50,7 @@ static function longint SubscriberUserFactory__m_getInstance_0(longint this_);
     return SubscriberUser__new_0();
     return 0;
 endfunction
-static function longint SubscriberUserFactory__m_getInstance_1__pO(longint this_, longint p_hashMap);
+static function longint SubscriberUserFactory__m_getInstance_1__pO__xHashMap(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     return SubscriberUser__new_1(l_hashMap);
     return 0;

@@ -28,7 +28,7 @@ static function longint CssElementData__sset_instance(longint v);
     return v;
 endfunction
 static function longint CssElementData__clinit();
-    if ((CssElementData__sinit != 0)) begin
+    if (CssElementData__sinit != 0) begin
         return 0;
     end
     CssElementData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint CssElementData__clinit();
 endfunction
 static function longint CssElementData__initFields(longint this_);
     void'(CssElementData__uset_NAME(this_, jr_str("CSS_ELEMENT_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint CssElementData__s_getInstance_0();
 endfunction
 static function longint CssElementData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CssElementData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint CssElementData__new_0();
     begin
         longint this_ = jnew(jcid_CssElementData, jsize_CssElementData);
         void'(CssElementData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

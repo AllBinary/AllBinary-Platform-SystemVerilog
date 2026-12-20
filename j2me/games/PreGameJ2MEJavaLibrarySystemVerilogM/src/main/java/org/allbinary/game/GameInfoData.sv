@@ -28,7 +28,7 @@ static function longint GameInfoData__sset_instance(longint v);
     return v;
 endfunction
 static function longint GameInfoData__clinit();
-    if ((GameInfoData__sinit != 0)) begin
+    if (GameInfoData__sinit != 0) begin
         return 0;
     end
     GameInfoData__sinit = 1;
@@ -38,27 +38,27 @@ static function longint GameInfoData__clinit();
 endfunction
 static function longint GameInfoData__initFields(longint this_);
     void'(GameInfoData__uset_GAME_TYPE(this_, jr_str("GAME_TYPE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInfoData__uset_GAME_MODE(this_, jr_str("GAME_MODE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInfoData__uset_PLAYER_TYPE(this_, jr_str("PLAYER_TYPE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInfoData__uset_HIGHEST_LEVEL(this_, jr_str("HIGHEST_LEVEL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInfoData__uset_CURRENT_LEVEL(this_, jr_str("CURRENT_LEVEL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInfoData__uset_SOFTWARE_INFORMATION(this_, jr_str("SOFTWARE_INFORMATION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -70,7 +70,7 @@ static function longint GameInfoData__s_getInstance_0();
 endfunction
 static function longint GameInfoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInfoData__initFields(this_));
@@ -81,7 +81,7 @@ static function longint GameInfoData__new_0();
     begin
         longint this_ = jnew(jcid_GameInfoData, jsize_GameInfoData);
         void'(GameInfoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint CssPropertyValueData__sset_instance(longint v);
     return v;
 endfunction
 static function longint CssPropertyValueData__clinit();
-    if ((CssPropertyValueData__sinit != 0)) begin
+    if (CssPropertyValueData__sinit != 0) begin
         return 0;
     end
     CssPropertyValueData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint CssPropertyValueData__clinit();
 endfunction
 static function longint CssPropertyValueData__initFields(longint this_);
     void'(CssPropertyValueData__uset_NAME(this_, jr_str("CSS_PROPERTY_VALUE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint CssPropertyValueData__s_getInstance_0();
 endfunction
 static function longint CssPropertyValueData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CssPropertyValueData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint CssPropertyValueData__new_0();
     begin
         longint this_ = jnew(jcid_CssPropertyValueData, jsize_CssPropertyValueData);
         void'(CssPropertyValueData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

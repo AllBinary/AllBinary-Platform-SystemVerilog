@@ -18,7 +18,7 @@
 // jabstract AnimationInterfaceCompositeInterface getAnimationInterface_0
 static longint AnimationInterfaceCompositeInterface__sinit = 0; // jglobal
 static function longint AnimationInterfaceCompositeInterface__clinit();
-    if ((AnimationInterfaceCompositeInterface__sinit != 0)) begin
+    if (AnimationInterfaceCompositeInterface__sinit != 0) begin
         return 0;
     end
     AnimationInterfaceCompositeInterface__sinit = 1;

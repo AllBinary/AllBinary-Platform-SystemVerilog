@@ -17,7 +17,7 @@
 // jclass HtmlResetInput extends Object
 static longint HtmlResetInput__sinit = 0; // jglobal
 static function longint HtmlResetInput__clinit();
-    if ((HtmlResetInput__sinit != 0)) begin
+    if (HtmlResetInput__sinit != 0) begin
         return 0;
     end
     HtmlResetInput__sinit = 1;
@@ -29,7 +29,7 @@ static function longint HtmlResetInput__initFields(longint this_);
 endfunction
 static function longint HtmlResetInput__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlResetInput__initFields(this_));
@@ -40,7 +40,7 @@ static function longint HtmlResetInput__new_0();
     begin
         longint this_ = jnew(jcid_HtmlResetInput, jsize_HtmlResetInput);
         void'(HtmlResetInput__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

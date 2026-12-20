@@ -18,7 +18,7 @@
 // jfield ContextConfigurationDomDocumentMapping contextConfigurationInterface
 static longint ContextConfigurationDomDocumentMapping__sinit = 0; // jglobal
 static function longint ContextConfigurationDomDocumentMapping__clinit();
-    if ((ContextConfigurationDomDocumentMapping__sinit != 0)) begin
+    if (ContextConfigurationDomDocumentMapping__sinit != 0) begin
         return 0;
     end
     ContextConfigurationDomDocumentMapping__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint ContextConfigurationDomDocumentMapping__init_1(longint this_, longint p_contextConfigurationInterface);
     longint l_contextConfigurationInterface = p_contextConfigurationInterface;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ContextConfigurationDomDocumentMapping__initFields(this_));
@@ -43,7 +43,7 @@ static function longint ContextConfigurationDomDocumentMapping__new_1(longint p_
     begin
         longint this_ = jnew(jcid_ContextConfigurationDomDocumentMapping, jsize_ContextConfigurationDomDocumentMapping);
         void'(ContextConfigurationDomDocumentMapping__init_1(this_, p_contextConfigurationInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,16 +51,16 @@ static function longint ContextConfigurationDomDocumentMapping__new_1(longint p_
 endfunction
 static function longint ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(longint this_);
     longint l_document = DomDocumentHelper__s_create_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
-        longint l_node = jm_toXmlNode_1__hO(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this_)), l_document);
-        if ((jexc != 0)) begin
+        longint l_node = jm_toXmlNode_1__hO__xDocument(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this_)), l_document);
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_appendChild_1__hO(l_document, l_node));
-        if ((jexc != 0)) begin
+        void'(jm_appendChild_1__hO__xNode(l_document, l_node));
+        if (jexc != 0) begin
             return 0;
         end
         return l_document;

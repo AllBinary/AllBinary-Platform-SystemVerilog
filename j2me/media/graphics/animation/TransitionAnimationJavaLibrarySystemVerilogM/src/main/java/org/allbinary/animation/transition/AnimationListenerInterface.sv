@@ -20,7 +20,7 @@
 // jabstract AnimationListenerInterface onPlatformAnimationRepeat_0
 static longint AnimationListenerInterface__sinit = 0; // jglobal
 static function longint AnimationListenerInterface__clinit();
-    if ((AnimationListenerInterface__sinit != 0)) begin
+    if (AnimationListenerInterface__sinit != 0) begin
         return 0;
     end
     AnimationListenerInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint RemoteErrorHighScoresSingletonFactory__sset_SINGLETON(lo
     return v;
 endfunction
 static function longint RemoteErrorHighScoresSingletonFactory__clinit();
-    if ((RemoteErrorHighScoresSingletonFactory__sinit != 0)) begin
+    if (RemoteErrorHighScoresSingletonFactory__sinit != 0) begin
         return 0;
     end
     RemoteErrorHighScoresSingletonFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RemoteErrorHighScoresSingletonFactory__initFields(longin
 endfunction
 static function longint RemoteErrorHighScoresSingletonFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RemoteErrorHighScoresSingletonFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint RemoteErrorHighScoresSingletonFactory__new_0();
     begin
         longint this_ = jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory);
         void'(RemoteErrorHighScoresSingletonFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

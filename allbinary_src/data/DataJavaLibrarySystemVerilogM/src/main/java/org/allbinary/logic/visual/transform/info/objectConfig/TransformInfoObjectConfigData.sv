@@ -28,7 +28,7 @@ static function longint TransformInfoObjectConfigData__sset_instance(longint v);
     return v;
 endfunction
 static function longint TransformInfoObjectConfigData__clinit();
-    if ((TransformInfoObjectConfigData__sinit != 0)) begin
+    if (TransformInfoObjectConfigData__sinit != 0) begin
         return 0;
     end
     TransformInfoObjectConfigData__sinit = 1;
@@ -38,19 +38,19 @@ static function longint TransformInfoObjectConfigData__clinit();
 endfunction
 static function longint TransformInfoObjectConfigData__initFields(longint this_);
     void'(TransformInfoObjectConfigData__uset_NAME(this_, jr_str("OBJECTCONFIG_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoObjectConfigData__uset_VARKEY(this_, jr_str("$")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoObjectConfigData__uset_UNCRYPTED_EXTENSION(this_, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoObjectConfigData__uset_ENCRYPTED_EXTENSION(this_, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint TransformInfoObjectConfigData__s_getInstance_0();
 endfunction
 static function longint TransformInfoObjectConfigData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TransformInfoObjectConfigData__initFields(this_));
@@ -73,7 +73,7 @@ static function longint TransformInfoObjectConfigData__new_0();
     begin
         longint this_ = jnew(jcid_TransformInfoObjectConfigData, jsize_TransformInfoObjectConfigData);
         void'(TransformInfoObjectConfigData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

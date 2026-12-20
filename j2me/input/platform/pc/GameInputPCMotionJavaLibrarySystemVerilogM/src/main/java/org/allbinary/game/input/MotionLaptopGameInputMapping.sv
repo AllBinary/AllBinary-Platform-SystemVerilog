@@ -17,7 +17,7 @@
 // jclass MotionLaptopGameInputMapping extends PCGameInputMapping
 static longint MotionLaptopGameInputMapping__sinit = 0; // jglobal
 static function longint MotionLaptopGameInputMapping__clinit();
-    if ((MotionLaptopGameInputMapping__sinit != 0)) begin
+    if (MotionLaptopGameInputMapping__sinit != 0) begin
         return 0;
     end
     MotionLaptopGameInputMapping__sinit = 1;
@@ -29,7 +29,7 @@ static function longint MotionLaptopGameInputMapping__initFields(longint this_);
 endfunction
 static function longint MotionLaptopGameInputMapping__init_0(longint this_);
     void'(PCGameInputMapping__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MotionLaptopGameInputMapping__initFields(this_);
@@ -39,7 +39,7 @@ static function longint MotionLaptopGameInputMapping__new_0();
     begin
         longint this_ = jnew(jcid_MotionLaptopGameInputMapping, jsize_MotionLaptopGameInputMapping);
         void'(MotionLaptopGameInputMapping__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

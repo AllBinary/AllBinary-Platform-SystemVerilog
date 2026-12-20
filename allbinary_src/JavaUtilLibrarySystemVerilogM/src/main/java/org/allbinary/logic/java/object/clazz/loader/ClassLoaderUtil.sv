@@ -17,7 +17,7 @@
 // jclass ClassLoaderUtil extends Object
 static longint ClassLoaderUtil__sinit = 0; // jglobal
 static function longint ClassLoaderUtil__clinit();
-    if ((ClassLoaderUtil__sinit != 0)) begin
+    if (ClassLoaderUtil__sinit != 0) begin
         return 0;
     end
     ClassLoaderUtil__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ClassLoaderUtil__initFields(longint this_);
 endfunction
 static function longint ClassLoaderUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ClassLoaderUtil__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ClassLoaderUtil__new_0();
     begin
         longint this_ = jnew(jcid_ClassLoaderUtil, jsize_ClassLoaderUtil);
         void'(ClassLoaderUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -51,14 +51,14 @@ static function longint ClassLoaderUtil__s_getName_1__pO(longint p_anyType);
     begin
         longint l_anyType = p_anyType;
         longint l_classLoader = jm_getClassLoader_0(jr_classNameOf(l_anyType));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_classLoader != 0)))) begin
+        if (jt(jb(l_classLoader != 0))) begin
             return jr_concat(jr_str("ClassLoader: "), jr_classNameOf(l_classLoader));
         end
         void'(jthrow(Exception__new_1(jr_str("Unable to get ClassLoader"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

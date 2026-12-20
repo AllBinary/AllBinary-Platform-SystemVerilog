@@ -18,7 +18,7 @@
 // jfield CellPosition id column row
 static longint CellPosition__sinit = 0; // jglobal
 static function longint CellPosition__clinit();
-    if ((CellPosition__sinit != 0)) begin
+    if (CellPosition__sinit != 0) begin
         return 0;
     end
     CellPosition__sinit = 1;
@@ -34,13 +34,13 @@ static function longint CellPosition__init_4(longint this_, longint p_column, lo
     longint l_columns = p_columns;
     longint l_rows = p_rows;
     void'(V__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CellPosition__initFields(this_));
     void'(CellPosition__uset_column(this_, l_column));
     void'(CellPosition__uset_row(this_, l_row));
-    void'(CellPosition__uset_id(this_, ji(((ji((l_row * l_columns))) + l_column))));
+    void'(CellPosition__uset_id(this_, ji((ji(l_row * l_columns)) + l_column)));
     return 0;
 endfunction
 static function longint CellPosition__new_4(longint p_column, longint p_row, longint p_columns, longint p_rows);
@@ -48,7 +48,7 @@ static function longint CellPosition__new_4(longint p_column, longint p_row, lon
     begin
         longint this_ = jnew(jcid_CellPosition, jsize_CellPosition);
         void'(CellPosition__init_4(this_, p_column, p_row, p_columns, p_rows));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -80,32 +80,32 @@ static function longint CellPosition__s_toStringColRow_2__pII(longint p_i_column
         longint l_i_column = p_i_column;
         longint l_i_row = p_i_row;
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_commonSeps = CommonSeps__s_getInstance_0();
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_appendint_1__hI(l_stringBuffer, l_i_column));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_appendint_1__hI(l_stringBuffer, l_i_row));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             void'(jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps)));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             return jm_toString_0(l_stringBuffer);

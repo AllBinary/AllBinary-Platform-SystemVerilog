@@ -28,7 +28,7 @@ static function longint RaceGameStateFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint RaceGameStateFactory__clinit();
-    if ((RaceGameStateFactory__sinit != 0)) begin
+    if (RaceGameStateFactory__sinit != 0) begin
         return 0;
     end
     RaceGameStateFactory__sinit = 1;
@@ -38,22 +38,22 @@ static function longint RaceGameStateFactory__clinit();
 endfunction
 static function longint RaceGameStateFactory__initFields(longint this_);
     void'(RaceGameStateFactory__uset_START_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("START_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceGameStateFactory__uset_YELLOW_LIGHT_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("YELLOW_LIGHT_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RaceGameStateFactory__uset_RED_LIGHT_GAME_STATE(this_, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("RED_LIGHT_GAME_STATE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RaceGameStateFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RaceGameStateFactory__initFields(this_);
@@ -63,7 +63,7 @@ static function longint RaceGameStateFactory__new_0();
     begin
         longint this_ = jnew(jcid_RaceGameStateFactory, jsize_RaceGameStateFactory);
         void'(RaceGameStateFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -71,9 +71,9 @@ static function longint RaceGameStateFactory__new_0();
 endfunction
 static function longint RaceGameStateFactory__s_getInstance_0();
     void'(RaceGameStateFactory__clinit());
-    if (jt(jb((RaceGameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(RaceGameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(RaceGameStateFactory__sset_instance(RaceGameStateFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

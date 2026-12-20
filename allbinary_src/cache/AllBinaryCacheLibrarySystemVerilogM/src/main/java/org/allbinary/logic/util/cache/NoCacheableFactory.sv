@@ -17,7 +17,7 @@
 // jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 static longint NoCacheableFactory__sinit = 0; // jglobal
 static function longint NoCacheableFactory__clinit();
-    if ((NoCacheableFactory__sinit != 0)) begin
+    if (NoCacheableFactory__sinit != 0) begin
         return 0;
     end
     NoCacheableFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint NoCacheableFactory__initFields(longint this_);
 endfunction
 static function longint NoCacheableFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(NoCacheableFactory__initFields(this_));
@@ -40,16 +40,16 @@ static function longint NoCacheableFactory__new_0();
     begin
         longint this_ = jnew(jcid_NoCacheableFactory, jsize_NoCacheableFactory);
         void'(NoCacheableFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint NoCacheableFactory__m_getInstance_1__pO(longint this_, longint p_key);
+static function longint NoCacheableFactory__m_getInstance_1__pO__xAny(longint this_, longint p_key);
     longint l_key = p_key;
     void'(jthrow(Exception__new_1(jr_str("This Factory Does Not"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

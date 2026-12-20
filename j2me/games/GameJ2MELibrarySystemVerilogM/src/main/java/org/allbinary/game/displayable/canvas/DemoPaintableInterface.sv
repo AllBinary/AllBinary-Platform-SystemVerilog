@@ -18,7 +18,7 @@
 // jabstract DemoPaintableInterface showGamePaintable_0
 static longint DemoPaintableInterface__sinit = 0; // jglobal
 static function longint DemoPaintableInterface__clinit();
-    if ((DemoPaintableInterface__sinit != 0)) begin
+    if (DemoPaintableInterface__sinit != 0) begin
         return 0;
     end
     DemoPaintableInterface__sinit = 1;

@@ -18,7 +18,7 @@
 // jfield AdvertisementProduct type link number constraint
 static longint AdvertisementProduct__sinit = 0; // jglobal
 static function longint AdvertisementProduct__clinit();
-    if ((AdvertisementProduct__sinit != 0)) begin
+    if (AdvertisementProduct__sinit != 0) begin
         return 0;
     end
     AdvertisementProduct__sinit = 1;
@@ -30,7 +30,7 @@ static function longint AdvertisementProduct__initFields(longint this_);
 endfunction
 static function longint AdvertisementProduct__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementProduct__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AdvertisementProduct__new_0();
     begin
         longint this_ = jnew(jcid_AdvertisementProduct, jsize_AdvertisementProduct);
         void'(AdvertisementProduct__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

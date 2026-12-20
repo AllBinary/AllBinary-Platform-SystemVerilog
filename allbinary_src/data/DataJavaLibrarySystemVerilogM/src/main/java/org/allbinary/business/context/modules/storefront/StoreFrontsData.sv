@@ -28,7 +28,7 @@ static function longint StoreFrontsData__sset_instance(longint v);
     return v;
 endfunction
 static function longint StoreFrontsData__clinit();
-    if ((StoreFrontsData__sinit != 0)) begin
+    if (StoreFrontsData__sinit != 0) begin
         return 0;
     end
     StoreFrontsData__sinit = 1;
@@ -38,38 +38,38 @@ static function longint StoreFrontsData__clinit();
 endfunction
 static function longint StoreFrontsData__initFields(longint this_);
     void'(StoreFrontsData__uset_TYPE(this_, jr_str("STOREFRONTS_TYPE")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsData__uset_RETAIL(this_, jr_str("STOREFRONTS_RETAIL")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsData__uset_SUBSCRIPTION(this_, jr_str("STOREFRONTS_SUBSCRIPTION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsData__uset_AUCTION(this_, jr_str("STOREFRONTS_AUCTION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsData__uset_NEWS(this_, jr_str("STOREFRONTS_NEWS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsData__uset_BLOG(this_, jr_str("STOREFRONTS_BLOG")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreFrontsData__uset_FORUM(this_, jr_str("STOREFRONTS_FORUM")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint StoreFrontsData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return StoreFrontsData__initFields(this_);
@@ -79,7 +79,7 @@ static function longint StoreFrontsData__new_0();
     begin
         longint this_ = jnew(jcid_StoreFrontsData, jsize_StoreFrontsData);
         void'(StoreFrontsData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -48,7 +48,7 @@ static function longint GameMode__sset_CLIENT(longint v);
     return v;
 endfunction
 static function longint GameMode__clinit();
-    if ((GameMode__sinit != 0)) begin
+    if (GameMode__sinit != 0) begin
         return 0;
     end
     GameMode__sinit = 1;
@@ -60,7 +60,7 @@ static function longint GameMode__clinit();
 endfunction
 static function longint GameMode__initFields(longint this_);
     void'(GameMode__uset_name(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -68,12 +68,12 @@ endfunction
 static function longint GameMode__init_1(longint this_, longint p_name);
     longint l_name = p_name;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameMode__initFields(this_));
     void'(jm_setName_1__hS(this_, l_name));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -83,7 +83,7 @@ static function longint GameMode__new_1(longint p_name);
     begin
         longint this_ = jnew(jcid_GameMode, jsize_GameMode);
         void'(GameMode__init_1(this_, p_name));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

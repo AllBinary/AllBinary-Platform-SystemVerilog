@@ -18,7 +18,7 @@
 // jabstract InputMappingEventListenerInterface onInputMappingEvent_1
 static longint InputMappingEventListenerInterface__sinit = 0; // jglobal
 static function longint InputMappingEventListenerInterface__clinit();
-    if ((InputMappingEventListenerInterface__sinit != 0)) begin
+    if (InputMappingEventListenerInterface__sinit != 0) begin
         return 0;
     end
     InputMappingEventListenerInterface__sinit = 1;

@@ -27,7 +27,7 @@ static function longint PaintableToImageUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint PaintableToImageUtil__clinit();
-    if ((PaintableToImageUtil__sinit != 0)) begin
+    if (PaintableToImageUtil__sinit != 0) begin
         return 0;
     end
     PaintableToImageUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PaintableToImageUtil__initFields(longint this_);
 endfunction
 static function longint PaintableToImageUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PaintableToImageUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint PaintableToImageUtil__new_0();
     begin
         longint this_ = jnew(jcid_PaintableToImageUtil, jsize_PaintableToImageUtil);
         void'(PaintableToImageUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -63,16 +63,16 @@ static function longint PaintableToImageUtil__s_getImage_3__pOII(longint p_paint
         longint l_width = p_width;
         longint l_height = p_height;
         longint l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
             longint l_graphics = jm_getGraphics_0(l_image);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-            void'(jm_paint_1__hO(l_paintableInterface, l_graphics));
-            if ((jexc != 0)) begin
+            void'(jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics));
+            if (jexc != 0) begin
                 return 0;
             end
             return l_image;

@@ -18,7 +18,7 @@
 // jabstract GameNotificationListenerInterface onGameNotificationEvent_1
 static longint GameNotificationListenerInterface__sinit = 0; // jglobal
 static function longint GameNotificationListenerInterface__clinit();
-    if ((GameNotificationListenerInterface__sinit != 0)) begin
+    if (GameNotificationListenerInterface__sinit != 0) begin
         return 0;
     end
     GameNotificationListenerInterface__sinit = 1;

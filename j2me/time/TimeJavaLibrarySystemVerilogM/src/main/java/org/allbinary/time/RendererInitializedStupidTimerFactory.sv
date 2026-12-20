@@ -27,7 +27,7 @@ static function longint RendererInitializedStupidTimerFactory__sset_instance(lon
     return v;
 endfunction
 static function longint RendererInitializedStupidTimerFactory__clinit();
-    if ((RendererInitializedStupidTimerFactory__sinit != 0)) begin
+    if (RendererInitializedStupidTimerFactory__sinit != 0) begin
         return 0;
     end
     RendererInitializedStupidTimerFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint RendererInitializedStupidTimerFactory__initFields(longin
 endfunction
 static function longint RendererInitializedStupidTimerFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RendererInitializedStupidTimerFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint RendererInitializedStupidTimerFactory__new_0();
     begin
         longint this_ = jnew(jcid_RendererInitializedStupidTimerFactory, jsize_RendererInitializedStupidTimerFactory);
         void'(RendererInitializedStupidTimerFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

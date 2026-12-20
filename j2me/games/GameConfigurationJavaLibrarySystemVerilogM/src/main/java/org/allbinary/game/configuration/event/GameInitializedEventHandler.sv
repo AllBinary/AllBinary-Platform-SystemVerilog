@@ -27,7 +27,7 @@ static function longint GameInitializedEventHandler__sset_gameKeyEventHandler(lo
     return v;
 endfunction
 static function longint GameInitializedEventHandler__clinit();
-    if ((GameInitializedEventHandler__sinit != 0)) begin
+    if (GameInitializedEventHandler__sinit != 0) begin
         return 0;
     end
     GameInitializedEventHandler__sinit = 1;
@@ -40,7 +40,7 @@ static function longint GameInitializedEventHandler__initFields(longint this_);
 endfunction
 static function longint GameInitializedEventHandler__init_0(longint this_);
     void'(BasicEventHandler__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameInitializedEventHandler__initFields(this_));
@@ -51,7 +51,7 @@ static function longint GameInitializedEventHandler__new_0();
     begin
         longint this_ = jnew(jcid_GameInitializedEventHandler, jsize_GameInitializedEventHandler);
         void'(GameInitializedEventHandler__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -62,12 +62,12 @@ static function longint GameInitializedEventHandler__s_getInstance_0();
     return GameInitializedEventHandler__sget_gameKeyEventHandler();
     return 0;
 endfunction
-static function longint GameInitializedEventHandler__m_process_2__pOO(longint this_, longint p_eventObject, longint p_eventListenerInterface);
+static function longint GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(longint this_, longint p_eventObject, longint p_eventListenerInterface);
     longint l_eventObject = p_eventObject;
     longint l_eventListenerInterface = p_eventListenerInterface;
     longint l_gameInitializedListenerInterface = (l_eventListenerInterface);
-    void'(jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject));
-    if ((jexc != 0)) begin
+    void'(jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

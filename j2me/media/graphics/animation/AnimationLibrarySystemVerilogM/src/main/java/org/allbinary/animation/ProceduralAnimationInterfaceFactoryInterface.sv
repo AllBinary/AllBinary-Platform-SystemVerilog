@@ -18,7 +18,7 @@
 // jabstract ProceduralAnimationInterfaceFactoryInterface getInstanceAnimation_1
 static longint ProceduralAnimationInterfaceFactoryInterface__sinit = 0; // jglobal
 static function longint ProceduralAnimationInterfaceFactoryInterface__clinit();
-    if ((ProceduralAnimationInterfaceFactoryInterface__sinit != 0)) begin
+    if (ProceduralAnimationInterfaceFactoryInterface__sinit != 0) begin
         return 0;
     end
     ProceduralAnimationInterfaceFactoryInterface__sinit = 1;

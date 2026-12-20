@@ -18,7 +18,7 @@
 // jfield ImageComparisonResultsEvent imageComparisonResult
 static longint ImageComparisonResultsEvent__sinit = 0; // jglobal
 static function longint ImageComparisonResultsEvent__clinit();
-    if ((ImageComparisonResultsEvent__sinit != 0)) begin
+    if (ImageComparisonResultsEvent__sinit != 0) begin
         return 0;
     end
     ImageComparisonResultsEvent__sinit = 1;
@@ -32,12 +32,12 @@ static function longint ImageComparisonResultsEvent__init_2(longint this_, longi
     longint l_anyType = p_anyType;
     longint l_imageComparisonInfo = p_imageComparisonInfo;
     void'(AllBinaryEventObject__init_1(this_, l_anyType));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageComparisonResultsEvent__initFields(this_));
-    void'(jm_setImageComparisonResult_1__hO(this_, l_imageComparisonInfo));
-    if ((jexc != 0)) begin
+    void'(jm_setImageComparisonResult_1__hO__xImageComparisonResult(this_, l_imageComparisonInfo));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -47,7 +47,7 @@ static function longint ImageComparisonResultsEvent__new_2(longint p_anyType, lo
     begin
         longint this_ = jnew(jcid_ImageComparisonResultsEvent, jsize_ImageComparisonResultsEvent);
         void'(ImageComparisonResultsEvent__init_2(this_, p_anyType, p_imageComparisonInfo));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -57,7 +57,7 @@ static function longint ImageComparisonResultsEvent__m_getImageComparisonResult_
     return ImageComparisonResultsEvent__uget_imageComparisonResult(this_);
     return 0;
 endfunction
-static function longint ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(longint this_, longint p_imageComparisonResult);
+static function longint ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult(longint this_, longint p_imageComparisonResult);
     longint l_imageComparisonResult = p_imageComparisonResult;
     void'(ImageComparisonResultsEvent__uset_imageComparisonResult(this_, l_imageComparisonResult));
     return 0;

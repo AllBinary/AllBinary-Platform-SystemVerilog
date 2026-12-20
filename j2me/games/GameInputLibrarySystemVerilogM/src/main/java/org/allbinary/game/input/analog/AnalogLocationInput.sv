@@ -14,12 +14,12 @@ static function longint AnalogLocationInput__sset_NULL_ANALOG_LOCATION_INPUT(lon
     return v;
 endfunction
 static function longint AnalogLocationInput__clinit();
-    if ((AnalogLocationInput__sinit != 0)) begin
+    if (AnalogLocationInput__sinit != 0) begin
         return 0;
     end
     AnalogLocationInput__sinit = 1;
     void'(Object__clinit());
-    AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1(((-1)));
+    AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1((-1));
     return 0;
 endfunction
 static function longint AnalogLocationInput__initFields(longint this_);
@@ -28,13 +28,13 @@ endfunction
 static function longint AnalogLocationInput__init_1(longint this_, longint p_playerId);
     longint l_playerId = p_playerId;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AnalogLocationInput__initFields(this_));
     void'(AnalogLocationInput__uset_playerId(this_, l_playerId));
     void'(AnalogLocationInput__uset_customGPoint(this_, CustomGPoint__new_3(0, 0, 0)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -44,7 +44,7 @@ static function longint AnalogLocationInput__new_1(longint p_playerId);
     begin
         longint this_ = jnew(jcid_AnalogLocationInput, jsize_AnalogLocationInput);
         void'(AnalogLocationInput__init_1(this_, p_playerId));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

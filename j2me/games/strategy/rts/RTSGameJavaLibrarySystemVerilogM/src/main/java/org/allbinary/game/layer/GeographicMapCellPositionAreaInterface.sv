@@ -21,7 +21,7 @@
 // jabstract GeographicMapCellPositionAreaInterface update_1
 static longint GeographicMapCellPositionAreaInterface__sinit = 0; // jglobal
 static function longint GeographicMapCellPositionAreaInterface__clinit();
-    if ((GeographicMapCellPositionAreaInterface__sinit != 0)) begin
+    if (GeographicMapCellPositionAreaInterface__sinit != 0) begin
         return 0;
     end
     GeographicMapCellPositionAreaInterface__sinit = 1;

@@ -17,7 +17,7 @@
 // jclass ViewEditorWebStoreAdminUserFactory extends Object implements UserFactoryInterface
 static longint ViewEditorWebStoreAdminUserFactory__sinit = 0; // jglobal
 static function longint ViewEditorWebStoreAdminUserFactory__clinit();
-    if ((ViewEditorWebStoreAdminUserFactory__sinit != 0)) begin
+    if (ViewEditorWebStoreAdminUserFactory__sinit != 0) begin
         return 0;
     end
     ViewEditorWebStoreAdminUserFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint ViewEditorWebStoreAdminUserFactory__initFields(longint t
 endfunction
 static function longint ViewEditorWebStoreAdminUserFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ViewEditorWebStoreAdminUserFactory__initFields(this_));
@@ -40,7 +40,7 @@ static function longint ViewEditorWebStoreAdminUserFactory__new_0();
     begin
         longint this_ = jnew(jcid_ViewEditorWebStoreAdminUserFactory, jsize_ViewEditorWebStoreAdminUserFactory);
         void'(ViewEditorWebStoreAdminUserFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -50,7 +50,7 @@ static function longint ViewEditorWebStoreAdminUserFactory__m_getInstance_0(long
     return ViewEditorWebStoreAdminUser__new_0();
     return 0;
 endfunction
-static function longint ViewEditorWebStoreAdminUserFactory__m_getInstance_1__pO(longint this_, longint p_hashMap);
+static function longint ViewEditorWebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(longint this_, longint p_hashMap);
     longint l_hashMap = p_hashMap;
     return ViewEditorWebStoreAdminUser__new_1(l_hashMap);
     return 0;

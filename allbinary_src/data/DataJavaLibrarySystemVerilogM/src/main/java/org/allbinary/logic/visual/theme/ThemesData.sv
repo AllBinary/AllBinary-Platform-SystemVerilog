@@ -28,7 +28,7 @@ static function longint ThemesData__sset_instance(longint v);
     return v;
 endfunction
 static function longint ThemesData__clinit();
-    if ((ThemesData__sinit != 0)) begin
+    if (ThemesData__sinit != 0) begin
         return 0;
     end
     ThemesData__sinit = 1;
@@ -38,7 +38,7 @@ static function longint ThemesData__clinit();
 endfunction
 static function longint ThemesData__initFields(longint this_);
     void'(ThemesData__uset_NAME(this_, jr_str("THEMES_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint ThemesData__s_getInstance_0();
 endfunction
 static function longint ThemesData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ThemesData__initFields(this_));
@@ -61,7 +61,7 @@ static function longint ThemesData__new_0();
     begin
         longint this_ = jnew(jcid_ThemesData, jsize_ThemesData);
         void'(ThemesData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

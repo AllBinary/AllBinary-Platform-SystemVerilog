@@ -27,7 +27,7 @@ static function longint MineVectorData__sset_points(longint v);
     return v;
 endfunction
 static function longint MineVectorData__clinit();
-    if ((MineVectorData__sinit != 0)) begin
+    if (MineVectorData__sinit != 0) begin
         return 0;
     end
     MineVectorData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MineVectorData__initFields(longint this_);
 endfunction
 static function longint MineVectorData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MineVectorData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint MineVectorData__new_0();
     begin
         longint this_ = jnew(jcid_MineVectorData, jsize_MineVectorData);
         void'(MineVectorData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

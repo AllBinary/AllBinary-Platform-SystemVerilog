@@ -17,7 +17,7 @@
 // jclass HealthBarAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
 static longint HealthBarAnimationInterfaceFactory__sinit = 0; // jglobal
 static function longint HealthBarAnimationInterfaceFactory__clinit();
-    if ((HealthBarAnimationInterfaceFactory__sinit != 0)) begin
+    if (HealthBarAnimationInterfaceFactory__sinit != 0) begin
         return 0;
     end
     HealthBarAnimationInterfaceFactory__sinit = 1;
@@ -29,7 +29,7 @@ static function longint HealthBarAnimationInterfaceFactory__initFields(longint t
 endfunction
 static function longint HealthBarAnimationInterfaceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HealthBarAnimationInterfaceFactory__initFields(this_));
@@ -40,13 +40,13 @@ static function longint HealthBarAnimationInterfaceFactory__new_0();
     begin
         longint this_ = jnew(jcid_HealthBarAnimationInterfaceFactory, jsize_HealthBarAnimationInterfaceFactory);
         void'(HealthBarAnimationInterfaceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(longint this_, longint p_layerInterface, longint p_location);
+static function longint HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int(longint this_, longint p_layerInterface, longint p_location);
     longint l_layerInterface = p_layerInterface;
     longint l_location = p_location;
     return HealthBarThreedAnimation__new_2(l_layerInterface, l_location);
@@ -57,12 +57,12 @@ static function longint HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(
     return 0;
     return 0;
 endfunction
-static function longint HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(longint this_, longint p_animationInterface);
+static function longint HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(longint this_, longint p_animationInterface);
     longint l_animationInterface = p_animationInterface;
     return 0;
     return 0;
 endfunction
-static function longint HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(longint this_, longint p_scaleProperties);
+static function longint HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(longint this_, longint p_scaleProperties);
     longint l_scaleProperties = p_scaleProperties;
     return 0;
 endfunction

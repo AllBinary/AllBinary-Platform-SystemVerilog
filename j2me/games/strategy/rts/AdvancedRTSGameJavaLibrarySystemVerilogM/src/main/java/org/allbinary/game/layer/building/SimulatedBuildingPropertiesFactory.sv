@@ -27,7 +27,7 @@ static function longint SimulatedBuildingPropertiesFactory__sset_instanceC(longi
     return v;
 endfunction
 static function longint SimulatedBuildingPropertiesFactory__clinit();
-    if ((SimulatedBuildingPropertiesFactory__sinit != 0)) begin
+    if (SimulatedBuildingPropertiesFactory__sinit != 0) begin
         return 0;
     end
     SimulatedBuildingPropertiesFactory__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SimulatedBuildingPropertiesFactory__initFields(longint t
 endfunction
 static function longint SimulatedBuildingPropertiesFactory__init_0(longint this_);
     void'(BuildingPropertiesFactory__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SimulatedBuildingPropertiesFactory__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SimulatedBuildingPropertiesFactory__new_0();
     begin
         longint this_ = jnew(jcid_SimulatedBuildingPropertiesFactory, jsize_SimulatedBuildingPropertiesFactory);
         void'(SimulatedBuildingPropertiesFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,22 +61,22 @@ static function longint SimulatedBuildingPropertiesFactory__s_getInstance_0();
     return SimulatedBuildingPropertiesFactory__sget_instanceC();
     return 0;
 endfunction
-static function longint SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(longint this_, longint p_buildingLayer);
+static function longint SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(longint this_, longint p_buildingLayer);
     longint l_buildingLayer = p_buildingLayer;
     return 0;
     return 0;
 endfunction
-static function longint SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(longint this_, longint p_buildingLayer);
+static function longint SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(longint this_, longint p_buildingLayer);
     longint l_buildingLayer = p_buildingLayer;
     longint l_damageFloaters = DamageFloaters__s_getInstance_0();
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SimulatedBuildingPropertiesFactory__uset_damageFloatersPaintableInterface(this_, l_damageFloaters));
     return l_damageFloaters;
     return 0;
 endfunction
-static function longint SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO(longint this_, longint p_buildingLayer);
+static function longint SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(longint this_, longint p_buildingLayer);
     longint l_buildingLayer = p_buildingLayer;
     return NullPaintable__s_getInstance_0();
     return 0;
@@ -85,7 +85,7 @@ static function longint SimulatedBuildingPropertiesFactory__m_getHashtable_0(lon
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;
 endfunction
-static function longint SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO(longint this_, longint p_buildingLayer);
+static function longint SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(longint this_, longint p_buildingLayer);
     longint l_buildingLayer = p_buildingLayer;
     return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0());
     return 0;

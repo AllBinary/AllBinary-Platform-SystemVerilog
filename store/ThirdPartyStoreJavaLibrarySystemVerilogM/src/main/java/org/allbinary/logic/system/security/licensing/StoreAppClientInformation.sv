@@ -18,7 +18,7 @@
 // jfield StoreAppClientInformation longArrayIdentifier
 static longint StoreAppClientInformation__sinit = 0; // jglobal
 static function longint StoreAppClientInformation__clinit();
-    if ((StoreAppClientInformation__sinit != 0)) begin
+    if (StoreAppClientInformation__sinit != 0) begin
         return 0;
     end
     StoreAppClientInformation__sinit = 1;
@@ -35,7 +35,7 @@ static function longint StoreAppClientInformation__init_5(longint this_, longint
     longint l_shortName = p_shortName;
     longint l_longArrayIdentifier = p_longArrayIdentifier;
     void'(AbeClientInformation__init_4(this_, l_name, l_version, l_specialName, l_shortName));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreAppClientInformation__initFields(this_));
@@ -47,7 +47,7 @@ static function longint StoreAppClientInformation__new_5(longint p_name, longint
     begin
         longint this_ = jnew(jcid_StoreAppClientInformation, jsize_StoreAppClientInformation);
         void'(StoreAppClientInformation__init_5(this_, p_name, p_version, p_specialName, p_shortName, p_longArrayIdentifier));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

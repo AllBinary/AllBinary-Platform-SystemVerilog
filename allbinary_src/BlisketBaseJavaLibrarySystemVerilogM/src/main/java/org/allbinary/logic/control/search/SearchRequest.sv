@@ -18,7 +18,7 @@
 // jfield SearchRequest xslFile pageName contentType searchParams storeFront
 static longint SearchRequest__sinit = 0; // jglobal
 static function longint SearchRequest__clinit();
-    if ((SearchRequest__sinit != 0)) begin
+    if (SearchRequest__sinit != 0) begin
         return 0;
     end
     SearchRequest__sinit = 1;
@@ -36,7 +36,7 @@ static function longint SearchRequest__init_6(longint this_, longint p_storeFron
     longint l_propertiesHashMap = p_propertiesHashMap;
     longint l_pageContext = p_pageContext;
     void'(AbContext__init_2(this_, l_propertiesHashMap, l_pageContext));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(SearchRequest__initFields(this_));
@@ -52,18 +52,18 @@ static function longint SearchRequest__new_6(longint p_storeFront, longint p_sea
     begin
         longint this_ = jnew(jcid_SearchRequest, jsize_SearchRequest);
         void'(SearchRequest__init_6(this_, p_storeFront, p_searchParams, p_xslFile, p_contentType, p_propertiesHashMap, p_pageContext));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint SearchRequest__m_setStoreFront_1__pO(longint this_, longint p_storeFront);
+static function longint SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface(longint this_, longint p_storeFront);
     longint l_storeFront = p_storeFront;
     void'(SearchRequest__uset_storeFront(this_, l_storeFront));
     return 0;
 endfunction
-static function longint SearchRequest__m_setParams_1__pO(longint this_, longint p_searchParams);
+static function longint SearchRequest__m_setParams_1__pO__xSearchParams(longint this_, longint p_searchParams);
     longint l_searchParams = p_searchParams;
     void'(SearchRequest__uset_searchParams(this_, l_searchParams));
     return 0;
@@ -103,7 +103,7 @@ static function longint SearchRequest__m_getContentType_0(longint this_);
     return SearchRequest__uget_contentType(this_);
     return 0;
 endfunction
-static function longint SearchRequest__m_getFileBaseNameNode_1__pO(longint this_, longint p_document);
+static function longint SearchRequest__m_getFileBaseNameNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this_));
     return 0;

@@ -18,7 +18,7 @@
 // jfield AdvertisementThumbnail imageFileName imageUrl constraint
 static longint AdvertisementThumbnail__sinit = 0; // jglobal
 static function longint AdvertisementThumbnail__clinit();
-    if ((AdvertisementThumbnail__sinit != 0)) begin
+    if (AdvertisementThumbnail__sinit != 0) begin
         return 0;
     end
     AdvertisementThumbnail__sinit = 1;
@@ -30,7 +30,7 @@ static function longint AdvertisementThumbnail__initFields(longint this_);
 endfunction
 static function longint AdvertisementThumbnail__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AdvertisementThumbnail__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AdvertisementThumbnail__new_0();
     begin
         longint this_ = jnew(jcid_AdvertisementThumbnail, jsize_AdvertisementThumbnail);
         void'(AdvertisementThumbnail__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

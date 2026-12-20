@@ -27,7 +27,7 @@ static function longint SimpleShaderInitializer__sset_instanceC(longint v);
     return v;
 endfunction
 static function longint SimpleShaderInitializer__clinit();
-    if ((SimpleShaderInitializer__sinit != 0)) begin
+    if (SimpleShaderInitializer__sinit != 0) begin
         return 0;
     end
     SimpleShaderInitializer__sinit = 1;
@@ -40,7 +40,7 @@ static function longint SimpleShaderInitializer__initFields(longint this_);
 endfunction
 static function longint SimpleShaderInitializer__init_0(longint this_);
     void'(ShaderInitializer__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return SimpleShaderInitializer__initFields(this_);
@@ -50,7 +50,7 @@ static function longint SimpleShaderInitializer__new_0();
     begin
         longint this_ = jnew(jcid_SimpleShaderInitializer, jsize_SimpleShaderInitializer);
         void'(SimpleShaderInitializer__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

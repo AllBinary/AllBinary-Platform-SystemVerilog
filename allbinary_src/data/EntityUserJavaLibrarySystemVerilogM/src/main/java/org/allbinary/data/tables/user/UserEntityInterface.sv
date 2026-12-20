@@ -27,7 +27,7 @@
 // jabstract UserEntityInterface update_2
 static longint UserEntityInterface__sinit = 0; // jglobal
 static function longint UserEntityInterface__clinit();
-    if ((UserEntityInterface__sinit != 0)) begin
+    if (UserEntityInterface__sinit != 0) begin
         return 0;
     end
     UserEntityInterface__sinit = 1;

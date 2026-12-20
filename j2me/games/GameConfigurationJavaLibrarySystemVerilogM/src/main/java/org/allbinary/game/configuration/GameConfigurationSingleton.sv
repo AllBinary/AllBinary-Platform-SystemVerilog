@@ -28,7 +28,7 @@ static function longint GameConfigurationSingleton__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint GameConfigurationSingleton__clinit();
-    if ((GameConfigurationSingleton__sinit != 0)) begin
+    if (GameConfigurationSingleton__sinit != 0) begin
         return 0;
     end
     GameConfigurationSingleton__sinit = 1;
@@ -46,16 +46,16 @@ static function longint GameConfigurationSingleton__s_getInstance_0();
 endfunction
 static function longint GameConfigurationSingleton__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameConfigurationSingleton__initFields(this_));
     void'(GameConfigurationSingleton__uset_list(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GameConfigurationSingleton__uset_hashtable(this_, jm_createHashtable_0(StdUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -65,7 +65,7 @@ static function longint GameConfigurationSingleton__new_0();
     begin
         longint this_ = jnew(jcid_GameConfigurationSingleton, jsize_GameConfigurationSingleton);
         void'(GameConfigurationSingleton__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -80,10 +80,10 @@ static function longint GameConfigurationSingleton__m_getOptionsBasicArrayList_0
     return GameConfigurationSingleton__uget_list(this_);
     return 0;
 endfunction
-static function longint GameConfigurationSingleton__m_add_1__pO(longint this_, longint p_gameConfiguration);
+static function longint GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(longint this_, longint p_gameConfiguration);
     longint l_gameConfiguration = p_gameConfiguration;
-    void'(jm_add_1__hO(GameConfigurationSingleton__uget_list(this_), l_gameConfiguration));
-    if ((jexc != 0)) begin
+    void'(jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this_), l_gameConfiguration));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

@@ -18,7 +18,7 @@
 // jfield GeographicMapCellPosition point midPoint
 static longint GeographicMapCellPosition__sinit = 0; // jglobal
 static function longint GeographicMapCellPosition__clinit();
-    if ((GeographicMapCellPosition__sinit != 0)) begin
+    if (GeographicMapCellPosition__sinit != 0) begin
         return 0;
     end
     GeographicMapCellPosition__sinit = 1;
@@ -36,31 +36,31 @@ static function longint GeographicMapCellPosition__init_6(longint this_, longint
     longint l_width = p_width;
     longint l_height = p_height;
     void'(CellPosition__init_4(this_, l_column, l_row, l_columns, l_rows));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GeographicMapCellPosition__initFields(this_));
     begin
-        longint l_x = ji((jm_getColumn_0(this_) * l_width));
-        if ((jexc != 0)) begin
+        longint l_x = ji(jm_getColumn_0(this_) * l_width);
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_y = ji((jm_getRow_0(this_) * l_height));
-            if ((jexc != 0)) begin
+            longint l_y = ji(jm_getRow_0(this_) * l_height);
+            if (jexc != 0) begin
                 return 0;
             end
             begin
                 longint l_pointFactory = PointFactory__s_getInstance_0();
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
                 void'(GeographicMapCellPosition__uset_point(this_, jm_createXY_2__hII(l_pointFactory, l_x, l_y)));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
-                void'(GeographicMapCellPosition__uset_midPoint(this_, jm_createXY_2__hII(l_pointFactory, ji((l_x + (jishr(l_width, 1)))), ji((l_y + (jishr(l_height, 1)))))));
-                if ((jexc != 0)) begin
+                void'(GeographicMapCellPosition__uset_midPoint(this_, jm_createXY_2__hII(l_pointFactory, ji(l_x + (jishr(l_width, 1))), ji(l_y + (jishr(l_height, 1))))));
+                if (jexc != 0) begin
                     return 0;
                 end
                 return 0;
@@ -73,7 +73,7 @@ static function longint GeographicMapCellPosition__new_6(longint p_column, longi
     begin
         longint this_ = jnew(jcid_GeographicMapCellPosition, jsize_GeographicMapCellPosition);
         void'(GeographicMapCellPosition__init_6(this_, p_column, p_row, p_columns, p_rows, p_width, p_height));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -87,7 +87,7 @@ static function longint GeographicMapCellPosition__m_getMidPoint_0(longint this_
     return GeographicMapCellPosition__uget_midPoint(this_);
     return 0;
 endfunction
-static function longint GeographicMapCellPosition__m_setMidPoint_1__pO(longint this_, longint p_midPoint);
+static function longint GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint(longint this_, longint p_midPoint);
     longint l_midPoint = p_midPoint;
     void'(GeographicMapCellPosition__uset_midPoint(this_, l_midPoint));
     return 0;

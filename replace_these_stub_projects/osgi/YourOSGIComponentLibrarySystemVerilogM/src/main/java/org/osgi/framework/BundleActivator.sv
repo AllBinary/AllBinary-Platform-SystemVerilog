@@ -3,7 +3,7 @@
 // jinterface BundleActivator
 static longint BundleActivator__sinit = 0; // jglobal
 static function longint BundleActivator__clinit();
-    if ((BundleActivator__sinit != 0)) begin
+    if (BundleActivator__sinit != 0) begin
         return 0;
     end
     BundleActivator__sinit = 1;

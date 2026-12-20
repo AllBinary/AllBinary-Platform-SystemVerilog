@@ -17,7 +17,7 @@
 // jclass WindowsOS extends GenericOperatingSystem
 static longint WindowsOS__sinit = 0; // jglobal
 static function longint WindowsOS__clinit();
-    if ((WindowsOS__sinit != 0)) begin
+    if (WindowsOS__sinit != 0) begin
         return 0;
     end
     WindowsOS__sinit = 1;
@@ -29,7 +29,7 @@ static function longint WindowsOS__initFields(longint this_);
 endfunction
 static function longint WindowsOS__init_0(longint this_);
     void'(GenericOperatingSystem__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(WindowsOS__initFields(this_));
@@ -41,7 +41,7 @@ static function longint WindowsOS__new_0();
     begin
         longint this_ = jnew(jcid_WindowsOS, jsize_WindowsOS);
         void'(WindowsOS__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

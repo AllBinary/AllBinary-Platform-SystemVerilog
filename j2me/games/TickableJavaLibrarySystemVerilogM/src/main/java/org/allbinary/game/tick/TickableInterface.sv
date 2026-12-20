@@ -18,7 +18,7 @@
 // jabstract TickableInterface processTick_1
 static longint TickableInterface__sinit = 0; // jglobal
 static function longint TickableInterface__clinit();
-    if ((TickableInterface__sinit != 0)) begin
+    if (TickableInterface__sinit != 0) begin
         return 0;
     end
     TickableInterface__sinit = 1;

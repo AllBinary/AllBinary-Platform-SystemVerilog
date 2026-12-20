@@ -21,7 +21,7 @@
 // jabstract ValidationInterface validationInfo_0
 static longint ValidationInterface__sinit = 0; // jglobal
 static function longint ValidationInterface__clinit();
-    if ((ValidationInterface__sinit != 0)) begin
+    if (ValidationInterface__sinit != 0) begin
         return 0;
     end
     ValidationInterface__sinit = 1;

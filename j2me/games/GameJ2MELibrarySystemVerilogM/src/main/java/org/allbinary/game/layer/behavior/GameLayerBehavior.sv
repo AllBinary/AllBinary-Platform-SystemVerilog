@@ -17,7 +17,7 @@
 // jclass GameLayerBehavior extends Object
 static longint GameLayerBehavior__sinit = 0; // jglobal
 static function longint GameLayerBehavior__clinit();
-    if ((GameLayerBehavior__sinit != 0)) begin
+    if (GameLayerBehavior__sinit != 0) begin
         return 0;
     end
     GameLayerBehavior__sinit = 1;
@@ -29,7 +29,7 @@ static function longint GameLayerBehavior__initFields(longint this_);
 endfunction
 static function longint GameLayerBehavior__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GameLayerBehavior__initFields(this_);
@@ -39,7 +39,7 @@ static function longint GameLayerBehavior__new_0();
     begin
         longint this_ = jnew(jcid_GameLayerBehavior, jsize_GameLayerBehavior);
         void'(GameLayerBehavior__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

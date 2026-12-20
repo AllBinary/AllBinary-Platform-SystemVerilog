@@ -28,7 +28,7 @@ static function longint ComponentFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint ComponentFactory__clinit();
-    if ((ComponentFactory__sinit != 0)) begin
+    if (ComponentFactory__sinit != 0) begin
         return 0;
     end
     ComponentFactory__sinit = 1;
@@ -38,62 +38,62 @@ static function longint ComponentFactory__clinit();
 endfunction
 static function longint ComponentFactory__initFields(longint this_);
     void'(ComponentFactory__uset_VGA(this_, Component__new_1(jr_str("VGA"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_IDE(this_, Component__new_1(jr_str("IDE"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_SCSI(this_, Component__new_1(jr_str("SCSI"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_BRIDGE(this_, Component__new_1(jr_str("bridge"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_ETHERNET(this_, Component__new_1(jr_str("Ethernet"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_USB(this_, Component__new_1(jr_str("USB"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_MULTIMEDIA(this_, Component__new_1(jr_str("Multimedia"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_PCI(this_, Component__new_1(jr_str("PCI"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_RAID(this_, Component__new_1(jr_str("RAID"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_SMBUS(this_, Component__new_1(jr_str("SMBus"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_PIC(this_, Component__new_1(jr_str("PIC"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_Class(this_, Component__new_1(jr_str("Class"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ComponentFactory__uset_UNKNOWN(this_, Component__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0()))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ComponentFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ComponentFactory__initFields(this_);
@@ -103,7 +103,7 @@ static function longint ComponentFactory__new_0();
     begin
         longint this_ = jnew(jcid_ComponentFactory, jsize_ComponentFactory);
         void'(ComponentFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

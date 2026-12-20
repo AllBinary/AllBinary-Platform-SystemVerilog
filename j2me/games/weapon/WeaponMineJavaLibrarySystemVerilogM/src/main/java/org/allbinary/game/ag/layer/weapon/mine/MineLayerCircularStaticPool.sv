@@ -27,7 +27,7 @@ static function longint MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_
     return v;
 endfunction
 static function longint MineLayerCircularStaticPool__clinit();
-    if ((MineLayerCircularStaticPool__sinit != 0)) begin
+    if (MineLayerCircularStaticPool__sinit != 0) begin
         return 0;
     end
     MineLayerCircularStaticPool__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MineLayerCircularStaticPool__initFields(longint this_);
 endfunction
 static function longint MineLayerCircularStaticPool__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MineLayerCircularStaticPool__initFields(this_);
@@ -50,7 +50,7 @@ static function longint MineLayerCircularStaticPool__new_0();
     begin
         longint this_ = jnew(jcid_MineLayerCircularStaticPool, jsize_MineLayerCircularStaticPool);
         void'(MineLayerCircularStaticPool__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,11 +61,11 @@ static function longint MineLayerCircularStaticPool__s_init_1__pO(longint p_view
     begin
         longint l_viewPositionFactoryInterface = p_viewPositionFactoryInterface;
         void'(MineCountedPickedUpLayerInterfaceFactory__s_init_0());
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20));
-        if ((jexc != 0)) begin
+        void'(jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;

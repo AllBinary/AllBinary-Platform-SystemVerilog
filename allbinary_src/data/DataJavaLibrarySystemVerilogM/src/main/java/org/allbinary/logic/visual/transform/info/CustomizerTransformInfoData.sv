@@ -27,7 +27,7 @@ static function longint CustomizerTransformInfoData__sset_NAME(longint v);
     return v;
 endfunction
 static function longint CustomizerTransformInfoData__clinit();
-    if ((CustomizerTransformInfoData__sinit != 0)) begin
+    if (CustomizerTransformInfoData__sinit != 0) begin
         return 0;
     end
     CustomizerTransformInfoData__sinit = 1;
@@ -40,7 +40,7 @@ static function longint CustomizerTransformInfoData__initFields(longint this_);
 endfunction
 static function longint CustomizerTransformInfoData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(CustomizerTransformInfoData__initFields(this_));
@@ -51,7 +51,7 @@ static function longint CustomizerTransformInfoData__new_0();
     begin
         longint this_ = jnew(jcid_CustomizerTransformInfoData, jsize_CustomizerTransformInfoData);
         void'(CustomizerTransformInfoData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

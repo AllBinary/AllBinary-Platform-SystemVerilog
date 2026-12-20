@@ -18,7 +18,7 @@
 // jfield ViewPosition allbinaryLayer
 static longint ViewPosition__sinit = 0; // jglobal
 static function longint ViewPosition__clinit();
-    if ((ViewPosition__sinit != 0)) begin
+    if (ViewPosition__sinit != 0) begin
         return 0;
     end
     ViewPosition__sinit = 1;
@@ -27,7 +27,7 @@ static function longint ViewPosition__clinit();
 endfunction
 static function longint ViewPosition__initFields(longint this_);
     void'(ViewPosition__uset_allbinaryLayer(this_, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -42,7 +42,7 @@ static function longint ViewPosition__init_3(longint this_, longint p_x, longint
     longint l_y = p_y;
     longint l_z = p_z;
     void'(ViewPositionBase__init_3(this_, l_x, l_y, l_z));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ViewPosition__initFields(this_));
@@ -53,7 +53,7 @@ static function longint ViewPosition__new_3(longint p_x, longint p_y, longint p_
     begin
         longint this_ = jnew(jcid_ViewPosition, jsize_ViewPosition);
         void'(ViewPosition__init_3(this_, p_x, p_y, p_z));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -72,18 +72,18 @@ static function longint ViewPosition__m_getZ_0(longint this_);
     return 0;
 endfunction
 static function longint ViewPosition__m_getX2_0(longint this_);
-    return ji((jm_getX_0(this_) + jm_getWidth_0(ViewPosition__uget_allbinaryLayer(this_))));
+    return ji(jm_getX_0(this_) + jm_getWidth_0(ViewPosition__uget_allbinaryLayer(this_)));
     return 0;
 endfunction
 static function longint ViewPosition__m_getY2_0(longint this_);
-    return ji((jm_getY_0(this_) + jm_getHeight_0(ViewPosition__uget_allbinaryLayer(this_))));
+    return ji(jm_getY_0(this_) + jm_getHeight_0(ViewPosition__uget_allbinaryLayer(this_)));
     return 0;
 endfunction
 static function longint ViewPosition__m_getZ2_0(longint this_);
     return ji((jladd(jm_getZ_0(this_), jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this_)))));
     return 0;
 endfunction
-static function longint ViewPosition__m_setAllbinaryLayer_1__pO(longint this_, longint p_allbinaryLayer);
+static function longint ViewPosition__m_setAllbinaryLayer_1__pO__xAny(longint this_, longint p_allbinaryLayer);
     longint l_allbinaryLayer = p_allbinaryLayer;
     void'(ViewPosition__uset_allbinaryLayer(this_, l_allbinaryLayer));
     return 0;

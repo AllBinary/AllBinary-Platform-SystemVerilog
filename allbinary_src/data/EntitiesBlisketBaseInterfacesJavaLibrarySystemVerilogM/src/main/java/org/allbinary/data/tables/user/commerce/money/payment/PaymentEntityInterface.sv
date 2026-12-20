@@ -24,7 +24,7 @@
 // jabstract PaymentEntityInterface insert_1
 static longint PaymentEntityInterface__sinit = 0; // jglobal
 static function longint PaymentEntityInterface__clinit();
-    if ((PaymentEntityInterface__sinit != 0)) begin
+    if (PaymentEntityInterface__sinit != 0) begin
         return 0;
     end
     PaymentEntityInterface__sinit = 1;

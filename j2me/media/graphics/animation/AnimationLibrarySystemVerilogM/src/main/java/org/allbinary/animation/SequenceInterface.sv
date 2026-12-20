@@ -19,7 +19,7 @@
 // jabstract SequenceInterface getSequence_0
 static longint SequenceInterface__sinit = 0; // jglobal
 static function longint SequenceInterface__clinit();
-    if ((SequenceInterface__sinit != 0)) begin
+    if (SequenceInterface__sinit != 0) begin
         return 0;
     end
     SequenceInterface__sinit = 1;

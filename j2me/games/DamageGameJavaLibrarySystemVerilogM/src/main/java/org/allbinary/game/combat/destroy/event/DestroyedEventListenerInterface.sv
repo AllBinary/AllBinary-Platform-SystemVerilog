@@ -18,7 +18,7 @@
 // jabstract DestroyedEventListenerInterface onDestroyed_1
 static longint DestroyedEventListenerInterface__sinit = 0; // jglobal
 static function longint DestroyedEventListenerInterface__clinit();
-    if ((DestroyedEventListenerInterface__sinit != 0)) begin
+    if (DestroyedEventListenerInterface__sinit != 0) begin
         return 0;
     end
     DestroyedEventListenerInterface__sinit = 1;

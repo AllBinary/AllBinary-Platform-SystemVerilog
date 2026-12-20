@@ -20,7 +20,7 @@
 // jabstract AdvertisementsEntityInterface update_1
 static longint AdvertisementsEntityInterface__sinit = 0; // jglobal
 static function longint AdvertisementsEntityInterface__clinit();
-    if ((AdvertisementsEntityInterface__sinit != 0)) begin
+    if (AdvertisementsEntityInterface__sinit != 0) begin
         return 0;
     end
     AdvertisementsEntityInterface__sinit = 1;

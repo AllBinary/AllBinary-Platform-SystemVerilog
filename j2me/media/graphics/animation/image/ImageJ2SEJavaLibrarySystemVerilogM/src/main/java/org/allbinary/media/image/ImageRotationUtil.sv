@@ -28,7 +28,7 @@ static function longint ImageRotationUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageRotationUtil__clinit();
-    if ((ImageRotationUtil__sinit != 0)) begin
+    if (ImageRotationUtil__sinit != 0) begin
         return 0;
     end
     ImageRotationUtil__sinit = 1;
@@ -38,7 +38,7 @@ static function longint ImageRotationUtil__clinit();
 endfunction
 static function longint ImageRotationUtil__initFields(longint this_);
     void'(ImageRotationUtil__uset_imageJ2SERotationUtil(this_, ImageJ2SERotationUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint ImageRotationUtil__s_getInstance_0();
 endfunction
 static function longint ImageRotationUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageRotationUtil__initFields(this_));
@@ -61,20 +61,20 @@ static function longint ImageRotationUtil__new_0();
     begin
         longint this_ = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
         void'(ImageRotationUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ImageRotationUtil__m_rotateImage_3__pOOI(longint this_, longint p_originalImage, longint p_image, longint p_totalAngle);
+static function longint ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(longint this_, longint p_originalImage, longint p_image, longint p_totalAngle);
     longint l_originalImage = p_originalImage;
     longint l_image = p_image;
     longint l_totalAngle = p_totalAngle;
     if (jt(jm_isMutable_0(l_image))) begin
         longint l_j2seImage = l_image;
         longint l_newBufferedImage = jm_getImage_0(l_j2seImage);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         begin
@@ -82,34 +82,34 @@ static function longint ImageRotationUtil__m_rotateImage_3__pOOI(longint this_, 
             if (jt(jm_isMutable_0(l_originalImage))) begin
                 longint l_originalJ2SEImage = l_originalImage;
                 l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end else begin
                 longint l_originalJ2SEImage = l_originalImage;
                 l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage);
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     return 0;
                 end
             end
-            void'(jm_rotateImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_totalAngle));
-            if ((jexc != 0)) begin
+            void'(jm_rotateImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_totalAngle));
+            if (jexc != 0) begin
                 return 0;
             end
         end
     end else begin
         void'(PreLogUtil__s_putOE_4__hSOSO(jr_str("Not Mutable"), this_, jr_str("getRotatedImage"), Exception__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
     return 0;
 endfunction
-static function longint ImageRotationUtil__m_createRotatedImage_2__pOI(longint this_, longint p_originalImage, longint p_rotationInDegrees);
+static function longint ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(longint this_, longint p_originalImage, longint p_rotationInDegrees);
     longint l_originalImage = p_originalImage;
     longint l_rotationInDegrees = p_rotationInDegrees;
     longint l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     if (jt(jm_isMutable_0(l_image))) begin
@@ -117,25 +117,25 @@ static function longint ImageRotationUtil__m_createRotatedImage_2__pOI(longint t
         if (jt(jm_isMutable_0(l_originalImage))) begin
             longint l_originalJ2SEImage = l_originalImage;
             l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             longint l_originalJ2SEImage = l_originalImage;
             l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         begin
             longint l_j2seImage = l_image;
             longint l_newBufferedImage = jm_getImage_0(l_j2seImage);
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
             begin
-                longint l_bufferedImage = jm_createRotatedImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees);
-                if ((jexc != 0)) begin
+                longint l_bufferedImage = jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees);
+                if (jexc != 0) begin
                     return 0;
                 end
                 return l_image;
@@ -143,7 +143,7 @@ static function longint ImageRotationUtil__m_createRotatedImage_2__pOI(longint t
         end
     end else begin
         void'(jthrow(Exception__new_1(jr_str("Not Mutable"))));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

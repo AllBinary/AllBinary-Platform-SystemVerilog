@@ -17,7 +17,7 @@
 // jclass HtmlPasswordInput extends HtmlLengthInput
 static longint HtmlPasswordInput__sinit = 0; // jglobal
 static function longint HtmlPasswordInput__clinit();
-    if ((HtmlPasswordInput__sinit != 0)) begin
+    if (HtmlPasswordInput__sinit != 0) begin
         return 0;
     end
     HtmlPasswordInput__sinit = 1;
@@ -33,16 +33,16 @@ static function longint HtmlPasswordInput__init_4(longint this_, longint p_befor
     longint l_value = p_value;
     longint l_after = p_after;
     void'(HtmlLengthInput__init_5(this_, l_before, jgetf_PASSWORD(HtmlInputData__s_getInstance_0()), l_name, l_value, l_after));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(HtmlPasswordInput__initFields(this_));
-    void'(HtmlPasswordInput__u_setSize_1__hO(this_, Integer__new_1(32)));
-    if ((jexc != 0)) begin
+    void'(HtmlPasswordInput__u_setSize_1__hO__xInteger(this_, Integer__new_1(32)));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(HtmlPasswordInput__u_setMaxLength_1__hO(this_, Integer__new_1(128)));
-    if ((jexc != 0)) begin
+    void'(HtmlPasswordInput__u_setMaxLength_1__hO__xInteger(this_, Integer__new_1(128)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -52,7 +52,7 @@ static function longint HtmlPasswordInput__new_4(longint p_before, longint p_nam
     begin
         longint this_ = jnew(jcid_HtmlPasswordInput, jsize_HtmlPasswordInput);
         void'(HtmlPasswordInput__init_4(this_, p_before, p_name, p_value, p_after));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

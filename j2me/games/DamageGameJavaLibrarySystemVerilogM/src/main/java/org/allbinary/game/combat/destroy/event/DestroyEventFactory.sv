@@ -18,7 +18,7 @@
 // jfield DestroyEventFactory combatGameCanvas
 static longint DestroyEventFactory__sinit = 0; // jglobal
 static function longint DestroyEventFactory__clinit();
-    if ((DestroyEventFactory__sinit != 0)) begin
+    if (DestroyEventFactory__sinit != 0) begin
         return 0;
     end
     DestroyEventFactory__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint DestroyEventFactory__init_1(longint this_, longint p_combatGameCanvas);
     longint l_combatGameCanvas = p_combatGameCanvas;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(DestroyEventFactory__initFields(this_));
@@ -43,7 +43,7 @@ static function longint DestroyEventFactory__new_1(longint p_combatGameCanvas);
     begin
         longint this_ = jnew(jcid_DestroyEventFactory, jsize_DestroyEventFactory);
         void'(DestroyEventFactory__init_1(this_, p_combatGameCanvas));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

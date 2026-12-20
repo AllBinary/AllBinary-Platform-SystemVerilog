@@ -22,7 +22,7 @@
 // jabstract DebugInterface isRunning_0
 static longint DebugInterface__sinit = 0; // jglobal
 static function longint DebugInterface__clinit();
-    if ((DebugInterface__sinit != 0)) begin
+    if (DebugInterface__sinit != 0) begin
         return 0;
     end
     DebugInterface__sinit = 1;

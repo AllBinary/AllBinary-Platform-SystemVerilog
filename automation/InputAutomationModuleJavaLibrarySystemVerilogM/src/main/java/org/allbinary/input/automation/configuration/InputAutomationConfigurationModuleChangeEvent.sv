@@ -18,7 +18,7 @@
 // jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
 static longint InputAutomationConfigurationModuleChangeEvent__sinit = 0; // jglobal
 static function longint InputAutomationConfigurationModuleChangeEvent__clinit();
-    if ((InputAutomationConfigurationModuleChangeEvent__sinit != 0)) begin
+    if (InputAutomationConfigurationModuleChangeEvent__sinit != 0) begin
         return 0;
     end
     InputAutomationConfigurationModuleChangeEvent__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint InputAutomationConfigurationModuleChangeEvent__init_1(longint this_, longint p_inputAutomationModuleConfiguration);
     longint l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationConfigurationModuleChangeEvent__initFields(this_));
-    void'(jm_setInputAutomationModuleConfiguration_1__hO(this_, l_inputAutomationModuleConfiguration));
-    if ((jexc != 0)) begin
+    void'(jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration(this_, l_inputAutomationModuleConfiguration));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint InputAutomationConfigurationModuleChangeEvent__new_1(lon
     begin
         longint this_ = jnew(jcid_InputAutomationConfigurationModuleChangeEvent, jsize_InputAutomationConfigurationModuleChangeEvent);
         void'(InputAutomationConfigurationModuleChangeEvent__init_1(this_, p_inputAutomationModuleConfiguration));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -56,7 +56,7 @@ static function longint InputAutomationConfigurationModuleChangeEvent__m_getInpu
     return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this_);
     return 0;
 endfunction
-static function longint InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(longint this_, longint p_inputAutomationModuleConfiguration);
+static function longint InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration(longint this_, longint p_inputAutomationModuleConfiguration);
     longint l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration;
     void'(InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this_, l_inputAutomationModuleConfiguration));
     return 0;

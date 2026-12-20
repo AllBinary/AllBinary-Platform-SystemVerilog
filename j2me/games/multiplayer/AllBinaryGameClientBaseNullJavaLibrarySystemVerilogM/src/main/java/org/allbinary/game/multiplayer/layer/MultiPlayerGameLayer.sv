@@ -17,7 +17,7 @@
 // jclass MultiPlayerGameLayer extends CollidableDestroyableDamageableLayer implements MultiPlayerGameLayerInterface
 static longint MultiPlayerGameLayer__sinit = 0; // jglobal
 static function longint MultiPlayerGameLayer__clinit();
-    if ((MultiPlayerGameLayer__sinit != 0)) begin
+    if (MultiPlayerGameLayer__sinit != 0) begin
         return 0;
     end
     MultiPlayerGameLayer__sinit = 1;
@@ -34,7 +34,7 @@ static function longint MultiPlayerGameLayer__init_5(longint this_, longint p_re
     longint l_layerInfo = p_layerInfo;
     longint l_viewPosition = p_viewPosition;
     void'(CollidableDestroyableDamageableLayer__init_4(this_, l_groupInterface, l_name, l_layerInfo, l_viewPosition));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MultiPlayerGameLayer__initFields(this_));
@@ -45,7 +45,7 @@ static function longint MultiPlayerGameLayer__new_5(longint p_remoteInfo, longin
     begin
         longint this_ = jnew(jcid_MultiPlayerGameLayer, jsize_MultiPlayerGameLayer);
         void'(MultiPlayerGameLayer__init_5(this_, p_remoteInfo, p_groupInterface, p_name, p_layerInfo, p_viewPosition));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

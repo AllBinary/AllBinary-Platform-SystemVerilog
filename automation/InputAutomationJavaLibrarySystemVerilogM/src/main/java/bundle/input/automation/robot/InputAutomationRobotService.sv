@@ -18,7 +18,7 @@
 // jfield InputAutomationRobotService inputRobotInterfaceArray
 static longint InputAutomationRobotService__sinit = 0; // jglobal
 static function longint InputAutomationRobotService__clinit();
-    if ((InputAutomationRobotService__sinit != 0)) begin
+    if (InputAutomationRobotService__sinit != 0) begin
         return 0;
     end
     InputAutomationRobotService__sinit = 1;
@@ -31,12 +31,12 @@ endfunction
 static function longint InputAutomationRobotService__init_1(longint this_, longint p_inputRobotInterfaceArray);
     longint l_inputRobotInterfaceArray = p_inputRobotInterfaceArray;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationRobotService__initFields(this_));
-    void'(jm_setInputRobotInterfaceArray_1__hA(this_, l_inputRobotInterfaceArray));
-    if ((jexc != 0)) begin
+    void'(jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA(this_, l_inputRobotInterfaceArray));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint InputAutomationRobotService__new_1(longint p_inputRobotI
     begin
         longint this_ = jnew(jcid_InputAutomationRobotService, jsize_InputAutomationRobotService);
         void'(InputAutomationRobotService__init_1(this_, p_inputRobotInterfaceArray));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -56,7 +56,7 @@ static function longint InputAutomationRobotService__m_getInputRobotInterfaceArr
     return InputAutomationRobotService__uget_inputRobotInterfaceArray(this_);
     return 0;
 endfunction
-static function longint InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA(longint this_, longint p_inputRobotInterfaceArray);
+static function longint InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA(longint this_, longint p_inputRobotInterfaceArray);
     longint l_inputRobotInterfaceArray = p_inputRobotInterfaceArray;
     void'(InputAutomationRobotService__uset_inputRobotInterfaceArray(this_, l_inputRobotInterfaceArray));
     return 0;

@@ -21,7 +21,7 @@
 // jabstract IntermissionInterface setListener_1
 static longint IntermissionInterface__sinit = 0; // jglobal
 static function longint IntermissionInterface__clinit();
-    if ((IntermissionInterface__sinit != 0)) begin
+    if (IntermissionInterface__sinit != 0) begin
         return 0;
     end
     IntermissionInterface__sinit = 1;

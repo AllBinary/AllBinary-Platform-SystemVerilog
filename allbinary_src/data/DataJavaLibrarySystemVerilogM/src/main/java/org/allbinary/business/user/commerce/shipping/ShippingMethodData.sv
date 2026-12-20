@@ -67,7 +67,7 @@ static function longint ShippingMethodData__sset_COST(longint v);
     return v;
 endfunction
 static function longint ShippingMethodData__clinit();
-    if ((ShippingMethodData__sinit != 0)) begin
+    if (ShippingMethodData__sinit != 0) begin
         return 0;
     end
     ShippingMethodData__sinit = 1;
@@ -84,7 +84,7 @@ static function longint ShippingMethodData__initFields(longint this_);
 endfunction
 static function longint ShippingMethodData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ShippingMethodData__initFields(this_));
@@ -95,7 +95,7 @@ static function longint ShippingMethodData__new_0();
     begin
         longint this_ = jnew(jcid_ShippingMethodData, jsize_ShippingMethodData);
         void'(ShippingMethodData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

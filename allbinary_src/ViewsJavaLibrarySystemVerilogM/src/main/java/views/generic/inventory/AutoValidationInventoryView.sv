@@ -17,7 +17,7 @@
 // jclass AutoValidationInventoryView extends InventoryView implements ValidationComponentInterface
 static longint AutoValidationInventoryView__sinit = 0; // jglobal
 static function longint AutoValidationInventoryView__clinit();
-    if ((AutoValidationInventoryView__sinit != 0)) begin
+    if (AutoValidationInventoryView__sinit != 0) begin
         return 0;
     end
     AutoValidationInventoryView__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint AutoValidationInventoryView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(InventoryView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AutoValidationInventoryView__initFields(this_));
@@ -41,7 +41,7 @@ static function longint AutoValidationInventoryView__new_1(longint p_transformIn
     begin
         longint this_ = jnew(jcid_AutoValidationInventoryView, jsize_AutoValidationInventoryView);
         void'(AutoValidationInventoryView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -55,7 +55,7 @@ static function longint AutoValidationInventoryView__m_toValidationInfoDoc_0(lon
     return 0;
     return 0;
 endfunction
-static function longint AutoValidationInventoryView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint AutoValidationInventoryView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

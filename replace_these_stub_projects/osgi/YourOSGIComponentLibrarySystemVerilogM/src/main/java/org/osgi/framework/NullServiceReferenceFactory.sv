@@ -28,7 +28,7 @@ static function longint NullServiceReferenceFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint NullServiceReferenceFactory__clinit();
-    if ((NullServiceReferenceFactory__sinit != 0)) begin
+    if (NullServiceReferenceFactory__sinit != 0) begin
         return 0;
     end
     NullServiceReferenceFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint NullServiceReferenceFactory__clinit();
 endfunction
 static function longint NullServiceReferenceFactory__initFields(longint this_);
     void'(NullServiceReferenceFactory__uset_NULL_SERVICE_REFERENCE(this_, NullServiceReference__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint NullServiceReferenceFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullServiceReferenceFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint NullServiceReferenceFactory__new_0();
     begin
         longint this_ = jnew(jcid_NullServiceReferenceFactory, jsize_NullServiceReferenceFactory);
         void'(NullServiceReferenceFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

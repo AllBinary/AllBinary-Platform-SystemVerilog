@@ -18,7 +18,7 @@
 // jfield PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
 static longint PickedUpLayerInterfaceFactory__sinit = 0; // jglobal
 static function longint PickedUpLayerInterfaceFactory__clinit();
-    if ((PickedUpLayerInterfaceFactory__sinit != 0)) begin
+    if (PickedUpLayerInterfaceFactory__sinit != 0) begin
         return 0;
     end
     PickedUpLayerInterfaceFactory__sinit = 1;
@@ -33,7 +33,7 @@ static function longint PickedUpLayerInterfaceFactory__init_3(longint this_, lon
     longint l_iconLayer = p_iconLayer;
     longint l_animationInterface = p_animationInterface;
     void'(PickedUpLayerInterfaceFactoryBase__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PickedUpLayerInterfaceFactory__initFields(this_));
@@ -47,7 +47,7 @@ static function longint PickedUpLayerInterfaceFactory__new_3(longint p_pickeUpLa
     begin
         longint this_ = jnew(jcid_PickedUpLayerInterfaceFactory, jsize_PickedUpLayerInterfaceFactory);
         void'(PickedUpLayerInterfaceFactory__init_3(this_, p_pickeUpLayerType, p_iconLayer, p_animationInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

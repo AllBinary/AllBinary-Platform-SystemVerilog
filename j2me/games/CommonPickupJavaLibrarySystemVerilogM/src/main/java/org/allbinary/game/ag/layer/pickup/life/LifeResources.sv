@@ -28,7 +28,7 @@ static function longint LifeResources__sset_SINGLETON(longint v);
     return v;
 endfunction
 static function longint LifeResources__clinit();
-    if ((LifeResources__sinit != 0)) begin
+    if (LifeResources__sinit != 0) begin
         return 0;
     end
     LifeResources__sinit = 1;
@@ -38,14 +38,14 @@ static function longint LifeResources__clinit();
 endfunction
 static function longint LifeResources__initFields(longint this_);
     void'(LifeResources__uset_RESOURCE(this_, jr_str("life_drop_20_by_20.png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LifeResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LifeResources__initFields(this_));
@@ -56,7 +56,7 @@ static function longint LifeResources__new_0();
     begin
         longint this_ = jnew(jcid_LifeResources, jsize_LifeResources);
         void'(LifeResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

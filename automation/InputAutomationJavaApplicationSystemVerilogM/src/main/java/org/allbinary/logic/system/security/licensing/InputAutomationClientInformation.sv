@@ -17,7 +17,7 @@
 // jclass InputAutomationClientInformation extends AbeClientInformation
 static longint InputAutomationClientInformation__sinit = 0; // jglobal
 static function longint InputAutomationClientInformation__clinit();
-    if ((InputAutomationClientInformation__sinit != 0)) begin
+    if (InputAutomationClientInformation__sinit != 0) begin
         return 0;
     end
     InputAutomationClientInformation__sinit = 1;
@@ -29,7 +29,7 @@ static function longint InputAutomationClientInformation__initFields(longint thi
 endfunction
 static function longint InputAutomationClientInformation__init_0(longint this_);
     void'(AbeClientInformation__init_4(this_, jr_str("InputAutomationTool"), jr_str("0.0.1"), jr_str("InputAutomationTool 0.0.1"), jr_str("IA")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(InputAutomationClientInformation__initFields(this_));
@@ -40,7 +40,7 @@ static function longint InputAutomationClientInformation__new_0();
     begin
         longint this_ = jnew(jcid_InputAutomationClientInformation, jsize_InputAutomationClientInformation);
         void'(InputAutomationClientInformation__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

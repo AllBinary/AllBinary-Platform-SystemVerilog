@@ -28,7 +28,7 @@ static function longint GroupCommonFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint GroupCommonFactory__clinit();
-    if ((GroupCommonFactory__sinit != 0)) begin
+    if (GroupCommonFactory__sinit != 0) begin
         return 0;
     end
     GroupCommonFactory__sinit = 1;
@@ -38,30 +38,30 @@ static function longint GroupCommonFactory__clinit();
 endfunction
 static function longint GroupCommonFactory__initFields(longint this_);
     void'(GroupCommonFactory__uset_ID(this_, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 10)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GroupCommonFactory__uset_GROUP_NAME_LABEL(this_, jr_str("Group Name: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GroupCommonFactory__uset_ID_LABEL(this_, jr_str(" Id: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GroupCommonFactory__uset_ADDING_LABEL(this_, jr_str("Adding: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(GroupCommonFactory__uset_TO_LABEL(this_, jr_str(" to: ")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint GroupCommonFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return GroupCommonFactory__initFields(this_);
@@ -71,7 +71,7 @@ static function longint GroupCommonFactory__new_0();
     begin
         longint this_ = jnew(jcid_GroupCommonFactory, jsize_GroupCommonFactory);
         void'(GroupCommonFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -79,9 +79,9 @@ static function longint GroupCommonFactory__new_0();
 endfunction
 static function longint GroupCommonFactory__s_getInstance_0();
     void'(GroupCommonFactory__clinit());
-    if (jt(jb((GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) begin
+    if (jt(jb(GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) begin
         void'(GroupCommonFactory__sset_instance(GroupCommonFactory__new_0()));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end

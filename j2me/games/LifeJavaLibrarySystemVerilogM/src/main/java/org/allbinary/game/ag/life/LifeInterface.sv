@@ -24,7 +24,7 @@
 // jabstract LifeInterface isAlive_0
 static longint LifeInterface__sinit = 0; // jglobal
 static function longint LifeInterface__clinit();
-    if ((LifeInterface__sinit != 0)) begin
+    if (LifeInterface__sinit != 0) begin
         return 0;
     end
     LifeInterface__sinit = 1;

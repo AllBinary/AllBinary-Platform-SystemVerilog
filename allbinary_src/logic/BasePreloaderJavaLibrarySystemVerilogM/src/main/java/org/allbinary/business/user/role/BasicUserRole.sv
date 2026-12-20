@@ -18,7 +18,7 @@
 // jfield BasicUserRole m_int_RoleId role displayValue sessionTimeout sessionInactivityTimeout
 static longint BasicUserRole__sinit = 0; // jglobal
 static function longint BasicUserRole__clinit();
-    if ((BasicUserRole__sinit != 0)) begin
+    if (BasicUserRole__sinit != 0) begin
         return 0;
     end
     BasicUserRole__sinit = 1;
@@ -41,7 +41,7 @@ static function longint BasicUserRole__new_4(longint p_aRole, longint p_a_int_Ro
     begin
         longint this_ = jnew(jcid_BasicUserRole, jsize_BasicUserRole);
         void'(BasicUserRole__init_4(this_, p_aRole, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,7 +54,7 @@ static function longint BasicUserRole__init_5(longint this_, longint p_aRole, lo
     longint l_aSessionTimeout = p_aSessionTimeout;
     longint l_aSessionInactivityTimeout = p_aSessionInactivityTimeout;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(BasicUserRole__initFields(this_));
@@ -64,7 +64,7 @@ static function longint BasicUserRole__init_5(longint this_, longint p_aRole, lo
     void'(BasicUserRole__uset_sessionTimeout(this_, l_aSessionTimeout));
     void'(BasicUserRole__uset_sessionInactivityTimeout(this_, l_aSessionInactivityTimeout));
     void'(jm_add_1__hO(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -74,7 +74,7 @@ static function longint BasicUserRole__new_5(longint p_aRole, longint p_aDisplay
     begin
         longint this_ = jnew(jcid_BasicUserRole, jsize_BasicUserRole);
         void'(BasicUserRole__init_5(this_, p_aRole, p_aDisplayValue, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -96,9 +96,9 @@ static function longint BasicUserRole__m_getSessionInactivityTimeout_0(longint t
     return BasicUserRole__uget_sessionInactivityTimeout(this_);
     return 0;
 endfunction
-static function longint BasicUserRole__m_equals_1__pO(longint this_, longint p_basicUserRole);
+static function longint BasicUserRole__m_equals_1__pO__xBasicUserRole(longint this_, longint p_basicUserRole);
     longint l_basicUserRole = p_basicUserRole;
-    if (jt(jb((jm_getRoleId_0(this_) == jm_getRoleId_0(l_basicUserRole))))) begin
+    if (jt(jb(jm_getRoleId_0(this_) == jm_getRoleId_0(l_basicUserRole)))) begin
         return 1;
     end
     return 0;

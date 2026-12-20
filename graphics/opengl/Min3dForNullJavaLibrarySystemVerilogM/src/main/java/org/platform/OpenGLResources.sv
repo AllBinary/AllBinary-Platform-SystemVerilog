@@ -13,7 +13,7 @@ static function longint OpenGLResources__sset_instance(longint v);
     return v;
 endfunction
 static function longint OpenGLResources__clinit();
-    if ((OpenGLResources__sinit != 0)) begin
+    if (OpenGLResources__sinit != 0) begin
         return 0;
     end
     OpenGLResources__sinit = 1;
@@ -26,7 +26,7 @@ static function longint OpenGLResources__initFields(longint this_);
 endfunction
 static function longint OpenGLResources__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return OpenGLResources__initFields(this_);
@@ -36,7 +36,7 @@ static function longint OpenGLResources__new_0();
     begin
         longint this_ = jnew(jcid_OpenGLResources, jsize_OpenGLResources);
         void'(OpenGLResources__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -53,7 +53,7 @@ endfunction
 static function longint OpenGLResources__m_isExcluded_1__pS(longint this_, longint p_name);
     longint l_name = p_name;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -63,7 +63,7 @@ static function longint OpenGLResources__m_getIdentifier_3__pSSS(longint this_, 
     longint l_defType = p_defType;
     longint l_defPackage = p_defPackage;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -71,7 +71,7 @@ endfunction
 static function longint OpenGLResources__m_openRawResource_1__pI(longint this_, longint p_id);
     longint l_id = p_id;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -79,7 +79,7 @@ endfunction
 static function longint OpenGLResources__m_openRawResourceFromName_1__pS(longint this_, longint p_resourceName);
     longint l_resourceName = p_resourceName;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -87,14 +87,14 @@ endfunction
 static function longint OpenGLResources__m_getResourceAsStream_1__pS(longint this_, longint p_resourceName);
     longint l_resourceName = p_resourceName;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OpenGLResources__m_getPackageName_0(longint this_);
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

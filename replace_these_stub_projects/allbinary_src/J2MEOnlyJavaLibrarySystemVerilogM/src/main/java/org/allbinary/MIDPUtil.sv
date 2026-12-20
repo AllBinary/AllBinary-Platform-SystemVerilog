@@ -27,7 +27,7 @@ static function longint MIDPUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint MIDPUtil__clinit();
-    if ((MIDPUtil__sinit != 0)) begin
+    if (MIDPUtil__sinit != 0) begin
         return 0;
     end
     MIDPUtil__sinit = 1;
@@ -40,7 +40,7 @@ static function longint MIDPUtil__initFields(longint this_);
 endfunction
 static function longint MIDPUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MIDPUtil__initFields(this_);
@@ -50,7 +50,7 @@ static function longint MIDPUtil__new_0();
     begin
         longint this_ = jnew(jcid_MIDPUtil, jsize_MIDPUtil);
         void'(MIDPUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -67,25 +67,25 @@ static function longint MIDPUtil__m_createImageWH_2__pII(longint this_, longint 
     return Image__s_createImageWH_2(l_width, l_height);
     return 0;
 endfunction
-static function longint MIDPUtil__m_createImageFromByteArray_3__pAII(longint this_, longint p_imageData, longint p_imageOffset, longint p_imageLength);
+static function longint MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(longint this_, longint p_imageData, longint p_imageOffset, longint p_imageLength);
     longint l_imageData = p_imageData;
     longint l_imageOffset = p_imageOffset;
     longint l_imageLength = p_imageLength;
     return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength);
     return 0;
 endfunction
-static function longint MIDPUtil__m_createImageFromInputStream_1__pO(longint this_, longint p_inputStream);
+static function longint MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(longint this_, longint p_inputStream);
     longint l_inputStream = p_inputStream;
     return Image__s_createImageFromInputStream_1(l_inputStream);
     return 0;
 endfunction
-static function longint MIDPUtil__m_createPlayerFromInputStream_2__pOS(longint this_, longint p_inputStream, longint p_type);
+static function longint MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(longint this_, longint p_inputStream, longint p_type);
     longint l_inputStream = p_inputStream;
     longint l_type = p_type;
     return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type);
     return 0;
 endfunction
-static function longint MIDPUtil__m_appendItem_2__pOO(longint this_, longint p_form, longint p_item);
+static function longint MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(longint this_, longint p_form, longint p_item);
     longint l_form = p_form;
     longint l_item = p_item;
     return jm_appendItem_1(l_form, l_item);

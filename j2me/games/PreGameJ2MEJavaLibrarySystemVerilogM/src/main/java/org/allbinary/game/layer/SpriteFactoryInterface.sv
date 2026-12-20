@@ -18,7 +18,7 @@
 // jabstract SpriteFactoryInterface createSprite_3
 static longint SpriteFactoryInterface__sinit = 0; // jglobal
 static function longint SpriteFactoryInterface__clinit();
-    if ((SpriteFactoryInterface__sinit != 0)) begin
+    if (SpriteFactoryInterface__sinit != 0) begin
         return 0;
     end
     SpriteFactoryInterface__sinit = 1;

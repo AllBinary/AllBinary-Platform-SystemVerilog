@@ -18,7 +18,7 @@
 // jfield PositionWidget position positionString
 static longint PositionWidget__sinit = 0; // jglobal
 static function longint PositionWidget__clinit();
-    if ((PositionWidget__sinit != 0)) begin
+    if (PositionWidget__sinit != 0) begin
         return 0;
     end
     PositionWidget__sinit = 1;
@@ -27,7 +27,7 @@ static function longint PositionWidget__clinit();
 endfunction
 static function longint PositionWidget__initFields(longint this_);
     void'(PositionWidget__uset_positionString(this_, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -38,7 +38,7 @@ static function longint PositionWidget__init_4(longint this_, longint p_position
     longint l_direction = p_direction;
     longint l_basicColor = p_basicColor;
     void'(BasicHud__init_4(this_, l_location, l_direction, 2, l_basicColor));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PositionWidget__initFields(this_));
@@ -51,7 +51,7 @@ static function longint PositionWidget__new_4(longint p_position, longint p_loca
     begin
         longint this_ = jnew(jcid_PositionWidget, jsize_PositionWidget);
         void'(PositionWidget__init_4(this_, p_position, p_location, p_direction, p_basicColor));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -65,15 +65,15 @@ static function longint PositionWidget__m_set_1__pI(longint this_, longint p_pos
     longint l_position = p_position;
     void'(PositionWidget__uset_position(this_, l_position));
     void'(PositionWidget__uset_positionString(this_, PositionWidget__s_toString_1__hI(jm_get_0(this_))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint PositionWidget__m_paint_1__pO(longint this_, longint p_graphics);
+static function longint PositionWidget__m_paint_1__pO__xGraphics(longint this_, longint p_graphics);
     longint l_graphics = p_graphics;
-    void'(BasicHud__m_paintString_2__hOS(this_, l_graphics, PositionWidget__uget_positionString(this_)));
-    if ((jexc != 0)) begin
+    void'(BasicHud__m_paintString_2__hOS__xGraphics_String(this_, l_graphics, PositionWidget__uget_positionString(this_)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -83,31 +83,31 @@ static function longint PositionWidget__s_toString_1__pI(longint p_position);
     begin
         longint l_position = p_position;
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        if (jt(jb((l_position == 1)))) begin
+        if (jt(jb(l_position == 1))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_str("st")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-        end else if (jt(jb((l_position == 2)))) begin
+        end else if (jt(jb(l_position == 2))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_str("nd")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
-        end else if (jt(jb((l_position == 3)))) begin
+        end else if (jt(jb(l_position == 3))) begin
             void'(jm_append_1__hS(l_stringBuffer, jr_str("rd")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end else begin
             void'(jm_append_1__hS(l_stringBuffer, jr_str("th")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end

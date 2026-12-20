@@ -17,7 +17,7 @@
 // jinterface InitUpdatePaintableInterface extends InitInterface UpdateInterface PaintableInterface
 static longint InitUpdatePaintableInterface__sinit = 0; // jglobal
 static function longint InitUpdatePaintableInterface__clinit();
-    if ((InitUpdatePaintableInterface__sinit != 0)) begin
+    if (InitUpdatePaintableInterface__sinit != 0) begin
         return 0;
     end
     InitUpdatePaintableInterface__sinit = 1;

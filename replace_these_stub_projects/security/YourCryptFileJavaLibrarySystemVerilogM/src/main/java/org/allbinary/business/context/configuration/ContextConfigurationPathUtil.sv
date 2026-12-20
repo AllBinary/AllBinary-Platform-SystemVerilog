@@ -3,7 +3,7 @@
 // jclass ContextConfigurationPathUtil extends Object
 static longint ContextConfigurationPathUtil__sinit = 0; // jglobal
 static function longint ContextConfigurationPathUtil__clinit();
-    if ((ContextConfigurationPathUtil__sinit != 0)) begin
+    if (ContextConfigurationPathUtil__sinit != 0) begin
         return 0;
     end
     ContextConfigurationPathUtil__sinit = 1;
@@ -15,7 +15,7 @@ static function longint ContextConfigurationPathUtil__initFields(longint this_);
 endfunction
 static function longint ContextConfigurationPathUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ContextConfigurationPathUtil__initFields(this_);
@@ -25,7 +25,7 @@ static function longint ContextConfigurationPathUtil__new_0();
     begin
         longint this_ = jnew(jcid_ContextConfigurationPathUtil, jsize_ContextConfigurationPathUtil);
         void'(ContextConfigurationPathUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -27,7 +27,7 @@ static function longint TouchScreenTypeFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TouchScreenTypeFactory__clinit();
-    if ((TouchScreenTypeFactory__sinit != 0)) begin
+    if (TouchScreenTypeFactory__sinit != 0) begin
         return 0;
     end
     TouchScreenTypeFactory__sinit = 1;
@@ -45,17 +45,17 @@ static function longint TouchScreenTypeFactory__s_getInstance_0();
 endfunction
 static function longint TouchScreenTypeFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchScreenTypeFactory__initFields(this_));
     begin
         longint l_touchScreenFactory = TouchScreenFactory__s_getInstance_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_setTouch_1__hZ(l_touchScreenFactory, 1));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -66,7 +66,7 @@ static function longint TouchScreenTypeFactory__new_0();
     begin
         longint this_ = jnew(jcid_TouchScreenTypeFactory, jsize_TouchScreenTypeFactory);
         void'(TouchScreenTypeFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

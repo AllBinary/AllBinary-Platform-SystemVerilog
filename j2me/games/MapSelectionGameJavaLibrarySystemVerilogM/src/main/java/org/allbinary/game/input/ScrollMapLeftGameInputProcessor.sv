@@ -17,7 +17,7 @@
 // jclass ScrollMapLeftGameInputProcessor extends ScrollMapGameInputProcessor
 static longint ScrollMapLeftGameInputProcessor__sinit = 0; // jglobal
 static function longint ScrollMapLeftGameInputProcessor__clinit();
-    if ((ScrollMapLeftGameInputProcessor__sinit != 0)) begin
+    if (ScrollMapLeftGameInputProcessor__sinit != 0) begin
         return 0;
     end
     ScrollMapLeftGameInputProcessor__sinit = 1;
@@ -30,7 +30,7 @@ endfunction
 static function longint ScrollMapLeftGameInputProcessor__init_1(longint this_, longint p_scrollMapPlayerGameInput);
     longint l_scrollMapPlayerGameInput = p_scrollMapPlayerGameInput;
     void'(ScrollMapGameInputProcessor__init_1(this_, l_scrollMapPlayerGameInput));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ScrollMapLeftGameInputProcessor__initFields(this_));
@@ -41,17 +41,17 @@ static function longint ScrollMapLeftGameInputProcessor__new_1(longint p_scrollM
     begin
         longint this_ = jnew(jcid_ScrollMapLeftGameInputProcessor, jsize_ScrollMapLeftGameInputProcessor);
         void'(ScrollMapLeftGameInputProcessor__init_1(this_, p_scrollMapPlayerGameInput));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
+static function longint ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(longint this_, longint p_allbinaryLayerManager, longint p_gameKeyEvent);
     longint l_allbinaryLayerManager = p_allbinaryLayerManager;
     longint l_gameKeyEvent = p_gameKeyEvent;
     void'(jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

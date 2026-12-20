@@ -17,7 +17,7 @@
 // jclass StoreTransformer extends BasicTransformer
 static longint StoreTransformer__sinit = 0; // jglobal
 static function longint StoreTransformer__clinit();
-    if ((StoreTransformer__sinit != 0)) begin
+    if (StoreTransformer__sinit != 0) begin
         return 0;
     end
     StoreTransformer__sinit = 1;
@@ -31,12 +31,12 @@ static function longint StoreTransformer__init_2(longint this_, longint p_abeCli
     longint l_abeClientInformation = p_abeClientInformation;
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(BasicTransformer__init_2(this_, l_abeClientInformation, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(StoreTransformer__initFields(this_));
-    void'(jm_setURIResolver_1__hO(this_, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this_), jm_getURIResolver_0(this_))));
-    if ((jexc != 0)) begin
+    void'(jm_setURIResolver_1__hO__xURIResolver(this_, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this_), jm_getURIResolver_0(this_))));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -46,7 +46,7 @@ static function longint StoreTransformer__new_2(longint p_abeClientInformation, 
     begin
         longint this_ = jnew(jcid_StoreTransformer, jsize_StoreTransformer);
         void'(StoreTransformer__init_2(this_, p_abeClientInformation, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

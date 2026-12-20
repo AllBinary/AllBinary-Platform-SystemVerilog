@@ -18,7 +18,7 @@
 // jfield ImageArrayRotationAnimationInfo imageArray angleIncrement totalAngle dx dy
 static longint ImageArrayRotationAnimationInfo__sinit = 0; // jglobal
 static function longint ImageArrayRotationAnimationInfo__clinit();
-    if ((ImageArrayRotationAnimationInfo__sinit != 0)) begin
+    if (ImageArrayRotationAnimationInfo__sinit != 0) begin
         return 0;
     end
     ImageArrayRotationAnimationInfo__sinit = 1;
@@ -35,7 +35,7 @@ static function longint ImageArrayRotationAnimationInfo__init_5(longint this_, l
     longint l_dx = p_dx;
     longint l_dy = p_dy;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageArrayRotationAnimationInfo__initFields(this_));
@@ -51,13 +51,13 @@ static function longint ImageArrayRotationAnimationInfo__new_5(longint p_imageAr
     begin
         longint this_ = jnew(jcid_ImageArrayRotationAnimationInfo, jsize_ImageArrayRotationAnimationInfo);
         void'(ImageArrayRotationAnimationInfo__init_5(this_, p_imageArray, p_angleIncrement, p_totalAngle, p_dx, p_dy));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(longint this_, longint p_imageArray);
+static function longint ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(longint this_, longint p_imageArray);
     longint l_imageArray = p_imageArray;
     void'(ImageArrayRotationAnimationInfo__uset_imageArray(this_, l_imageArray));
     return 0;

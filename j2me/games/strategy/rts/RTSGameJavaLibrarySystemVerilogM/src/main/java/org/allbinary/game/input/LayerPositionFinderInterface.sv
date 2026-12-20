@@ -18,7 +18,7 @@
 // jabstract LayerPositionFinderInterface getLayerInterface_1
 static longint LayerPositionFinderInterface__sinit = 0; // jglobal
 static function longint LayerPositionFinderInterface__clinit();
-    if ((LayerPositionFinderInterface__sinit != 0)) begin
+    if (LayerPositionFinderInterface__sinit != 0) begin
         return 0;
     end
     LayerPositionFinderInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint InitEmulatorFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint InitEmulatorFactory__clinit();
-    if ((InitEmulatorFactory__sinit != 0)) begin
+    if (InitEmulatorFactory__sinit != 0) begin
         return 0;
     end
     InitEmulatorFactory__sinit = 1;
@@ -38,14 +38,14 @@ static function longint InitEmulatorFactory__clinit();
 endfunction
 static function longint InitEmulatorFactory__initFields(longint this_);
     void'(InitEmulatorFactory__uset_initEmulator(this_, 0));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint InitEmulatorFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return InitEmulatorFactory__initFields(this_);
@@ -55,7 +55,7 @@ static function longint InitEmulatorFactory__new_0();
     begin
         longint this_ = jnew(jcid_InitEmulatorFactory, jsize_InitEmulatorFactory);
         void'(InitEmulatorFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

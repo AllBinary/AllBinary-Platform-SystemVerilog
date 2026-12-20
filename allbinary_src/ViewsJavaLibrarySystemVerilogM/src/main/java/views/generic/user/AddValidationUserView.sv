@@ -18,7 +18,7 @@
 // jfield AddValidationUserView logUtil user
 static longint AddValidationUserView__sinit = 0; // jglobal
 static function longint AddValidationUserView__clinit();
-    if ((AddValidationUserView__sinit != 0)) begin
+    if (AddValidationUserView__sinit != 0) begin
         return 0;
     end
     AddValidationUserView__sinit = 1;
@@ -27,7 +27,7 @@ static function longint AddValidationUserView__clinit();
 endfunction
 static function longint AddValidationUserView__initFields(longint this_);
     void'(AddValidationUserView__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,12 +35,12 @@ endfunction
 static function longint AddValidationUserView__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(HttpStoreComponentView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(AddValidationUserView__initFields(this_));
-    void'(AddValidationUserView__uset_user(this_, NewUserFactory__s_getInstance_1__hO(l_transformInfoInterface)));
-    if ((jexc != 0)) begin
+    void'(AddValidationUserView__uset_user(this_, NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface(l_transformInfoInterface)));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -50,7 +50,7 @@ static function longint AddValidationUserView__new_1(longint p_transformInfoInte
     begin
         longint this_ = jnew(jcid_AddValidationUserView, jsize_AddValidationUserView);
         void'(AddValidationUserView__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -58,33 +58,33 @@ static function longint AddValidationUserView__new_1(longint p_transformInfoInte
 endfunction
 static function longint AddValidationUserView__m_isValid_0(longint this_);
     while (1) begin
-        if (jt(jb((jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this_))) != 0)))) begin
+        if (jt(jb(jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this_))) != 0))) begin
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) begin
                 void'(jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this_), jr_str("User already in existance."), this_, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this_))));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             return 0;
         end
-        if (jt(jb((jm_isValid_0(AddValidationUserView__uget_user(this_)) == 0)))) begin
+        if (jt(jb(jm_isValid_0(AddValidationUserView__uget_user(this_)) == 0))) begin
             return 0;
         end
         return 1;
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this_), jr_str("Failed to validate"), this_, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this_)), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return 0;
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -92,42 +92,42 @@ endfunction
 static function longint AddValidationUserView__m_validationInfo_0(longint this_);
     while (1) begin
         longint l_stringBuffer = StringMaker__new_0();
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
-        if (jt(jb((jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this_))) != 0)))) begin
+        if (jt(jb(jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this_))) != 0))) begin
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) begin
                 void'(jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this_), jr_str("User already exists"), this_, jr_str("validationInfo()")));
-                if ((jexc != 0)) begin
+                if (jexc != 0) begin
                     break;
                 end
             end
             void'(jm_append_1__hS(l_stringBuffer, jr_str("The User Name you selected is already in use.<br/>  Please select another User Name.<br />")));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
-        if (jt(jb((jm_isValid_0(AddValidationUserView__uget_user(this_)) == 0)))) begin
+        if (jt(jb(jm_isValid_0(AddValidationUserView__uget_user(this_)) == 0))) begin
             void'(jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(AddValidationUserView__uget_user(this_))));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 break;
             end
         end
         return jm_toString_0(l_stringBuffer);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this_), jr_str("Failed to generate validation error info"), this_, jr_str("validationInfo()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         return jr_str("Error Getting Validation Info");
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -136,7 +136,7 @@ static function longint AddValidationUserView__m_toValidationInfoDoc_0(longint t
     return 0;
     return 0;
 endfunction
-static function longint AddValidationUserView__m_toValidationInfoNode_1__pO(longint this_, longint p_document);
+static function longint AddValidationUserView__m_toValidationInfoNode_1__pO__xDocument(longint this_, longint p_document);
     longint l_document = p_document;
     return 0;
     return 0;

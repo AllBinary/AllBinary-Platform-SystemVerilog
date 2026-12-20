@@ -18,7 +18,7 @@
 // jabstract PartFactoryInterface getInstance_2
 static longint PartFactoryInterface__sinit = 0; // jglobal
 static function longint PartFactoryInterface__clinit();
-    if ((PartFactoryInterface__sinit != 0)) begin
+    if (PartFactoryInterface__sinit != 0) begin
         return 0;
     end
     PartFactoryInterface__sinit = 1;

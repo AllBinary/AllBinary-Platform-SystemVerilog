@@ -20,7 +20,7 @@
 // jabstract PermissionItemsEntityInterface update_1
 static longint PermissionItemsEntityInterface__sinit = 0; // jglobal
 static function longint PermissionItemsEntityInterface__clinit();
-    if ((PermissionItemsEntityInterface__sinit != 0)) begin
+    if (PermissionItemsEntityInterface__sinit != 0) begin
         return 0;
     end
     PermissionItemsEntityInterface__sinit = 1;

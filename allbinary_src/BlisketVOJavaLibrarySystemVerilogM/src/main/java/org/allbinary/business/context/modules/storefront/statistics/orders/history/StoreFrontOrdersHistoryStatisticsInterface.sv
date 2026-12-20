@@ -22,7 +22,7 @@
 // jabstract StoreFrontOrdersHistoryStatisticsInterface getTotal_0
 static longint StoreFrontOrdersHistoryStatisticsInterface__sinit = 0; // jglobal
 static function longint StoreFrontOrdersHistoryStatisticsInterface__clinit();
-    if ((StoreFrontOrdersHistoryStatisticsInterface__sinit != 0)) begin
+    if (StoreFrontOrdersHistoryStatisticsInterface__sinit != 0) begin
         return 0;
     end
     StoreFrontOrdersHistoryStatisticsInterface__sinit = 1;

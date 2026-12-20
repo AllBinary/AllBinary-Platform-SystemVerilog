@@ -27,7 +27,7 @@ static function longint PointHelper__sset_two(longint v);
     return v;
 endfunction
 static function longint PointHelper__clinit();
-    if ((PointHelper__sinit != 0)) begin
+    if (PointHelper__sinit != 0) begin
         return 0;
     end
     PointHelper__sinit = 1;
@@ -40,7 +40,7 @@ static function longint PointHelper__initFields(longint this_);
 endfunction
 static function longint PointHelper__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PointHelper__initFields(this_));
@@ -51,7 +51,7 @@ static function longint PointHelper__new_0();
     begin
         longint this_ = jnew(jcid_PointHelper, jsize_PointHelper);
         void'(PointHelper__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -61,13 +61,13 @@ static function longint PointHelper__s_getCenterPoint_1__pO(longint p_rectangle)
     void'(PointHelper__clinit());
     begin
         longint l_rectangle = p_rectangle;
-        longint l_x = jd((jf(jl2d(jm_getX_0(l_rectangle))) + jf(jd((jf(jl2d(jm_getWidth_0(l_rectangle))) / jf(PointHelper__sget_two()))))));
-        if ((jexc != 0)) begin
+        longint l_x = jd(jf(jl2d(jm_getX_0(l_rectangle))) + jf(jd(jf(jl2d(jm_getWidth_0(l_rectangle))) / jf(PointHelper__sget_two()))));
+        if (jexc != 0) begin
             return 0;
         end
         begin
-            longint l_y = jd((jf(jl2d(jm_getY_0(l_rectangle))) + jf(jd((jf(jl2d(jm_getHeight_0(l_rectangle))) / jf(PointHelper__sget_two()))))));
-            if ((jexc != 0)) begin
+            longint l_y = jd(jf(jl2d(jm_getY_0(l_rectangle))) + jf(jd(jf(jl2d(jm_getHeight_0(l_rectangle))) / jf(PointHelper__sget_two()))));
+            if (jexc != 0) begin
                 return 0;
             end
             return PointFactory__s_getInstance_2__hII(jr_d2i(l_x), jr_d2i(l_y));

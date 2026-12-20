@@ -18,7 +18,7 @@
 // jfield PaymentProcessorComponent logUtil
 static longint PaymentProcessorComponent__sinit = 0; // jglobal
 static function longint PaymentProcessorComponent__clinit();
-    if ((PaymentProcessorComponent__sinit != 0)) begin
+    if (PaymentProcessorComponent__sinit != 0) begin
         return 0;
     end
     PaymentProcessorComponent__sinit = 1;
@@ -27,7 +27,7 @@ static function longint PaymentProcessorComponent__clinit();
 endfunction
 static function longint PaymentProcessorComponent__initFields(longint this_);
     void'(PaymentProcessorComponent__uset_logUtil(this_, LogUtil__s_getInstance_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -35,7 +35,7 @@ endfunction
 static function longint PaymentProcessorComponent__init_1(longint this_, longint p_transformInfoInterface);
     longint l_transformInfoInterface = p_transformInfoInterface;
     void'(HttpStoreComponentView__init_1(this_, l_transformInfoInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(PaymentProcessorComponent__initFields(this_));
@@ -46,7 +46,7 @@ static function longint PaymentProcessorComponent__new_1(longint p_transformInfo
     begin
         longint this_ = jnew(jcid_PaymentProcessorComponent, jsize_PaymentProcessorComponent);
         void'(PaymentProcessorComponent__init_1(this_, p_transformInfoInterface));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -54,24 +54,24 @@ static function longint PaymentProcessorComponent__new_1(longint p_transformInfo
 endfunction
 static function longint PaymentProcessorComponent__m_addDomNodeInterfaces_0(longint this_);
     longint l_paymentProcessorInterface = jm_getInstance_1__hU(PaymentProcessorInterfaceFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(jm_process_0(l_paymentProcessorInterface));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     begin
         longint l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(this_);
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         void'(jm_removeBasket_0(jm_getWeblisketSession_0(l_httpTransformInfoInterface)));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
-        void'(jm_addDomNodeInterface_1__hO(this_, l_paymentProcessorInterface));
-        if ((jexc != 0)) begin
+        void'(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, l_paymentProcessorInterface));
+        if (jexc != 0) begin
             return 0;
         end
         return 0;
@@ -80,27 +80,27 @@ endfunction
 static function longint PaymentProcessorComponent__m_view_0(longint this_);
     while (1) begin
         void'(jm_addDomNodeInterfaces_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             break;
         end
         return HttpStoreComponentView__m_view_0(this_);
         break;
     end
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) begin
+    if (jexc != 0 && (jr_catch(jcid_Exception))) begin
         longint l_e = jexc;
         jexc = 0;
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) begin
             void'(jm_put_4__hSOSU(PaymentProcessorComponent__uget_logUtil(this_), jgetf_EXCEPTION(PaymentProcessorComponent__uget_commonStrings(this_)), this_, jr_str("view()"), l_e));
-            if ((jexc != 0)) begin
+            if (jexc != 0) begin
                 return 0;
             end
         end
         void'(jthrow(l_e));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
     end
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

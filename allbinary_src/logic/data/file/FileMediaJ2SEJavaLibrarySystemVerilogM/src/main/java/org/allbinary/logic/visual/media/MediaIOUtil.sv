@@ -13,7 +13,7 @@ static function longint MediaIOUtil__sset_instance(longint v);
     return v;
 endfunction
 static function longint MediaIOUtil__clinit();
-    if ((MediaIOUtil__sinit != 0)) begin
+    if (MediaIOUtil__sinit != 0) begin
         return 0;
     end
     MediaIOUtil__sinit = 1;
@@ -26,7 +26,7 @@ static function longint MediaIOUtil__initFields(longint this_);
 endfunction
 static function longint MediaIOUtil__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return MediaIOUtil__initFields(this_);
@@ -36,7 +36,7 @@ static function longint MediaIOUtil__new_0();
     begin
         longint this_ = jnew(jcid_MediaIOUtil, jsize_MediaIOUtil);
         void'(MediaIOUtil__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

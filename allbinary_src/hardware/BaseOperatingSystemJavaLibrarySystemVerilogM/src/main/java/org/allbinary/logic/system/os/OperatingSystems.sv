@@ -28,7 +28,7 @@ static function longint OperatingSystems__sset_instance(longint v);
     return v;
 endfunction
 static function longint OperatingSystems__clinit();
-    if ((OperatingSystems__sinit != 0)) begin
+    if (OperatingSystems__sinit != 0) begin
         return 0;
     end
     OperatingSystems__sinit = 1;
@@ -38,58 +38,58 @@ static function longint OperatingSystems__clinit();
 endfunction
 static function longint OperatingSystems__initFields(longint this_);
     void'(OperatingSystems__uset_LINUX(this_, jr_str("Linux")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS(this_, jr_str("Windows")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_SOLARIS(this_, jr_str("Solaris")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS2000(this_, jr_str("Windows 2000")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS_NT(this_, jr_str("Windows NT")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS_10(this_, jr_str("Windows 10")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS_11(this_, jr_str("Windows 11")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS_VISTA(this_, jr_str("Windows Vista")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_WINDOWS_XP(this_, jr_str("Windows XP")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_ANDROID(this_, OperatingSystems__uget_LINUX(this_)));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_HARMONY(this_, jr_str("HarmonyOS")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__uset_unknownSpecificOSAllowed(this_, 1));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint OperatingSystems__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(OperatingSystems__initFields(this_));
@@ -100,7 +100,7 @@ static function longint OperatingSystems__new_0();
     begin
         longint this_ = jnew(jcid_OperatingSystems, jsize_OperatingSystems);
         void'(OperatingSystems__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

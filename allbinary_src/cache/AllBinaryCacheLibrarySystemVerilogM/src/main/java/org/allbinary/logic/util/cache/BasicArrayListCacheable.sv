@@ -17,7 +17,7 @@
 // jclass BasicArrayListCacheable extends BasicArrayListD implements CacheableInterface
 static longint BasicArrayListCacheable__sinit = 0; // jglobal
 static function longint BasicArrayListCacheable__clinit();
-    if ((BasicArrayListCacheable__sinit != 0)) begin
+    if (BasicArrayListCacheable__sinit != 0) begin
         return 0;
     end
     BasicArrayListCacheable__sinit = 1;
@@ -29,7 +29,7 @@ static function longint BasicArrayListCacheable__initFields(longint this_);
 endfunction
 static function longint BasicArrayListCacheable__init_0(longint this_);
     void'(BasicArrayListD__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return BasicArrayListCacheable__initFields(this_);
@@ -39,7 +39,7 @@ static function longint BasicArrayListCacheable__new_0();
     begin
         longint this_ = jnew(jcid_BasicArrayListCacheable, jsize_BasicArrayListCacheable);
         void'(BasicArrayListCacheable__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

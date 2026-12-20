@@ -18,7 +18,7 @@
 // jfield Bridge data
 static longint Bridge__sinit = 0; // jglobal
 static function longint Bridge__clinit();
-    if ((Bridge__sinit != 0)) begin
+    if (Bridge__sinit != 0) begin
         return 0;
     end
     Bridge__sinit = 1;
@@ -31,7 +31,7 @@ endfunction
 static function longint Bridge__init_1(longint this_, longint p_data);
     longint l_data = p_data;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(Bridge__initFields(this_));
@@ -43,13 +43,13 @@ static function longint Bridge__new_1(longint p_data);
     begin
         longint this_ = jnew(jcid_Bridge, jsize_Bridge);
         void'(Bridge__init_1(this_, p_data));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint Bridge__m_compareTo_1__pO(longint this_, longint p_componentInterface);
+static function longint Bridge__m_compareTo_1__pO__xHardwareComponentInterface(longint this_, longint p_componentInterface);
     longint l_componentInterface = p_componentInterface;
     return 1;
     return 0;

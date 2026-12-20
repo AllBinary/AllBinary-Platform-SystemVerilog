@@ -18,7 +18,7 @@
 // jabstract GameFeatureListenerInterface onGameFeatureChange_1
 static longint GameFeatureListenerInterface__sinit = 0; // jglobal
 static function longint GameFeatureListenerInterface__clinit();
-    if ((GameFeatureListenerInterface__sinit != 0)) begin
+    if (GameFeatureListenerInterface__sinit != 0) begin
         return 0;
     end
     GameFeatureListenerInterface__sinit = 1;

@@ -28,7 +28,7 @@ static function longint ImageStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint ImageStrings__clinit();
-    if ((ImageStrings__sinit != 0)) begin
+    if (ImageStrings__sinit != 0) begin
         return 0;
     end
     ImageStrings__sinit = 1;
@@ -38,18 +38,18 @@ static function longint ImageStrings__clinit();
 endfunction
 static function longint ImageStrings__initFields(longint this_);
     void'(ImageStrings__uset_PNG(this_, jr_str("PNG")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ImageStrings__uset_PNG_EXTENSION(this_, jr_str(".png")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ImageStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ImageStrings__initFields(this_);
@@ -59,7 +59,7 @@ static function longint ImageStrings__new_0();
     begin
         longint this_ = jnew(jcid_ImageStrings, jsize_ImageStrings);
         void'(ImageStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

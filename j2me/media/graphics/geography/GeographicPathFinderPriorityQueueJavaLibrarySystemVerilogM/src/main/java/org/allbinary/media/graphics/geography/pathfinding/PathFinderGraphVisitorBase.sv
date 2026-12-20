@@ -17,7 +17,7 @@
 // jclass PathFinderGraphVisitorBase extends Object
 static longint PathFinderGraphVisitorBase__sinit = 0; // jglobal
 static function longint PathFinderGraphVisitorBase__clinit();
-    if ((PathFinderGraphVisitorBase__sinit != 0)) begin
+    if (PathFinderGraphVisitorBase__sinit != 0) begin
         return 0;
     end
     PathFinderGraphVisitorBase__sinit = 1;
@@ -29,7 +29,7 @@ static function longint PathFinderGraphVisitorBase__initFields(longint this_);
 endfunction
 static function longint PathFinderGraphVisitorBase__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return PathFinderGraphVisitorBase__initFields(this_);
@@ -39,44 +39,44 @@ static function longint PathFinderGraphVisitorBase__new_0();
     begin
         longint this_ = jnew(jcid_PathFinderGraphVisitorBase, jsize_PathFinderGraphVisitorBase);
         void'(PathFinderGraphVisitorBase__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
     end
 endfunction
-static function longint PathFinderGraphVisitorBase__m_visit_3__pOOO(longint this_, longint p_graph, longint p_startPathFindingNodeList, longint p_endPathFindingNodeList);
+static function longint PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(longint this_, longint p_graph, longint p_startPathFindingNodeList, longint p_endPathFindingNodeList);
     longint l_graph = p_graph;
     longint l_startPathFindingNodeList = p_startPathFindingNodeList;
     longint l_endPathFindingNodeList = p_endPathFindingNodeList;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint PathFinderGraphVisitorBase__m_fixPath_3__pOOO(longint this_, longint p_startPathFindingNodeList, longint p_endPathFindingNodeList, longint p_pathList);
+static function longint PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(longint this_, longint p_startPathFindingNodeList, longint p_endPathFindingNodeList, longint p_pathList);
     longint l_startPathFindingNodeList = p_startPathFindingNodeList;
     longint l_endPathFindingNodeList = p_endPathFindingNodeList;
     longint l_pathList = p_pathList;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint PathFinderGraphVisitorBase__m_isValid_1__pO(longint this_, longint p_graphPath);
+static function longint PathFinderGraphVisitorBase__m_isValid_1__pO__xAny(longint this_, longint p_graphPath);
     longint l_graphPath = p_graphPath;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
-static function longint PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(longint this_, longint p_graphPath);
+static function longint PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny(longint this_, longint p_graphPath);
     longint l_graphPath = p_graphPath;
     void'(jthrow(RuntimeException__new_0()));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;

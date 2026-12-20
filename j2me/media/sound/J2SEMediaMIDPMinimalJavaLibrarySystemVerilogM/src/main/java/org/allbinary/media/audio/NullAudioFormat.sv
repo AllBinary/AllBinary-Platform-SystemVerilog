@@ -27,7 +27,7 @@ static function longint NullAudioFormat__sset_NULL_AUDIO_FORMAT(longint v);
     return v;
 endfunction
 static function longint NullAudioFormat__clinit();
-    if ((NullAudioFormat__sinit != 0)) begin
+    if (NullAudioFormat__sinit != 0) begin
         return 0;
     end
     NullAudioFormat__sinit = 1;
@@ -40,7 +40,7 @@ static function longint NullAudioFormat__initFields(longint this_);
 endfunction
 static function longint NullAudioFormat__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return NullAudioFormat__initFields(this_);
@@ -50,7 +50,7 @@ static function longint NullAudioFormat__new_0();
     begin
         longint this_ = jnew(jcid_NullAudioFormat, jsize_NullAudioFormat);
         void'(NullAudioFormat__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

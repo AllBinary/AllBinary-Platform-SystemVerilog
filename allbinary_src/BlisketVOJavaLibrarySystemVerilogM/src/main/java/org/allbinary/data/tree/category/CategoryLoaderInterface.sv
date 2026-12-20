@@ -20,7 +20,7 @@
 // jabstract CategoryLoaderInterface getAll_1
 static longint CategoryLoaderInterface__sinit = 0; // jglobal
 static function longint CategoryLoaderInterface__clinit();
-    if ((CategoryLoaderInterface__sinit != 0)) begin
+    if (CategoryLoaderInterface__sinit != 0) begin
         return 0;
     end
     CategoryLoaderInterface__sinit = 1;

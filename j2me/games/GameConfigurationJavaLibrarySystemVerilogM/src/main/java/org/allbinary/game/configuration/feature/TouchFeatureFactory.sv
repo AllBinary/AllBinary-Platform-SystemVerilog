@@ -28,7 +28,7 @@ static function longint TouchFeatureFactory__sset_instance(longint v);
     return v;
 endfunction
 static function longint TouchFeatureFactory__clinit();
-    if ((TouchFeatureFactory__sinit != 0)) begin
+    if (TouchFeatureFactory__sinit != 0) begin
         return 0;
     end
     TouchFeatureFactory__sinit = 1;
@@ -38,19 +38,19 @@ static function longint TouchFeatureFactory__clinit();
 endfunction
 static function longint TouchFeatureFactory__initFields(longint this_);
     void'(TouchFeatureFactory__uset_TOUCH_ENABLED(this_, TouchFeature__new_1(jr_str("Touch Enabled"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchFeatureFactory__uset_SHOW_SCREEN_BUTTONS(this_, TouchFeature__new_1(jr_str("Show"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchFeatureFactory__uset_AUTO_HIDE_SHOW_SCREEN_BUTTONS(this_, TouchFeature__new_1(jr_str("Auto Hide (One Level)"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchFeatureFactory__uset_HIDE_SCREEN_BUTTONS(this_, TouchFeature__new_1(jr_str("Hide"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -62,7 +62,7 @@ static function longint TouchFeatureFactory__s_getInstance_0();
 endfunction
 static function longint TouchFeatureFactory__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(TouchFeatureFactory__initFields(this_));
@@ -73,7 +73,7 @@ static function longint TouchFeatureFactory__new_0();
     begin
         longint this_ = jnew(jcid_TouchFeatureFactory, jsize_TouchFeatureFactory);
         void'(TouchFeatureFactory__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

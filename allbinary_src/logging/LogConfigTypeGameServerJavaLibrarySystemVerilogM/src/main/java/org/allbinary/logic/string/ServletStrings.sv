@@ -28,7 +28,7 @@ static function longint ServletStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint ServletStrings__clinit();
-    if ((ServletStrings__sinit != 0)) begin
+    if (ServletStrings__sinit != 0) begin
         return 0;
     end
     ServletStrings__sinit = 1;
@@ -38,22 +38,22 @@ static function longint ServletStrings__clinit();
 endfunction
 static function longint ServletStrings__initFields(longint this_);
     void'(ServletStrings__uset_DOPOST(this_, jr_str("doPost")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ServletStrings__uset_DOGET(this_, jr_str("doGet")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(ServletStrings__uset_REQUEST_EXCEPTION(this_, jr_str("Request Failed")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint ServletStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return ServletStrings__initFields(this_);
@@ -63,7 +63,7 @@ static function longint ServletStrings__new_0();
     begin
         longint this_ = jnew(jcid_ServletStrings, jsize_ServletStrings);
         void'(ServletStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

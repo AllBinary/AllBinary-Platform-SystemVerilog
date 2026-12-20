@@ -18,7 +18,7 @@
 // jfield MotionRectangles name rectangleVector imageComparisonResult MAX_PIXEL_DISTANCE_THRESHOLD
 static longint MotionRectangles__sinit = 0; // jglobal
 static function longint MotionRectangles__clinit();
-    if ((MotionRectangles__sinit != 0)) begin
+    if (MotionRectangles__sinit != 0) begin
         return 0;
     end
     MotionRectangles__sinit = 1;
@@ -27,7 +27,7 @@ static function longint MotionRectangles__clinit();
 endfunction
 static function longint MotionRectangles__initFields(longint this_);
     void'(MotionRectangles__uset_MAX_PIXEL_DISTANCE_THRESHOLD(this_, 2));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -36,17 +36,17 @@ static function longint MotionRectangles__init_2(longint this_, longint p_name, 
     longint l_name = p_name;
     longint l_imageComparisonResult = p_imageComparisonResult;
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(MotionRectangles__initFields(this_));
     void'(MotionRectangles__uset_name(this_, l_name));
-    void'(jm_setImageComparisonResult_1__hO(this_, l_imageComparisonResult));
-    if ((jexc != 0)) begin
+    void'(jm_setImageComparisonResult_1__hO__xImageComparisonResult(this_, l_imageComparisonResult));
+    if (jexc != 0) begin
         return 0;
     end
-    void'(jm_setVector_1__hO(this_, BasicArrayListD__new_0()));
-    if ((jexc != 0)) begin
+    void'(jm_setVector_1__hO__xBasicArrayListD(this_, BasicArrayListD__new_0()));
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
@@ -56,7 +56,7 @@ static function longint MotionRectangles__new_2(longint p_name, longint p_imageC
     begin
         longint this_ = jnew(jcid_MotionRectangles, jsize_MotionRectangles);
         void'(MotionRectangles__init_2(this_, p_name, p_imageComparisonResult));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
@@ -66,7 +66,7 @@ static function longint MotionRectangles__m_getVector_0(longint this_);
     return MotionRectangles__uget_rectangleVector(this_);
     return 0;
 endfunction
-static function longint MotionRectangles__m_setVector_1__pO(longint this_, longint p_rectangleVector);
+static function longint MotionRectangles__m_setVector_1__pO__xBasicArrayList(longint this_, longint p_rectangleVector);
     longint l_rectangleVector = p_rectangleVector;
     void'(MotionRectangles__uset_rectangleVector(this_, l_rectangleVector));
     return 0;
@@ -79,7 +79,7 @@ static function longint MotionRectangles__m_getImageComparisonResult_0(longint t
     return MotionRectangles__uget_imageComparisonResult(this_);
     return 0;
 endfunction
-static function longint MotionRectangles__m_setImageComparisonResult_1__pO(longint this_, longint p_imageComparisonResult);
+static function longint MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult(longint this_, longint p_imageComparisonResult);
     longint l_imageComparisonResult = p_imageComparisonResult;
     void'(MotionRectangles__uset_imageComparisonResult(this_, l_imageComparisonResult));
     return 0;

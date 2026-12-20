@@ -18,7 +18,7 @@
 // jfield LogData MAX extension backupFileExt ALLBINARY NAME DESCRIPTION
 static longint LogData__sinit = 0; // jglobal
 static function longint LogData__clinit();
-    if ((LogData__sinit != 0)) begin
+    if (LogData__sinit != 0) begin
         return 0;
     end
     LogData__sinit = 1;
@@ -27,34 +27,34 @@ static function longint LogData__clinit();
 endfunction
 static function longint LogData__initFields(longint this_);
     void'(LogData__uset_MAX(this_, 5000000));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogData__uset_extension(this_, jr_str("log")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogData__uset_backupFileExt(this_, jr_concat(jr_concat(jr_concat(jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jr_str("bak")), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jr_str("txt"))));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogData__uset_ALLBINARY(this_, jr_str("allbinary")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogData__uset_NAME(this_, jr_str("LOG_NAME")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(LogData__uset_DESCRIPTION(this_, jr_str("LOG_DESCRIPTION")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint LogData__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return LogData__initFields(this_);
@@ -64,7 +64,7 @@ static function longint LogData__new_0();
     begin
         longint this_ = jnew(jcid_LogData, jsize_LogData);
         void'(LogData__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;

@@ -28,7 +28,7 @@ static function longint RTSGameStrings__sset_instance(longint v);
     return v;
 endfunction
 static function longint RTSGameStrings__clinit();
-    if ((RTSGameStrings__sinit != 0)) begin
+    if (RTSGameStrings__sinit != 0) begin
         return 0;
     end
     RTSGameStrings__sinit = 1;
@@ -38,74 +38,74 @@ static function longint RTSGameStrings__clinit();
 endfunction
 static function longint RTSGameStrings__initFields(longint this_);
     void'(RTSGameStrings__uset_DRAG_TO_SPOT(this_, jr_str("Please Drag")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_NOT_YOURS(this_, jr_str("Not Yours")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_NEW_UNIT(this_, jr_str("New Unit")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_NEW_WAYPOINT(this_, jr_str("New Waypoint")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_BUILDING(this_, jr_str("Building")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_UPGRADE(this_, jr_str("Upgrading")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_DOWNGRADE(this_, jr_str("Downgrading")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_NO_MONEY(this_, jr_str("Not Enough Money")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_SPOT_TAKEN(this_, jr_str("Spot Taken")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_BUILDING_COLLISION(this_, jr_str("Building Collision")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_STRUCTURE_TO_CLOSE(this_, jr_str("Building To Close")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_MAP_EDGE(this_, jr_str("Map Edge")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_ROAD_COLLISION(this_, jr_str("Road Collision")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_SELECT_BUILD_SPOT(this_, jr_str("Select Build Spot")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_BUILD_ON_PATH(this_, jr_str("Not On Path")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     void'(RTSGameStrings__uset_DRAGGABLE(this_, jr_str("Draggable")));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return 0;
 endfunction
 static function longint RTSGameStrings__init_0(longint this_);
     void'(Object__init_0(this_));
-    if ((jexc != 0)) begin
+    if (jexc != 0) begin
         return 0;
     end
     return RTSGameStrings__initFields(this_);
@@ -115,7 +115,7 @@ static function longint RTSGameStrings__new_0();
     begin
         longint this_ = jnew(jcid_RTSGameStrings, jsize_RTSGameStrings);
         void'(RTSGameStrings__init_0(this_));
-        if ((jexc != 0)) begin
+        if (jexc != 0) begin
             return 0;
         end
         return this_;
