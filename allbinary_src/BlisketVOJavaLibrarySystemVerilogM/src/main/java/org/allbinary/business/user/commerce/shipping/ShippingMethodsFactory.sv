@@ -77,10 +77,10 @@ static function longint ShippingMethodsFactory__clinit();
             if (jexc != 0) begin
                 return 0;
             end
-            ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_str("shippingMethods.xml");
-            return 0;
         end
     end
+    ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_str("shippingMethods.xml");
+    return 0;
 endfunction
 static function longint ShippingMethodsFactory__initFields(longint this_);
     return 0;

@@ -44,9 +44,11 @@ static function longint LogConfigTypes__clinit();
     void'(Object__clinit());
     LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_str("in JSP Not In Function");
     LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0();
-    void'(LogConfigTypes__s_init_0());
-    if (jexc != 0) begin
-        return 0;
+    begin
+        void'(LogConfigTypes__s_init_0());
+        if (jexc != 0) begin
+            return 0;
+        end
     end
     return 0;
 endfunction

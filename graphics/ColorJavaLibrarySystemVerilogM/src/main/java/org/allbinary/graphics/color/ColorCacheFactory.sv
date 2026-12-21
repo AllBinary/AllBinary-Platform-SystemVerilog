@@ -71,10 +71,10 @@ static function longint ColorCacheFactory__clinit();
                 if (jexc != 0) begin
                     return 0;
                 end
-                return 0;
             end
         end
     end
+    return 0;
 endfunction
 static function longint ColorCacheFactory__initFields(longint this_);
     return 0;

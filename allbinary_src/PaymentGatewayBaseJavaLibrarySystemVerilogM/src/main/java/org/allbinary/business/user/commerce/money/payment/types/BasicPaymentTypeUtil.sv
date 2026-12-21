@@ -34,6 +34,8 @@ static function longint BasicPaymentTypeUtil__clinit();
     BasicPaymentTypeUtil__sinit = 1;
     void'(Object__clinit());
     BasicPaymentTypeUtil__sv_instance = BasicPaymentTypeUtil__new_0();
+    begin
+    end
     return 0;
 endfunction
 static function longint BasicPaymentTypeUtil__initFields(longint this_);

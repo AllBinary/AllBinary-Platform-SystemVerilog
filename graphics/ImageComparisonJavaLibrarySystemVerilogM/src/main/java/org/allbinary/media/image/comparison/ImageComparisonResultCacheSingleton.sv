@@ -73,10 +73,10 @@ static function longint ImageComparisonResultCacheSingleton__clinit();
                 if (jexc != 0) begin
                     return 0;
                 end
-                return 0;
             end
         end
     end
+    return 0;
 endfunction
 static function longint ImageComparisonResultCacheSingleton__initFields(longint this_);
     void'(ImageComparisonResultCacheSingleton__uset_logUtil(this_, LogUtil__s_getInstance_0()));

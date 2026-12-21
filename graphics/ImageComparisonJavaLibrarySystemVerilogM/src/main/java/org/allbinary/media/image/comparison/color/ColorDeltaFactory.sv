@@ -73,10 +73,10 @@ static function longint ColorDeltaFactory__clinit();
                 if (jexc != 0) begin
                     return 0;
                 end
-                return 0;
             end
         end
     end
+    return 0;
 endfunction
 static function longint ColorDeltaFactory__initFields(longint this_);
     void'(ColorDeltaFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));

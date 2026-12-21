@@ -34,24 +34,26 @@ static function longint CapitalEventHandlerFactory__clinit();
     void'(Object__clinit());
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10);
     begin
-        longint l_index = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-        bit jfirst_N68855 = 1'b1;
-        while (1) begin
-            if (!jfirst_N68855) begin
-                l_index = ji(l_index - 1);
-            end
-            jfirst_N68855 = 1'b0;
-            if (!jt(jb(l_index >= 0))) begin
-                break;
-            end
-            void'(jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0()));
-            if (jexc != 0) begin
-                break;
+        begin
+            longint l_index = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
+            bit jfirst_N68855 = 1'b1;
+            while (1) begin
+                if (!jfirst_N68855) begin
+                    l_index = ji(l_index - 1);
+                end
+                jfirst_N68855 = 1'b0;
+                if (!jt(jb(l_index >= 0))) begin
+                    break;
+                end
+                void'(jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0()));
+                if (jexc != 0) begin
+                    break;
+                end
             end
         end
-    end
-    if (jexc != 0) begin
-        return 0;
+        if (jexc != 0) begin
+            return 0;
+        end
     end
     return 0;
 endfunction

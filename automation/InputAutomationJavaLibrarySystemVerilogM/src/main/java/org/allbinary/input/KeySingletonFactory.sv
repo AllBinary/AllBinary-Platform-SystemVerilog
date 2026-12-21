@@ -97,10 +97,10 @@ static function longint KeySingletonFactory__clinit();
                 if (jexc != 0) begin
                     return 0;
                 end
-                return 0;
             end
         end
     end
+    return 0;
 endfunction
 static function longint KeySingletonFactory__initFields(longint this_);
     void'(KeySingletonFactory__uset_logUtil(this_, LogUtil__s_getInstance_0()));
